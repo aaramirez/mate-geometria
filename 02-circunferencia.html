@@ -1,0 +1,1039 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Circunferencia · Geometría · Geometría</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Geometría del plano y del espacio, de los triángulos y la circunferencia a los vectores, las cónicas y las cuádricas, y de las isometrías a las transformaciones afines y proyectivas, con sus clasificaciones.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous" referrerpolicy="no-referrer">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="circunferencia">
+<header class="topbar"><a class="brand" href="index.html"><b>Geometría</b></a><span class="eyebrow">Curso visual e interactivo · Matemática</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 02 DE 11</span><h1>La circunferencia</h1><p class="lede">Clava una estaca, ata una cuerda y camina con la cuerda tensa: dibujaste una circunferencia, la única curva que se ve igual desde cualquier punto de ella. Esa simetría deja una cosecha de teoremas con regla y compás: un ángulo inscrito vale la mitad del central, la tangente es perpendicular al radio, los ángulos opuestos de un cuadrilátero inscrito suman media vuelta y el producto de las distancias de un punto a los cortes de una secante no depende de la secante. Los demostrarás a la manera de Euclides y después con coordenadas.</p><p class="descargas"><a href="02-circunferencia.md" download>Descargar en Markdown (.md)</a><a href="curso-completo.md" download>El curso completo (.md)</a></p></header>
+<p class="aviso-curado" role="note">El material de Matemática está en proceso de curado: puede tener errores.</p>
+<section><h2>La circunferencia como lugar geométrico</h2><div class="prose"><p>Una estaca, una cuerda tensa y un lápiz en el otro extremo: al dar la vuelta, el lápiz queda siempre a la misma distancia de la estaca. Esa regla («a la misma distancia de un punto») es toda la definición. Y la regla, más que la figura, es la idea: un <b>lugar geométrico</b> (<i>locus</i>) es el conjunto de todos los puntos del plano que cumplen una condición, y solo ellos.</p></div><div class="enunciado enunciado-definicion" id="c02-lugar"><p class="enunciado-t"><b>Definición 2.1</b> <span class="nombre">(lugar geométrico y circunferencia)</span></p><p>Un <b>lugar geométrico</b> es el conjunto de los puntos del plano que cumplen una condición dada. La <b>circunferencia</b> (<i>circle</i>, la curva) de centro <span class="math">O</span> y radio <span class="math">r&gt;0</span> es el lugar geométrico de los puntos <span class="math">P</span> con <span class="math">PO=r</span>. El <b>círculo</b> (<i>disk</i>) es la circunferencia junto con los puntos que quedan adentro, los de <span class="math">PO&lt;r</span>.</p></div><div class="enunciado enunciado-ejemplo" id="c02-ej-lugares"><p class="enunciado-t"><b>Ejemplo 2.2</b> <span class="nombre">(otros lugares que ya conoces)</span></p><p>La mediatriz de <span class="math">\overline{AB}</span> es el lugar de los puntos con <span class="math">PA=PB</span> (<a class="ref" href="01-punto-recta-plano.html#c01-mediatriz">Teorema 1.16</a>). Las rectas paralelas a <span class="math">r</span> a distancia <span class="math">d</span> son el lugar de los puntos a distancia <span class="math">d</span> de <span class="math">r</span>. Y la bisectriz (<a class="ref" href="01-punto-recta-plano.html#c01-bisectriz">Teorema 1.17</a>) es el lugar de los puntos a igual distancia de dos lados. Cada condición dibuja una figura.</p></div><figure class="fig fig-comparacion" id="02-diagrama-1"><div class="lienzo"><svg viewBox="0 0 720 334" role="img" aria-label="Tres lugares geométricos lado a lado. Primero, la circunferencia: todos los puntos del plano a la misma distancia r de un punto O. Segundo, la mediatriz: todos los puntos a la misma distancia de dos puntos A y B, una recta perpendicular a AB por su punto medio. Tercero, las dos paralelas a una recta a distancia d, a cada lado.">
+
+<text x="20" y="26" class="t t-xs t-b k-red">TRES LUGARES GEOMÉTRICOS: LA REGLA ES UNA DISTANCIA</text>
+<rect x="20" y="44" width="222" height="246" rx="10" class="caja"/>
+<text x="131" y="66" class="t t-b" text-anchor="middle">circunferencia</text>
+<text x="131" y="276" class="t t-mono t-b" text-anchor="middle" style="fill:var(--accent)">PO = r</text>
+<rect x="252" y="44" width="222" height="246" rx="10" class="caja"/>
+<text x="363" y="66" class="t t-b" text-anchor="middle">mediatriz de AB</text>
+<text x="363" y="276" class="t t-mono t-b" text-anchor="middle" style="fill:var(--accent)">PA = PB</text>
+<rect x="484" y="44" width="222" height="246" rx="10" class="caja"/>
+<text x="595" y="66" class="t t-b" text-anchor="middle">paralelas a r, a distancia d</text>
+<text x="595" y="276" class="t t-mono t-b" text-anchor="middle" style="fill:var(--accent)">dist(P, r) = d</text>
+<circle cx="131" cy="158" r="62" style="fill:none;stroke:var(--accent);stroke-width:2.5"/>
+<circle cx="131" cy="158" r="4" style="fill:var(--ink)"/>
+<text x="123" y="174" class="t t-b t-mono" text-anchor="end">O</text>
+<path d="M131 158 L184.7 127" fill="none" style="stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 4"/>
+<circle cx="184.7" cy="127" r="4.5" style="fill:var(--warm)"/>
+<path d="M131 158 L100 104.3" fill="none" style="stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 4"/>
+<circle cx="100" cy="104.3" r="4.5" style="fill:var(--warm)"/>
+<path d="M131 158 L80.2 193.6" fill="none" style="stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 4"/>
+<circle cx="80.2" cy="193.6" r="4.5" style="fill:var(--warm)"/>
+<path d="M131 158 L162 211.7" fill="none" style="stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 4"/>
+<circle cx="162" cy="211.7" r="4.5" style="fill:var(--warm)"/>
+<text x="132" y="242" class="t t-s t-m" text-anchor="middle">todos a la misma distancia de O</text>
+<path d="M363 86 L363 232" fill="none" style="stroke:var(--accent);stroke-width:2.5"/>
+<circle cx="302" cy="158" r="4" style="fill:var(--ink)"/>
+<circle cx="424" cy="158" r="4" style="fill:var(--ink)"/>
+<text x="302" y="176" class="t t-b t-mono" text-anchor="middle">A</text>
+<text x="424" y="176" class="t t-b t-mono" text-anchor="middle">B</text>
+<path d="M302 158 L424 158" fill="none" style="stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 4"/>
+<circle cx="363" cy="104" r="4.5" style="fill:var(--warm)"/>
+<path d="M363 104 L302 158" fill="none" style="stroke:var(--muted);stroke-width:1;stroke-dasharray:3 4"/>
+<path d="M363 104 L424 158" fill="none" style="stroke:var(--muted);stroke-width:1;stroke-dasharray:3 4"/>
+<circle cx="363" cy="128" r="4.5" style="fill:var(--warm)"/>
+<path d="M363 128 L302 158" fill="none" style="stroke:var(--muted);stroke-width:1;stroke-dasharray:3 4"/>
+<path d="M363 128 L424 158" fill="none" style="stroke:var(--muted);stroke-width:1;stroke-dasharray:3 4"/>
+<circle cx="363" cy="196" r="4.5" style="fill:var(--warm)"/>
+<path d="M363 196 L302 158" fill="none" style="stroke:var(--muted);stroke-width:1;stroke-dasharray:3 4"/>
+<path d="M363 196 L424 158" fill="none" style="stroke:var(--muted);stroke-width:1;stroke-dasharray:3 4"/>
+<text x="363" y="252" class="t t-s t-m" text-anchor="middle">a la misma distancia de A y de B</text>
+<path d="M506 128 L674 128" fill="none" style="stroke:var(--accent);stroke-width:2.5"/>
+<path d="M506 196 L674 196" fill="none" style="stroke:var(--accent);stroke-width:2.5"/>
+<path d="M506 162 L674 162" fill="none" style="stroke:var(--muted);stroke-width:1.6"/>
+<text x="680" y="166" class="t t-b t-mono" text-anchor="start">r</text>
+<path d="M564 128 L564 162" fill="none" style="stroke:var(--muted);stroke-width:1;stroke-dasharray:3 4"/>
+<circle cx="564" cy="128" r="4.5" style="fill:var(--warm)"/>
+<path d="M586 162 L586 196" fill="none" style="stroke:var(--muted);stroke-width:1;stroke-dasharray:3 4"/>
+<circle cx="586" cy="196" r="4.5" style="fill:var(--warm)"/>
+<path d="M634 128 L634 162" fill="none" style="stroke:var(--muted);stroke-width:1;stroke-dasharray:3 4"/>
+<circle cx="634" cy="128" r="4.5" style="fill:var(--warm)"/>
+<path d="M656 162 L656 196" fill="none" style="stroke:var(--muted);stroke-width:1;stroke-dasharray:3 4"/>
+<circle cx="656" cy="196" r="4.5" style="fill:var(--warm)"/>
+<text x="596" y="252" class="t t-s t-m" text-anchor="middle">dos rectas, una a cada lado</text>
+<text x="360" y="320" class="t t-s t-m" text-anchor="middle">En los tres casos el lugar geométrico es el conjunto de todos los puntos que cumplen la regla, y solo ellos.</text>
+</svg></div><figcaption><b>Tres reglas, tres lugares.</b> Una sola distancia fija a un punto da la circunferencia; la igualdad de dos distancias da la mediatriz; una distancia fija a una recta da dos paralelas. Cada punto naranja cumple la regla de su panel.</figcaption></figure><div class="prose"><p>Con coordenadas, la regla se vuelve una ecuación. Si <span class="math">O=(a,b)</span> y <span class="math">P=(x,y)</span>, el teorema de Pitágoras (<a class="ref" href="01-punto-recta-plano.html#c01-pitagoras">Teorema 1.22</a>) da <span class="math">PO^2=(x-a)^2+(y-b)^2</span> (el <a href="03-vectores-en-el-plano.html">capítulo 3</a> lo formaliza como distancia). Entonces</p><div class="math-display" id="eq:c02-circunferencia">(x-a)^2+(y-b)^2=r^2\tag{2.1}</div><p>es la circunferencia de centro <span class="math">(a,b)</span> y radio <span class="math">r</span>, y el signo de <span class="math">(x-a)^2+(y-b)^2-r^2</span> dice si <span class="math">P</span> está adentro (negativo), sobre ella (cero) o afuera (positivo). Esa misma cantidad reaparecerá al final como la «potencia» de un punto.</p></div><div class="enunciado enunciado-ejemplo" id="c02-ej-ecuacion"><p class="enunciado-t"><b>Ejemplo 2.3</b> <span class="nombre">(una circunferencia por tres vértices)</span></p><p>La circunferencia <span class="math">(x-3)^2+(y-1)^2=10</span> tiene centro <span class="math">(3,1)</span> y radio <span class="math">\sqrt{10}</span>. Pasa por los tres vértices del triángulo de referencia (<a class="ref" href="01-punto-recta-plano.html#c01-ej-referencia">Ejemplo 1.21</a>): <span class="math">A=(0,0)</span> da <span class="math">9+1=10</span>, <span class="math">B=(6,0)</span> da <span class="math">9+1=10</span> y <span class="math">C=(2,4)</span> da <span class="math">1+9=10</span>. Y el punto <span class="math">(3,0)</span>, en cambio, da <span class="math">0+1=1&lt;10</span>: está adentro.</p></div></section>
+<section><h2>Arco, cuerda, radio y diámetro</h2><div class="prose"><p>Con la circunferencia ya hay un vocabulario. Un <b>radio</b> (<i>radius</i>) une el centro con un punto de la circunferencia. Una <b>cuerda</b> (<i>chord</i>) une dos puntos de ella y un <b>diámetro</b> (<i>diameter</i>) es una cuerda que pasa por el centro; mide <span class="math">2r</span>. Una <b>secante</b> (<i>secant</i>) es una recta que la corta en dos puntos. Dos puntos <span class="math">A</span> y <span class="math">B</span> de la circunferencia la parten en dos <b>arcos</b> (<i>arcs</i>), y la medida de cada arco, en grados, es la del ángulo central que lo abarca (<span class="math">360^\circ</span> la vuelta completa, <span class="math">180^\circ</span> una semicircunferencia).</p></div><figure class="fig fig-esquema" id="02-diagrama-2"><div class="lienzo"><svg viewBox="0 0 720 392" role="img" aria-label="Una circunferencia con sus partes rotuladas. El centro O está en el medio. Un radio va de O a un punto de la circunferencia. Un diámetro es una cuerda que pasa por O. Una cuerda une dos puntos de la circunferencia y el arco que la acompaña es el trozo de curva entre ellos. Una secante corta la circunferencia en dos puntos y se prolonga fuera. Una tangente toca la circunferencia en un solo punto y es perpendicular al radio de ese punto.">
+
+<text x="20" y="26" class="t t-xs t-b k-red">LAS PARTES DE UNA CIRCUNFERENCIA</text>
+<circle cx="360" cy="205" r="122" style="fill:none;stroke:var(--accent);stroke-width:2.6"/>
+<path d="M238 205 L482 205" fill="none" style="stroke:var(--ink);stroke-width:1.8"/>
+<text x="258" y="225" class="t t-b" text-anchor="start" style="fill:var(--c-tra)">diámetro</text>
+<path d="M360 205 L430 105.1" fill="none" style="stroke:var(--warm);stroke-width:2.6"/>
+<text x="387" y="151" class="t t-b" text-anchor="end" style="fill:var(--warm)">radio</text>
+<circle cx="430" cy="105.1" r="4" style="fill:var(--warm)"/>
+<path d="M295.3 308.5 L424.7 308.5" fill="none" style="stroke:var(--ink);stroke-width:1.8"/>
+<path d="M295.3 308.5 A122 122 0 0 0 424.7 308.5" fill="none" style="stroke:var(--c-apl);stroke-width:5.5"/>
+<text x="360" y="299.5" class="t t-b" text-anchor="middle" style="fill:var(--ink)">cuerda</text>
+<text x="360" y="354" class="t t-b" text-anchor="middle" style="fill:var(--c-apl)">arco</text>
+<circle cx="295.3" cy="308.5" r="3.5" style="fill:var(--ink)"/>
+<circle cx="424.7" cy="308.5" r="3.5" style="fill:var(--ink)"/>
+<path d="M344.9 41.4 L198.5 235.5" fill="none" style="stroke:var(--good);stroke-width:2"/>
+<circle cx="302.7" cy="97.3" r="4" style="fill:var(--good)"/>
+<circle cx="240.7" cy="179.6" r="4" style="fill:var(--good)"/>
+<text x="338.9" y="33.4" class="t t-b" text-anchor="end" style="fill:var(--good)">secante</text>
+<path d="M505.3 191.6 L430.2 332.9" fill="none" style="stroke:var(--muted);stroke-width:2.2"/>
+<circle cx="467.7" cy="262.3" r="4.5" style="fill:var(--warm)"/>
+<path d="M360 205 L467.7 262.3" fill="none" style="stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 4"/>
+<path d="M459.8 258.1 L464 250.1 L471.9 254.3" fill="none" style="stroke:var(--ink);stroke-width:1.2"/>
+<text x="438.2" y="336.9" class="t t-b" text-anchor="start">tangente</text>
+<text x="481.7" y="266.3" class="t t-s t-m" text-anchor="start">punto de tangencia</text>
+<circle cx="360" cy="205" r="4.5" style="fill:var(--ink)"/>
+<text x="350" y="197" class="t t-b t-mono" text-anchor="end">O</text>
+<text x="360" y="382" class="t t-s t-m" text-anchor="middle">La tangente toca en un solo punto y es perpendicular al radio que llega a ese punto.</text>
+</svg></div><figcaption><b>Las partes de una circunferencia.</b> El radio sale del centro <span class="math">O</span>; el diámetro es la cuerda que pasa por <span class="math">O</span>; la cuerda une dos puntos y deja un arco; la secante corta en dos puntos y la tangente toca en uno solo, perpendicular al radio.</figcaption></figure><div class="enunciado enunciado-teorema" id="c02-cuerda"><p class="enunciado-t"><b>Teorema 2.4</b> <span class="nombre">(el radio perpendicular a una cuerda)</span></p><p>La mediatriz de una cuerda pasa por el centro. En consecuencia, el radio perpendicular a una cuerda la parte por la mitad, y el diámetro es la cuerda más larga: <span class="math">AB\le 2r</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c02-cuerda">Teorema 2.4</a></summary><p>Si <span class="math">A</span> y <span class="math">B</span> están en la circunferencia, <span class="math">OA=OB=r</span>, así que <span class="math">O</span> equidista de <span class="math">A</span> y de <span class="math">B</span> y por <a class="ref" href="01-punto-recta-plano.html#c01-mediatriz">Teorema 1.16</a> está en la mediatriz de <span class="math">\overline{AB}</span>. Esa recta es perpendicular a la cuerda por su punto medio, que es lo que dice el resto. Por la desigualdad triangular, <span class="math">AB\le AO+OB=2r</span>, con igualdad cuando <span class="math">O</span> está en <span class="math">\overline{AB}</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Este teorema es el que dice dónde buscar el centro: en las mediatrices de las cuerdas. Dos cuerdas bastan.</p></div><div class="enunciado enunciado-proposicion" id="c02-tres-puntos"><p class="enunciado-t"><b>Proposición 2.5</b> <span class="nombre">(la circunferencia por tres puntos)</span></p><p>Por tres puntos no alineados pasa exactamente una circunferencia. Por tres puntos alineados no pasa ninguna.</p></div><div class="prose"><p>La idea: el centro tiene que estar en dos mediatrices a la vez, y dos rectas no paralelas se cortan en un único punto.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c02-tres-puntos">Proposición 2.5</a></summary><p>Si una circunferencia pasa por <span class="math">A</span>, <span class="math">B</span> y <span class="math">C</span>, su centro <span class="math">O</span> está en la mediatriz de <span class="math">\overline{AB}</span> y en la de <span class="math">\overline{BC}</span> (teorema anterior). Si <span class="math">A</span>, <span class="math">B</span> y <span class="math">C</span> no están alineados, esas mediatrices no son paralelas y se cortan en un solo punto, el circuncentro de <a class="ref" href="01-punto-recta-plano.html#c01-circuncentro">Teorema 1.18</a>: el centro está determinado, y el radio es <span class="math">OA</span>. Existe, porque ese punto equidista de los tres. Si están alineados, las mediatrices de <span class="math">\overline{AB}</span> y <span class="math">\overline{BC}</span> son perpendiculares a la misma recta, luego paralelas, y no hay centro. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><figure class="fig fig-flujo" id="02-diagrama-3"><div class="lienzo"><svg viewBox="0 0 760 320" role="img" aria-label="Cuatro pasos para trazar la circunferencia por tres puntos con regla y compás, con el triángulo de referencia. Paso uno, los tres puntos A, B y C. Paso dos, la mediatriz de AB, que es la recta x igual a 3. Paso tres, la mediatriz de BC, y el punto donde se cortan es el centro O, que es el punto de coordenadas 3 y 1. Paso cuatro, el compás con centro O y apertura OA traza la circunferencia de radio raíz de 10, que pasa por A, B y C.">
+<defs><marker id="m02-d3-f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker><clipPath id="m02-d3-p0"><rect x="12" y="40" width="176" height="196" rx="10"/></clipPath><clipPath id="m02-d3-p1"><rect x="200" y="40" width="176" height="196" rx="10"/></clipPath><clipPath id="m02-d3-p2"><rect x="388" y="40" width="176" height="196" rx="10"/></clipPath><clipPath id="m02-d3-p3"><rect x="576" y="40" width="176" height="196" rx="10"/></clipPath></defs>
+<text x="20" y="26" class="t t-xs t-b k-red">CON REGLA Y COMPÁS: LA CIRCUNFERENCIA POR TRES PUNTOS</text>
+<rect x="12" y="40" width="176" height="196" rx="10" class="caja"/>
+<text x="100" y="258" class="t t-b" text-anchor="middle">1  Tres puntos</text>
+<text x="100" y="276" class="t t-s t-m" text-anchor="middle">no alineados</text>
+<path d="M190 138 L198 138" fill="none" style="stroke:var(--muted);stroke-width:1.4" marker-end="url(#m02-d3-f)"/>
+<rect x="200" y="40" width="176" height="196" rx="10" class="caja"/>
+<text x="288" y="258" class="t t-b" text-anchor="middle">2  Mediatriz de AB</text>
+<text x="288" y="276" class="t t-s t-m" text-anchor="middle">compás: mismo radio desde A y B</text>
+<path d="M378 138 L386 138" fill="none" style="stroke:var(--muted);stroke-width:1.4" marker-end="url(#m02-d3-f)"/>
+<rect x="388" y="40" width="176" height="196" rx="10" class="caja"/>
+<text x="476" y="258" class="t t-b" text-anchor="middle">3  Mediatriz de BC</text>
+<text x="476" y="276" class="t t-s t-m" text-anchor="middle">O: donde se cortan</text>
+<path d="M566 138 L574 138" fill="none" style="stroke:var(--muted);stroke-width:1.4" marker-end="url(#m02-d3-f)"/>
+<rect x="576" y="40" width="176" height="196" rx="10" class="caja"/>
+<text x="664" y="258" class="t t-b" text-anchor="middle">4  Circunferencia</text>
+<text x="664" y="276" class="t t-s t-m" text-anchor="middle">compás abierto de O a A</text>
+<g clip-path="url(#m02-d3-p1)">
+<path d="M294 212.8 L294 47.2" fill="none" style="stroke:var(--muted);stroke-width:1.6;stroke-dasharray:5 4"/>
+<path d="M306.8 129.6 A89.3 89.3 0 0 0 274.2 85.1" fill="none" style="stroke:var(--c-apl);stroke-width:1.3"/>
+<path d="M274.2 230.1 A89.3 89.3 0 0 0 306.8 185.6" fill="none" style="stroke:var(--c-apl);stroke-width:1.3"/>
+<path d="M313.8 85.1 A89.3 89.3 0 0 0 281.2 129.6" fill="none" style="stroke:var(--c-apl);stroke-width:1.3"/>
+<path d="M281.2 185.6 A89.3 89.3 0 0 0 313.8 230.1" fill="none" style="stroke:var(--c-apl);stroke-width:1.3"/>
+</g>
+<g clip-path="url(#m02-d3-p2)">
+<path d="M482 212.8 L482 47.2" fill="none" style="stroke:var(--muted);stroke-width:1.6;stroke-dasharray:5 4"/>
+<path d="M568.1 47.5 L402.8 212.8" fill="none" style="stroke:var(--muted);stroke-width:1.6;stroke-dasharray:5 4"/>
+<path d="M478.8 119.7 A84.2 84.2 0 0 0 470.9 171.1" fill="none" style="stroke:var(--c-apl);stroke-width:1.3"/>
+<path d="M567.5 74.5 A84.2 84.2 0 0 0 516.1 82.4" fill="none" style="stroke:var(--c-apl);stroke-width:1.3"/>
+<path d="M444.5 144.7 A84.2 84.2 0 0 0 495.9 136.8" fill="none" style="stroke:var(--c-apl);stroke-width:1.3"/>
+<path d="M533.2 99.5 A84.2 84.2 0 0 0 541.1 48.1" fill="none" style="stroke:var(--c-apl);stroke-width:1.3"/>
+</g>
+<g clip-path="url(#m02-d3-p3)">
+<path d="M670 212.8 L670 47.2" fill="none" style="stroke:var(--muted);stroke-width:1.6;stroke-dasharray:5 4"/>
+<path d="M756.1 47.5 L590.8 212.8" fill="none" style="stroke:var(--muted);stroke-width:1.6;stroke-dasharray:5 4"/>
+<circle cx="670" cy="133.6" r="75.9" style="fill:none;stroke:var(--c-apl);stroke-width:2.6"/>
+</g>
+<path d="M34 157.6 L178 157.6" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<path d="M178 157.6 L82 61.6" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<path d="M82 61.6 L34 157.6" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<circle cx="34" cy="157.6" r="4.5" style="fill:var(--warm)"/>
+<text x="25" y="171.6" class="t t-b t-mono" text-anchor="middle">A</text>
+<circle cx="178" cy="157.6" r="4.5" style="fill:var(--warm)"/>
+<text x="188" y="171.6" class="t t-b t-mono" text-anchor="middle">B</text>
+<circle cx="82" cy="61.6" r="4.5" style="fill:var(--warm)"/>
+<text x="82" y="52.6" class="t t-b t-mono" text-anchor="middle">C</text>
+<path d="M222 157.6 L366 157.6" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<path d="M366 157.6 L270 61.6" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<path d="M270 61.6 L222 157.6" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<circle cx="222" cy="157.6" r="4.5" style="fill:var(--warm)"/>
+<text x="213" y="171.6" class="t t-b t-mono" text-anchor="middle">A</text>
+<circle cx="366" cy="157.6" r="4.5" style="fill:var(--warm)"/>
+<text x="376" y="171.6" class="t t-b t-mono" text-anchor="middle">B</text>
+<circle cx="270" cy="61.6" r="4.5" style="fill:var(--warm)"/>
+<text x="270" y="52.6" class="t t-b t-mono" text-anchor="middle">C</text>
+<path d="M410 157.6 L554 157.6" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<path d="M554 157.6 L458 61.6" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<path d="M458 61.6 L410 157.6" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<circle cx="410" cy="157.6" r="4.5" style="fill:var(--warm)"/>
+<text x="401" y="171.6" class="t t-b t-mono" text-anchor="middle">A</text>
+<circle cx="554" cy="157.6" r="4.5" style="fill:var(--warm)"/>
+<text x="564" y="171.6" class="t t-b t-mono" text-anchor="middle">B</text>
+<circle cx="458" cy="61.6" r="4.5" style="fill:var(--warm)"/>
+<text x="458" y="52.6" class="t t-b t-mono" text-anchor="middle">C</text>
+<path d="M598 157.6 L742 157.6" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<path d="M742 157.6 L646 61.6" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<path d="M646 61.6 L598 157.6" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<circle cx="598" cy="157.6" r="4.5" style="fill:var(--warm)"/>
+<text x="589" y="171.6" class="t t-b t-mono" text-anchor="middle">A</text>
+<circle cx="742" cy="157.6" r="4.5" style="fill:var(--warm)"/>
+<text x="752" y="171.6" class="t t-b t-mono" text-anchor="middle">B</text>
+<circle cx="646" cy="61.6" r="4.5" style="fill:var(--warm)"/>
+<text x="646" y="52.6" class="t t-b t-mono" text-anchor="middle">C</text>
+<circle cx="482" cy="133.6" r="5" style="fill:var(--good)"/>
+<text x="493" y="127.6" class="t t-b t-mono" text-anchor="start" style="fill:var(--good)">O</text>
+<circle cx="670" cy="133.6" r="5" style="fill:var(--good)"/>
+<text x="681" y="127.6" class="t t-b t-mono" text-anchor="start" style="fill:var(--good)">O</text>
+<text x="380" y="306" class="t t-s t-m" text-anchor="middle">Para el triángulo de referencia: O = (3, 1) y R = √10, porque OA = OB = OC = √10.</text>
+</svg></div><figcaption><b>La circunferencia por tres puntos, con regla y compás.</b> (1) Los puntos <span class="math">A</span>, <span class="math">B</span>, <span class="math">C</span>. (2) La mediatriz de <span class="math">AB</span>: arcos del mismo radio desde <span class="math">A</span> y desde <span class="math">B</span>, y la recta por sus cortes. (3) Lo mismo con <span class="math">BC</span>: las dos rectas se cortan en <span class="math">O</span>. (4) El compás con centro <span class="math">O</span> y abertura <span class="math">OA</span> traza la circunferencia.</figcaption></figure><div class="enunciado enunciado-ejemplo" id="c02-ej-circunscrita"><p class="enunciado-t"><b>Ejemplo 2.6</b> <span class="nombre">(el centro, con coordenadas)</span></p><p>Para el triángulo de referencia, la mediatriz de <span class="math">AB</span> es la recta <span class="math">x=3</span> (pasa por el punto medio <span class="math">(3,0)</span> y es perpendicular al eje). El lado <span class="math">BC</span> tiene punto medio <span class="math">(4,2)</span> y pendiente <span class="math">-1</span>, así que su mediatriz tiene pendiente <span class="math">1</span>: <span class="math">y-2=x-4</span>, es decir <span class="math">y=x-2</span>. Se cortan en <span class="math">x=3</span>, <span class="math">y=1</span>: el centro es <span class="math">O=(3,1)</span> y <span class="math">R^2=OA^2=3^2+1^2=10</span>. La tercera mediatriz, la de <span class="math">CA</span> (punto medio <span class="math">(1,2)</span>, pendiente <span class="math">2</span>), es <span class="math">y-2=-\tfrac12(x-1)</span>, y en <span class="math">x=3</span> da <span class="math">y=1</span>: también pasa por <span class="math">O</span>, como asegura <a class="ref" href="01-punto-recta-plano.html#c01-circuncentro">Teorema 1.18</a>.</p></div><div class="lab" id="02-lab-3"><div class="lab-title"><span class="tag">Laboratorio</span><h3>La circunferencia por tres puntos: arrastra tres puntos y mira la construcción con regla y compás paso a paso, con las mediatrices que se cortan en el centro; alinéalos y mira que el centro se va al infinito</h3></div><p class="hint">Avanza de a un paso: la mediatriz de <span class="math">AB</span> con arcos del mismo radio, la de <span class="math">BC</span>, el centro <span class="math">O</span> y la circunferencia. Mueve <span class="math">A</span>, <span class="math">B</span> y <span class="math">C</span> (o usa las flechas) y compara con el triángulo de referencia, cuyo centro es <span class="math">(3, 1)</span>. Con «Alinear los tres», las mediatrices quedan paralelas y no hay circunferencia.</p><div class="opciones">
+  <label>Punto que mueves
+    <select id="g2c-sel"><option value="0" selected>A</option><option value="1">B</option><option value="2">C</option></select></label>
+</div>
+<div class="btns">
+  <button type="button" id="g2c-izq" aria-label="Mover a la izquierda">◀</button>
+  <button type="button" id="g2c-der" aria-label="Mover a la derecha">▶</button>
+  <button type="button" id="g2c-aba" aria-label="Mover hacia abajo">▼</button>
+  <button type="button" id="g2c-arr" aria-label="Mover hacia arriba">▲</button>
+  <button type="button" id="g2c-ref">Triángulo de referencia</button>
+  <button type="button" id="g2c-ali">Alinear los tres</button>
+</div>
+<div class="btns">
+  <button type="button" id="g2c-ant">Paso anterior</button>
+  <button type="button" id="g2c-sig" class="primary">Paso siguiente</button>
+  <button type="button" id="g2c-todo">Ver todo</button>
+</div>
+<canvas id="g2c-cv" role="img" aria-label="Plano con tres puntos A, B y C unidos por un triángulo azul. Las mediatrices de los lados, trazadas con compás, son rectas punteadas que se cortan en el centro, un punto verde, y la circunferencia rosa pasa por A, B y C."></canvas>
+<p class="hint">Arrastra A, B o C (o elige un punto y usa las flechas, que mueven medio paso). Avanza paso a paso con regla y compás. Con «Alinear los tres» las mediatrices quedan paralelas.</p>
+<div class="legend"><span><i style="background:var(--warm)"></i>los tres puntos que mueves</span><span><i style="background:var(--accent)"></i>el triángulo ABC</span><span><i style="background:var(--muted)"></i>mediatrices y arcos de compás</span><span><i style="background:var(--good)"></i>el centro O</span><span><i style="background:var(--c-apl)"></i>la circunferencia</span></div>
+<div class="readout texto" id="g2c-out" aria-live="polite"></div></div></section>
+<section><h2>El teorema del ángulo central y el ángulo inscrito</h2><div class="prose"><p>Un <b>ángulo central</b> (<i>central angle</i>) tiene su vértice en el centro <span class="math">O</span>. Un <b>ángulo inscrito</b> (<i>inscribed angle</i>) tiene su vértice <span class="math">P</span> en la circunferencia y sus lados son cuerdas <span class="math">PA</span> y <span class="math">PB</span>; <b>abarca</b> el arco <span class="math">AB</span> que queda entre sus lados, el que no contiene a <span class="math">P</span>.</p></div><div class="enunciado enunciado-teorema" id="c02-inscrito"><p class="enunciado-t"><b>Teorema 2.7</b> <span class="nombre">(ángulo inscrito)</span></p><p>Un ángulo inscrito mide la mitad del arco que abarca, es decir, la mitad del ángulo central que abarca el mismo arco: <span class="math">\angle APB=\tfrac12\,\angle AOB</span>.</p></div><div class="prose"><p>La idea: se resuelve primero cuando un lado pasa por el centro, con un triángulo isósceles, y los demás casos se arman con ese. El centro puede estar sobre un lado, dentro del ángulo o fuera.</p></div><figure class="fig fig-comparacion" id="02-diagrama-4"><div class="lienzo"><svg viewBox="0 0 720 330" role="img" aria-label="Tres casos del ángulo inscrito, cada uno en su circunferencia. En todos, el ángulo inscrito en P que abarca el arco AB mide la mitad del ángulo central AOB. Primer caso: el centro O queda dentro del ángulo, y el inscrito mide 40 grados y el central 80. Segundo caso: el centro queda sobre un lado del ángulo, y el inscrito mide 30 grados y el central 60. Tercer caso: el centro queda fuera del ángulo, y el inscrito mide 30 grados y el central 60.">
+
+<text x="20" y="26" class="t t-xs t-b k-red">EL ÁNGULO INSCRITO ES LA MITAD DEL CENTRAL: LOS TRES CASOS</text>
+<rect x="20" y="40" width="222" height="262" rx="10" class="caja"/>
+<text x="131" y="62" class="t t-b" text-anchor="middle">1  El centro dentro del ángulo</text>
+<circle cx="131" cy="162" r="66" style="fill:none;stroke:var(--muted);stroke-width:1.6"/>
+<path d="M88.6 212.6 A66 66 0 0 0 173.4 212.6" fill="none" style="stroke:var(--c-apl);stroke-width:5"/>
+<path d="M131 162 L88.6 212.6" fill="none" style="stroke:var(--c-apl);stroke-width:1.8"/>
+<path d="M131 162 L173.4 212.6" fill="none" style="stroke:var(--c-apl);stroke-width:1.8"/>
+<path d="M131 96 L88.6 212.6" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<path d="M131 96 L173.4 212.6" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<path d="M122.8 118.6 A24 24 0 0 0 139.2 118.6" fill="none" style="stroke:var(--accent);stroke-width:2.2"/>
+<path d="M119.4 175.8 A18 18 0 0 0 142.6 175.8" fill="none" style="stroke:var(--c-apl);stroke-width:2.2"/>
+<text x="131" y="137" class="t t-b" text-anchor="middle" style="fill:var(--accent)">θ</text>
+<text x="131" y="197" class="t t-b" text-anchor="middle" style="fill:var(--c-apl)">2θ</text>
+<circle cx="131" cy="162" r="4" style="fill:var(--good)"/>
+<text x="140" y="156" class="t t-b t-mono" text-anchor="start" style="fill:var(--good)">O</text>
+<circle cx="88.6" cy="212.6" r="4" style="fill:var(--ink)"/>
+<text x="79.6" y="227.3" class="t t-b t-mono" text-anchor="middle">A</text>
+<circle cx="173.4" cy="212.6" r="4" style="fill:var(--ink)"/>
+<text x="182.4" y="227.3" class="t t-b t-mono" text-anchor="middle">B</text>
+<circle cx="131" cy="96" r="4" style="fill:var(--warm)"/>
+<text x="131" y="86" class="t t-b t-mono" text-anchor="middle">P</text>
+<text x="131" y="278" class="t t-s t-mono" text-anchor="middle" style="fill:var(--accent)">∠APB = 40°  y  ∠AOB = 80°</text>
+<rect x="252" y="40" width="222" height="262" rx="10" class="caja"/>
+<text x="363" y="62" class="t t-b" text-anchor="middle">2  El centro sobre un lado</text>
+<circle cx="363" cy="162" r="66" style="fill:none;stroke:var(--muted);stroke-width:1.6"/>
+<path d="M363 228 A66 66 0 0 0 420.2 195" fill="none" style="stroke:var(--c-apl);stroke-width:5"/>
+<path d="M363 162 L363 228" fill="none" style="stroke:var(--c-apl);stroke-width:1.8"/>
+<path d="M363 162 L420.2 195" fill="none" style="stroke:var(--c-apl);stroke-width:1.8"/>
+<path d="M363 96 L363 228" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<path d="M363 96 L420.2 195" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<path d="M363 120 A24 24 0 0 0 375 116.8" fill="none" style="stroke:var(--accent);stroke-width:2.2"/>
+<path d="M363 180 A18 18 0 0 0 378.6 171" fill="none" style="stroke:var(--c-apl);stroke-width:2.2"/>
+<text x="372.6" y="135.7" class="t t-b" text-anchor="middle" style="fill:var(--accent)">θ</text>
+<text x="378.5" y="192.8" class="t t-b" text-anchor="middle" style="fill:var(--c-apl)">2θ</text>
+<circle cx="363" cy="162" r="4" style="fill:var(--good)"/>
+<text x="355" y="166" class="t t-b t-mono" text-anchor="end" style="fill:var(--good)">O</text>
+<circle cx="363" cy="228" r="4" style="fill:var(--ink)"/>
+<text x="363" y="246" class="t t-b t-mono" text-anchor="middle">A</text>
+<circle cx="420.2" cy="195" r="4" style="fill:var(--ink)"/>
+<text x="432.3" y="206" class="t t-b t-mono" text-anchor="middle">B</text>
+<circle cx="363" cy="96" r="4" style="fill:var(--warm)"/>
+<text x="363" y="86" class="t t-b t-mono" text-anchor="middle">P</text>
+<text x="363" y="278" class="t t-s t-mono" text-anchor="middle" style="fill:var(--accent)">∠APB = 30°  y  ∠AOB = 60°</text>
+<rect x="484" y="40" width="222" height="262" rx="10" class="caja"/>
+<text x="595" y="62" class="t t-b" text-anchor="middle">3  El centro fuera del ángulo</text>
+<circle cx="595" cy="162" r="66" style="fill:none;stroke:var(--muted);stroke-width:1.6"/>
+<path d="M572.4 224 A66 66 0 0 0 637.4 212.6" fill="none" style="stroke:var(--c-apl);stroke-width:5"/>
+<path d="M595 162 L572.4 224" fill="none" style="stroke:var(--c-apl);stroke-width:1.8"/>
+<path d="M595 162 L637.4 212.6" fill="none" style="stroke:var(--c-apl);stroke-width:1.8"/>
+<path d="M533 139.4 L572.4 224" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<path d="M533 139.4 L637.4 212.6" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<path d="M543.1 161.2 A24 24 0 0 0 552.6 153.2" fill="none" style="stroke:var(--accent);stroke-width:2.2"/>
+<path d="M588.8 178.9 A18 18 0 0 0 606.6 175.8" fill="none" style="stroke:var(--c-apl);stroke-width:2.2"/>
+<text x="556.8" y="171.8" class="t t-b" text-anchor="middle" style="fill:var(--accent)">θ</text>
+<text x="600.4" y="196.5" class="t t-b" text-anchor="middle" style="fill:var(--c-apl)">2θ</text>
+<circle cx="595" cy="162" r="4" style="fill:var(--good)"/>
+<text x="604" y="156" class="t t-b t-mono" text-anchor="start" style="fill:var(--good)">O</text>
+<circle cx="572.4" cy="224" r="4" style="fill:var(--ink)"/>
+<text x="567.6" y="241.2" class="t t-b t-mono" text-anchor="middle">A</text>
+<circle cx="637.4" cy="212.6" r="4" style="fill:var(--ink)"/>
+<text x="646.4" y="227.3" class="t t-b t-mono" text-anchor="middle">B</text>
+<circle cx="533" cy="139.4" r="4" style="fill:var(--warm)"/>
+<text x="519.8" y="138.6" class="t t-b t-mono" text-anchor="middle">P</text>
+<text x="595" y="278" class="t t-s t-mono" text-anchor="middle" style="fill:var(--accent)">∠APB = 30°  y  ∠AOB = 60°</text>
+<text x="360" y="320" class="t t-s t-m" text-anchor="middle">En los tres casos el central mide el doble: 2θ = ∠AOB cuando θ = ∠APB.</text>
+</svg></div><figcaption><b>Los tres casos.</b> El ángulo inscrito <span class="math">\theta</span> en <span class="math">P</span> y el central <span class="math">2\theta</span> sobre el mismo arco <span class="math">AB</span> (rosa grueso), con el centro <span class="math">O</span> dentro del ángulo, sobre uno de sus lados o fuera.</figcaption></figure><details class="demostracion"><summary>Demostración · <a class="ref" href="#c02-inscrito">Teorema 2.7</a></summary><p><b>Caso 2, <span class="math">O</span> sobre un lado</b> (por ejemplo, <span class="math">PB</span> es un diámetro). Como <span class="math">OP=OA=r</span>, el triángulo <span class="math">OPA</span> es isósceles y <span class="math">\angle OAP=\angle OPA=\theta</span> (<a class="ref" href="01-punto-recta-plano.html#c01-isosceles">Teorema 1.11</a>). El ángulo <span class="math">\angle AOB</span> es exterior a ese triángulo, y un ángulo exterior es la suma de los dos interiores no adyacentes (<a class="ref" href="01-punto-recta-plano.html#c01-exterior">Lema 1.6</a>): <span class="math">\angle AOB=\theta+\theta=2\theta</span>.</p><p><b>Caso 1, <span class="math">O</span> dentro del ángulo.</b> Se traza el diámetro <span class="math">PD</span>. Queda <span class="math">\angle APB=\angle APD+\angle DPB</span>, y cada sumando cae en el caso 2: <span class="math">\angle APD=\tfrac12\angle AOD</span> y <span class="math">\angle DPB=\tfrac12\angle DOB</span>. Al sumar, <span class="math">\angle APB=\tfrac12\angle AOB</span>.</p><p><b>Caso 3, <span class="math">O</span> fuera del ángulo.</b> Con el mismo diámetro <span class="math">PD</span> el ángulo <span class="math">\angle APB</span> es ahora la diferencia <span class="math">\angle APD-\angle BPD</span>, y las dos medidas están en el caso 2. Se resta en lugar de sumar y sale igual. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><figure class="fig fig-esquema" id="02-diagrama-5"><div class="lienzo"><svg viewBox="0 0 720 380" role="img" aria-label="Demostración visual del teorema del ángulo inscrito en dos casos. A la izquierda, el centro está sobre un lado: el triángulo OPA es isósceles porque OP y OA son radios, sus dos ángulos de la base miden theta y el ángulo central AOB, que es exterior a ese triángulo, mide dos theta. A la derecha, el centro está dentro del ángulo: se traza el diámetro PD, que lo parte en theta uno y theta dos; cada parte mide la mitad de su central, y al sumar el ángulo APB mide la mitad del ángulo AOB.">
+
+<text x="20" y="26" class="t t-xs t-b k-red">LA DEMOSTRACIÓN, DIBUJADA</text>
+<rect x="20" y="40" width="330" height="300" rx="10" class="caja"/>
+<text x="185" y="62" class="t t-b" text-anchor="middle">Caso 2: O sobre el lado PB</text>
+<circle cx="180" cy="170" r="84" style="fill:none;stroke:var(--muted);stroke-width:1.6"/>
+<path d="M180 254 A84 84 0 0 0 252.7 212" fill="none" style="stroke:var(--c-apl);stroke-width:5"/>
+<path d="M180 86 L180 254" fill="none" style="stroke:var(--ink);stroke-width:1.6"/>
+<path d="M180 86 L252.7 212" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<path d="M180 170 L252.7 212" fill="none" style="stroke:var(--c-apl);stroke-width:2"/>
+<path d="M180 116 A30 30 0 0 0 195 112" fill="none" style="stroke:var(--accent);stroke-width:2.2"/>
+<path d="M239.7 189.5 A26 26 0 0 0 230.2 199" fill="none" style="stroke:var(--accent);stroke-width:2.2"/>
+<path d="M180 192 A22 22 0 0 0 199.1 181" fill="none" style="stroke:var(--c-apl);stroke-width:2.2"/>
+<text x="185" y="136" class="t t-b" text-anchor="middle" style="fill:var(--accent)">θ</text>
+<text x="222.7" y="196" class="t t-b" text-anchor="middle" style="fill:var(--accent)">θ</text>
+<text x="194" y="218" class="t t-b" text-anchor="middle" style="fill:var(--c-apl)">2θ</text>
+<circle cx="180" cy="86" r="4" style="fill:var(--ink)"/>
+<text x="180" y="77" class="t t-b t-mono" text-anchor="middle">P</text>
+<circle cx="180" cy="254" r="4" style="fill:var(--ink)"/>
+<text x="180" y="271" class="t t-b t-mono" text-anchor="middle">B</text>
+<circle cx="252.7" cy="212" r="4" style="fill:var(--ink)"/>
+<text x="264.7" y="224" class="t t-b t-mono" text-anchor="middle">A</text>
+<circle cx="180" cy="170" r="4" style="fill:var(--good)"/>
+<text x="168" y="174" class="t t-b t-mono" text-anchor="end" style="fill:var(--good)">O</text>
+<text x="185" y="292" class="t t-s" text-anchor="middle">OP = OA (radios): ∠OAP = ∠OPA = θ.</text>
+<text x="185" y="310" class="t t-s" text-anchor="middle">∠AOB es exterior al triángulo OPA: ∠AOB = θ + θ = 2θ.</text>
+<text x="185" y="328" class="t t-s t-b" text-anchor="middle" style="fill:var(--accent)">Entonces ∠APB = θ = ½ ∠AOB.</text>
+<rect x="370" y="40" width="330" height="300" rx="10" class="caja"/>
+<text x="535" y="62" class="t t-b" text-anchor="middle">Caso 1: O dentro del ángulo</text>
+<circle cx="535" cy="170" r="84" style="fill:none;stroke:var(--muted);stroke-width:1.6"/>
+<path d="M470.7 224 A84 84 0 0 0 535 254" fill="none" style="stroke:var(--c-apl);stroke-width:5"/>
+<path d="M535 254 A84 84 0 0 0 613.9 198.7" fill="none" style="stroke:var(--good);stroke-width:5"/>
+<path d="M535 86 L535 254" fill="none" style="stroke:var(--ink);stroke-width:1.6"/>
+<path d="M535 86 L470.7 224" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<path d="M535 86 L613.9 198.7" fill="none" style="stroke:var(--accent);stroke-width:2.4"/>
+<path d="M535 170 L470.7 224" fill="none" style="stroke:var(--c-apl);stroke-width:1.8"/>
+<path d="M535 170 L613.9 198.7" fill="none" style="stroke:var(--good);stroke-width:1.8"/>
+<path d="M522.3 113.2 A30 30 0 0 0 535 116" fill="none" style="stroke:var(--c-apl);stroke-width:2.2"/>
+<path d="M535 124 A38 38 0 0 0 556.8 117.1" fill="none" style="stroke:var(--good);stroke-width:2.2"/>
+<text x="511" y="140" class="t t-b" text-anchor="middle" style="fill:var(--c-apl)">θ₁</text>
+<text x="561" y="146" class="t t-b" text-anchor="middle" style="fill:var(--good)">θ₂</text>
+<circle cx="535" cy="86" r="4" style="fill:var(--ink)"/>
+<text x="535" y="77" class="t t-b t-mono" text-anchor="middle">P</text>
+<circle cx="535" cy="254" r="4" style="fill:var(--ink)"/>
+<text x="535" y="271" class="t t-b t-mono" text-anchor="middle">D</text>
+<circle cx="470.7" cy="224" r="4" style="fill:var(--ink)"/>
+<text x="457.7" y="234" class="t t-b t-mono" text-anchor="middle">A</text>
+<circle cx="613.9" cy="198.7" r="4" style="fill:var(--ink)"/>
+<text x="627.9" y="206.7" class="t t-b t-mono" text-anchor="middle">B</text>
+<circle cx="535" cy="170" r="4" style="fill:var(--good)"/>
+<text x="545" y="164" class="t t-b t-mono" text-anchor="start" style="fill:var(--good)">O</text>
+<text x="535" y="292" class="t t-s" text-anchor="middle">El diámetro PD usa el caso 2 dos veces:</text>
+<text x="535" y="310" class="t t-s" text-anchor="middle">∠APD = θ₁ = ½ ∠AOD y ∠DPB = θ₂ = ½ ∠DOB.</text>
+<text x="535" y="328" class="t t-s t-b" text-anchor="middle" style="fill:var(--accent)">Se suman: ∠APB = θ₁ + θ₂ = ½ ∠AOB.</text>
+<text x="360" y="364" class="t t-s t-m" text-anchor="middle">Caso 3 (O fuera): el mismo diámetro PD, pero ahora se restan los dos ángulos.</text>
+</svg></div><figcaption><b>La demostración, dibujada.</b> A la izquierda el caso del diámetro: el triángulo isósceles <span class="math">OPA</span> y su ángulo exterior en <span class="math">O</span>. A la derecha, el caso con el centro adentro, partido en dos con el diámetro <span class="math">PD</span>.</figcaption></figure><div class="prose"><p>Dos consecuencias se usan a cada paso.</p></div><div class="enunciado enunciado-corolario" id="c02-mismo-arco"><p class="enunciado-t"><b>Corolario 2.8</b> <span class="nombre">(mismo arco, mismo ángulo)</span></p><p>Todos los ángulos inscritos que abarcan el mismo arco son iguales. Si el vértice cruza al otro arco, el ángulo pasa a valer <span class="math">180^\circ</span> menos el anterior.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c02-mismo-arco">Corolario 2.8</a></summary><p>Cada uno mide la mitad del mismo arco. Si <span class="math">P</span> pasa al arco opuesto, el nuevo ángulo abarca el arco complementario, de <span class="math">360^\circ-m</span>, y mide <span class="math">180^\circ-\tfrac m2</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="enunciado enunciado-corolario" id="c02-semicirculo"><p class="enunciado-t"><b>Corolario 2.9</b> <span class="nombre">(Tales: el ángulo en una semicircunferencia)</span></p><p>Un ángulo inscrito que abarca una semicircunferencia es recto. Recíprocamente, si <span class="math">\angle APB=90^\circ</span>, entonces <span class="math">AB</span> es un diámetro.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c02-semicirculo">Corolario 2.9</a></summary><p>Si <span class="math">AB</span> es un diámetro, abarca un arco de <span class="math">180^\circ</span> y el inscrito mide <span class="math">90^\circ</span>. Recíprocamente, un inscrito de <span class="math">90^\circ</span> abarca un arco de <span class="math">180^\circ</span>, y una cuerda que subtiende media vuelta pasa por el centro. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="enunciado enunciado-ejemplo" id="c02-ej-inscrito-coord"><p class="enunciado-t"><b>Ejemplo 2.10</b> <span class="nombre">(comprobarlo con coordenadas)</span></p><p>En la circunscrita del triángulo de referencia, el arco <span class="math">AB</span> que no contiene a <span class="math">C</span> es abarcado por <span class="math">\angle ACB</span>. Con <span class="math">\overrightarrow{OA}=(-3,-1)</span> y <span class="math">\overrightarrow{OB}=(3,-1)</span>, el producto escalar (<a class="ref" href="03-vectores-en-el-plano.html#c03-escalar">Definición 3.10</a>) es <span class="math">-9+1=-8</span> y las longitudes valen <span class="math">\sqrt{10}</span> cada una: <span class="math">\cos\angle AOB=-8/10=-0{,}8</span> y <span class="math">\angle AOB\approx143{,}13^\circ</span>. En <span class="math">C</span>: <span class="math">\overrightarrow{CA}=(-2,-4)</span>, <span class="math">\overrightarrow{CB}=(4,-4)</span>, producto <span class="math">-8+16=8</span> y normas <span class="math">\sqrt{20}</span> y <span class="math">\sqrt{32}</span>, de modo que <span class="math">\cos\angle ACB=8/\sqrt{640}\approx0{,}316</span> y <span class="math">\angle ACB\approx71{,}57^\circ</span>. Es la mitad de <span class="math">143{,}13^\circ</span>, como asegura el teorema.</p></div><div class="lab" id="02-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Ángulo inscrito: mueve el vértice sobre la circunferencia y mira que el ángulo no cambia mientras abarque el mismo arco</h3></div><p class="hint">Mueve el vértice <span class="math">P</span> por la circunferencia y cambia el arco <span class="math">AB</span> con el deslizador. El ángulo en <span class="math">P</span> se calcula con las coordenadas y la lectura lo compara con la mitad del arco abarcado. Activa los cuatro vértices de adorno para ver que todos dan el mismo valor, y cruza el arco <span class="math">AB</span> para ver que el ángulo pasa a valer <span class="math">180^\circ</span> menos.</p><style>
+[id="02-lab-1"] .g2a-chk{display:flex;align-items:center;gap:8px}
+</style>
+<div class="ctls">
+  <label class="ctl">Arco que abarca el ángulo, de A a B <output id="g2a-al-o"></output>
+    <input id="g2a-al" type="range" min="20" max="340" step="1" value="100"></label>
+  <label class="ctl">Posición del vértice P sobre la circunferencia <output id="g2a-p-o"></output>
+    <input id="g2a-p" type="range" min="0" max="359" step="1" value="90"></label>
+</div>
+<div class="opciones">
+  <label class="g2a-chk"><input type="checkbox" id="g2a-gh"> Mostrar otros cuatro vértices con el mismo arco</label>
+</div>
+<canvas id="g2a-cv" role="img" aria-label="Circunferencia con centro O, dos puntos fijos A y B abajo y un vértice P naranja que se arrastra por el borde. Los lados PA y PB forman el ángulo inscrito en azul; los radios OA y OB forman el ángulo central en rosa. El arco AB que abarca el ángulo se marca en rosa grueso."></canvas>
+<p class="hint">Arrastra el punto naranja P por la circunferencia, o usa los deslizadores. Mientras P no cruce el arco AB, el ángulo en P no cambia; cuando lo cruza, pasa a valer 180° menos lo que valía.</p>
+<div class="legend"><span><i style="background:var(--warm)"></i>el vértice P que mueves</span><span><i style="background:var(--accent)"></i>el ángulo inscrito en P</span><span><i style="background:var(--c-apl)"></i>el arco abarcado y su ángulo central</span></div>
+<div class="readout texto" id="g2a-out" aria-live="polite"></div></div></section>
+<section><h2>La tangente y su perpendicularidad al radio</h2><div class="prose"><p>Una recta que se acerca a una circunferencia puede cortarla en dos puntos (secante), en uno o en ninguno. El caso límite, en el que los dos puntos de corte se juntan, es la tangente.</p></div><div class="enunciado enunciado-definicion" id="c02-tangente"><p class="enunciado-t"><b>Definición 2.11</b> <span class="nombre">(tangente)</span></p><p>Una <b>tangente</b> (<i>tangent line</i>) a una circunferencia es una recta que tiene con ella un solo punto en común, el <b>punto de tangencia</b> (<i>point of tangency</i>).</p></div><div class="enunciado enunciado-teorema" id="c02-tg-perp"><p class="enunciado-t"><b>Teorema 2.12</b> <span class="nombre">(la tangente es perpendicular al radio)</span></p><p>Una recta <span class="math">t</span> que pasa por el punto <span class="math">T</span> de la circunferencia es tangente si y solo si es perpendicular al radio <span class="math">OT</span>.</p></div><div class="prose"><p>La idea: si la recta se ladea, tiene que volver a entrar a la circunferencia; si es perpendicular, cualquier otro punto queda más lejos que <span class="math">T</span> y se sale.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c02-tg-perp">Teorema 2.12</a></summary><p><b>Camino sintético.</b> Supón que <span class="math">t</span> es tangente en <span class="math">T</span> pero no perpendicular a <span class="math">OT</span>. Sea <span class="math">H</span> el pie de la perpendicular desde <span class="math">O</span> a <span class="math">t</span>, con <span class="math">H\ne T</span>, y <span class="math">T'</span> el simétrico de <span class="math">T</span> respecto de <span class="math">H</span> sobre <span class="math">t</span>. Los triángulos rectángulos <span class="math">OHT</span> y <span class="math">OHT'</span> son congruentes (cateto <span class="math">OH</span> común y <span class="math">HT=HT'</span>), de modo que <span class="math">OT'=OT=r</span> y <span class="math">T'</span> sería un segundo punto común: contradicción. Recíprocamente, si <span class="math">t\perp OT</span> y <span class="math">Q</span> es otro punto de <span class="math">t</span>, por <a class="ref" href="01-punto-recta-plano.html#c01-pitagoras">Teorema 1.22</a> <span class="math">OQ^2=OT^2+TQ^2&gt;r^2</span>, y <span class="math">Q</span> queda afuera.</p><p><b>Camino analítico.</b> Con <span class="math">O=(0,0)</span> y <span class="math">T=(x_0,y_0)</span>, donde <span class="math">x_0^2+y_0^2=r^2</span>, la recta por <span class="math">T</span> perpendicular al vector <span class="math">(x_0,y_0)</span> (perpendicularidad con el producto escalar del <a href="03-vectores-en-el-plano.html">capítulo 3</a>) es <span class="math">x_0(x-x_0)+y_0(y-y_0)=0</span>, es decir,</p><div class="math-display" id="eq:c02-tangente">x_0x+y_0y=r^2.\tag{2.2}</div><p>Los puntos de esa recta son <span class="math">Q=(x_0-s\,y_0,\ y_0+s\,x_0)</span> con <span class="math">s</span> real (se suma a <span class="math">T</span> un múltiplo del vector <span class="math">(-y_0,x_0)</span>, perpendicular a <span class="math">(x_0,y_0)</span>). Sustituir en la circunferencia da <span class="math">\lvert Q\rvert^2=r^2+s^2r^2</span>, que vale <span class="math">r^2</span> solo si <span class="math">s=0</span>: la única solución es <span class="math">Q=T</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="enunciado enunciado-ejemplo" id="c02-ej-tangente"><p class="enunciado-t"><b>Ejemplo 2.13</b> <span class="nombre">(la tangente en A a la circunscrita)</span></p><p>Con centro <span class="math">(3,1)</span> la ecuación se traslada: <span class="math">(x_0-3)(x-3)+(y_0-1)(y-1)=r^2</span>. En <span class="math">A=(0,0)</span> da <span class="math">-3(x-3)-(y-1)=10</span>, es decir, <span class="math">3x+y=0</span>, la recta <span class="math">y=-3x</span>. Su dirección <span class="math">(1,-3)</span> es perpendicular a <span class="math">\overrightarrow{OA}=(-3,-1)</span>: <span class="math">-3+3=0</span>.</p></div><div class="prose"><p>De la perpendicularidad salen las dos tangentes desde un punto exterior.</p></div><div class="enunciado enunciado-proposicion" id="c02-tangentes-iguales"><p class="enunciado-t"><b>Proposición 2.14</b> <span class="nombre">(las dos tangentes desde un punto)</span></p><p>Desde un punto <span class="math">P</span> exterior salen exactamente dos tangentes, con puntos de tangencia <span class="math">T_1</span> y <span class="math">T_2</span>. Cumplen <span class="math">PT_1=PT_2=\sqrt{OP^2-r^2}</span> y la recta <span class="math">OP</span> biseca el ángulo <span class="math">\angle T_1PT_2</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c02-tangentes-iguales">Proposición 2.14</a></summary><p>Un punto <span class="math">T</span> de la circunferencia da una tangente por <span class="math">P</span> si y solo si <span class="math">\angle OTP=90^\circ</span> (<a class="ref" href="#c02-tg-perp">Teorema 2.12</a>), es decir, si <span class="math">T</span> está en la circunferencia de diámetro <span class="math">OP</span> (<a class="ref" href="#c02-semicirculo">Corolario 2.9</a>). Esa circunferencia corta a la dada en dos puntos, <span class="math">T_1</span> y <span class="math">T_2</span> (porque <span class="math">OP&gt;r</span>). Los triángulos rectángulos <span class="math">OT_1P</span> y <span class="math">OT_2P</span> tienen <span class="math">OT_1=OT_2=r</span> y la hipotenusa <span class="math">OP</span> común. Por Pitágoras <span class="math">PT_1^2=PT_2^2=OP^2-r^2</span>, y por LLL son congruentes, de donde <span class="math">\angle T_1PO=\angle T_2PO</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><figure class="fig fig-flujo" id="02-diagrama-6"><div class="lienzo"><svg viewBox="0 0 720 330" role="img" aria-label="Construcción con regla y compás de las tangentes a una circunferencia desde un punto exterior P. Se une P con el centro O, se halla el punto medio M de OP, se traza la circunferencia de centro M que pasa por O y por P, y esta corta a la circunferencia dada en T uno y T dos. Los segmentos PT uno y PT dos son tangentes, porque el ángulo O T P está inscrito en una semicircunferencia y mide 90 grados. Las dos tangentes miden lo mismo, raíz de 21, con radio 2 y distancia OP igual a 5.">
+
+<text x="20" y="26" class="t t-xs t-b k-red">TANGENTES DESDE UN PUNTO EXTERIOR: LA CONSTRUCCIÓN</text>
+<rect x="20" y="40" width="440" height="262" rx="10" class="caja"/>
+<circle cx="120" cy="170" r="76" style="fill:none;stroke:var(--accent);stroke-width:2.6"/>
+<circle cx="215" cy="170" r="95" style="fill:none;stroke:var(--muted);stroke-width:1.4;stroke-dasharray:5 5"/>
+<path d="M120 170 L150.4 100.3" fill="none" style="stroke:var(--ink);stroke-width:1.4"/>
+<path d="M310 170 L150.4 100.3" fill="none" style="stroke:var(--c-apl);stroke-width:2.8"/>
+<path d="M146.4 109.5 L155.6 113.5 L159.6 104.3" fill="none" style="stroke:var(--ink);stroke-width:1.2"/>
+<path d="M120 170 L150.4 239.7" fill="none" style="stroke:var(--ink);stroke-width:1.4"/>
+<path d="M310 170 L150.4 239.7" fill="none" style="stroke:var(--c-apl);stroke-width:2.8"/>
+<path d="M146.4 230.5 L155.6 226.5 L159.6 235.7" fill="none" style="stroke:var(--ink);stroke-width:1.2"/>
+<path d="M120 170 L310 170" fill="none" style="stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 4"/>
+<circle cx="120" cy="170" r="4.5" style="fill:var(--ink)"/>
+<text x="108" y="175" class="t t-b t-mono" text-anchor="end">O</text>
+<circle cx="310" cy="170" r="4.5" style="fill:var(--warm)"/>
+<text x="322" y="175" class="t t-b t-mono" text-anchor="middle">P</text>
+<circle cx="215" cy="170" r="4.5" style="fill:var(--ink)"/>
+<text x="215" y="189" class="t t-b t-mono" text-anchor="middle">M</text>
+<circle cx="150.4" cy="100.3" r="4.5" style="fill:var(--good)"/>
+<text x="138.4" y="92.3" class="t t-b t-mono" text-anchor="middle">T₁</text>
+<circle cx="150.4" cy="239.7" r="4.5" style="fill:var(--good)"/>
+<text x="138.4" y="257.7" class="t t-b t-mono" text-anchor="middle">T₂</text>
+<circle cx="490" cy="76" r="11" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="490" y="80" class="t t-s t-b" text-anchor="middle">1</text>
+<text x="510" y="72" class="t t-s" text-anchor="start">Une O con P y halla su</text>
+<text x="510" y="87" class="t t-s" text-anchor="start">punto medio M (con la mediatriz).</text>
+<circle cx="490" cy="126" r="11" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="490" y="130" class="t t-s t-b" text-anchor="middle">2</text>
+<text x="510" y="122" class="t t-s" text-anchor="start">Con centro M y radio MO traza una</text>
+<text x="510" y="137" class="t t-s" text-anchor="start">circunferencia: pasa por O y por P.</text>
+<circle cx="490" cy="176" r="11" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="490" y="180" class="t t-s t-b" text-anchor="middle">3</text>
+<text x="510" y="172" class="t t-s" text-anchor="start">Marca T₁ y T₂, donde corta</text>
+<text x="510" y="187" class="t t-s" text-anchor="start">a la circunferencia dada.</text>
+<circle cx="490" cy="226" r="11" style="fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.6"/>
+<text x="490" y="230" class="t t-s t-b" text-anchor="middle">4</text>
+<text x="510" y="222" class="t t-s" text-anchor="start">Une P con T₁ y con</text>
+<text x="510" y="237" class="t t-s" text-anchor="start">T₂: son las dos tangentes.</text>
+<text x="478" y="272" class="t t-s t-b" text-anchor="start" style="fill:var(--accent)">Por qué: ∠OT₁P está inscrito en una</text>
+<text x="478" y="289" class="t t-s t-b" text-anchor="start" style="fill:var(--accent)">semicircunferencia (diámetro OP), así</text>
+<text x="478" y="306" class="t t-s t-b" text-anchor="start" style="fill:var(--accent)">que mide 90° y PT₁ ⟂ OT₁. Además</text>
+<text x="478" y="323" class="t t-s t-b" text-anchor="start" style="fill:var(--accent)">PT₁ = PT₂ = √(5² − 2²) = √21.</text>
+</svg></div><figcaption><b>Las tangentes desde <span class="math">P</span>, con regla y compás.</b> Se halla el punto medio <span class="math">M</span> de <span class="math">OP</span>, se traza la circunferencia de centro <span class="math">M</span> que pasa por <span class="math">O</span> y <span class="math">P</span> y se marcan sus cortes con la dada. Con <span class="math">r=2</span> y <span class="math">OP=5</span>, cada tangente mide <span class="math">\sqrt{21}</span>.</figcaption></figure><div class="enunciado enunciado-proposicion" id="c02-tangente-cuerda"><p class="enunciado-t"><b>Proposición 2.15</b> <span class="nombre">(ángulo entre tangente y cuerda)</span></p><p>El ángulo entre una tangente en <span class="math">A</span> y una cuerda <span class="math">AB</span> es igual al ángulo inscrito que abarca el arco <span class="math">AB</span> de ese lado.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c02-tangente-cuerda">Proposición 2.15</a></summary><p>Sea <span class="math">AD</span> el diámetro por <span class="math">A</span>. La tangente en <span class="math">A</span> es perpendicular a <span class="math">AD</span> (<a class="ref" href="#c02-tg-perp">Teorema 2.12</a>), así que el ángulo entre tangente y cuerda es <span class="math">90^\circ-\angle BAD</span>. En el triángulo <span class="math">ABD</span>, <span class="math">\angle ABD=90^\circ</span> (<a class="ref" href="#c02-semicirculo">Corolario 2.9</a>), por lo que <span class="math">\angle ADB=90^\circ-\angle BAD</span>. Y <span class="math">\angle ADB</span> es un inscrito que abarca el arco <span class="math">AB</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>En el ejemplo anterior, la tangente <span class="math">y=-3x</span> forma con la cuerda <span class="math">AB</span> (el eje <span class="math">x</span>) un ángulo cuya tangente es <span class="math">3</span>, es decir, <span class="math">71{,}57^\circ=\angle ACB</span>.</p></div><div class="lab" id="02-lab-2"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Tangentes desde un punto exterior: acerca el punto y mira cómo los dos segmentos tangentes miden lo mismo</h3></div><p class="hint">Mueve <span class="math">P</span> con el ratón o con los deslizadores. Los dos segmentos <span class="math">PT_1</span> y <span class="math">PT_2</span> se dibujan con sus ángulos rectos en <span class="math">T_1</span> y <span class="math">T_2</span> y la lectura los mide; la circunferencia punteada de diámetro <span class="math">OP</span> muestra de dónde salen los puntos de tangencia. Cuando <span class="math">P</span> entra al círculo, no hay tangentes.</p><div class="ctls">
+  <label class="ctl">Distancia del centro al punto, OP <output id="g2b-d-o"></output>
+    <input id="g2b-d" type="range" min="0.5" max="6" step="0.05" value="4.5"></label>
+  <label class="ctl">Dirección del punto P <output id="g2b-t-o"></output>
+    <input id="g2b-t" type="range" min="0" max="359" step="1" value="35"></label>
+</div>
+<div class="opciones">
+  <label class="g2b-chk"><input type="checkbox" id="g2b-th" checked> Mostrar la circunferencia de diámetro OP (la construcción de las tangentes)</label>
+</div>
+<canvas id="g2b-cv" role="img" aria-label="Circunferencia de centro O y radio 2 con un punto exterior P naranja. Desde P salen dos segmentos tangentes en azul que tocan la circunferencia en dos puntos verdes; los radios a esos puntos forman ángulos rectos con las tangentes. Una circunferencia punteada de diámetro OP pasa por los dos puntos de tangencia."></canvas>
+<p class="hint">Arrastra el punto naranja P (o usa los deslizadores) y acércalo a la circunferencia: los dos segmentos tangentes se acortan al mismo ritmo. Si P entra al círculo, no hay tangentes.</p>
+<div class="legend"><span><i style="background:var(--warm)"></i>el punto P que mueves</span><span><i style="background:var(--accent)"></i>los segmentos tangentes</span><span><i style="background:var(--good)"></i>los puntos de tangencia</span></div>
+<div class="readout texto" id="g2b-out" aria-live="polite"></div></div></section>
+<section><h2>Cuadriláteros cíclicos</h2><div class="prose"><p>Si cuatro vértices de un cuadrilátero están en una misma circunferencia, ese cuadrilátero hereda de ella una regla sobre sus ángulos.</p></div><div class="enunciado enunciado-definicion" id="c02-ciclico"><p class="enunciado-t"><b>Definición 2.16</b> <span class="nombre">(cuadrilátero cíclico)</span></p><p>Un <b>cuadrilátero cíclico</b> (<i>cyclic quadrilateral</i>) es un cuadrilátero cuyos cuatro vértices están en una misma circunferencia (está <b>inscrito</b> en ella).</p></div><div class="enunciado enunciado-teorema" id="c02-ciclico-ang"><p class="enunciado-t"><b>Teorema 2.17</b> <span class="nombre">(ángulos opuestos de un cuadrilátero cíclico)</span></p><p>Un cuadrilátero convexo <span class="math">ABCD</span> es cíclico si y solo si sus ángulos opuestos suman <span class="math">180^\circ</span>: <span class="math">\angle A+\angle C=\angle B+\angle D=180^\circ</span>.</p></div><div class="prose"><p>La idea: los dos ángulos opuestos abarcan arcos que se completan hasta la vuelta, y la mitad de <span class="math">360^\circ</span> es <span class="math">180^\circ</span>. Para el recíproco se compara con el verdadero punto de la circunferencia.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c02-ciclico-ang">Teorema 2.17</a></summary><p>(<span class="math">\Rightarrow</span>) Si <span class="math">ABCD</span> está inscrito, <span class="math">\angle A</span> abarca el arco <span class="math">BCD</span> y <span class="math">\angle C</span> abarca el arco <span class="math">DAB</span>. Esos arcos suman <span class="math">360^\circ</span> y, por <a class="ref" href="#c02-inscrito">Teorema 2.7</a>, <span class="math">\angle A+\angle C=\tfrac12\cdot360^\circ=180^\circ</span>.</p><p>(<span class="math">\Leftarrow</span>) Supón <span class="math">\angle B+\angle D=180^\circ</span>. Sea <span class="math">\omega</span> la circunferencia por <span class="math">A</span>, <span class="math">B</span>, <span class="math">C</span> (<a class="ref" href="#c02-tres-puntos">Proposición 2.5</a>) y <span class="math">M</span> el punto medio de <span class="math">\overline{AC}</span>, que queda dentro de <span class="math">\omega</span>. Por ser convexo, <span class="math">D</span> y <span class="math">B</span> están a lados opuestos de <span class="math">AC</span>. Si <span class="math">D</span> no estuviera en <span class="math">\omega</span>, el rayo <span class="math">MD</span> cortaría a <span class="math">\omega</span> en un punto <span class="math">E</span> de ese mismo lado, y como <span class="math">ABCE</span> es cíclico, <span class="math">\angle AEC=180^\circ-\angle B=\angle ADC</span>. Pero <span class="math">D</span> no puede estar adentro ni afuera. Si <span class="math">D</span> está adentro, queda en el interior del triángulo <span class="math">AEC</span>; se prolonga <span class="math">AD</span> hasta <span class="math">F</span> sobre <span class="math">EC</span> y</p><div class="math-display">\angle ADC&gt;\angle DFC&gt;\angle AEC,</div><p>cada desigualdad por ser un ángulo exterior de un triángulo (<a class="ref" href="01-punto-recta-plano.html#c01-exterior">Lema 1.6</a>): <span class="math">\angle ADC</span> lo es de <span class="math">DFC</span> y <span class="math">\angle DFC</span> lo es de <span class="math">AEF</span>. Entonces <span class="math">\angle ADC&gt;\angle AEC</span>, y contradice la igualdad. Si <span class="math">D</span> está afuera, <span class="math">E</span> queda dentro del triángulo <span class="math">ADC</span> y el mismo argumento con los papeles cambiados da <span class="math">\angle AEC&gt;\angle ADC</span>, otra contradicción. Por tanto <span class="math">D</span> está en <span class="math">\omega</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><figure class="fig fig-comparacion" id="02-diagrama-7"><div class="lienzo"><svg viewBox="0 0 720 360" role="img" aria-label="Tres cuadriláteros ABCD que comparten los vértices A, B y C y solo cambian el vértice D. Con D sobre la circunferencia, los ángulos opuestos B y D suman exactamente 180 grados. Con D dentro de la circunferencia suman más de 180 grados, y con D fuera, menos de 180.">
+
+<text x="20" y="26" class="t t-xs t-b k-red">CUADRILÁTERO CÍCLICO: LOS ÁNGULOS OPUESTOS SUMAN 180°</text>
+<rect x="20" y="40" width="222" height="300" rx="10" class="caja"/>
+<text x="131" y="62" class="t t-b" text-anchor="middle">D sobre la circunferencia</text>
+<circle cx="131" cy="168" r="62" style="fill:none;stroke:var(--muted);stroke-width:1.6"/>
+<polygon points="72.7,189.2 162,221.7 184.7,137 100,114.3" style="fill:var(--accent-soft);fill-opacity:.55;stroke:var(--accent);stroke-width:2.4;stroke-linejoin:round"/>
+<path d="M167.2 202.4 A20 20 0 0 0 143.2 214.9" fill="none" style="stroke:var(--good);stroke-width:2.8"/>
+<path d="M93.2 133.1 A20 20 0 0 0 119.3 119.5" fill="none" style="stroke:var(--c-apl);stroke-width:2.8"/>
+<circle cx="72.7" cy="189.2" r="4.5" style="fill:var(--ink)"/>
+<text x="60.7" y="199.2" class="t t-b t-mono" text-anchor="middle">A</text>
+<circle cx="162" cy="221.7" r="4.5" style="fill:var(--ink)"/>
+<text x="162" y="239.7" class="t t-b t-mono" text-anchor="middle">B</text>
+<circle cx="184.7" cy="137" r="4.5" style="fill:var(--ink)"/>
+<text x="198.7" y="143" class="t t-b t-mono" text-anchor="middle">C</text>
+<circle cx="100" cy="114.3" r="4.5" style="fill:var(--warm)"/>
+<text x="100" y="104.3" class="t t-b t-mono" text-anchor="middle">D</text>
+<text x="131" y="264" class="t t-s t-mono" text-anchor="middle" style="fill:var(--good)">∠B = 85,0°</text>
+<text x="131" y="282" class="t t-s t-mono" text-anchor="middle" style="fill:var(--c-apl)">∠D = 95,0°</text>
+<text x="131" y="306" class="t t-mono t-b" text-anchor="middle">suma = 180,0°</text>
+<text x="131" y="324" class="t t-b" text-anchor="middle" style="fill:var(--accent)">= 180°</text>
+<rect x="252" y="40" width="222" height="300" rx="10" class="caja"/>
+<text x="363" y="62" class="t t-b" text-anchor="middle">D dentro</text>
+<circle cx="363" cy="168" r="62" style="fill:none;stroke:var(--muted);stroke-width:1.6"/>
+<polygon points="304.7,189.2 394,221.7 416.7,137 343.8,134.7" style="fill:var(--accent-soft);fill-opacity:.55;stroke:var(--accent);stroke-width:2.4;stroke-linejoin:round"/>
+<path d="M399.2 202.4 A20 20 0 0 0 375.2 214.9" fill="none" style="stroke:var(--good);stroke-width:2.8"/>
+<path d="M332.1 151 A20 20 0 0 0 363.8 135.3" fill="none" style="stroke:var(--c-apl);stroke-width:2.8"/>
+<circle cx="304.7" cy="189.2" r="4.5" style="fill:var(--ink)"/>
+<text x="292.7" y="199.2" class="t t-b t-mono" text-anchor="middle">A</text>
+<circle cx="394" cy="221.7" r="4.5" style="fill:var(--ink)"/>
+<text x="394" y="239.7" class="t t-b t-mono" text-anchor="middle">B</text>
+<circle cx="416.7" cy="137" r="4.5" style="fill:var(--ink)"/>
+<text x="430.7" y="143" class="t t-b t-mono" text-anchor="middle">C</text>
+<circle cx="343.8" cy="134.7" r="4.5" style="fill:var(--warm)"/>
+<text x="343.8" y="124.7" class="t t-b t-mono" text-anchor="middle">D</text>
+<text x="363" y="264" class="t t-s t-mono" text-anchor="middle" style="fill:var(--good)">∠B = 85,0°</text>
+<text x="363" y="282" class="t t-s t-mono" text-anchor="middle" style="fill:var(--c-apl)">∠D = 123,8°</text>
+<text x="363" y="306" class="t t-mono t-b" text-anchor="middle">suma = 208,8°</text>
+<text x="363" y="324" class="t t-b" text-anchor="middle" style="fill:var(--warm)">> 180°</text>
+<rect x="484" y="40" width="222" height="300" rx="10" class="caja"/>
+<text x="595" y="62" class="t t-b" text-anchor="middle">D fuera</text>
+<circle cx="595" cy="168" r="62" style="fill:none;stroke:var(--muted);stroke-width:1.6"/>
+<polygon points="536.7,189.2 626,221.7 648.7,137 552.2,93.9" style="fill:var(--accent-soft);fill-opacity:.55;stroke:var(--accent);stroke-width:2.4;stroke-linejoin:round"/>
+<path d="M631.2 202.4 A20 20 0 0 0 607.2 214.9" fill="none" style="stroke:var(--good);stroke-width:2.8"/>
+<path d="M549 113.6 A20 20 0 0 0 570.5 102.1" fill="none" style="stroke:var(--c-apl);stroke-width:2.8"/>
+<circle cx="536.7" cy="189.2" r="4.5" style="fill:var(--ink)"/>
+<text x="524.7" y="199.2" class="t t-b t-mono" text-anchor="middle">A</text>
+<circle cx="626" cy="221.7" r="4.5" style="fill:var(--ink)"/>
+<text x="626" y="239.7" class="t t-b t-mono" text-anchor="middle">B</text>
+<circle cx="648.7" cy="137" r="4.5" style="fill:var(--ink)"/>
+<text x="662.7" y="143" class="t t-b t-mono" text-anchor="middle">C</text>
+<circle cx="552.2" cy="93.9" r="4.5" style="fill:var(--warm)"/>
+<text x="552.2" y="83.9" class="t t-b t-mono" text-anchor="middle">D</text>
+<text x="595" y="264" class="t t-s t-mono" text-anchor="middle" style="fill:var(--good)">∠B = 85,0°</text>
+<text x="595" y="282" class="t t-s t-mono" text-anchor="middle" style="fill:var(--c-apl)">∠D = 75,2°</text>
+<text x="595" y="306" class="t t-mono t-b" text-anchor="middle">suma = 160,2°</text>
+<text x="595" y="324" class="t t-b" text-anchor="middle" style="fill:var(--warm)">&lt; 180°</text>
+<text x="360" y="352" class="t t-s t-m" text-anchor="middle">Solo con los cuatro vértices en la misma circunferencia la suma da 180°.</text>
+</svg></div><figcaption><b>Cuando <span class="math">D</span> se sale de la circunferencia.</b> Los tres cuadriláteros comparten <span class="math">A</span>, <span class="math">B</span> y <span class="math">C</span>. Con <span class="math">D</span> sobre la circunferencia, <span class="math">\angle B+\angle D=180^\circ</span>; con <span class="math">D</span> adentro, más; con <span class="math">D</span> afuera, menos.</figcaption></figure><div class="enunciado enunciado-ejemplo" id="c02-ej-ciclicos"><p class="enunciado-t"><b>Ejemplo 2.18</b> <span class="nombre">(quiénes son cíclicos)</span></p><p>Todo rectángulo es cíclico: sus ángulos miden <span class="math">90^\circ</span> y los opuestos suman <span class="math">180^\circ</span>. También el trapecio isósceles. Un paralelogramo que no es rectángulo no lo es: sus ángulos opuestos son iguales, así que suman <span class="math">180^\circ</span> solo si valen <span class="math">90^\circ</span> cada uno.</p></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Un cuadrilátero inscrito en GeoGebra</h3></div><p>Entra a GeoGebra Geometría (https://www.geogebra.org/geometry, gratuita y sin registro). Dibuja una circunferencia de centro <span class="math">O</span> que pase por un punto. Con «Punto en objeto» marca <span class="math">A</span>, <span class="math">B</span>, <span class="math">C</span> y <span class="math">D</span> sobre ella, en sentido contrario a las agujas del reloj, y únelos con «Polígono». Con «Ángulo», haz clic dentro del polígono: GeoGebra marca los cuatro ángulos interiores (si aparecen de <span class="math">360^\circ</span> menos lo esperado, rehaz el polígono en el otro sentido). Escribe en la barra de entrada la suma de dos opuestos, por ejemplo <code>α + γ</code> (si los nombres son otros, usa los que ves), y la de los otros dos, y arrastra los vértices. Después crea con «Punto» un punto libre <span class="math">E</span> fuera de la circunferencia, cerca de <span class="math">D</span>, dibuja el polígono <span class="math">ABCE</span>, mide sus ángulos y arrastra <span class="math">E</span> hacia adentro y hacia afuera.</p><p><b>Qué observar:</b> mientras los cuatro vértices estén sobre la circunferencia, cada suma de opuestos da <span class="math">180^\circ</span> aunque muevas cualquiera de ellos. Con <span class="math">E</span> libre la suma de <span class="math">\angle B+\angle E</span> solo es <span class="math">180^\circ</span> si <span class="math">E</span> cae exactamente sobre la circunferencia; más adentro da más y más afuera da menos, igual que en el laboratorio.</p></div><div class="lab" id="02-lab-5"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Cuadrilátero cíclico: arrastra los cuatro vértices y mira la suma de los ángulos opuestos; saca un vértice de la circunferencia y mira cuándo deja de dar 180°</h3></div><p class="hint">Los vértices <span class="math">A</span>, <span class="math">B</span>, <span class="math">C</span> y <span class="math">D</span> se arrastran por la circunferencia, y <span class="math">D</span> también puede salirse: con el deslizador de distancia, o arrastrándolo hacia adentro o afuera. La lectura mide los cuatro ángulos interiores y las dos sumas de ángulos opuestos.</p><div class="ctls">
+  <label class="ctl">Posición de A <output id="g2e-a-o"></output>
+    <input id="g2e-a" type="range" min="0" max="359" step="1" value="210"></label>
+  <label class="ctl">Posición de B <output id="g2e-b-o"></output>
+    <input id="g2e-b" type="range" min="0" max="359" step="1" value="320"></label>
+  <label class="ctl">Posición de C <output id="g2e-c-o"></output>
+    <input id="g2e-c" type="range" min="0" max="359" step="1" value="40"></label>
+  <label class="ctl">Posición de D <output id="g2e-d-o"></output>
+    <input id="g2e-d" type="range" min="0" max="359" step="1" value="130"></label>
+  <label class="ctl">Distancia de D al centro, en radios <output id="g2e-r-o"></output>
+    <input id="g2e-r" type="range" min="0.4" max="1.6" step="0.02" value="1"></label>
+</div>
+<div class="btns"><button type="button" id="g2e-sobre">Poner D sobre la circunferencia</button></div>
+<canvas id="g2e-cv" role="img" aria-label="Circunferencia con un cuadrilátero ABCD de vértices naranjas. Los ángulos de los vértices opuestos A y C llevan una marca rosa, y los de B y D una marca verde. Con los cuatro vértices sobre la circunferencia cada pareja de ángulos opuestos suma 180 grados."></canvas>
+<p class="hint">Arrastra los vértices por la circunferencia. El vértice D también se puede sacar: arrástralo hacia adentro o hacia afuera (se pega a la circunferencia cuando pasa cerca). Los ángulos se calculan con las coordenadas de los vértices.</p>
+<div class="legend"><span><i style="background:var(--warm)"></i>los vértices que mueves</span><span><i style="background:var(--c-apl)"></i>la pareja de ángulos opuestos A y C</span><span><i style="background:var(--good)"></i>la pareja B y D</span></div>
+<div class="readout texto" id="g2e-out" aria-live="polite"></div></div></section>
+<section><h2>La potencia de un punto</h2><div class="prose"><p>Hay una cantidad que ya apareció, <span class="math">OP^2-r^2</span>, y que resulta ser la clave de un resultado sorprendente: por un punto <span class="math">P</span> se pueden trazar infinitas secantes, cada una con sus cortes <span class="math">A</span> y <span class="math">B</span>, y el producto <span class="math">PA\cdot PB</span> es el mismo en todas.</p></div><div class="enunciado enunciado-definicion" id="c02-potencia-def"><p class="enunciado-t"><b>Definición 2.19</b> <span class="nombre">(potencia de un punto)</span></p><p>La <b>potencia</b> (<i>power of a point</i>) de <span class="math">P</span> respecto de la circunferencia de centro <span class="math">O</span> y radio <span class="math">r</span> es <span class="math">\operatorname{pot}(P)=OP^2-r^2</span>. Es positiva si <span class="math">P</span> está afuera, cero si está sobre la circunferencia y negativa si está adentro.</p></div><div class="enunciado enunciado-teorema" id="c02-potencia"><p class="enunciado-t"><b>Teorema 2.20</b> <span class="nombre">(potencia de un punto)</span></p><p>Sea <span class="math">P</span> un punto y una circunferencia de centro <span class="math">O</span> y radio <span class="math">r</span>. Toda recta por <span class="math">P</span> que corta la circunferencia en <span class="math">A</span> y <span class="math">B</span> cumple <span class="math">PA\cdot PB=\lvert\operatorname{pot}(P)\rvert</span>. En particular: (a) si <span class="math">P</span> está afuera y la recta por <span class="math">P</span> es tangente en <span class="math">T</span>, <span class="math">PT^2=PA\cdot PB</span> para cualquier secante; (b) si <span class="math">P</span> está adentro, <span class="math">PA\cdot PB=r^2-OP^2</span> para toda cuerda por <span class="math">P</span>.</p></div><div class="prose"><p>La idea: dos secantes forman dos triángulos con dos ángulos iguales, y la proporción entre sus lados es el producto buscado. Falta calcular el valor en una recta particular, la que pasa por el centro.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c02-potencia">Teorema 2.20</a></summary><p><b>Camino sintético, <span class="math">P</span> afuera.</b> Sean <span class="math">PAB</span> y <span class="math">PCD</span> dos secantes, con <span class="math">A</span> y <span class="math">C</span> los cortes más cercanos a <span class="math">P</span>. El cuadrilátero <span class="math">ABDC</span> es cíclico, así que <span class="math">\angle CAB+\angle CDB=180^\circ</span> (<a class="ref" href="#c02-ciclico-ang">Teorema 2.17</a>) y <span class="math">\angle PAC=180^\circ-\angle CAB=\angle PDB</span>. Los triángulos <span class="math">PAC</span> y <span class="math">PDB</span> comparten el ángulo en <span class="math">P</span> y tienen <span class="math">\angle PAC=\angle PDB</span>: son semejantes por AA (<a class="ref" href="01-punto-recta-plano.html#c01-aa">Teorema 1.26</a>) y <span class="math">PA/PD=PC/PB</span>, es decir, <span class="math">PA\cdot PB=PC\cdot PD</span>. Con la tangente en <span class="math">T</span>, el ángulo entre tangente y cuerda (<a class="ref" href="#c02-tangente-cuerda">Proposición 2.15</a>) da <span class="math">\angle PTA=\angle TBA</span>; los triángulos <span class="math">PTA</span> y <span class="math">PBT</span> comparten el ángulo en <span class="math">P</span>, son semejantes y <span class="math">PT/PB=PA/PT</span>, de modo que <span class="math">PT^2=PA\cdot PB</span>.</p><p><b><span class="math">P</span> adentro.</b> Las cuerdas <span class="math">AB</span> y <span class="math">CD</span> se cortan en <span class="math">P</span>. Los ángulos <span class="math">\angle APC=\angle DPB</span> son opuestos por el vértice (<a class="ref" href="01-punto-recta-plano.html#c01-opuestos">Proposición 1.3</a>) y <span class="math">\angle CAB=\angle CDB</span> abarcan el mismo arco <span class="math">CB</span> (<a class="ref" href="#c02-mismo-arco">Corolario 2.8</a>). Los triángulos <span class="math">PAC</span> y <span class="math">PDB</span> son semejantes y <span class="math">PA/PD=PC/PB</span>, de donde <span class="math">PA\cdot PB=PC\cdot PD</span>.</p><p><b>El valor.</b> Como el producto no depende de la recta, se calcula con la que pasa por <span class="math">O</span>. Con <span class="math">OP=d</span>, los cortes están a distancias <span class="math">d-r</span> y <span class="math">d+r</span> de <span class="math">P</span> si <span class="math">P</span> está afuera, y <span class="math">r-d</span> y <span class="math">r+d</span> si está adentro: el producto es <span class="math">d^2-r^2</span> o <span class="math">r^2-d^2</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><figure class="fig fig-comparacion" id="02-diagrama-8"><div class="lienzo"><svg viewBox="0 0 720 360" role="img" aria-label="Tres situaciones de la potencia de un punto P respecto de una circunferencia de radio 5, cada una con su producto. Punto exterior con dos secantes: PA por PB es 8 por 18 igual a 144, y PC por PD es 9 por 16, también 144. Punto exterior con una tangente: PT al cuadrado es 12 al cuadrado, igual a 144, que es PA por PB. Punto interior con dos cuerdas: PA por PB es 8 por 2 igual a 16, y PC por PD es 4 por 4, también 16.">
+
+<text x="20" y="26" class="t t-xs t-b k-red">LA POTENCIA DE UN PUNTO: EL PRODUCTO NO DEPENDE DE LA RECTA</text>
+<rect x="20" y="40" width="222" height="300" rx="10" class="caja"/>
+<text x="131" y="62" class="t t-b" text-anchor="middle">Punto exterior: dos secantes</text>
+<rect x="252" y="40" width="222" height="300" rx="10" class="caja"/>
+<text x="363" y="62" class="t t-b" text-anchor="middle">Punto exterior: una tangente</text>
+<rect x="484" y="40" width="222" height="300" rx="10" class="caja"/>
+<text x="595" y="62" class="t t-b" text-anchor="middle">Punto interior: dos cuerdas</text>
+<circle cx="188" cy="168" r="45" style="fill:none;stroke:var(--accent);stroke-width:2.4"/>
+<path d="M71 168 L233 168" fill="none" style="stroke:var(--c-apl);stroke-width:3"/>
+<path d="M71 168 L143 168" fill="none" style="stroke:var(--accent);stroke-width:3"/>
+<circle cx="143" cy="168" r="4" style="fill:var(--good)"/>
+<circle cx="233" cy="168" r="4" style="fill:var(--good)"/>
+<circle cx="71" cy="168" r="5" style="fill:var(--warm)"/>
+<circle cx="188" cy="168" r="3" style="fill:var(--ink)"/>
+<text x="71" y="186" class="t t-b t-mono" text-anchor="middle">P</text>
+<text x="140" y="184" class="t t-b t-mono" text-anchor="middle">A</text>
+<text x="237" y="184" class="t t-b t-mono" text-anchor="middle">B</text>
+<text x="197" y="183" class="t t-s t-mono" text-anchor="middle">O</text>
+<circle cx="420" cy="168" r="45" style="fill:none;stroke:var(--accent);stroke-width:2.4"/>
+<path d="M303 168 L465 168" fill="none" style="stroke:var(--c-apl);stroke-width:3"/>
+<path d="M303 168 L375 168" fill="none" style="stroke:var(--accent);stroke-width:3"/>
+<circle cx="375" cy="168" r="4" style="fill:var(--good)"/>
+<circle cx="465" cy="168" r="4" style="fill:var(--good)"/>
+<circle cx="303" cy="168" r="5" style="fill:var(--warm)"/>
+<circle cx="420" cy="168" r="3" style="fill:var(--ink)"/>
+<text x="303" y="186" class="t t-b t-mono" text-anchor="middle">P</text>
+<text x="372" y="184" class="t t-b t-mono" text-anchor="middle">A</text>
+<text x="469" y="184" class="t t-b t-mono" text-anchor="middle">B</text>
+<text x="429" y="183" class="t t-s t-mono" text-anchor="middle">O</text>
+<path d="M71 168 L209.5 128.4" fill="none" style="stroke:var(--good);stroke-width:2.2"/>
+<path d="M71 168 L148.9 145.8" fill="none" style="stroke:var(--good);stroke-width:3.4"/>
+<circle cx="148.9" cy="145.8" r="4" style="fill:var(--good)"/>
+<circle cx="209.5" cy="128.4" r="4" style="fill:var(--good)"/>
+<text x="146.9" y="136.8" class="t t-b t-mono" text-anchor="middle">C</text>
+<text x="213.5" y="120.4" class="t t-b t-mono" text-anchor="middle">D</text>
+<text x="131" y="264" class="t t-s t-mono" text-anchor="middle" style="fill:var(--accent)">PA · PB = 8 · 18 = 144</text>
+<text x="131" y="282" class="t t-s t-mono" text-anchor="middle" style="fill:var(--good)">PC · PD = 9 · 16 = 144</text>
+<text x="131" y="306" class="t t-mono t-b" text-anchor="middle">OP² − r² = 169 − 25 = 144</text>
+<path d="M303 168 L402.7 126.5" fill="none" style="stroke:var(--good);stroke-width:3.2"/>
+<circle cx="402.7" cy="126.5" r="4" style="fill:var(--good)"/>
+<path d="M420 168 L402.7 126.5" fill="none" style="stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 4"/>
+<path d="M406.2 134.8 L397.8 138.2 L394.4 129.9" fill="none" style="stroke:var(--ink);stroke-width:1.2"/>
+<text x="407.7" y="118.5" class="t t-b t-mono" text-anchor="start">T</text>
+<text x="363" y="264" class="t t-s t-mono" text-anchor="middle" style="fill:var(--accent)">PA · PB = 8 · 18 = 144</text>
+<text x="363" y="282" class="t t-s t-mono" text-anchor="middle" style="fill:var(--good)">PT² = 12² = 144</text>
+<text x="363" y="306" class="t t-mono t-b" text-anchor="middle">OP² − r² = 169 − 25 = 144</text>
+<circle cx="595" cy="168" r="45" style="fill:none;stroke:var(--accent);stroke-width:2.4"/>
+<path d="M550 168 L640 168" fill="none" style="stroke:var(--accent);stroke-width:3"/>
+<path d="M622 204 L622 132" fill="none" style="stroke:var(--good);stroke-width:3"/>
+<circle cx="550" cy="168" r="4" style="fill:var(--ink)"/>
+<circle cx="640" cy="168" r="4" style="fill:var(--ink)"/>
+<circle cx="622" cy="132" r="4" style="fill:var(--ink)"/>
+<circle cx="622" cy="204" r="4" style="fill:var(--ink)"/>
+<circle cx="622" cy="168" r="5" style="fill:var(--warm)"/>
+<circle cx="595" cy="168" r="3" style="fill:var(--ink)"/>
+<text x="635" y="184" class="t t-b t-mono" text-anchor="middle">P</text>
+<text x="540" y="172" class="t t-b t-mono" text-anchor="middle">A</text>
+<text x="651" y="172" class="t t-b t-mono" text-anchor="middle">B</text>
+<text x="622" y="123" class="t t-b t-mono" text-anchor="middle">C</text>
+<text x="622" y="221" class="t t-b t-mono" text-anchor="middle">D</text>
+<text x="586" y="184" class="t t-s t-mono" text-anchor="middle">O</text>
+<text x="595" y="264" class="t t-s t-mono" text-anchor="middle" style="fill:var(--accent)">PA · PB = 8 · 2 = 16</text>
+<text x="595" y="282" class="t t-s t-mono" text-anchor="middle" style="fill:var(--good)">PC · PD = 4 · 4 = 16</text>
+<text x="595" y="306" class="t t-mono t-b" text-anchor="middle">r² − OP² = 25 − 9 = 16</text>
+<text x="360" y="352" class="t t-s t-m" text-anchor="middle">Con radio r = 5: la potencia OP² − r² vale lo mismo para toda recta que pase por P.</text>
+</svg></div><figcaption><b>Los tres casos con números.</b> Radio <span class="math">r=5</span>. Afuera, con <span class="math">OP=13</span>: dos secantes dan <span class="math">8\cdot18=9\cdot16=144</span> y la tangente <span class="math">12^2=144</span>. Adentro, con <span class="math">OP=3</span>: <span class="math">8\cdot2=4\cdot4=16</span>. Todo coincide con <span class="math">\lvert OP^2-r^2\rvert</span>.</figcaption></figure><div class="prose"><p><b>Camino analítico.</b> Con <span class="math">O</span> en el origen y <span class="math">P=(p,q)</span>, los puntos de una recta por <span class="math">P</span> con dirección unitaria <span class="math">(\cos\varphi,\operatorname{sen}\varphi)</span> son <span class="math">(p+t\cos\varphi,\ q+t\operatorname{sen}\varphi)</span>, y <span class="math">\lvert t\rvert</span> es su distancia a <span class="math">P</span>. Estarán en la circunferencia si <span class="math">(p+t\cos\varphi)^2+(q+t\operatorname{sen}\varphi)^2=r^2</span>, es decir,</p><div class="math-display" id="eq:c02-potencia">t^2+2\,(p\cos\varphi+q\operatorname{sen}\varphi)\,t+(p^2+q^2-r^2)=0.\tag{2.3}</div><p>Las dos raíces <span class="math">t_1</span>, <span class="math">t_2</span> son las distancias (con signo) a <span class="math">A</span> y <span class="math">B</span>, y su producto es el término independiente: <span class="math">t_1t_2=p^2+q^2-r^2=\operatorname{pot}(P)</span>, sea cual sea <span class="math">\varphi</span>.</p></div><div class="enunciado enunciado-ejemplo" id="c02-ej-potencia"><p class="enunciado-t"><b>Ejemplo 2.21</b> <span class="nombre">(la potencia en la circunscrita)</span></p><p>Para la circunferencia <span class="math">(x-3)^2+(y-1)^2=10</span> y <span class="math">P=(0,1)</span>: <span class="math">\operatorname{pot}(P)=9+0-10=-1</span>, así que <span class="math">P</span> está adentro y el producto es <span class="math">1</span>. La recta horizontal por <span class="math">P</span> corta en <span class="math">x=3\pm\sqrt{10}</span>, con <span class="math">PA=\sqrt{10}-3</span> y <span class="math">PB=\sqrt{10}+3</span>: el producto es <span class="math">10-9=1</span>. La vertical <span class="math">x=0</span> corta en <span class="math">(0,0)</span> y <span class="math">(0,2)</span>, con <span class="math">PA=PB=1</span> y producto <span class="math">1</span>. Dos rectas distintas, el mismo número.</p></div><div class="lab" id="02-lab-4"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Potencia de un punto: mueve un punto y gira una secante a su alrededor, y mira que el producto PA·PB no cambia, ni afuera ni adentro de la circunferencia</h3></div><p class="hint">Arrastra <span class="math">P</span> y gira la secante. La lectura muestra <span class="math">PA</span>, <span class="math">PB</span>, el producto y la potencia <span class="math">OP^2-r^2</span>, y lista el producto para ocho direcciones distintas. Con <span class="math">P</span> afuera puedes mostrar las tangentes y comparar <span class="math">PT^2</span>.</p><div class="ctls">
+  <label class="ctl">Distancia del centro a P, OP <output id="g2d-d-o"></output>
+    <input id="g2d-d" type="range" min="0" max="5" step="0.05" value="4"></label>
+  <label class="ctl">Dirección de P <output id="g2d-t-o"></output>
+    <input id="g2d-t" type="range" min="0" max="359" step="1" value="200"></label>
+  <label class="ctl">Dirección de la secante <output id="g2d-s-o"></output>
+    <input id="g2d-s" type="range" min="0" max="179" step="1" value="25"></label>
+</div>
+<div class="opciones">
+  <label class="g2d-chk"><input type="checkbox" id="g2d-tg" checked> Mostrar las tangentes desde P (cuando P está afuera)</label>
+</div>
+<canvas id="g2d-cv" role="img" aria-label="Circunferencia de centro O y radio 2 con un punto P naranja, afuera o adentro. Por P pasa una secante que corta la circunferencia en dos puntos verdes A y B; los segmentos PA y PB están en azul y rosa. Si P está afuera se dibujan también las tangentes."></canvas>
+<p class="hint">Arrastra el punto naranja P (o usa los deslizadores) y gira la secante con el tercer deslizador. El producto PA · PB depende solo de dónde está P, no de la dirección de la secante.</p>
+<div class="legend"><span><i style="background:var(--warm)"></i>el punto P que mueves</span><span><i style="background:var(--accent)"></i>el segmento PA</span><span><i style="background:var(--c-apl)"></i>el segmento PB</span><span><i style="background:var(--good)"></i>A y B, los cortes</span></div>
+<div class="readout texto" id="g2d-out" aria-live="polite"></div></div><figure class="fig fig-mapa" id="02-diagrama-9"><div class="lienzo"><svg viewBox="0 0 720 372" role="img" aria-label="Mapa de cómo se apoyan los resultados del capítulo. De la mediatriz sale la circunferencia por tres puntos. Del triángulo isósceles sale el teorema del ángulo inscrito, y de él el ángulo en una semicircunferencia, el cuadrilátero cíclico y el ángulo entre tangente y cuerda. De Pitágoras sale la tangente perpendicular al radio, y de ella las dos tangentes iguales y el ángulo entre tangente y cuerda. De la semejanza y del ángulo inscrito sale la potencia de un punto.">
+<defs><marker id="m02-d9-f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-red">CÓMO SE APOYAN LOS RESULTADOS DEL CAPÍTULO</text>
+<rect x="8" y="48" width="134" height="48" rx="9" class="c-tra"/>
+<text x="75" y="69" class="t t-b" text-anchor="middle" style="font-size:12px">Mediatriz</text>
+<text x="75" y="85" class="t t-s t-m" text-anchor="middle">capítulo 1</text>
+<rect x="148" y="48" width="134" height="48" rx="9" class="c-tra"/>
+<text x="215" y="69" class="t t-b" text-anchor="middle" style="font-size:12px">Triángulo isósceles</text>
+<text x="215" y="85" class="t t-s t-m" text-anchor="middle">capítulo 1</text>
+<rect x="288" y="48" width="134" height="48" rx="9" class="c-tra"/>
+<text x="355" y="69" class="t t-b" text-anchor="middle" style="font-size:12px">Pitágoras</text>
+<text x="355" y="85" class="t t-s t-m" text-anchor="middle">capítulo 1</text>
+<rect x="568" y="48" width="134" height="48" rx="9" class="c-tra"/>
+<text x="635" y="69" class="t t-b" text-anchor="middle" style="font-size:12px">Semejanza (Tales)</text>
+<text x="635" y="85" class="t t-s t-m" text-anchor="middle">capítulo 1</text>
+<rect x="8" y="150" width="134" height="48" rx="9" class="c-red"/>
+<text x="75" y="171" class="t t-b" text-anchor="middle" style="font-size:12px">Circunferencia</text>
+<text x="75" y="187" class="t t-s t-m" text-anchor="middle">por tres puntos</text>
+<rect x="148" y="150" width="134" height="48" rx="9" class="c-red"/>
+<text x="215" y="171" class="t t-b" text-anchor="middle" style="font-size:12px">Ángulo central</text>
+<text x="215" y="187" class="t t-s t-m" text-anchor="middle">e inscrito</text>
+<rect x="288" y="150" width="134" height="48" rx="9" class="c-red"/>
+<text x="355" y="171" class="t t-b" text-anchor="middle" style="font-size:12px">Tangente</text>
+<text x="355" y="187" class="t t-s t-m" text-anchor="middle">perpendicular al radio</text>
+<rect x="8" y="260" width="134" height="48" rx="9" class="c-enl"/>
+<text x="75" y="281" class="t t-b" text-anchor="middle" style="font-size:12px">Ángulo en una</text>
+<text x="75" y="297" class="t t-s t-m" text-anchor="middle">semicircunferencia</text>
+<rect x="148" y="260" width="134" height="48" rx="9" class="c-enl"/>
+<text x="215" y="281" class="t t-b" text-anchor="middle" style="font-size:12px">Cuadrilátero</text>
+<text x="215" y="297" class="t t-s t-m" text-anchor="middle">cíclico</text>
+<rect x="288" y="260" width="134" height="48" rx="9" class="c-enl"/>
+<text x="355" y="281" class="t t-b" text-anchor="middle" style="font-size:12px">Ángulo tangente–</text>
+<text x="355" y="297" class="t t-s t-m" text-anchor="middle">cuerda</text>
+<rect x="428" y="260" width="134" height="48" rx="9" class="c-enl"/>
+<text x="495" y="281" class="t t-b" text-anchor="middle" style="font-size:12px">Dos tangentes</text>
+<text x="495" y="297" class="t t-s t-m" text-anchor="middle">iguales</text>
+<rect x="568" y="260" width="134" height="48" rx="9" class="c-apl"/>
+<text x="635" y="281" class="t t-b" text-anchor="middle" style="font-size:12px">Potencia</text>
+<text x="635" y="297" class="t t-s t-m" text-anchor="middle">de un punto</text>
+<path d="M75 96 L75 148" fill="none" style="stroke:var(--muted);stroke-width:1.6" marker-end="url(#m02-d9-f)"/>
+<path d="M215 96 L215 148" fill="none" style="stroke:var(--muted);stroke-width:1.6" marker-end="url(#m02-d9-f)"/>
+<path d="M355 96 L355 148" fill="none" style="stroke:var(--muted);stroke-width:1.6" marker-end="url(#m02-d9-f)"/>
+<path d="M215 198 L75 258" fill="none" style="stroke:var(--muted);stroke-width:1.6" marker-end="url(#m02-d9-f)"/>
+<path d="M215 198 L215 258" fill="none" style="stroke:var(--muted);stroke-width:1.6" marker-end="url(#m02-d9-f)"/>
+<path d="M215 198 L341 258" fill="none" style="stroke:var(--muted);stroke-width:1.6" marker-end="url(#m02-d9-f)"/>
+<path d="M355 198 L369 258" fill="none" style="stroke:var(--muted);stroke-width:1.6" marker-end="url(#m02-d9-f)"/>
+<path d="M355 198 L495 258" fill="none" style="stroke:var(--muted);stroke-width:1.6" marker-end="url(#m02-d9-f)"/>
+<path d="M635 96 L635 258" fill="none" style="stroke:var(--muted);stroke-width:1.6" marker-end="url(#m02-d9-f)"/>
+<text x="360" y="336" class="t t-s t-m" text-anchor="middle">Violeta: lo que ya se sabe del capítulo 1. Azul: los teoremas centrales. Verde y rosa: lo que se deduce de ellos.</text>
+<text x="360" y="356" class="t t-s t-m" text-anchor="middle">La potencia usa la semejanza y los ángulos inscritos iguales.</text>
+</svg></div><figcaption><b>Cómo se apoyan los resultados.</b> Cada flecha dice «se usa en». La mediatriz, el triángulo isósceles, Pitágoras y la semejanza vienen del capítulo 1; de ahí salen los teoremas centrales y de estos sus consecuencias.</figcaption></figure><div class="ml"><b>En la práctica</b><p><b>Circunferencias en el trabajo.</b> El <b>GPS</b> (<i>Global Positioning System</i>) es un problema de circunferencias (en el espacio, esferas): cada satélite dice a qué distancia estás, y la posición es donde se cortan esos lugares geométricos. Los programas de <b>CAD</b> (<i>computer-aided design</i>, diseño asistido por computador) y de diseño usan arcos tangentes para empalmar rectas con curvas (los redondeos de una pieza) y la circunferencia por tres puntos para ajustar un arco a un trazo. Un <b>motor de videojuegos</b> pregunta si un rayo corta a un círculo resolviendo la misma ecuación cuadrática de la potencia. En <b>visión por computador</b>, detectar monedas o pupilas es buscar los centros que equidistan de muchos puntos de borde, y en <b>robótica</b> el radio de giro de un vehículo dibuja arcos que se empalman con tramos rectos tangentes.</p></div></section>
+<section><h2>Ejercicios</h2><div class="ejercicio" id="c02-ejr-1"><p class="enunciado-t"><b>Ejercicio 2.1</b> <span class="nivel" aria-label="Dificultad 1 de 3">★☆☆</span></p><p>Un arco <span class="math">AB</span> mide <span class="math">110^\circ</span>. Halla el ángulo inscrito que lo abarca si el vértice <span class="math">P</span> está en el arco mayor, y el que resulta si <span class="math">Q</span> está en el arco menor.</p></div><details class="pista"><summary>Pista</summary><p>El primero abarca <span class="math">110^\circ</span>; el segundo abarca el arco restante.</p></details><details class="solucion"><summary>Solución</summary><p>Desde <span class="math">P</span>: <span class="math">110^\circ/2=55^\circ</span>. Desde <span class="math">Q</span> abarca <span class="math">360^\circ-110^\circ=250^\circ</span>: <span class="math">125^\circ</span>. Suman <span class="math">180^\circ</span>.</p></details><div class="ejercicio" id="c02-ejr-2"><p class="enunciado-t"><b>Ejercicio 2.2</b> <span class="nivel" aria-label="Dificultad 1 de 3">★☆☆</span></p><p>Un triángulo <span class="math">ABC</span> tiene <span class="math">\angle A=90^\circ</span>, <span class="math">AB=6</span> y <span class="math">AC=8</span>. ¿Cuánto mide el radio de su circunferencia circunscrita?</p></div><details class="pista"><summary>Pista</summary><p>Un ángulo recto inscrito abarca una semicircunferencia: ¿qué lado es el diámetro?</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">BC</span> es un diámetro y <span class="math">BC=\sqrt{36+64}=10</span> por Pitágoras. El radio es <span class="math">5</span> y el centro es el punto medio de <span class="math">BC</span>.</p></details><div class="ejercicio" id="c02-ejr-3"><p class="enunciado-t"><b>Ejercicio 2.3</b> <span class="nivel" aria-label="Dificultad 1 de 3">★☆☆</span></p><p>Una circunferencia tiene radio <span class="math">5</span> y <span class="math">P</span> está a <span class="math">13</span> de su centro. ¿Cuánto miden las tangentes desde <span class="math">P</span> y qué ángulo forman entre sí?</p></div><details class="pista"><summary>Pista</summary><p>El triángulo <span class="math">OTP</span> es rectángulo en <span class="math">T</span>. La recta <span class="math">OP</span> parte en dos el ángulo entre las tangentes.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">PT=\sqrt{13^2-5^2}=12</span>. En el triángulo <span class="math">OTP</span>, <span class="math">\operatorname{sen}\angle TPO=5/13</span>, de donde <span class="math">\angle TPO\approx22{,}6^\circ</span> y el ángulo entre las tangentes es <span class="math">2\cdot22{,}6^\circ\approx45{,}2^\circ</span>.</p></details><div class="ejercicio" id="c02-ejr-4"><p class="enunciado-t"><b>Ejercicio 2.4</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Un cuadrilátero <span class="math">ABCD</span> está inscrito en una circunferencia, con <span class="math">\angle A=100^\circ</span> y <span class="math">\angle B=75^\circ</span>. Halla <span class="math">\angle C</span> y <span class="math">\angle D</span>, y los arcos <span class="math">BCD</span> y <span class="math">DAB</span>.</p></div><details class="pista"><summary>Pista</summary><p>Opuestos suman <span class="math">180^\circ</span>. Cada ángulo inscrito mide la mitad del arco que abarca.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">\angle C=180^\circ-100^\circ=80^\circ</span> y <span class="math">\angle D=180^\circ-75^\circ=105^\circ</span>. El ángulo <span class="math">A</span> abarca el arco <span class="math">BCD</span>, que mide <span class="math">200^\circ</span>, y <span class="math">C</span> abarca <span class="math">DAB=160^\circ</span>. Suman <span class="math">360^\circ</span>.</p></details><div class="ejercicio" id="c02-ejr-5"><p class="enunciado-t"><b>Ejercicio 2.5</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Un punto <span class="math">P</span> está a <span class="math">10</span> del centro de una circunferencia de radio <span class="math">6</span>. (a) ¿Cuánto mide la tangente desde <span class="math">P</span>? (b) Una secante desde <span class="math">P</span> corta la circunferencia primero en <span class="math">A</span> con <span class="math">PA=4</span>: ¿cuánto vale <span class="math">PB</span>?</p></div><details class="pista"><summary>Pista</summary><p>Calcula la potencia <span class="math">OP^2-r^2</span> y úsala en las dos partes.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">\operatorname{pot}(P)=100-36=64</span>. (a) <span class="math">PT=\sqrt{64}=8</span>. (b) <span class="math">PA\cdot PB=64</span> y <span class="math">PB=64/4=16</span>. Es la recta por el centro: <span class="math">10-6=4</span> y <span class="math">10+6=16</span>.</p></details><div class="ejercicio" id="c02-ejr-6"><p class="enunciado-t"><b>Ejercicio 2.6</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Halla la circunferencia que pasa por <span class="math">(0,0)</span>, <span class="math">(4,0)</span> y <span class="math">(0,2)</span>. ¿Pasa también por <span class="math">(4,2)</span>?</p></div><details class="pista"><summary>Pista</summary><p>Las mediatrices de los lados que están sobre los ejes son rectas verticales y horizontales.</p></details><details class="solucion"><summary>Solución</summary><p>La mediatriz del lado del eje <span class="math">x</span> es <span class="math">x=2</span> y la del lado del eje <span class="math">y</span> es <span class="math">y=1</span>. El centro es <span class="math">(2,1)</span> y <span class="math">R^2=2^2+1^2=5</span>: <span class="math">(x-2)^2+(y-1)^2=5</span>. Para <span class="math">(4,2)</span>: <span class="math">4+1=5</span>, sí pasa. Los cuatro puntos son los vértices de un rectángulo, que es cíclico.</p></details><div class="ejercicio" id="c02-ejr-7"><p class="enunciado-t"><b>Ejercicio 2.7</b> <span class="nivel" aria-label="Dificultad 3 de 3">★★★</span></p><p>Demuestra que un paralelogramo cíclico es un rectángulo.</p></div><details class="pista"><summary>Pista</summary><p>En un paralelogramo los ángulos opuestos son iguales. ¿Cuánto suman, si además es cíclico?</p></details><details class="solucion"><summary>Solución</summary><p>En un paralelogramo <span class="math">\angle A=\angle C</span>. Si además es cíclico, <span class="math">\angle A+\angle C=180^\circ</span> (<a class="ref" href="#c02-ciclico-ang">Teorema 2.17</a>). Entonces <span class="math">2\angle A=180^\circ</span> y <span class="math">\angle A=90^\circ</span>. Con un ángulo recto, los demás también lo son (adyacentes suman <span class="math">180^\circ</span>): es un rectángulo.</p></details><div class="ejercicio" id="c02-ejr-8"><p class="enunciado-t"><b>Ejercicio 2.8</b> <span class="nivel" aria-label="Dificultad 3 de 3">★★★</span></p><p>Un triángulo <span class="math">ABC</span> está inscrito en una circunferencia de centro <span class="math">O</span> y cumple <span class="math">AB=AC</span>. Demuestra que la tangente en <span class="math">A</span> es paralela a <span class="math">BC</span>.</p></div><details class="pista"><summary>Pista</summary><p><span class="math">A</span> y <span class="math">O</span> equidistan de <span class="math">B</span> y de <span class="math">C</span>. ¿Dónde están, entonces, respecto de <span class="math">BC</span>?</p></details><details class="solucion"><summary>Solución</summary><p>Como <span class="math">AB=AC</span> y <span class="math">OB=OC</span>, tanto <span class="math">A</span> como <span class="math">O</span> están en la mediatriz de <span class="math">BC</span> (<a class="ref" href="01-punto-recta-plano.html#c01-mediatriz">Teorema 1.16</a>), luego la recta <span class="math">AO</span> es perpendicular a <span class="math">BC</span>. La tangente en <span class="math">A</span> también es perpendicular a <span class="math">AO</span> (<a class="ref" href="#c02-tg-perp">Teorema 2.12</a>). Dos rectas perpendiculares a la misma recta son paralelas.</p></details></section>
+<section><h2>Con la IA</h2><div class="prompt"><div class="prompt-title"><span class="tag">Prompt para la IA</span><h3>Revisar mi demostración</h3></div><div class="code-copia"><pre><code>Te pego mi demostración del caso en que el centro queda fuera del ángulo inscrito, con mi figura descrita en palabras. No me la reescribas: dime qué paso es el que no justifiqué, si usé algo que todavía no está demostrado en ese punto y qué dibujo me falta para que se vea.</code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div></div><div class="prompt"><div class="prompt-title"><span class="tag">Prompt para la IA</span><h3>Un problema, tres caminos</h3></div><div class="code-copia"><pre><code>Dame un problema de potencia de un punto con números enteros, que se pueda resolver de tres maneras: con triángulos semejantes, con la fórmula $OP^2-r^2$ y con coordenadas. Yo escojo un camino y tú me dices si mi plan funciona antes de que lo ejecute.</code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div></div></section>
+<section><h2>La idea clave</h2><div class="prose"><p>Un ángulo inscrito vale la mitad del central que abarca el mismo arco. De esa sola frase sale casi todo el capítulo: el ángulo en una semicircunferencia es recto, los ángulos que abarcan el mismo arco son iguales, el ángulo entre tangente y cuerda es un inscrito, los opuestos de un cuadrilátero cíclico suman <span class="math">180^\circ</span> y los triángulos semejantes de la potencia de un punto. Lo demás es la mediatriz (el centro está en las mediatrices de las cuerdas) y la perpendicularidad de la tangente al radio.</p></div></section>
+<section><h2>Pruébate</h2><div class="quiz"><h3>Pruébate</h3><details><summary>¿Qué es un lugar geométrico y cuál es el de la circunferencia?</summary><p>El conjunto de todos los puntos que cumplen una condición, y solo ellos. La circunferencia: los puntos a distancia <span class="math">r</span> de su centro.</p></details><details><summary>Un ángulo central mide <span class="math">80^\circ</span>. ¿Cuánto mide un inscrito que abarca el mismo arco?</summary><p><span class="math">40^\circ</span>, la mitad. Si el vértice está en el arco opuesto, <span class="math">180^\circ-40^\circ=140^\circ</span>.</p></details><details><summary>¿Por qué un triángulo con un lado que es diámetro es rectángulo?</summary><p>Ese lado abarca media vuelta y el ángulo opuesto, inscrito, mide la mitad: <span class="math">90^\circ</span>.</p></details><details><summary>¿Cuántas circunferencias pasan por tres puntos alineados?</summary><p>Ninguna: sus mediatrices son paralelas y no hay centro.</p></details><details><summary>Una tangente y un radio llegan al mismo punto de la circunferencia. ¿Qué ángulo forman?</summary><p><span class="math">90^\circ</span>.</p></details><details><summary>Si <span class="math">PA=3</span> y <span class="math">PB=12</span> sobre una secante, ¿cuánto mide la tangente desde <span class="math">P</span>?</summary><p><span class="math">PT^2=PA\cdot PB=36</span>, así que <span class="math">PT=6</span>.</p></details></div></section>
+<section><h2>Para investigar</h2><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>El teorema de Ptolomeo dice algo sobre las diagonales de un cuadrilátero cíclico, ¿qué relación da con los lados?<small>Pista: busca «Ptolemy's theorem cyclic quadrilateral».</small></li><li>Dos circunferencias no concéntricas tienen una recta formada por los puntos con la misma potencia respecto de las dos. ¿Cómo se llama y cómo se traza?<small>Pista: busca «radical axis».</small></li><li>El lugar geométrico de los puntos cuya razón de distancias a dos puntos fijos es constante (distinta de <span class="math">1</span>) es una circunferencia. ¿Cómo se llama y cómo se demuestra?<small>Pista: busca «circle of Apollonius».</small></li><li>¿Qué es la inversión respecto de una circunferencia y qué le hace a las rectas y a las circunferencias?<small>Pista: busca «inversive geometry circle inversion».</small></li><li>¿Cómo detecta un programa círculos en una imagen sin conocer su centro de antemano?<small>Pista: busca «Hough circle transform».</small></li></ol></div></section>
+<section><h2>Para saber más</h2><div class="vids"><span>Para saber más</span><a class="vid" href="https://mathcs.clarku.edu/~djoyce/elements/bookIII/bookIII.html" target="_blank" rel="noopener">Elementos de Euclides, libro III <small>las proposiciones sobre la circunferencia que se demuestran aquí, en la edición en línea de D. E. Joyce, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Inscribed_angle" target="_blank" rel="noopener">Inscribed angle <small>el teorema del ángulo inscrito y sus consecuencias, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Power_of_a_point" target="_blank" rel="noopener">Power of a point <small>la potencia de un punto, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Cyclic_quadrilateral" target="_blank" rel="noopener">Cyclic quadrilateral <small>propiedades y criterios, en inglés</small></a><a class="vid" href="https://www.geogebra.org/geometry" target="_blank" rel="noopener">GeoGebra Geometría <small>el programa de las prácticas</small></a></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,frame,dot,label}=window.Lab;
+  const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+  const dec=(v,d)=>Lab.fmt(v,d).replace('.',',').replace('-','−');
+  const par=(x,y)=>{const e=v=>Math.abs(v-Math.round(v))<1e-9;return (e(x)&&e(y))?'('+dec(x,0)+', '+dec(y,0)+')':'('+dec(x,1)+'; '+dec(y,1)+')';};
+  const REF=[[0,0],[6,0],[2,4]],NOM=['A','B','C'];
+  const PASOS=['Los tres puntos','Mediatriz de AB','Mediatriz de BC','Las mediatrices se cortan en O','La circunferencia de centro O que pasa por A, B y C'];
+  let pts=REF.map(p=>p.slice()),paso=4,F=null;
+  function calc(){
+    const [a,b,c]=pts,D=2*(a[0]*(b[1]-c[1])+b[0]*(c[1]-a[1])+c[0]*(a[1]-b[1]));
+    const coin=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1])<0.05;
+    if(coin(a,b)||coin(b,c)||coin(a,c))return {coin:true};
+    if(Math.abs(D)<1e-9)return {alin:true};
+    const sa=a[0]*a[0]+a[1]*a[1],sb=b[0]*b[0]+b[1]*b[1],sc=c[0]*c[0]+c[1]*c[1];
+    const ox=(sa*(b[1]-c[1])+sb*(c[1]-a[1])+sc*(a[1]-b[1]))/D,oy=(sa*(c[0]-b[0])+sb*(a[0]-c[0])+sc*(b[0]-a[0]))/D;
+    return {O:[ox,oy],R:Math.hypot(ox-a[0],oy-a[1])};
+  }
+  function mediatriz(ctx,P,Q,compas){
+    const L=Math.hypot(Q[0]-P[0],Q[1]-P[1]);if(L<1e-9)return;
+    const M=[(P[0]+Q[0])/2,(P[1]+Q[1])/2],n=[-(Q[1]-P[1])/L,(Q[0]-P[0])/L],K=60,sc=F.X(1)-F.X(0);
+    F.clip();
+    ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.5;ctx.setLineDash([4,4]);
+    ctx.beginPath();ctx.moveTo(F.X(M[0]-n[0]*K),F.Y(M[1]-n[1]*K));ctx.lineTo(F.X(M[0]+n[0]*K),F.Y(M[1]+n[1]*K));ctx.stroke();
+    if(compas){
+      const rho=0.72*L,h=Math.sqrt(rho*rho-L*L/4);ctx.setLineDash([]);ctx.lineWidth=1;ctx.globalAlpha=.8;
+      [P,Q].forEach(C=>[1,-1].forEach(sg=>{
+        const X=[M[0]+sg*n[0]*h,M[1]+sg*n[1]*h],a=Math.atan2(X[1]-C[1],X[0]-C[0]),dl=0.3;
+        ctx.beginPath();ctx.arc(F.X(C[0]),F.Y(C[1]),rho*sc,-(a-dl),-(a+dl),true);ctx.stroke();}));
+      ctx.globalAlpha=1;
+    }
+    ctx.restore();ctx.setLineDash([]);
+  }
+  const draw=canvasWidget($('#g2c-cv'),w=>w<520?1.0:.75,(ctx,w,h)=>{
+    F=frame(ctx,w,h,{x0:-4,x1:10,sx:2,sy:2,equal:true,cy:1,etiqueta:coma});
+    const [a,b,c]=pts,S=calc();
+    if(paso>=1)mediatriz(ctx,a,b,true);
+    if(paso>=2)mediatriz(ctx,b,c,true);
+    if(paso>=3&&!S.alin&&!S.coin)mediatriz(ctx,c,a,false);
+    if(paso>=4&&S.O&&S.R*(F.X(1)-F.X(0))<5e4){
+      F.clip();ctx.strokeStyle=tok('--c-apl');ctx.lineWidth=2.5;ctx.beginPath();
+      ctx.arc(F.X(S.O[0]),F.Y(S.O[1]),S.R*(F.X(1)-F.X(0)),0,Math.PI*2);ctx.stroke();ctx.restore();
+    }
+    ctx.strokeStyle=tok('--accent');ctx.lineWidth=2.5;ctx.setLineDash([]);
+    ctx.beginPath();ctx.moveTo(F.X(a[0]),F.Y(a[1]));ctx.lineTo(F.X(b[0]),F.Y(b[1]));ctx.lineTo(F.X(c[0]),F.Y(c[1]));ctx.closePath();ctx.stroke();
+    if(paso>=3&&S.O){dot(ctx,F.X(S.O[0]),F.Y(S.O[1]),tok('--good'),6);label(ctx,'O',F.X(S.O[0])+9,F.Y(S.O[1])-11,tok('--good'),'left');}
+    const g=[(a[0]+b[0]+c[0])/3,(a[1]+b[1]+c[1])/3];
+    pts.forEach((p,i)=>{dot(ctx,F.X(p[0]),F.Y(p[1]),tok('--warm'),7);
+      let dx=p[0]-g[0],dy=p[1]-g[1];const L=Math.hypot(dx,dy)||1;dx/=L;dy/=L;
+      label(ctx,NOM[i],F.X(p[0])+dx*18,F.Y(p[1])-dy*18,tok('--ink'),'center');});
+  });
+  function leer(){
+    const S=calc(),[a,b,c]=pts,L=[];
+    L.push('<span class="big">Paso '+(paso+1)+' de 5: '+PASOS[paso]+'</span>');
+    L.push('<span>A = '+par(a[0],a[1])+', B = '+par(b[0],b[1])+', C = '+par(c[0],c[1])+'.</span>');
+    if(S.coin){L.push('<span class="warn">Dos de los puntos coinciden: con menos de tres puntos distintos hay infinitas circunferencias.</span>');}
+    else if(S.alin){
+      L.push(paso>=1?'<span class="warn">Los tres puntos están alineados: las mediatrices de AB y de BC son paralelas, no se cortan. El centro se fue al infinito y no hay circunferencia (la «circunferencia» sería la recta).</span>':'<span class="warn">Los tres puntos están alineados: no forman triángulo.</span>');
+    }else{
+      if(paso>=3){const o=S.O,r2=S.R*S.R,ent=Math.abs(r2-Math.round(r2))<1e-6;
+        L.push('<span>Centro O = '+par(o[0],o[1])+'. Radio R = '+(ent?'√'+dec(r2,0)+' ≈ ':'')+dec(S.R,2)+'.</span>');}
+      if(paso>=4){const d=pts.map(p=>Math.hypot(p[0]-S.O[0],p[1]-S.O[1]));
+        L.push('<span class="ok">OA = '+dec(d[0],2)+', OB = '+dec(d[1],2)+', OC = '+dec(d[2],2)+': los tres puntos están a la misma distancia de O.</span>');
+        if(pts.every((p,i)=>p[0]===REF[i][0]&&p[1]===REF[i][1]))L.push('<span>Es la circunferencia circunscrita del triángulo de referencia.</span>');
+        if(S.R>40)L.push('<span class="warn">Casi alineados: R es enorme y la circunferencia se sale de la ventana.</span>');}
+    }
+    $('#g2c-out').innerHTML=L.join('');
+    $('#g2c-ant').disabled=paso===0;$('#g2c-sig').disabled=paso===4;
+    draw();
+  }
+  const sel=()=>+$('#g2c-sel').value;
+  const mover=(dx,dy)=>{const p=pts[sel()];p[0]=Math.max(-3.9,Math.min(9.9,p[0]+dx));p[1]=Math.max(-3.5,Math.min(5.5,p[1]+dy));p[0]=Math.round(p[0]*10)/10;p[1]=Math.round(p[1]*10)/10;leer();};
+  $('#g2c-izq').onclick=()=>mover(-0.5,0);$('#g2c-der').onclick=()=>mover(0.5,0);
+  $('#g2c-aba').onclick=()=>mover(0,-0.5);$('#g2c-arr').onclick=()=>mover(0,0.5);
+  $('#g2c-ref').onclick=()=>{pts=REF.map(p=>p.slice());leer();};
+  $('#g2c-ali').onclick=()=>{pts=[[0,0],[6,0],[3,0]];leer();};
+  $('#g2c-ant').onclick=()=>{paso=Math.max(0,paso-1);leer();};
+  $('#g2c-sig').onclick=()=>{paso=Math.min(4,paso+1);leer();};
+  $('#g2c-todo').onclick=()=>{paso=4;leer();};
+  const cv=$('#g2c-cv');cv.style.touchAction='none';let k=-1;
+  const arrastrar=ev=>{if(k<0||!F)return;const r=cv.getBoundingClientRect();
+    pts[k]=[Math.round(Math.max(-3.9,Math.min(9.9,F.IX(ev.clientX-r.left)))*10)/10,Math.round(Math.max(-3.5,Math.min(5.5,F.IY(ev.clientY-r.top)))*10)/10];leer();};
+  cv.addEventListener('pointerdown',ev=>{if(!F)return;const r=cv.getBoundingClientRect();let best=-1,bd=24;
+    pts.forEach((p,i)=>{const d=Math.hypot(ev.clientX-r.left-F.X(p[0]),ev.clientY-r.top-F.Y(p[1]));if(d<bd){bd=d;best=i;}});
+    if(best>=0){k=best;$('#g2c-sel').value=best;cv.setPointerCapture(ev.pointerId);}});
+  cv.addEventListener('pointermove',arrastrar);
+  cv.addEventListener('pointerup',()=>{k=-1;});cv.addEventListener('pointercancel',()=>{k=-1;});
+  leer();
+})();
+</script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,dot,label}=window.Lab;
+  const D2R=Math.PI/180,TAU=2*Math.PI;
+  const dec=(v,d)=>Lab.fmt(v,d).replace('.',',').replace('-','−');
+  let al=100,pa=90,V=null;
+  const mod=(a,n)=>((a%n)+n)%n;
+  const pt=a=>[Math.cos(a*D2R),Math.sin(a*D2R)];
+  const angA=()=>270-al/2, angB=()=>270+al/2;
+  function geom(){
+    const A=pt(angA()),B=pt(angB()),P=pt(pa);
+    const t=mod(pa-angA(),360);
+    const enArco=t<al;                       // P cae sobre el arco AB de abajo
+    const m=enArco?360-al:al;                // arco que abarca el ángulo en P
+    return {A,B,P,enArco,m};
+  }
+  function anguloEn(P,A,B){
+    const u=[A[0]-P[0],A[1]-P[1]],v=[B[0]-P[0],B[1]-P[1]];
+    const c=(u[0]*v[0]+u[1]*v[1])/(Math.hypot(...u)*Math.hypot(...v));
+    return Math.acos(Math.max(-1,Math.min(1,c)))/D2R;
+  }
+  function vista(w,h){const s=Math.min(w,h)/2.7;return {s,X:x=>w/2+x*s,Y:y=>h/2-y*s,IX:px=>(px-w/2)/s,IY:py=>(h/2-py)/s};}
+  function arcoAngulo(ctx,V,v,a,b,r,color){   // marca del ángulo en el vértice v entre las direcciones a y b (puntos del mundo)
+    const px=V.X(v[0]),py=V.Y(v[1]);
+    const a1=Math.atan2(V.Y(a[1])-py,V.X(a[0])-px),a2=Math.atan2(V.Y(b[1])-py,V.X(b[0])-px);
+    let d=a2-a1;while(d>Math.PI)d-=TAU;while(d<-Math.PI)d+=TAU;
+    ctx.beginPath();ctx.arc(px,py,r,a1,a1+d,d<0);ctx.strokeStyle=color;ctx.lineWidth=2;ctx.setLineDash([]);ctx.stroke();
+    const mid=a1+d/2;return [px+(r+14)*Math.cos(mid),py+(r+14)*Math.sin(mid)];
+  }
+  const draw=canvasWidget($('#g2a-cv'),w=>w<520?1.0:.78,(ctx,w,h)=>{
+    ctx.clearRect(0,0,w,h);
+    V=vista(w,h);
+    const g=geom(),O=[0,0],r=V.s;
+    ctx.setLineDash([]);ctx.lineWidth=1.8;ctx.strokeStyle=tok('--muted');
+    ctx.beginPath();ctx.arc(V.X(0),V.Y(0),r,0,TAU);ctx.stroke();
+    // arco abarcado (el que no contiene a P)
+    ctx.strokeStyle=tok('--c-apl');ctx.lineWidth=5;ctx.beginPath();
+    const sa=g.enArco?angB():angA(),sb=g.enArco?angA()+360:angB();
+    ctx.arc(V.X(0),V.Y(0),r,-sa*D2R,-sb*D2R,true);
+    ctx.stroke();
+    // vértices fantasma
+    if($('#g2a-gh').checked){
+      const ini2=g.enArco?angA():angB(),len=g.enArco?al:360-al;
+      ctx.lineWidth=1.3;
+      [.15,.35,.65,.85].forEach(f=>{const Q=pt(ini2+len*f);
+        ctx.strokeStyle=tok('--accent');ctx.globalAlpha=.35;
+        ctx.beginPath();ctx.moveTo(V.X(g.A[0]),V.Y(g.A[1]));ctx.lineTo(V.X(Q[0]),V.Y(Q[1]));ctx.lineTo(V.X(g.B[0]),V.Y(g.B[1]));ctx.stroke();
+        ctx.globalAlpha=1;dot(ctx,V.X(Q[0]),V.Y(Q[1]),tok('--accent'),3.5);});
+    }
+    // radios y ángulo central
+    ctx.strokeStyle=tok('--c-apl');ctx.lineWidth=2;
+    ctx.beginPath();ctx.moveTo(V.X(g.A[0]),V.Y(g.A[1]));ctx.lineTo(V.X(0),V.Y(0));ctx.lineTo(V.X(g.B[0]),V.Y(g.B[1]));ctx.stroke();
+    // marca del ángulo central: el arco abarcado (el que no contiene a P), también si pasa de 180°
+    ctx.beginPath();ctx.arc(V.X(0),V.Y(0),22,-sa*D2R,-sb*D2R,true);ctx.strokeStyle=tok('--c-apl');ctx.lineWidth=2;ctx.stroke();
+    // ángulo inscrito
+    ctx.strokeStyle=tok('--accent');ctx.lineWidth=2.5;
+    ctx.beginPath();ctx.moveTo(V.X(g.A[0]),V.Y(g.A[1]));ctx.lineTo(V.X(g.P[0]),V.Y(g.P[1]));ctx.lineTo(V.X(g.B[0]),V.Y(g.B[1]));ctx.stroke();
+    const gp=anguloEn(g.P,g.A,g.B);
+    const pP=arcoAngulo(ctx,V,g.P,g.A,g.B,26,tok('--accent'));
+    // puntos y rótulos
+    dot(ctx,V.X(0),V.Y(0),tok('--good'),4.5);
+    dot(ctx,V.X(g.A[0]),V.Y(g.A[1]),tok('--ink'),4.5);dot(ctx,V.X(g.B[0]),V.Y(g.B[1]),tok('--ink'),4.5);
+    dot(ctx,V.X(g.P[0]),V.Y(g.P[1]),tok('--warm'),7);
+    const rot=(p,x,y,ex)=>label(ctx,p,V.X(x*ex),V.Y(y*ex),tok('--ink'),x<-0.2?'right':x>0.2?'left':'center');
+    rot('A',g.A[0],g.A[1],1.12);rot('B',g.B[0],g.B[1],1.12);rot('P',g.P[0],g.P[1],1.14);
+    label(ctx,'O',V.X(0)+9,V.Y(0)-10,tok('--good'),'left');
+  });
+  function leer(){
+    $('#g2a-al-o').textContent=dec(al,0)+'°';
+    $('#g2a-p-o').textContent=dec(mod(Math.round(pa),360),0)+'°';
+    const g=geom();
+    const dA=Math.abs(mod(pa-angA()+180,360)-180),dB=Math.abs(mod(pa-angB()+180,360)-180);
+    const L=[];
+    if(dA<1.5||dB<1.5){
+      L.push('<span class="warn">P está casi encima de A o de B: el ángulo se aplasta y deja de tener sentido. Muévelo un poco.</span>');
+    }else{
+      const gp=anguloEn(g.P,g.A,g.B);
+      const u=[g.A[0]-g.P[0],g.A[1]-g.P[1]],v=[g.B[0]-g.P[0],g.B[1]-g.P[1]],o=[-g.P[0],-g.P[1]];
+      const k0=u[0]*v[1]-u[1]*v[0],k1=u[0]*o[1]-u[1]*o[0],k2=o[0]*v[1]-o[1]*v[0];
+      const s=Math.abs(k1)<1e-3||Math.abs(k2)<1e-3?'sobre uno de los lados del ángulo':(k1*k0>0&&k2*k0>0)?'dentro del ángulo':'fuera del ángulo';
+      L.push('<span class="big">∠APB = '+dec(gp,1)+'°</span>');
+      L.push('<span>Arco abarcado (el que no contiene a P): '+dec(g.m,0)+'°. Su mitad es '+dec(g.m/2,1)+'°.</span>');
+      L.push('<span>El centro O está '+s+'.</span>');
+      L.push(Math.abs(gp-g.m/2)<0.05?'<span class="ok">Ángulo inscrito = mitad del arco = '+dec(g.m/2,1)+'° (el central de ese arco vale '+dec(g.m,0)+'°).</span>':'<span class="warn">Revisa el cálculo.</span>');
+    }
+    $('#g2a-out').innerHTML=L.join('');
+    draw();
+  }
+  $('#g2a-al').addEventListener('input',()=>{al=+$('#g2a-al').value;leer();});
+  $('#g2a-p').addEventListener('input',()=>{pa=+$('#g2a-p').value;leer();});
+  $('#g2a-gh').addEventListener('change',leer);
+  const cv=$('#g2a-cv');cv.style.touchAction='none';let arr=false;
+  const mover=ev=>{if(!arr||!V)return;const r=cv.getBoundingClientRect();
+    pa=mod(Math.atan2(V.IY(ev.clientY-r.top),V.IX(ev.clientX-r.left))/D2R,360);$('#g2a-p').value=Math.round(pa)%360;leer();};
+  cv.addEventListener('pointerdown',ev=>{const r=cv.getBoundingClientRect(),g=geom();
+    const d=Math.hypot(ev.clientX-r.left-V.X(g.P[0]),ev.clientY-r.top-V.Y(g.P[1]));
+    const dc=Math.abs(Math.hypot(ev.clientX-r.left-V.X(0),ev.clientY-r.top-V.Y(0))-V.s);
+    if(d<30||dc<24){arr=true;cv.setPointerCapture(ev.pointerId);mover(ev);}});
+  cv.addEventListener('pointermove',mover);
+  cv.addEventListener('pointerup',()=>{arr=false;});cv.addEventListener('pointercancel',()=>{arr=false;});
+  leer();
+})();
+</script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,dot,label}=window.Lab;
+  const D2R=Math.PI/180,TAU=2*Math.PI,R=2,EXT=6.7;
+  const dec=(v,d)=>Lab.fmt(v,d).replace('.',',').replace('-','−');
+  let d=4.5,th=35,V=null;
+  const P=()=>[d*Math.cos(th*D2R),d*Math.sin(th*D2R)];
+  function tang(){
+    if(d<R-1e-9)return null;
+    const f=Math.acos(Math.min(1,R/d)),a=th*D2R;
+    return [[R*Math.cos(a+f),R*Math.sin(a+f)],[R*Math.cos(a-f),R*Math.sin(a-f)]];
+  }
+  const draw=canvasWidget($('#g2b-cv'),w=>w<520?1.0:.78,(ctx,w,h)=>{
+    ctx.clearRect(0,0,w,h);
+    const s=Math.min(w,h)/(2*EXT);
+    V={s,X:x=>w/2+x*s,Y:y=>h/2-y*s,IX:px=>(px-w/2)/s,IY:py=>(h/2-py)/s};
+    const p=P(),T=tang();
+    ctx.setLineDash([]);ctx.lineWidth=1.8;ctx.strokeStyle=tok('--muted');
+    ctx.beginPath();ctx.arc(V.X(0),V.Y(0),R*s,0,TAU);ctx.stroke();
+    if($('#g2b-th').checked){
+      ctx.setLineDash([5,5]);ctx.lineWidth=1.3;ctx.beginPath();ctx.arc(V.X(p[0]/2),V.Y(p[1]/2),d/2*s,0,TAU);ctx.stroke();ctx.setLineDash([]);
+    }
+    ctx.setLineDash([4,4]);ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(V.X(0),V.Y(0));ctx.lineTo(V.X(p[0]),V.Y(p[1]));ctx.stroke();ctx.setLineDash([]);
+    if(T){
+      T.forEach(t=>{
+        ctx.strokeStyle=tok('--ink');ctx.lineWidth=1.3;ctx.beginPath();ctx.moveTo(V.X(0),V.Y(0));ctx.lineTo(V.X(t[0]),V.Y(t[1]));ctx.stroke();
+        ctx.strokeStyle=tok('--accent');ctx.lineWidth=2.8;ctx.beginPath();ctx.moveTo(V.X(p[0]),V.Y(p[1]));ctx.lineTo(V.X(t[0]),V.Y(t[1]));ctx.stroke();
+        // marca de ángulo recto en t
+        const ux=-t[0]/R,uy=-t[1]/R,L=Math.hypot(p[0]-t[0],p[1]-t[1]);
+        if(L>0.05){const vx=(p[0]-t[0])/L,vy=(p[1]-t[1])/L,q=11;
+          const ax=V.X(t[0])+q*ux,ay=V.Y(t[1])-q*uy,bx=V.X(t[0])+q*vx,by=V.Y(t[1])-q*vy;
+          ctx.strokeStyle=tok('--ink');ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(ax,ay);ctx.lineTo(ax+bx-V.X(t[0]),ay+by-V.Y(t[1]));ctx.lineTo(bx,by);ctx.stroke();}
+      });
+      T.forEach((t,i)=>dot(ctx,V.X(t[0]),V.Y(t[1]),tok('--good'),5));
+      label(ctx,'T₁',V.X(T[0][0]*1.14),V.Y(T[0][1]*1.14),tok('--ink'),T[0][0]<0?'right':'left');
+      label(ctx,'T₂',V.X(T[1][0]*1.14),V.Y(T[1][1]*1.14),tok('--ink'),T[1][0]<0?'right':'left');
+    }
+    dot(ctx,V.X(0),V.Y(0),tok('--ink'),4);
+    label(ctx,'O',V.X(0)+8,V.Y(0)+14,tok('--ink'),'left');
+    dot(ctx,V.X(p[0]),V.Y(p[1]),tok('--warm'),7);
+    label(ctx,'P',V.X(p[0])+(p[0]<0?-12:12),V.Y(p[1])-12,tok('--ink'),p[0]<0?'right':'left');
+  });
+  function leer(){
+    $('#g2b-d-o').textContent=dec(d,2);$('#g2b-t-o').textContent=dec(th,0)+'°';
+    const p=P(),T=tang(),L=[];
+    if(!T){
+      L.push('<span class="warn">P está dentro de la circunferencia (OP = '+dec(d,2)+' &lt; r = 2): no hay ninguna recta que pase por P y toque la circunferencia en un solo punto.</span>');
+    }else if(d-R<0.02){
+      L.push('<span class="big">P está sobre la circunferencia</span><span>Las dos tangentes se juntan en una sola, perpendicular al radio OP, y miden 0.</span>');
+    }else{
+      const l1=Math.hypot(p[0]-T[0][0],p[1]-T[0][1]),l2=Math.hypot(p[0]-T[1][0],p[1]-T[1][1]);
+      const rt=T.map(t=>{const u=[-t[0],-t[1]],v=[p[0]-t[0],p[1]-t[1]];return Math.acos((u[0]*v[0]+u[1]*v[1])/(Math.hypot(...u)*Math.hypot(...v)))/D2R;});
+      const ang=2*Math.asin(R/d)/D2R;
+      L.push('<span class="big">PT₁ = '+dec(l1,2)+' y PT₂ = '+dec(l2,2)+'</span>');
+      L.push('<span class="ok">Los dos tramos son iguales. Pitágoras lo explica: √(OP² − r²) = √('+dec(d*d,2)+' − 4) = '+dec(Math.sqrt(d*d-R*R),2)+'.</span>');
+      L.push('<span>Los ángulos OT₁P y OT₂P miden '+dec(rt[0],1)+'° y '+dec(rt[1],1)+'°. El ángulo entre las tangentes en P mide '+dec(ang,1)+'° y OP lo parte por la mitad.</span>');
+    }
+    $('#g2b-out').innerHTML=L.join('');
+    draw();
+  }
+  $('#g2b-d').addEventListener('input',()=>{d=+$('#g2b-d').value;leer();});
+  $('#g2b-t').addEventListener('input',()=>{th=+$('#g2b-t').value;leer();});
+  $('#g2b-th').addEventListener('change',leer);
+  const cv=$('#g2b-cv');cv.style.touchAction='none';let arr=false;
+  const mover=ev=>{if(!arr||!V)return;const r=cv.getBoundingClientRect();
+    const x=V.IX(ev.clientX-r.left),y=V.IY(ev.clientY-r.top);
+    d=Math.max(0.5,Math.min(6,Math.hypot(x,y)));th=((Math.atan2(y,x)/D2R)%360+360)%360;
+    $('#g2b-d').value=Math.round(d*20)/20;$('#g2b-t').value=Math.round(th)%360;leer();};
+  cv.addEventListener('pointerdown',ev=>{const r=cv.getBoundingClientRect(),p=P();
+    if(Math.hypot(ev.clientX-r.left-V.X(p[0]),ev.clientY-r.top-V.Y(p[1]))<30){arr=true;cv.setPointerCapture(ev.pointerId);mover(ev);}});
+  cv.addEventListener('pointermove',mover);
+  cv.addEventListener('pointerup',()=>{arr=false;});cv.addEventListener('pointercancel',()=>{arr=false;});
+  leer();
+})();
+</script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,dot,label}=window.Lab;
+  const D2R=Math.PI/180,TAU=2*Math.PI,EXT=1.85,NOM=['A','B','C','D'];
+  const dec=(v,d)=>Lab.fmt(v,d).replace('.',',').replace('-','−');
+  const mod=(a,n)=>((a%n)+n)%n;
+  let ang=[210,320,40,130],rd=1,V=null;
+  const pos=i=>{const r=i===3?rd:1;return [r*Math.cos(ang[i]*D2R),r*Math.sin(ang[i]*D2R)];};
+  function poligono(){
+    const idx=[0,1,2,3].sort((i,j)=>mod(ang[i],360)-mod(ang[j],360));
+    const Q=idx.map(pos),res=[];
+    for(let k=0;k<4;k++){
+      const q=Q[k],p=Q[(k+3)%4],n=Q[(k+1)%4];
+      const f1=Math.atan2(p[1]-q[1],p[0]-q[0]),f2=Math.atan2(n[1]-q[1],n[0]-q[0]);
+      res.push({i:idx[k],q,f1,f2,val:mod(f1-f2,TAU)/D2R});
+    }
+    return res;
+  }
+  const draw=canvasWidget($('#g2e-cv'),w=>w<520?1.0:.78,(ctx,w,h)=>{
+    ctx.clearRect(0,0,w,h);
+    const s=Math.min(w,h)/(2*EXT);
+    V={s,X:x=>w/2+x*s,Y:y=>h/2-y*s,IX:px=>(px-w/2)/s,IY:py=>(h/2-py)/s};
+    ctx.setLineDash([]);ctx.lineWidth=1.8;ctx.strokeStyle=tok('--muted');
+    ctx.beginPath();ctx.arc(V.X(0),V.Y(0),s,0,TAU);ctx.stroke();
+    const pg=poligono();
+    ctx.strokeStyle=tok('--accent');ctx.lineWidth=2.5;ctx.beginPath();
+    pg.forEach((v,k)=>k?ctx.lineTo(V.X(v.q[0]),V.Y(v.q[1])):ctx.moveTo(V.X(v.q[0]),V.Y(v.q[1])));ctx.closePath();ctx.stroke();
+    pg.forEach((v,k)=>{
+      ctx.beginPath();ctx.arc(V.X(v.q[0]),V.Y(v.q[1]),20,-v.f2,-v.f1,true);
+      ctx.strokeStyle=k%2?tok('--good'):tok('--c-apl');ctx.lineWidth=3;ctx.stroke();
+    });
+    pg.forEach(v=>{
+      dot(ctx,V.X(v.q[0]),V.Y(v.q[1]),tok('--warm'),7);
+      const m=Math.hypot(v.q[0],v.q[1])||1;
+      label(ctx,NOM[v.i],V.X(v.q[0])+v.q[0]/m*20,V.Y(v.q[1])-v.q[1]/m*20,tok('--ink'),'center');
+    });
+    dot(ctx,V.X(0),V.Y(0),tok('--ink'),3);
+  });
+  function leer(){
+    ['a','b','c','d'].forEach((k,i)=>{$('#g2e-'+k+'-o').textContent=dec(mod(Math.round(ang[i]),360),0)+'°';});
+    $('#g2e-r-o').textContent=dec(rd,2);
+    const pg=poligono(),L=[],nom=k=>NOM[pg[k].i];
+    const val=k=>pg[k].val;
+    const s02=val(0)+val(2),s13=val(1)+val(3);
+    L.push('<span>'+[0,1,2,3].map(k=>'∠'+nom(k)+' = '+dec(val(k),1)+'°').join(' · ')+'</span>');
+    L.push('<span class="big">∠'+nom(0)+' + ∠'+nom(2)+' = '+dec(s02,1)+'°  ·  ∠'+nom(1)+' + ∠'+nom(3)+' = '+dec(s13,1)+'°</span>');
+    const sobre=Math.abs(rd-1)<0.005;
+    if(sobre)L.push('<span class="ok">Los cuatro vértices están sobre la circunferencia: las dos parejas de ángulos opuestos suman 180°.</span>');
+    else L.push('<span class="warn">D está '+(rd<1?'adentro':'afuera')+' de la circunferencia (a '+dec(rd,2)+' radios del centro): ya no dan 180°. La pareja que lo contiene suma '+(rd<1?'más':'menos')+' que 180°.</span>');
+    $('#g2e-out').innerHTML=L.join('');
+    draw();
+  }
+  [['a',0],['b',1],['c',2],['d',3]].forEach(([k,i])=>$('#g2e-'+k).addEventListener('input',()=>{ang[i]=+$('#g2e-'+k).value;leer();}));
+  $('#g2e-r').addEventListener('input',()=>{rd=+$('#g2e-r').value;leer();});
+  $('#g2e-sobre').addEventListener('click',()=>{rd=1;$('#g2e-r').value=1;leer();});
+  const cv=$('#g2e-cv');cv.style.touchAction='none';let k=-1;
+  const mover=ev=>{if(k<0||!V)return;const r=cv.getBoundingClientRect();
+    const x=V.IX(ev.clientX-r.left),y=V.IY(ev.clientY-r.top);
+    ang[k]=mod(Math.atan2(y,x)/D2R,360);$('#g2e-'+'abcd'[k]).value=Math.round(ang[k])%360;
+    if(k===3){let q=Math.max(0.4,Math.min(1.6,Math.hypot(x,y)));if(Math.abs(q-1)<0.05)q=1;rd=Math.round(q*50)/50;$('#g2e-r').value=rd;}
+    leer();};
+  cv.addEventListener('pointerdown',ev=>{if(!V)return;const r=cv.getBoundingClientRect();let best=-1,bd=26;
+    for(let i=0;i<4;i++){const p=pos(i),dd=Math.hypot(ev.clientX-r.left-V.X(p[0]),ev.clientY-r.top-V.Y(p[1]));if(dd<bd){bd=dd;best=i;}}
+    if(best>=0){k=best;cv.setPointerCapture(ev.pointerId);mover(ev);}});
+  cv.addEventListener('pointermove',mover);
+  cv.addEventListener('pointerup',()=>{k=-1;});cv.addEventListener('pointercancel',()=>{k=-1;});
+  leer();
+})();
+</script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,dot,label}=window.Lab;
+  const D2R=Math.PI/180,TAU=2*Math.PI,R=2,EXT=5.6;
+  const dec=(v,d)=>Lab.fmt(v,d).replace('.',',').replace('-','−');
+  let d=4,th=200,sd=25,V=null;
+  const P=()=>[d*Math.cos(th*D2R),d*Math.sin(th*D2R)];
+  function cortes(p,fi){            // A y B de la secante por p con dirección fi (grados); null si no corta
+    const u=[Math.cos(fi*D2R),Math.sin(fi*D2R)],b=p[0]*u[0]+p[1]*u[1],c=p[0]*p[0]+p[1]*p[1]-R*R,disc=b*b-c;
+    if(disc<0)return null;
+    const t1=-b-Math.sqrt(disc),t2=-b+Math.sqrt(disc);
+    return {u,t1,t2,A:[p[0]+t1*u[0],p[1]+t1*u[1]],B:[p[0]+t2*u[0],p[1]+t2*u[1]]};
+  }
+  const draw=canvasWidget($('#g2d-cv'),w=>w<520?1.0:.78,(ctx,w,h)=>{
+    ctx.clearRect(0,0,w,h);
+    const s=Math.min(w,h)/(2*EXT);
+    V={s,X:x=>w/2+x*s,Y:y=>h/2-y*s,IX:px=>(px-w/2)/s,IY:py=>(h/2-py)/s};
+    const p=P(),C=cortes(p,sd);
+    const L=(a,b,col,lw,dash)=>{ctx.strokeStyle=col;ctx.lineWidth=lw;ctx.setLineDash(dash||[]);ctx.beginPath();ctx.moveTo(V.X(a[0]),V.Y(a[1]));ctx.lineTo(V.X(b[0]),V.Y(b[1]));ctx.stroke();ctx.setLineDash([]);};
+    ctx.lineWidth=1.8;ctx.strokeStyle=tok('--muted');ctx.setLineDash([]);
+    ctx.beginPath();ctx.arc(V.X(0),V.Y(0),R*s,0,TAU);ctx.stroke();
+    const u=[Math.cos(sd*D2R),Math.sin(sd*D2R)];
+    L([p[0]-u[0]*12,p[1]-u[1]*12],[p[0]+u[0]*12,p[1]+u[1]*12],tok('--muted'),1.2,[4,4]);
+    if($('#g2d-tg').checked&&d>R+0.02){
+      const f=Math.acos(R/d),a=th*D2R;
+      [f,-f].forEach(q=>L(p,[R*Math.cos(a+q),R*Math.sin(a+q)],tok('--good'),1.6,[3,4]));
+    }
+    if(C){
+      L(p,C.B,tok('--c-apl'),3.5);L(p,C.A,tok('--accent'),3.5);
+      dot(ctx,V.X(C.A[0]),V.Y(C.A[1]),tok('--good'),5);dot(ctx,V.X(C.B[0]),V.Y(C.B[1]),tok('--good'),5);
+      [['A',C.A],['B',C.B]].forEach(([n,q])=>{const m=Math.hypot(q[0],q[1])||1;label(ctx,n,V.X(q[0]*(1+0.4/m)),V.Y(q[1]*(1+0.4/m)),tok('--ink'),'center');});
+    }
+    dot(ctx,V.X(0),V.Y(0),tok('--ink'),4);label(ctx,'O',V.X(0)+8,V.Y(0)+14,tok('--ink'),'left');
+    dot(ctx,V.X(p[0]),V.Y(p[1]),tok('--warm'),7);
+    label(ctx,'P',V.X(p[0])+(p[0]<0?-13:13),V.Y(p[1])-13,tok('--ink'),p[0]<0?'right':'left');
+  });
+  function leer(){
+    $('#g2d-d-o').textContent=dec(d,2);$('#g2d-t-o').textContent=dec(th,0)+'°';$('#g2d-s-o').textContent=dec(sd,0)+'°';
+    const p=P(),pot=d*d-R*R,C=cortes(p,sd),L=[];
+    if(!C){
+      L.push('<span class="warn">Esta secante no corta la circunferencia: P está afuera y la recta pasa de largo. Gírala hasta que la corte.</span>');
+    }else{
+      const pa=Math.abs(C.t1),pb=Math.abs(C.t2);
+      L.push('<span class="big">PA · PB = '+dec(pa,2)+' · '+dec(pb,2)+' = '+dec(pa*pb,2)+'</span>');
+    }
+    const lados=Math.abs(pot)<0.02?'P está sobre la circunferencia: A o B coincide con P y el producto es 0.':pot>0?'P está afuera: A y B quedan del mismo lado de P.':'P está adentro: A y B quedan a lados opuestos de P.';
+    L.push('<span>'+lados+'</span>');
+    L.push('<span>OP² − r² = '+dec(d*d,2)+' − 4 = '+dec(pot,2)+(pot>0.02?', y PT² = '+dec(pot,2)+' para cada tangente (PT = '+dec(Math.sqrt(pot),2)+').':', y el producto vale su valor absoluto, '+dec(Math.abs(pot),2)+'.')+'</span>');
+    const prods=[];for(let k=0;k<8;k++){const c=cortes(p,k*22.5);if(c)prods.push(dec(Math.abs(c.t1*c.t2),2));}
+    L.push('<span class="ok">Con 8 secantes distintas por P (cada 22,5°) el producto da: '+prods.join('; ')+'.</span>');
+    $('#g2d-out').innerHTML=L.join('');
+    draw();
+  }
+  $('#g2d-d').addEventListener('input',()=>{d=+$('#g2d-d').value;leer();});
+  $('#g2d-t').addEventListener('input',()=>{th=+$('#g2d-t').value;leer();});
+  $('#g2d-s').addEventListener('input',()=>{sd=+$('#g2d-s').value;leer();});
+  $('#g2d-tg').addEventListener('change',leer);
+  const cv=$('#g2d-cv');cv.style.touchAction='none';let arr=false;
+  const mover=ev=>{if(!arr||!V)return;const r=cv.getBoundingClientRect();
+    const x=V.IX(ev.clientX-r.left),y=V.IY(ev.clientY-r.top);
+    d=Math.min(5,Math.hypot(x,y));d=Math.round(d*20)/20;th=((Math.atan2(y,x)/D2R)%360+360)%360;
+    $('#g2d-d').value=d;$('#g2d-t').value=Math.round(th)%360;leer();};
+  cv.addEventListener('pointerdown',ev=>{const r=cv.getBoundingClientRect(),p=P();
+    if(Math.hypot(ev.clientX-r.left-V.X(p[0]),ev.clientY-r.top-V.Y(p[1]))<30){arr=true;cv.setPointerCapture(ev.pointerId);mover(ev);}});
+  cv.addEventListener('pointermove',mover);
+  cv.addEventListener('pointerup',()=>{arr=false;});cv.addEventListener('pointercancel',()=>{arr=false;});
+  leer();
+})();
+</script>
+</body>
+</html>

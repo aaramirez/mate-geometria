@@ -9,3 +9,26 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/mate-geometria/temario.md)
+
+## Parte 1 · Geometría sintética
+
+- [01. Punto, recta y plano](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.md)
+- [02. Circunferencia](https://aaramirez.github.io/mate-geometria/02-circunferencia.md)
+
+## Parte 2 · Geometría analítica del plano
+
+- [03. Vectores en el plano](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.md)
+- [04. Cónicas](https://aaramirez.github.io/mate-geometria/04-conicas.md)
+- [05. Ecuación de segundo grado](https://aaramirez.github.io/mate-geometria/05-ecuacion-de-segundo-grado.md)
+
+## Parte 3 · El espacio
+
+- [06. Vectores en el espacio](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.md)
+- [07. Cuádricas](https://aaramirez.github.io/mate-geometria/07-cuadricas.md)
+
+## Parte 4 · Transformaciones
+
+- [08. Transformaciones del plano](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.md)
+- [09. Isometrías](https://aaramirez.github.io/mate-geometria/09-isometrias.md)
+- [10. Geometría afín](https://aaramirez.github.io/mate-geometria/10-geometria-afin.md)
+- [11. Geometría proyectiva](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.md)

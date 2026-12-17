@@ -1,0 +1,1106 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Geometría afín · Geometría · Geometría</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Geometría del plano y del espacio, de los triángulos y la circunferencia a los vectores, las cónicas y las cuádricas, y de las isometrías a las transformaciones afines y proyectivas, con sus clasificaciones.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous" referrerpolicy="no-referrer">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="geometria-afin">
+<header class="topbar"><a class="brand" href="index.html"><b>Geometría</b></a><span class="eyebrow">Curso visual e interactivo · Matemática</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 10 DE 11</span><h1>Transformaciones afines y sus invariantes</h1><p class="lede">Girar, estirar, inclinar y mover una figura a la vez es la mayor libertad que se puede dar sin romper una recta ni cruzar dos paralelas. Esas transformaciones forman el grupo afín: conservan el paralelismo, las proporciones sobre una recta y las proporciones entre áreas, y cambian las distancias y los ángulos. Con ellas todas las elipses resultan ser la misma figura, y la idea de Klein convierte la geometría en un catálogo de grupos y de lo que cada uno deja quieto.</p><p class="descargas"><a href="10-geometria-afin.md" download>Descargar en Markdown (.md)</a><a href="curso-completo.md" download>El curso completo (.md)</a></p></header>
+<p class="aviso-curado" role="note">El material de Matemática está en proceso de curado: puede tener errores.</p>
+<section><h2>Traslaciones y transformaciones lineales juntas: el grupo afín del plano</h2><div class="prose"><p>Imagina un mapa dibujado sobre una lámina de caucho. Lo estiras más en una dirección que en otra, lo inclinas y lo corres sobre la mesa. Las calles rectas siguen rectas, las calles paralelas siguen paralelas y la mitad de una cuadra sigue siendo la mitad. Lo que se pierde es la medida: una esquina en ángulo recto deja de serlo, y una cuadra de 100 metros puede quedar de 150.</p><p>En el <a href="08-transformaciones-del-plano.html">capítulo 8</a> se vio que las transformaciones lineales dejan fijo el origen y que la traslación no es lineal. Los gestos de la lámina de caucho mezclan las dos cosas: primero una parte lineal y después un desplazamiento.</p></div><div class="enunciado enunciado-definicion" id="c10-afin"><p class="enunciado-t"><b>Definición 10.1</b> <span class="nombre">(transformación afín)</span></p><p>Una <b>transformación afín</b> (<i>affine transformation</i>) del plano es una función <span class="math">f:\mathbb R^2\to\mathbb R^2</span> de la forma</p><div class="math-display">f(\vec x)=A\vec x+\vec b,\qquad \det A\neq0,</div><p>con <span class="math">A</span> una matriz de <span class="math">2\times2</span> (la <b>parte lineal</b>) y <span class="math">\vec b</span> un vector (la <b>traslación</b>). Se escribe <span class="math">\vec x\mapsto A\vec x+\vec b</span>. El conjunto de todas se llama <b>grupo afín</b> y se escribe <span class="math">\operatorname{Af}(2)</span>.</p></div><div class="prose"><p>Con <span class="math">A=I</span> queda la traslación <span class="math">\tau_{\vec b}</span>, y con <span class="math">\vec b=\vec 0</span> queda una lineal invertible. Hecha en dos tiempos, <span class="math">f</span> es «primero <span class="math">A</span>, luego <span class="math">\tau_{\vec b}</span>».</p></div><div class="enunciado enunciado-ejemplo" id="c10-ej-afin"><p class="enunciado-t"><b>Ejemplo 10.2</b> <span class="nombre">(una afín sobre el triángulo de referencia)</span></p><p>Sea <span class="math">f(x,y)=\bigl(x+\tfrac12y+1,\ 2y+1\bigr)</span>, es decir, con parte lineal <span class="math">M=\begin{pmatrix}1&amp;1/2\\0&amp;2\end{pmatrix}</span> y <span class="math">\vec b=(1,1)</span>, con <span class="math">\det M=2</span>. Sobre el triángulo de referencia <span class="math">A=(0,0)</span>, <span class="math">B=(6,0)</span>, <span class="math">C=(2,4)</span> da <span class="math">A'=(1,1)</span>, <span class="math">B'=(7,1)</span> y <span class="math">C'=(5,9)</span>. El área pasa de <span class="math">12</span> a <span class="math">24</span> (el <span class="math">2</span> es <span class="math">\det M</span>) y los lados cambian de largo: <span class="math">BC=4\sqrt2\approx5{,}66</span> pasa a <span class="math">B'C'=\sqrt{68}\approx8{,}25</span>.</p></div><figure class="fig fig-esquema" id="10-diagrama-1"><div class="lienzo"><svg viewBox="0 0 760 340" role="img" aria-label="Una transformación afín es una transformación lineal seguida de una traslación. Tres planos con ejes. A la izquierda, el triángulo de referencia con vértices en el origen, en seis y cero, y en dos y cuatro. En el centro, su imagen por la parte lineal de la matriz uno, un medio, cero, dos: el triángulo de vértices en el origen, seis y cero, y cuatro y ocho. A la derecha, ese triángulo corrido el vector uno, uno, que da los vértices uno uno, siete uno, y cinco nueve. Dos flechas unen los planos.">
+<defs><marker id="m10-d1-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker><marker id="m10-d1-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-red" text-anchor="start">UNA AFÍN ES UNA LINEAL SEGUIDA DE UNA TRASLACIÓN</text>
+<path d="M32 270 L200 270" class="ln" style="stroke:var(--muted);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M40 278 L40 70" class="ln" style="stroke:var(--muted);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<text x="30" y="56" class="t t-b" text-anchor="start">1 · el triángulo de referencia</text>
+<path d="M292 270 L460 270" class="ln" style="stroke:var(--muted);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M300 278 L300 70" class="ln" style="stroke:var(--muted);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<text x="290" y="56" class="t t-b" text-anchor="start">2 · primero la parte lineal</text>
+<path d="M532 270 L700 270" class="ln" style="stroke:var(--muted);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M540 278 L540 70" class="ln" style="stroke:var(--muted);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<text x="530" y="56" class="t t-b" text-anchor="start">3 · después la traslación</text>
+<path d="M40 270 L160 270 L80 190z" style="stroke:var(--muted);stroke-width:2.2;stroke-linejoin:round;fill:var(--muted);fill-opacity:0.1"/>
+<path d="M300 270 L420 270 L380 110z" style="stroke:var(--accent);stroke-width:2.2;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.1"/>
+<path d="M540 270 L660 270 L620 110z" style="stroke:var(--muted);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:6 5;fill:none"/>
+<path d="M560 250 L680 250 L640 90z" style="stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.16"/>
+<circle cx="40" cy="270" r="3.5" style="fill:var(--ink)"/>
+<text x="34" y="286" class="t t-b" text-anchor="start">A</text>
+<circle cx="160" cy="270" r="3.5" style="fill:var(--ink)"/>
+<text x="164" y="286" class="t t-b" text-anchor="start">B</text>
+<circle cx="80" cy="190" r="3.5" style="fill:var(--ink)"/>
+<text x="66" y="184" class="t t-b" text-anchor="start">C</text>
+<circle cx="300" cy="270" r="3.5" style="fill:var(--accent)"/>
+<text x="294" y="286" class="t t-b" text-anchor="start">A₁</text>
+<circle cx="420" cy="270" r="3.5" style="fill:var(--accent)"/>
+<text x="424" y="286" class="t t-b" text-anchor="start">B₁</text>
+<circle cx="380" cy="110" r="3.5" style="fill:var(--accent)"/>
+<text x="388" y="114" class="t t-b" text-anchor="start">C₁</text>
+<circle cx="560" cy="250" r="3.5" style="fill:var(--accent)"/>
+<text x="566" y="266" class="t t-b" text-anchor="start">A′</text>
+<circle cx="680" cy="250" r="3.5" style="fill:var(--accent)"/>
+<text x="684" y="266" class="t t-b" text-anchor="start">B′</text>
+<circle cx="640" cy="90" r="3.5" style="fill:var(--accent)"/>
+<text x="648" y="94" class="t t-b" text-anchor="start">C′</text>
+<path d="M540 270 L560 250" class="ln" style="stroke:var(--warm);stroke-width:2.2;stroke-linejoin:round;fill:none" marker-end="url(#m10-d1-w)"/>
+<text x="544" y="290" class="t t-s t-mono" text-anchor="start" style="fill:var(--warm)">b = (1, 1)</text>
+<path d="M200 170 L276 170" class="ln" style="stroke:var(--muted);stroke-width:1.8;stroke-linejoin:round;fill:none" marker-end="url(#m10-d1-m)"/>
+<text x="238" y="156" class="t t-mono" text-anchor="middle">x ↦ Mx</text>
+<path d="M446 170 L520 170" class="ln" style="stroke:var(--muted);stroke-width:1.8;stroke-linejoin:round;fill:none" marker-end="url(#m10-d1-m)"/>
+<text x="483" y="156" class="t t-mono" text-anchor="middle">+ b</text>
+<text x="40" y="304" class="t t-s t-mono" text-anchor="start">M = (1  ½ ; 0  2),  det M = 2</text>
+<text x="300" y="304" class="t t-s t-m" text-anchor="start">el origen queda fijo</text>
+<text x="540" y="304" class="t t-s t-mono" text-anchor="start">f(x) = Mx + b</text>
+<text x="40" y="326" class="t t-s t-b" text-anchor="start">La figura se estira, se inclina y se corre: el área pasa de 12 a 24.</text>
+</svg></div><figcaption><b>Una afín es una lineal seguida de una traslación.</b> El triángulo de referencia (izquierda) pasa por la parte lineal <span class="math">\vec x\mapsto M\vec x</span> (centro, el origen queda fijo) y después se corre <span class="math">\vec b=(1,1)</span> (derecha). El resultado es el triángulo <span class="math">A'B'C'</span> del ejemplo.</figcaption></figure><div class="prose"><p>Las afines se componen y se deshacen sin salir de la familia.</p></div><div class="enunciado enunciado-proposicion" id="c10-grupo-afin"><p class="enunciado-t"><b>Proposición 10.3</b> <span class="nombre">(Af(2) es un grupo)</span></p><p>Si <span class="math">f(\vec x)=A\vec x+\vec b</span> y <span class="math">g(\vec y)=B\vec y+\vec c</span> son afines, entonces <span class="math">g\circ f(\vec x)=BA\,\vec x+(B\vec b+\vec c)</span> es afín, la identidad (<span class="math">A=I</span>, <span class="math">\vec b=\vec0</span>) es afín, y <span class="math">f^{-1}(\vec y)=A^{-1}\vec y-A^{-1}\vec b</span> es afín.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c10-grupo-afin">Proposición 10.3</a></summary><p><span class="math">g(f(\vec x))=B(A\vec x+\vec b)+\vec c=BA\vec x+(B\vec b+\vec c)</span>, y <span class="math">\det(BA)=\det B\det A\ne0</span> por el <a class="ref" href="08-transformaciones-del-plano.html#c08-det-producto">Teorema 8.11</a>. Para la inversa, <span class="math">A(A^{-1}\vec y-A^{-1}\vec b)+\vec b=\vec y</span>, y <span class="math">\det A^{-1}=1/\det A\ne0</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Son las tres condiciones del <a class="ref" href="08-transformaciones-del-plano.html#c08-grupo">Definición 8.12</a>. Dentro de <span class="math">\operatorname{Af}(2)</span> viven las traslaciones, las lineales invertibles y, como se verá, las isometrías y las semejanzas. (En el <a href="11-geometria-proyectiva.html">capítulo 11</a>, la composición se vuelve un producto de matrices de <span class="math">3\times3</span>, <span class="math">\begin{pmatrix}B&amp;\vec c\\0&amp;1\end{pmatrix}\begin{pmatrix}A&amp;\vec b\\0&amp;1\end{pmatrix}</span>.)</p><p>Cuánta libertad hay en una afín tiene respuesta exacta: seis números (<span class="math">4</span> de <span class="math">A</span> y <span class="math">2</span> de <span class="math">\vec b</span>), que quedan fijados por tres puntos.</p></div><div class="enunciado enunciado-teorema" id="c10-tres-puntos"><p class="enunciado-t"><b>Teorema 10.4</b> <span class="nombre">(una afín queda determinada por tres puntos)</span></p><p>Dados tres puntos no alineados <span class="math">P_0,P_1,P_2</span> y otros tres no alineados <span class="math">Q_0,Q_1,Q_2</span>, existe una única transformación afín <span class="math">f</span> con <span class="math">f(P_i)=Q_i</span> para <span class="math">i=0,1,2</span>.</p></div><div class="prose"><p>La idea: la parte lineal queda decidida por lo que le pasa a los dos vectores <span class="math">\overrightarrow{P_0P_1}</span> y <span class="math">\overrightarrow{P_0P_2}</span>, que forman una base.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c10-tres-puntos">Teorema 10.4</a></summary><p>Sean <span class="math">U</span> la matriz de columnas <span class="math">P_1-P_0</span> y <span class="math">P_2-P_0</span>, y <span class="math">V</span> la de columnas <span class="math">Q_1-Q_0</span> y <span class="math">Q_2-Q_0</span>. Como los puntos no están alineados, <span class="math">\det U=\pm2\cdot(\text{área})\neq0</span>, y lo mismo vale para <span class="math">V</span>. Si <span class="math">f=A\vec x+\vec b</span> cumple lo pedido, entonces <span class="math">f(P_i)-f(P_0)=A(P_i-P_0)</span>, es decir, <span class="math">AU=V</span>, así que <span class="math">A=VU^{-1}</span>, y <span class="math">\vec b=Q_0-AP_0</span>: no hay otra posibilidad (unicidad). Recíprocamente, con esas <span class="math">A</span> y <span class="math">\vec b</span> se tiene <span class="math">\det A=\det V/\det U\neq0</span>, <span class="math">f(P_0)=Q_0</span> y <span class="math">f(P_i)=A(P_i-P_0)+Q_0=V\vec e_i+Q_0=Q_i</span> (existencia). <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Con el triángulo de referencia y el del ejemplo, <span class="math">U=\begin{pmatrix}6&amp;2\\0&amp;4\end{pmatrix}</span> y <span class="math">V=\begin{pmatrix}6&amp;4\\0&amp;8\end{pmatrix}</span>, y <span class="math">VU^{-1}=\begin{pmatrix}1&amp;1/2\\0&amp;2\end{pmatrix}</span>: la misma <span class="math">M</span> del ejemplo.</p><p>Dos consecuencias. <b>Todo triángulo es imagen afín de todo otro triángulo</b>: para la geometría afín no hay triángulos equiláteros ni rectángulos, solo «el triángulo». Y una afín que deja fijos tres puntos no alineados es la identidad (la identidad también lo hace, y la unicidad impide que haya otra).</p></div><figure class="fig fig-esquema" id="10-diagrama-2"><div class="lienzo"><svg viewBox="0 0 760 350" role="img" aria-label="Una transformación afín queda determinada por la imagen de tres puntos. A la izquierda, el triángulo de referencia ABC dentro de una cuadrícula de rectas paralelas a los lados AB y AC, y un punto Q con coordenadas un medio y un cuarto respecto del triángulo. A la derecha, el triángulo imagen A prima B prima C prima, de vértices uno uno, siete uno y cinco nueve, con la cuadrícula transformada en otra de paralelas y el punto Q prima en cinco y tres.">
+<defs><marker id="m10-d2-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-red" text-anchor="start">TRES PUNTOS DETERMINAN LA AFÍN</text>
+<path d="M40 296 L84 208" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M40 296 L172 296" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M73 296 L117 208" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M51 274 L183 274" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M106 296 L150 208" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M62 252 L194 252" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M139 296 L183 208" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M73 230 L205 230" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M172 296 L216 208" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M84 208 L216 208" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M106 296 L150 208" class="ln" style="stroke:var(--warm);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:4 4;fill:none"/>
+<path d="M51 274 L183 274" class="ln" style="stroke:var(--warm);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:4 4;fill:none"/>
+<path d="M40 296 L172 296 L84 208z" style="stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.16"/>
+<path d="M422 274 L510 98" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M422 274 L554 274" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M455 274 L543 98" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M444 230 L576 230" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M488 274 L576 98" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M466 186 L598 186" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M521 274 L609 98" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M488 142 L620 142" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M554 274 L642 98" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M510 98 L642 98" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M488 274 L576 98" class="ln" style="stroke:var(--warm);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:4 4;fill:none"/>
+<path d="M444 230 L576 230" class="ln" style="stroke:var(--warm);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:4 4;fill:none"/>
+<path d="M422 274 L554 274 L510 98z" style="stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.16"/>
+<circle cx="40" cy="296" r="3.5" style="fill:var(--ink)"/>
+<text x="36" y="313" class="t t-b" text-anchor="start">A</text>
+<circle cx="172" cy="296" r="3.5" style="fill:var(--ink)"/>
+<text x="178" y="312" class="t t-b" text-anchor="start">B</text>
+<circle cx="84" cy="208" r="3.5" style="fill:var(--ink)"/>
+<text x="88" y="199" class="t t-b" text-anchor="start">C</text>
+<circle cx="117" cy="274" r="5" style="fill:var(--warm)"/>
+<text x="125" y="266" class="t t-b" text-anchor="start">Q</text>
+<circle cx="422" cy="274" r="3.5" style="fill:var(--accent)"/>
+<text x="418" y="291" class="t t-b" text-anchor="start">A′ (1, 1)</text>
+<circle cx="554" cy="274" r="3.5" style="fill:var(--accent)"/>
+<text x="560" y="290" class="t t-b" text-anchor="start">B′</text>
+<circle cx="510" cy="98" r="3.5" style="fill:var(--accent)"/>
+<text x="514" y="89" class="t t-b" text-anchor="start">C′</text>
+<circle cx="510" cy="230" r="5" style="fill:var(--warm)"/>
+<text x="518" y="222" class="t t-b" text-anchor="start">Q′</text>
+<path d="M230 200 L380 200" class="ln" style="stroke:var(--muted);stroke-width:1.8;stroke-linejoin:round;fill:none" marker-end="url(#m10-d2-m)"/>
+<text x="305" y="186" class="t t-b t-mono" text-anchor="middle">f</text>
+<text x="305" y="222" class="t t-s" text-anchor="middle">A ↦ A′, B ↦ B′, C ↦ C′</text>
+<text x="40" y="334" class="t t-s t-mono" text-anchor="start">Q = A + ½(B − A) + ¼(C − A)</text>
+<text x="400" y="334" class="t t-s t-mono" text-anchor="start">Q′ = A′ + ½(B′ − A′) + ¼(C′ − A′) = (5, 3)</text>
+</svg></div><figcaption><b>Por qué bastan tres puntos.</b> Cada punto <span class="math">Q=A+s(B-A)+t(C-A)</span> tiene coordenadas oblicuas <span class="math">(s,t)</span> respecto del triángulo. La afín conserva esas coordenadas: <span class="math">Q'=A'+s(B'-A')+t(C'-A')</span>. Con <span class="math">(s,t)=(\tfrac12,\tfrac14)</span>, <span class="math">Q=(3{,}5;\,1)</span> va a <span class="math">Q'=(5,3)</span>, y la cuadrícula de paralelas se convierte en otra cuadrícula de paralelas.</figcaption></figure><div class="lab" id="10-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Arrastra tres puntos para definir una transformación afín y mira cómo un triángulo cualquiera se convierte en otro, con las medianas que siguen siendo medianas</h3></div><p class="hint">Arrastra los tres puntos naranjas, que son las imágenes <span class="math">A'</span>, <span class="math">B'</span> y <span class="math">C'</span> de los vértices del triángulo de referencia. La página calcula la única afín que los cumple, la aplica al triángulo y a sus tres medianas, y compara el baricentro del triángulo nuevo con la imagen del baricentro. Prueba a alinear los tres puntos: la afín deja de existir.</p><style>
+[id="10-lab-1"] .g10a-sl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:8px 14px}
+[id="10-lab-1"] .g10a-sl label{display:grid;gap:2px;font:600 .8rem var(--f-display);color:var(--muted)}
+[id="10-lab-1"] .g10a-sl output{font-family:var(--f-mono);color:var(--ink)}
+[id="10-lab-1"] .g10a-m{display:inline-grid;grid-template-columns:auto auto;gap:0 14px;padding:0 8px;border-left:2px solid var(--ink);border-right:2px solid var(--ink);border-radius:8px;vertical-align:middle;text-align:right;margin:0 4px;line-height:1.35}
+</style>
+<div class="btns"><button type="button" id="g10a-ej">La afín del capítulo</button><button type="button" id="g10a-id">Sin transformar (identidad)</button><button type="button" id="g10a-gir">Un giro de 90°</button><button type="button" id="g10a-ali">Alinear los tres puntos</button></div>
+<canvas id="g10a-cv" role="img" aria-label="Plano con el triángulo de referencia A, B, C y sus tres medianas en guiones grises, y la imagen del triángulo por la transformación afín definida por tres puntos naranjas, A prima, B prima y C prima, con sus tres medianas y el baricentro. Los puntos naranjas se arrastran."></canvas>
+<div class="g10a-sl" role="group" aria-label="Coordenadas de los tres puntos imagen">
+  <label>A′, x <output id="g10a-ax-o"></output><input id="g10a-ax" type="range" min="-4" max="14" step="0.5" value="1"></label>
+  <label>A′, y <output id="g10a-ay-o"></output><input id="g10a-ay" type="range" min="-3" max="11" step="0.5" value="1"></label>
+  <label>B′, x <output id="g10a-bx-o"></output><input id="g10a-bx" type="range" min="-4" max="14" step="0.5" value="7"></label>
+  <label>B′, y <output id="g10a-by-o"></output><input id="g10a-by" type="range" min="-3" max="11" step="0.5" value="1"></label>
+  <label>C′, x <output id="g10a-cx-o"></output><input id="g10a-cx" type="range" min="-4" max="14" step="0.5" value="5"></label>
+  <label>C′, y <output id="g10a-cy-o"></output><input id="g10a-cy" type="range" min="-3" max="11" step="0.5" value="9"></label>
+</div>
+<p class="hint">Arrastra los puntos naranjas (A′, B′, C′): son adónde van A, B y C. Todo lo demás, la afín, el triángulo imagen y sus medianas, se calcula con ellos. También puedes moverlos con los deslizadores.</p>
+<div class="legend"><span><i style="background:var(--muted)"></i>el triángulo de referencia y sus medianas</span><span><i style="background:var(--accent)"></i>su imagen y las medianas de la imagen</span><span><i style="background:var(--good)"></i>el baricentro G y su imagen G′</span><span><i style="background:var(--warm)"></i>lo que arrastras</span></div>
+<div class="readout texto" id="g10a-out" aria-live="polite"></div></div></section>
+<section><h2>Invariantes afines: colinealidad, paralelismo, razón simple y punto medio</h2><div class="prose"><p>Un <b>invariante</b> (<i>invariant</i>) de un grupo de transformaciones es una propiedad que ninguna de sus transformaciones cambia. Para <span class="math">\operatorname{Af}(2)</span> hay uno que no estaba en el capítulo 1 y que mide posiciones sin medir distancias: dónde cae un punto dentro de una recta.</p></div><div class="enunciado enunciado-definicion" id="c10-razon-simple"><p class="enunciado-t"><b>Definición 10.5</b> <span class="nombre">(razón simple)</span></p><p>Sean <span class="math">A\ne B</span> y <span class="math">C\ne B</span> tres puntos de una recta. La <b>razón simple</b> (<i>simple ratio</i>) es</p><div class="math-display">(A,B;C)=\frac{\overline{AC}}{\overline{CB}},</div><p>con longitudes <b>con signo</b> sobre la recta. Si <span class="math">a</span>, <span class="math">b</span> y <span class="math">c</span> son las abscisas de los puntos con cualquier origen y cualquier unidad de la recta, <span class="math">(A,B;C)=\dfrac{c-a}{b-c}</span>.</p></div><div class="prose"><p>La definición no depende de la abscisa elegida: cambiar el origen suma una constante a <span class="math">a</span>, <span class="math">b</span> y <span class="math">c</span>, y cambiar la unidad multiplica las tres diferencias por el mismo factor. Con <span class="math">A=0</span>, <span class="math">B=6</span> (como en el lado <span class="math">AB</span> del triángulo de referencia):</p><div class="tbl"><table><thead><tr><th>Posición de <span class="math">C</span></th><th><span class="math">c</span></th><th><span class="math">(A,B;C)</span></th></tr></thead><tbody><tr><td>en <span class="math">A</span></td><td><span class="math">0</span></td><td><span class="math">0</span></td></tr><tr><td>a un tercio de <span class="math">A</span> hacia <span class="math">B</span></td><td><span class="math">2</span></td><td><span class="math">\tfrac12</span> («divide en razón <span class="math">1:2</span>»)</td></tr><tr><td>punto medio</td><td><span class="math">3</span></td><td><span class="math">1</span></td></tr><tr><td>a dos tercios</td><td><span class="math">4</span></td><td><span class="math">2</span></td></tr><tr><td>más allá de <span class="math">B</span></td><td><span class="math">9</span></td><td><span class="math">-3</span></td></tr><tr><td>antes de <span class="math">A</span></td><td><span class="math">-3</span></td><td><span class="math">-\tfrac13</span></td></tr></tbody></table></div><p>Dentro del segmento la razón es positiva; fuera es negativa. Y nunca vale <span class="math">-1</span>: <span class="math">\frac{c-a}{b-c}=-1</span> obligaría a <span class="math">a=b</span> (el ejercicio 3 de este capítulo lo usa).</p></div><figure class="fig fig-comparacion" id="10-diagrama-3"><div class="lienzo"><svg viewBox="0 0 760 400" role="img" aria-label="La razón simple se conserva. Arriba, la mediana del triángulo de referencia dibujada como una regla: el vértice A, el baricentro G y el punto medio M sub a, con AG igual a dos con noventa y ocho y G M sub a igual a uno con cuarenta y nueve, razón dos. En el centro, la imagen de esa mediana por la afín del ejemplo, más larga, con A prima G prima de cuatro con veintisiete y G prima M prima de dos con trece, razón dos. Abajo, una recta con A en cero y B en uno y puntos C marcados con sus razones simples: menos un medio en menos uno, cero en A, un medio en un tercio, uno en un medio, dos en dos tercios y menos dos en dos.">
+<text x="20" y="26" class="t t-xs t-b k-red" text-anchor="start">LA RAZÓN SIMPLE SOBRE LA MEDIANA</text>
+<text x="20" y="66" class="t t-s t-m" text-anchor="start">original</text>
+<path d="M46 106 L342.3 106" class="ln" style="stroke:var(--muted);stroke-width:1.4;stroke-linejoin:round;fill:none"/>
+<path d="M60 70 L60 114" class="ln" style="stroke:var(--line);stroke-width:1;stroke-linejoin:round;fill:none"/>
+<path d="M60 84 L238.9 84" style="stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round;fill:none"/>
+<path d="M238.9 84 L328.3 84" style="stroke:var(--c-apl);stroke-width:2.5;stroke-linejoin:round;fill:none"/>
+<circle cx="60" cy="106" r="5" style="fill:var(--ink)"/>
+<text x="60" y="130" class="t t-b" text-anchor="middle">A</text>
+<circle cx="238.9" cy="106" r="5" style="fill:var(--good)"/>
+<text x="238.9" y="130" class="t t-b" text-anchor="middle">G</text>
+<circle cx="328.3" cy="106" r="5" style="fill:var(--ink)"/>
+<text x="328.3" y="130" class="t t-b" text-anchor="middle">Mₐ</text>
+<text x="149.4" y="76" class="t t-s t-mono" text-anchor="middle">AG = 2,98</text>
+<text x="283.6" y="76" class="t t-s t-mono" text-anchor="middle">GMₐ = 1,49</text>
+<text x="20" y="156" class="t t-s t-m" text-anchor="start">imagen por f</text>
+<path d="M46 196 L458.2 196" class="ln" style="stroke:var(--muted);stroke-width:1.4;stroke-linejoin:round;fill:none"/>
+<path d="M60 160 L60 204" class="ln" style="stroke:var(--line);stroke-width:1;stroke-linejoin:round;fill:none"/>
+<path d="M60 174 L316.1 174" style="stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round;fill:none"/>
+<path d="M316.1 174 L444.2 174" style="stroke:var(--c-apl);stroke-width:2.5;stroke-linejoin:round;fill:none"/>
+<circle cx="60" cy="196" r="5" style="fill:var(--ink)"/>
+<text x="60" y="220" class="t t-b" text-anchor="middle">A′</text>
+<circle cx="316.1" cy="196" r="5" style="fill:var(--good)"/>
+<text x="316.1" y="220" class="t t-b" text-anchor="middle">G′</text>
+<circle cx="444.2" cy="196" r="5" style="fill:var(--ink)"/>
+<text x="444.2" y="220" class="t t-b" text-anchor="middle">M′ₐ</text>
+<text x="188.1" y="166" class="t t-s t-mono" text-anchor="middle">A′G′ = 4,27</text>
+<text x="380.2" y="166" class="t t-s t-mono" text-anchor="middle">G′M′ₐ = 2,13</text>
+<text x="480" y="96" class="t t-mono k-red" text-anchor="start">AG / GMₐ = 2,98 / 1,49 = 2</text>
+<text x="480" y="186" class="t t-mono k-red" text-anchor="start">A′G′ / G′M′ₐ = 4,27 / 2,13 = 2</text>
+<text x="480" y="128" class="t t-s" text-anchor="start">Las longitudes son otras;</text>
+<text x="480" y="144" class="t t-s t-b" text-anchor="start">la razón simple es la misma.</text>
+<text x="20" y="244" class="t t-b" text-anchor="start">El signo de (A, B; C) según dónde cae C, con A = 0 y B = 1</text>
+<path d="M250 286 L450 286 L450 314 L250 314z" style="fill:var(--good);fill-opacity:0.18"/>
+<path d="M40 286 L250 286 L250 314 L40 314z" style="fill:var(--warm);fill-opacity:0.14"/>
+<path d="M450 286 L720 286 L720 314 L450 314z" style="fill:var(--warm);fill-opacity:0.14"/>
+<path d="M40 300 L720 300" class="ln" style="stroke:var(--muted);stroke-width:1.6;stroke-linejoin:round;fill:none"/>
+<circle cx="50" cy="300" r="5" style="fill:var(--warm)"/>
+<path d="M50 292 L50 278" class="ln" style="stroke:var(--line);stroke-width:1;stroke-linejoin:round;fill:none"/>
+<text x="50" y="272" class="t t-s t-mono t-b" text-anchor="middle">−1/2</text>
+<circle cx="250" cy="300" r="5" style="fill:var(--ink)"/>
+<path d="M250 292 L250 278" class="ln" style="stroke:var(--line);stroke-width:1;stroke-linejoin:round;fill:none"/>
+<text x="250" y="272" class="t t-s t-mono t-b" text-anchor="middle">0</text>
+<circle cx="316.7" cy="300" r="5" style="fill:var(--good)"/>
+<path d="M316.7 292 L316.7 278" class="ln" style="stroke:var(--line);stroke-width:1;stroke-linejoin:round;fill:none"/>
+<text x="316.7" y="272" class="t t-s t-mono t-b" text-anchor="middle">1/2</text>
+<circle cx="350" cy="300" r="5" style="fill:var(--good)"/>
+<path d="M350 292 L350 278" class="ln" style="stroke:var(--line);stroke-width:1;stroke-linejoin:round;fill:none"/>
+<text x="350" y="272" class="t t-s t-mono t-b" text-anchor="middle">1</text>
+<circle cx="383.3" cy="300" r="5" style="fill:var(--good)"/>
+<path d="M383.3 292 L383.3 278" class="ln" style="stroke:var(--line);stroke-width:1;stroke-linejoin:round;fill:none"/>
+<text x="383.3" y="272" class="t t-s t-mono t-b" text-anchor="middle">2</text>
+<circle cx="650" cy="300" r="5" style="fill:var(--warm)"/>
+<path d="M650 292 L650 278" class="ln" style="stroke:var(--line);stroke-width:1;stroke-linejoin:round;fill:none"/>
+<text x="650" y="272" class="t t-s t-mono t-b" text-anchor="middle">−2</text>
+<circle cx="450" cy="300" r="5" style="fill:var(--ink)"/>
+<text x="250" y="336" class="t t-s t-b" text-anchor="middle">A (c = 0)</text>
+<text x="450" y="336" class="t t-s t-b" text-anchor="middle">B (c = 1)</text>
+<text x="350" y="356" class="t t-s k-fis" text-anchor="middle" style="fill:var(--good)">dentro de AB: razón positiva</text>
+<text x="140" y="356" class="t t-s" text-anchor="middle" style="fill:var(--warm)">fuera: negativa</text>
+<text x="620" y="356" class="t t-s" text-anchor="middle" style="fill:var(--warm)">fuera: negativa</text>
+<text x="50" y="336" class="t t-s t-m" text-anchor="middle">c = −1</text>
+<text x="650" y="336" class="t t-s t-m" text-anchor="middle">c = 2</text>
+<text x="20" y="388" class="t t-s t-m" text-anchor="start">En c = −1 la razón vale −1/2; en c = 2, −2. Nunca vale −1, y en C = B no está definida.</text>
+</svg></div><figcaption><b>La razón simple, con la mediana <span class="math">AM_a</span> del triángulo de referencia.</b> En el original, el baricentro <span class="math">G</span> divide la mediana en <span class="math">AG=2{,}98</span> y <span class="math">GM_a=1{,}49</span>, razón <span class="math">2</span>. Después de la afín del ejemplo la mediana se alarga a <span class="math">A'M'_a</span> y las dos partes miden <span class="math">4{,}27</span> y <span class="math">2{,}13</span>: otras longitudes, la misma razón. Abajo, el signo de la razón según dónde cae <span class="math">C</span> respecto de <span class="math">A=0</span> y <span class="math">B=1</span>.</figcaption></figure><div class="prose"><p>Los tres invariantes del título salen del mismo cálculo: ver una recta como <span class="math">\{P+t\vec v\}</span> y mirar qué hace <span class="math">f</span> con <span class="math">P</span> y con <span class="math">\vec v</span>.</p></div><div class="enunciado enunciado-teorema" id="c10-invariantes"><p class="enunciado-t"><b>Teorema 10.6</b> <span class="nombre">(invariantes de una afín)</span></p><p>Sea <span class="math">f(\vec x)=A\vec x+\vec b</span> afín. 1. <b>Colinealidad</b> (<i>collinearity</i>)<b>:</b> lleva rectas en rectas (tres puntos alineados van a tres puntos alineados). 2. <b>Paralelismo:</b> lleva rectas paralelas en rectas paralelas, y secantes en secantes. 3. <b>Razón simple:</b> <span class="math">(f(A),f(B);f(C))=(A,B;C)</span> para todo <span class="math">A,B,C</span> alineados.</p></div><div class="prose"><p>La idea: <span class="math">f(P+t\vec v)=f(P)+t\,A\vec v</span>. La afín lleva la recta de punto <span class="math">P</span> y dirección <span class="math">\vec v</span> a la recta de punto <span class="math">f(P)</span> y dirección <span class="math">A\vec v</span>, y el parámetro <span class="math">t</span> viaja intacto.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c10-invariantes">Teorema 10.6</a></summary><p><i>(1)</i> <span class="math">f(P+t\vec v)=A(P+t\vec v)+\vec b=f(P)+t\,A\vec v</span>. Como <span class="math">A</span> es invertible y <span class="math">\vec v\ne\vec0</span>, <span class="math">A\vec v\ne\vec 0</span>: la imagen es una recta.</p><p><i>(2)</i> Dos rectas con direcciones <span class="math">\vec v</span> y <span class="math">\vec w</span> son paralelas cuando <span class="math">\vec w=\lambda\vec v</span>. Entonces <span class="math">A\vec w=\lambda A\vec v</span>: las imágenes son paralelas. Al revés, si <span class="math">A\vec w=\mu A\vec v</span>, entonces <span class="math">A(\vec w-\mu\vec v)=\vec0</span> y, como <span class="math">A</span> es invertible, <span class="math">\vec w=\mu\vec v</span>: rectas que no son paralelas no se vuelven paralelas.</p><p><i>(3)</i> Tres puntos alineados son <span class="math">P+t_a\vec v</span>, <span class="math">P+t_b\vec v</span> y <span class="math">P+t_c\vec v</span>, con <span class="math">(A,B;C)=\frac{t_c-t_a}{t_b-t_c}</span>. Sus imágenes son <span class="math">f(P)+t_a\,A\vec v</span>, etcétera: los mismos parámetros sobre la recta imagen, con la unidad <span class="math">A\vec v</span>. Como la razón simple no depende de la unidad, es la misma. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>El caso <span class="math">(A,B;C)=1</span> es el del punto medio, y se puede demostrar sin coordenadas, a la manera de Euclides, usando solo (1) y (2).</p></div><div class="enunciado enunciado-corolario" id="c10-punto-medio"><p class="enunciado-t"><b>Corolario 10.7</b> <span class="nombre">(el punto medio se conserva)</span></p><p>Si <span class="math">M</span> es el punto medio de <span class="math">\overline{PQ}</span>, entonces <span class="math">f(M)</span> es el punto medio de <span class="math">\overline{f(P)f(Q)}</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c10-punto-medio">Corolario 10.7</a></summary><p>Se toma un punto <span class="math">R</span> fuera de la recta <span class="math">PQ</span> y se completa el paralelogramo <span class="math">PRQS</span> (con <span class="math">S=P+Q-R</span>). Sus diagonales <span class="math">PQ</span> y <span class="math">RS</span> se cortan en <span class="math">M</span>, que es el punto medio de ambas (criterio ALA, ángulo-lado-ángulo; <i>ASA</i>, angle-side-angle, del <a href="01-punto-recta-plano.html">capítulo 1</a>, aplicado a los triángulos <span class="math">PMR</span> y <span class="math">QMS</span>). Por el teorema, <span class="math">f</span> lleva el paralelogramo a un paralelogramo <span class="math">f(P)f(R)f(Q)f(S)</span>, y <span class="math">f(M)</span>, que está en las dos rectas diagonales de la imagen, es el punto donde se cortan. En un paralelogramo las diagonales se cortan en su punto medio: <span class="math">f(M)</span> es el punto medio de <span class="math">f(P)f(Q)</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Lo que <b>no</b> se conserva está a la vista en el ejemplo: el lado <span class="math">BC=4\sqrt2\approx5{,}66</span> pasa a <span class="math">\sqrt{68}\approx8{,}25</span>, y el ángulo en <span class="math">B</span>, de <span class="math">45^\circ</span> pasa a <span class="math">\arccos\frac{12}{6\sqrt{68}}\approx76{,}0^\circ</span>. Una afín no sabe de distancias ni de ángulos.</p></div><figure class="fig fig-comparacion" id="10-diagrama-4"><div class="lienzo"><svg viewBox="0 0 760 360" role="img" aria-label="Qué sobrevive y qué no. A la izquierda, un cuadrado de lado cuatro con sus dos diagonales, que se cortan en el centro M, y un ángulo recto marcado en la esquina inferior izquierda. En el centro, su imagen por la afín del ejemplo, un paralelogramo de vértices uno uno, cinco uno, siete nueve y tres nueve, con las diagonales cruzándose en el punto cuatro cinco, que sigue siendo el punto medio de las dos, y el ángulo de la esquina inferior izquierda marcado como setenta y seis grados. A la derecha, dos listas: lo que se conserva (rectas, paralelismo, punto medio, razón entre áreas) y lo que cambia (largo de los lados, ángulos).">
+<defs><marker id="m10-d4-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-red" text-anchor="start">QUÉ SOBREVIVE A UNA AFÍN Y QUÉ NO</text>
+<path d="M36 322 L140 322 L140 218 L36 218z" style="stroke:var(--muted);stroke-width:2;stroke-linejoin:round;fill:var(--muted);fill-opacity:0.1"/>
+<path d="M256 296 L360 296 L412 88 L308 88z" style="stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.16"/>
+<path d="M36 322 L140 218" class="ln" style="stroke:var(--warm);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:4 4;fill:none"/>
+<path d="M140 322 L36 218" class="ln" style="stroke:var(--warm);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:4 4;fill:none"/>
+<path d="M256 296 L412 88" class="ln" style="stroke:var(--warm);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:4 4;fill:none"/>
+<path d="M360 296 L308 88" class="ln" style="stroke:var(--warm);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:4 4;fill:none"/>
+<circle cx="88" cy="270" r="4.5" style="fill:var(--good)"/>
+<text x="96" y="264" class="t t-b" text-anchor="start">M</text>
+<circle cx="334" cy="192" r="4.5" style="fill:var(--good)"/>
+<text x="342" y="207" class="t t-b" text-anchor="start">f(M)</text>
+<circle cx="36" cy="322" r="3.5" style="fill:var(--ink)"/>
+<text x="20" y="336" class="t t-b" text-anchor="start">A</text>
+<circle cx="140" cy="322" r="3.5" style="fill:var(--ink)"/>
+<text x="144" y="336" class="t t-b" text-anchor="start">B</text>
+<circle cx="140" cy="218" r="3.5" style="fill:var(--ink)"/>
+<text x="146" y="218" class="t t-b" text-anchor="start">C</text>
+<circle cx="36" cy="218" r="3.5" style="fill:var(--ink)"/>
+<text x="14" y="218" class="t t-b" text-anchor="start">D</text>
+<circle cx="256" cy="296" r="3.5" style="fill:var(--accent)"/>
+<text x="240" y="310" class="t t-b" text-anchor="start">A′</text>
+<circle cx="360" cy="296" r="3.5" style="fill:var(--accent)"/>
+<text x="364" y="310" class="t t-b" text-anchor="start">B′</text>
+<circle cx="412" cy="88" r="3.5" style="fill:var(--accent)"/>
+<text x="418" y="88" class="t t-b" text-anchor="start">C′</text>
+<circle cx="308" cy="88" r="3.5" style="fill:var(--accent)"/>
+<text x="286" y="88" class="t t-b" text-anchor="start">D′</text>
+<path d="M50 322 L50 308 L36 308" style="stroke:var(--ink);stroke-width:1.4;stroke-linejoin:round;fill:none"/>
+<path d="M278 296 A22 22 0 0 0 261.3 274.7" style="stroke:var(--warm);stroke-width:2;stroke-linejoin:round;fill:none"/>
+<text x="286" y="282" class="t t-s t-b" text-anchor="start" style="fill:var(--warm)">76,0°</text>
+<text x="36" y="346" class="t t-s t-m" text-anchor="start">cuadrado: lado 4, ángulo 90°</text>
+<text x="214" y="346" class="t t-s t-m" text-anchor="start">imagen: lados 4 y 8,25</text>
+<path d="M160 200 L214 200" class="ln" style="stroke:var(--muted);stroke-width:1.8;stroke-linejoin:round;fill:none" marker-end="url(#m10-d4-m)"/>
+<text x="470" y="74" class="t t-xs t-b" text-anchor="start" style="fill:var(--good)">SE CONSERVA</text>
+<circle cx="475" cy="94" r="4" style="fill:var(--good)"/>
+<text x="488" y="98" class="t t-s" text-anchor="start">las rectas siguen rectas</text>
+<circle cx="475" cy="120" r="4" style="fill:var(--good)"/>
+<text x="488" y="124" class="t t-s" text-anchor="start">las paralelas siguen paralelas</text>
+<circle cx="475" cy="146" r="4" style="fill:var(--good)"/>
+<text x="488" y="150" class="t t-s" text-anchor="start">el centro sigue siendo el punto medio</text>
+<circle cx="475" cy="172" r="4" style="fill:var(--good)"/>
+<text x="488" y="176" class="t t-s" text-anchor="start">la razón simple sobre cada recta</text>
+<circle cx="475" cy="198" r="4" style="fill:var(--good)"/>
+<text x="488" y="202" class="t t-s" text-anchor="start">la razón entre áreas (todas ×2)</text>
+<text x="470" y="252" class="t t-xs t-b" text-anchor="start" style="fill:var(--warm)">CAMBIA</text>
+<circle cx="475" cy="272" r="4" style="fill:var(--warm)"/>
+<text x="488" y="276" class="t t-s" text-anchor="start">el largo de los lados (4 → 8,25)</text>
+<circle cx="475" cy="298" r="4" style="fill:var(--warm)"/>
+<text x="488" y="302" class="t t-s" text-anchor="start">el ángulo recto (90° → 76,0°)</text>
+<circle cx="475" cy="324" r="4" style="fill:var(--warm)"/>
+<text x="488" y="328" class="t t-s" text-anchor="start">la forma: un cuadrado deja de serlo</text>
+</svg></div><figcaption><b>Qué sobrevive y qué no.</b> Un cuadrado con sus diagonales (izquierda) y su imagen por la afín del ejemplo (centro). Sobreviven los lados paralelos, las diagonales rectas y el punto donde se cortan, que sigue siendo el punto medio de las dos. Cambian los largos de los lados y el ángulo recto, que pasa a <span class="math">76{,}0^\circ</span>.</figcaption></figure><div class="lab" id="10-lab-3"><div class="lab-title"><span class="tag">Laboratorio</span><h3>La razón simple: aplica una afín a tres puntos alineados y mira que el punto que divide un segmento en razón 1 : 2 sigue dividiéndolo igual, mientras las distancias y los ángulos cambian</h3></div><p class="hint">Sobre una recta hay tres puntos, <span class="math">A</span>, <span class="math">B</span> y <span class="math">C</span>, con <span class="math">C</span> a un tercio del camino de <span class="math">A</span> a <span class="math">B</span>. Arrástralos (o mueve el deslizador de <span class="math">C</span>) y elige una afín con los deslizadores de giro, estiramientos y cizalla. La lectura da las longitudes <span class="math">AC</span> y <span class="math">CB</span> antes y después, que cambian, y la razón simple, que no.</p><style>
+[id="10-lab-3"] .g10c-sl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:8px 16px}
+[id="10-lab-3"] .g10c-sl label{display:grid;gap:2px;font:600 .8rem var(--f-display);color:var(--muted)}
+[id="10-lab-3"] .g10c-sl output{font-family:var(--f-mono);color:var(--ink)}
+[id="10-lab-3"] .g10c-pt{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font:600 .82rem var(--f-display);color:var(--muted)}
+[id="10-lab-3"] .g10c-pt input{width:4.4em;font:600 .9rem var(--f-mono);padding:4px 6px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);text-align:right}
+</style>
+<div class="g10c-sl" role="group" aria-label="La transformación afín">
+  <label>Posición de C sobre la recta AB <output id="g10c-t-o"></output><input id="g10c-t" type="range" min="-30" max="60" step="1" value="10"></label>
+  <label>Giro <output id="g10c-th-o"></output><input id="g10c-th" type="range" min="-90" max="90" step="5" value="20"></label>
+  <label>Estirar en x <output id="g10c-sx-o"></output><input id="g10c-sx" type="range" min="0.5" max="1.6" step="0.1" value="1.5"></label>
+  <label>Estirar en y <output id="g10c-sy-o"></output><input id="g10c-sy" type="range" min="0.5" max="1.6" step="0.1" value="0.7"></label>
+  <label>Cizalla <output id="g10c-h-o"></output><input id="g10c-h" type="range" min="-1" max="1" step="0.1" value="0.5"></label>
+</div>
+<div class="g10c-pt" role="group" aria-label="Coordenadas de A y de B">
+  <span>A = (<input id="g10c-ax" type="number" step="0.5" min="-3.5" max="3.5" value="-3" aria-label="x de A">; <input id="g10c-ay" type="number" step="0.5" min="-3.5" max="3.5" value="-2" aria-label="y de A">)</span>
+  <span>B = (<input id="g10c-bx" type="number" step="0.5" min="-3.5" max="3.5" value="3" aria-label="x de B">; <input id="g10c-by" type="number" step="0.5" min="-3.5" max="3.5" value="1" aria-label="y de B">)</span>
+</div>
+<div class="btns"><button type="button" id="g10c-m">C en el punto medio (razón 1)</button><button type="button" id="g10c-u">C a un tercio de A (razón 1/2)</button><button type="button" id="g10c-f">C fuera del segmento</button><button type="button" id="g10c-i">Sin transformar</button></div>
+<canvas id="g10c-cv" role="img" aria-label="Plano con una recta que pasa por los puntos A y B y un punto C sobre ella, dibujados en guiones grises y naranja, y la imagen de la recta, de A, de B y de C por la transformación afín elegida, en azul. Las longitudes de los segmentos cambian, pero la razón simple de los tres puntos es la misma."></canvas>
+<p class="hint">Arrastra A, B o C (naranja) a lo largo de la recta, o usa los controles. La transformación afín que eliges con los deslizadores se aplica a la recta y a los tres puntos: las longitudes y el ángulo de la recta cambian, la razón simple no.</p>
+<div class="legend"><span><i style="background:var(--muted)"></i>la recta y los puntos originales</span><span><i style="background:var(--accent)"></i>su imagen</span><span><i style="background:var(--warm)"></i>lo que arrastras</span><span><i style="background:var(--good)"></i>C′, el punto calculado</span></div>
+<div class="readout texto" id="g10c-out" aria-live="polite"></div></div></section>
+<section><h2>Proporcionalidad de las áreas</h2><div class="prose"><p>Una afín no conserva el área, pero la cambia con una regla muy simple.</p></div><div class="enunciado enunciado-teorema" id="c10-areas"><p class="enunciado-t"><b>Teorema 10.8</b> <span class="nombre">(una afín multiplica todas las áreas por el mismo factor)</span></p><p>La transformación afín <span class="math">f(\vec x)=A\vec x+\vec b</span> multiplica el área de toda figura por <span class="math">\lvert\det A\rvert</span>. En particular conserva la razón entre las áreas de dos figuras cualesquiera.</p></div><div class="prose"><p>La idea: el área de un triángulo es medio determinante de dos de sus lados, y la traslación no interviene porque solo cuentan las diferencias.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c10-areas">Teorema 10.8</a></summary><p>Un triángulo <span class="math">PQR</span> con <span class="math">\vec u=Q-P</span> y <span class="math">\vec v=R-P</span> tiene área <span class="math">\tfrac12\lvert\det(\vec u\ \ \vec v)\rvert</span> (la mitad del paralelogramo de lados <span class="math">\vec u</span> y <span class="math">\vec v</span>, <a class="ref" href="08-transformaciones-del-plano.html#c08-det-area">Teorema 8.10</a>). Su imagen tiene lados <span class="math">f(Q)-f(P)=A\vec u</span> y <span class="math">f(R)-f(P)=A\vec v</span>, y el determinante de la matriz de columnas <span class="math">A\vec u</span> y <span class="math">A\vec v</span> es, por el <a class="ref" href="08-transformaciones-del-plano.html#c08-det-producto">Teorema 8.11</a>, <span class="math">\det\bigl(A\,(\vec u\ \ \vec v)\bigr)=\det A\cdot\det(\vec u\ \ \vec v)</span>. El área del triángulo queda multiplicada por <span class="math">\lvert\det A\rvert</span>. Un polígono se parte en triángulos y se suman; una figura cualquiera, como en el <a class="ref" href="08-transformaciones-del-plano.html#c08-det-area">Teorema 8.10</a>, se aproxima con polígonos. Si dos figuras tienen áreas <span class="math">S_1</span> y <span class="math">S_2</span>, las imágenes tienen <span class="math">\lvert\det A\rvert S_1</span> y <span class="math">\lvert\det A\rvert S_2</span>, y el cociente es el mismo. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Con la razón de áreas y la razón simple se demuestra un hecho clásico y se ve de golpe por qué importa.</p></div><div class="enunciado enunciado-corolario" id="c10-baricentro-afin"><p class="enunciado-t"><b>Corolario 10.9</b> <span class="nombre">(el baricentro se conserva)</span></p><p>Una afín lleva el baricentro de un triángulo al baricentro del triángulo imagen, y las tres medianas a las tres medianas.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c10-baricentro-afin">Corolario 10.9</a></summary><p>Una mediana une un vértice con el punto medio del lado opuesto. Por el <a class="ref" href="#c10-punto-medio">Corolario 10.7</a>, la imagen de ese punto medio es el punto medio del lado imagen; por la colinealidad, la imagen de la mediana es la recta que une el vértice imagen con ese punto medio, o sea, una mediana del triángulo imagen. El baricentro es el punto común de las tres medianas (<a class="ref" href="01-punto-recta-plano.html#c01-baricentro">Teorema 1.28</a>), y su imagen está en las tres medianas imagen: es el baricentro imagen. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Para el triángulo de referencia, <span class="math">G=(8/3,\,4/3)</span> va a <span class="math">\bigl(\tfrac83+\tfrac23+1,\ \tfrac83+1\bigr)=\bigl(\tfrac{13}3,\tfrac{11}3\bigr)</span>, que es justo el promedio de <span class="math">A'</span>, <span class="math">B'</span> y <span class="math">C'</span>. Las tres medianas parten el triángulo en <b>seis triángulos de la misma área</b>, <span class="math">12/6=2</span>. Como la afín multiplica todas las áreas por <span class="math">2</span>, los seis de la imagen siguen siendo iguales, de área <span class="math">4</span>.</p></div><figure class="fig fig-comparacion" id="10-diagrama-5"><div class="lienzo"><svg viewBox="0 0 760 340" role="img" aria-label="Las áreas cambian todas igual. A la izquierda, el triángulo de referencia con sus tres medianas, que lo parten en seis triángulos de área dos cada uno; el área total es doce. A la derecha, su imagen por la afín del ejemplo con sus tres medianas, partido en seis triángulos de área cuatro cada uno; el área total es veinticuatro. El factor es el determinante, dos.">
+<defs><marker id="m10-d5-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-red" text-anchor="start">LA AFÍN MULTIPLICA TODAS LAS ÁREAS POR EL MISMO FACTOR</text>
+<path d="M30 300 L102 300 L94 268z" style="fill:var(--muted);fill-opacity:0.26"/>
+<path d="M102 300 L174 300 L94 268z" style="fill:var(--muted);fill-opacity:0.1"/>
+<path d="M174 300 L126 252 L94 268z" style="fill:var(--muted);fill-opacity:0.26"/>
+<path d="M126 252 L78 204 L94 268z" style="fill:var(--muted);fill-opacity:0.1"/>
+<path d="M78 204 L54 252 L94 268z" style="fill:var(--muted);fill-opacity:0.26"/>
+<path d="M54 252 L30 300 L94 268z" style="fill:var(--muted);fill-opacity:0.1"/>
+<path d="M30 300 L174 300 L78 204z" style="stroke:var(--muted);stroke-width:2.2;stroke-linejoin:round;fill:none"/>
+<path d="M30 300 L126 252" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;stroke-dasharray:4 4;fill:none"/>
+<path d="M174 300 L54 252" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;stroke-dasharray:4 4;fill:none"/>
+<path d="M78 204 L102 300" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;stroke-dasharray:4 4;fill:none"/>
+<text x="75.3" y="293.3" class="t t-b" text-anchor="middle">2</text>
+<text x="123.3" y="293.3" class="t t-b" text-anchor="middle">2</text>
+<text x="131.3" y="277.3" class="t t-b" text-anchor="middle">2</text>
+<text x="99.3" y="245.3" class="t t-b" text-anchor="middle">2</text>
+<text x="75.3" y="245.3" class="t t-b" text-anchor="middle">2</text>
+<text x="59.3" y="277.3" class="t t-b" text-anchor="middle">2</text>
+<circle cx="94" cy="268" r="4" style="fill:var(--good)"/>
+<text x="101" y="284" class="t t-b" text-anchor="start">G</text>
+<circle cx="30" cy="300" r="3.5" style="fill:var(--ink)"/>
+<text x="14" y="314" class="t t-b" text-anchor="start">A</text>
+<circle cx="174" cy="300" r="3.5" style="fill:var(--ink)"/>
+<text x="178" y="314" class="t t-b" text-anchor="start">B</text>
+<circle cx="78" cy="204" r="3.5" style="fill:var(--ink)"/>
+<text x="84" y="200" class="t t-b" text-anchor="start">C</text>
+<path d="M324 276 L396 276 L404 212z" style="fill:var(--accent);fill-opacity:0.26"/>
+<path d="M396 276 L468 276 L404 212z" style="fill:var(--accent);fill-opacity:0.1"/>
+<path d="M468 276 L444 180 L404 212z" style="fill:var(--accent);fill-opacity:0.26"/>
+<path d="M444 180 L420 84 L404 212z" style="fill:var(--accent);fill-opacity:0.1"/>
+<path d="M420 84 L372 180 L404 212z" style="fill:var(--accent);fill-opacity:0.26"/>
+<path d="M372 180 L324 276 L404 212z" style="fill:var(--accent);fill-opacity:0.1"/>
+<path d="M324 276 L468 276 L420 84z" style="stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round;fill:none"/>
+<path d="M324 276 L444 180" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;stroke-dasharray:4 4;fill:none"/>
+<path d="M468 276 L372 180" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;stroke-dasharray:4 4;fill:none"/>
+<path d="M420 84 L396 276" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;stroke-dasharray:4 4;fill:none"/>
+<text x="374.7" y="258.7" class="t t-b" text-anchor="middle">4</text>
+<text x="422.7" y="258.7" class="t t-b" text-anchor="middle">4</text>
+<text x="438.7" y="226.7" class="t t-b" text-anchor="middle">4</text>
+<text x="422.7" y="162.7" class="t t-b" text-anchor="middle">4</text>
+<text x="398.7" y="162.7" class="t t-b" text-anchor="middle">4</text>
+<text x="366.7" y="226.7" class="t t-b" text-anchor="middle">4</text>
+<circle cx="404" cy="212" r="4" style="fill:var(--good)"/>
+<text x="411" y="228" class="t t-b" text-anchor="start">G′</text>
+<circle cx="324" cy="276" r="3.5" style="fill:var(--accent)"/>
+<text x="308" y="290" class="t t-b" text-anchor="start">A′</text>
+<circle cx="468" cy="276" r="3.5" style="fill:var(--accent)"/>
+<text x="472" y="290" class="t t-b" text-anchor="start">B′</text>
+<circle cx="420" cy="84" r="3.5" style="fill:var(--accent)"/>
+<text x="426" y="80" class="t t-b" text-anchor="start">C′</text>
+<path d="M190 220 L280 220" class="ln" style="stroke:var(--muted);stroke-width:1.8;stroke-linejoin:round;fill:none" marker-end="url(#m10-d5-m)"/>
+<text x="235" y="206" class="t t-b t-mono" text-anchor="middle">f</text>
+<text x="520" y="76" class="t t-xs t-b" text-anchor="start" style="fill:var(--c-red)">ÁREA TOTAL</text>
+<text x="520" y="100" class="t t-mono" text-anchor="start">12  →  24 = 12 · |det M|</text>
+<text x="520" y="124" class="t t-s t-m" text-anchor="start">con det M = 2</text>
+<text x="520" y="170" class="t t-xs t-b" text-anchor="start" style="fill:var(--c-red)">CADA UNO DE LOS SEIS</text>
+<text x="520" y="194" class="t t-mono" text-anchor="start">2  →  4</text>
+<text x="520" y="218" class="t t-s" text-anchor="start">siguen siendo iguales entre sí</text>
+<text x="520" y="262" class="t t-s t-m" text-anchor="start">Se pierde el valor del área,</text>
+<text x="520" y="278" class="t t-s t-b" text-anchor="start">no la proporción.</text>
+</svg></div><figcaption><b>Las áreas cambian todas igual.</b> Izquierda: el triángulo de referencia con sus medianas, partido en seis triángulos de área <span class="math">2</span>. Derecha: su imagen por la afín del ejemplo (<span class="math">\det M=2</span>), con seis triángulos de área <span class="math">4</span>. El triángulo entero pasa de <span class="math">12</span> a <span class="math">24</span>. Lo único que se pierde es el valor; la proporción queda.</figcaption></figure><div class="prose"><p>Las afines con <span class="math">\lvert\det A\rvert=1</span> conservan <b>todas</b> las áreas, no solo sus razones (las rotaciones, las reflexiones y la cizalla del capítulo 8 están entre ellas). En la sección siguiente se verá dónde encajan.</p></div></section>
+<section><h2>Subgrupos del grupo afín: de las isometrías a las semejanzas</h2><div class="prose"><p><span class="math">\operatorname{Af}(2)</span> es el grupo grande. Dentro hay grupos más pequeños que conservan más cosas, porque piden más a la matriz <span class="math">A</span>. Para decirlo hace falta la palabra de la geometría de la regla y el compás.</p></div><div class="enunciado enunciado-definicion" id="c10-semejanza"><p class="enunciado-t"><b>Definición 10.10</b> <span class="nombre">(semejanza)</span></p><p>Una <b>semejanza</b> (<i>similarity</i>) de razón <span class="math">k&gt;0</span> es una transformación <span class="math">f</span> del plano con <span class="math">\lVert f(P)-f(Q)\rVert=k\,\lVert P-Q\rVert</span> para todo par de puntos. Con <span class="math">k=1</span> es una isometría (<a class="ref" href="09-isometrias.html#c09-isometria">Definición 9.1</a>).</p></div><div class="prose"><p>Las isometrías del plano son todas afines (el <a href="09-isometrias.html">capítulo 9</a> las clasifica), y toda semejanza es una isometría seguida de una homotecia, así que también es afín. ¿Qué dice eso de la matriz?</p></div><div class="enunciado enunciado-proposicion" id="c10-semejanza-matriz"><p class="enunciado-t"><b>Proposición 10.11</b> <span class="nombre">(la matriz de una semejanza)</span></p><p>La transformación afín <span class="math">f(\vec x)=A\vec x+\vec b</span> es una semejanza de razón <span class="math">k</span> si y solo si <span class="math">A^{\mathsf T}A=k^2I</span>, es decir, si <span class="math">A=kQ</span> con <span class="math">Q</span> ortogonal (<span class="math">Q^{\mathsf T}Q=I</span>, <span class="math">Q\in O(2)</span>). Es una isometría cuando <span class="math">A\in O(2)</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c10-semejanza-matriz">Proposición 10.11</a></summary><p>Como <span class="math">f(P)-f(Q)=A(P-Q)</span>, ser semejanza de razón <span class="math">k</span> equivale a <span class="math">\lVert A\vec v\rVert=k\lVert\vec v\rVert</span> para todo <span class="math">\vec v</span>. Si <span class="math">A^{\mathsf T}A=k^2I</span>, entonces <span class="math">\lVert A\vec v\rVert^2=\vec v^{\mathsf T}A^{\mathsf T}A\vec v=k^2\lVert\vec v\rVert^2</span>. Al revés, desarrollando <span class="math">\lVert A(\vec u+\vec v)\rVert^2=k^2\lVert\vec u+\vec v\rVert^2</span> y restando las igualdades de <span class="math">\vec u</span> y de <span class="math">\vec v</span> se obtiene <span class="math">A\vec u\cdot A\vec v=k^2\,\vec u\cdot\vec v</span>. Con <span class="math">\vec u,\vec v\in\{\vec e_1,\vec e_2\}</span>, eso dice que las columnas de <span class="math">A</span> son perpendiculares y de longitud <span class="math">k</span>: <span class="math">A^{\mathsf T}A=k^2I</span>. Entonces <span class="math">Q=A/k</span> tiene columnas ortonormales. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Con esto salen los invariantes de las semejanzas: <span class="math">A\vec u\cdot A\vec v=k^2\,\vec u\cdot\vec v</span> y <span class="math">\lVert A\vec u\rVert\lVert A\vec v\rVert=k^2\lVert\vec u\rVert\lVert\vec v\rVert</span>, y el cociente (el coseno del ángulo, <a class="ref" href="03-vectores-en-el-plano.html#c03-escalar-coseno">Proposición 3.11</a>) no cambia. <b>Una semejanza conserva los ángulos y las razones entre longitudes; una isometría, además, las distancias.</b> Y como <span class="math">\det A=\pm k^2</span>, multiplica las áreas por <span class="math">k^2</span>.</p><p>Cada familia es un grupo: <span class="math">(kQ)(k'Q')=kk'\,QQ'</span> y <span class="math">(kQ)^{-1}=k^{-1}Q^{\mathsf T}</span> siguen de la misma forma. Resultan las inclusiones de la figura.</p><div class="tbl"><table><thead><tr><th>Grupo</th><th>Condición sobre <span class="math">A</span></th><th><span class="math">\det A</span></th><th>Ejemplos</th></tr></thead><tbody><tr><td><span class="math">\operatorname{Af}(2)</span></td><td><span class="math">\det A\ne0</span></td><td>cualquiera <span class="math">\ne0</span></td><td>cizalla, estirar solo en <span class="math">x</span></td></tr><tr><td><span class="math">\operatorname{Sim}(2)</span> semejanzas</td><td><span class="math">A=kQ</span>, <span class="math">Q\in O(2)</span></td><td><span class="math">\pm k^2</span></td><td>homotecia, rotación con ampliación</td></tr><tr><td><span class="math">\operatorname{Is}(2)</span> isometrías</td><td><span class="math">A\in O(2)</span></td><td><span class="math">\pm1</span></td><td>rotación <span class="math">R_\theta</span>, reflexión <span class="math">S_\alpha</span>, traslación</td></tr><tr><td><span class="math">\operatorname{Is}(2)^+</span> isometrías directas</td><td><span class="math">A\in SO(2)</span></td><td><span class="math">1</span></td><td>rotación, traslación</td></tr></tbody></table></div></div><figure class="fig fig-esquema" id="10-diagrama-6"><div class="lienzo"><svg viewBox="0 0 760 400" role="img" aria-label="Grupos dentro de grupos. Cuatro óvalos concéntricos: el más pequeño, las isometrías con matriz ortogonal; luego las semejanzas con matriz k por Q; luego las afines con determinante distinto de cero; y el más grande, las proyectivas, el grupo PGL de tres, real. A la derecha, una lista de lo que conserva cada grupo: las isometrías, distancias, ángulos y áreas; las semejanzas, ángulos y razones de longitudes; las afines, paralelismo, razón simple y razón de áreas; las proyectivas, colinealidad y razón doble.">
+<text x="20" y="26" class="t t-xs t-b k-red" text-anchor="start">ISOMETRÍAS ⊂ SEMEJANZAS ⊂ AFINES ⊂ PROYECTIVAS</text>
+<rect x="20" y="50" width="400" height="330" rx="24" style="fill:var(--c-red-s);stroke:var(--c-red);stroke-width:1.6"/>
+<rect x="40" y="92" width="360" height="266" rx="24" style="fill:var(--c-tra-s);stroke:var(--c-tra);stroke-width:1.6"/>
+<rect x="60" y="134" width="320" height="202" rx="24" style="fill:var(--c-apl-s);stroke:var(--c-apl);stroke-width:1.6"/>
+<rect x="80" y="176" width="280" height="138" rx="24" style="fill:var(--c-enl-s);stroke:var(--c-enl);stroke-width:1.6"/>
+<text x="220" y="76" class="t t-b" text-anchor="middle">proyectivas: PGL(3, ℝ)</text>
+<text x="220" y="118" class="t t-b" text-anchor="middle">afines: x ↦ Ax + b, det A ≠ 0</text>
+<text x="220" y="160" class="t t-b" text-anchor="middle">semejanzas: A = kQ</text>
+<text x="220" y="200" class="t t-b" text-anchor="middle">isometrías: A ∈ O(2)</text>
+<text x="220" y="232" class="t t-s t-m" text-anchor="middle">rotaciones, reflexiones,</text>
+<text x="220" y="250" class="t t-s t-m" text-anchor="middle">traslaciones</text>
+<text x="220" y="330" class="t t-s t-m" text-anchor="middle">homotecias</text>
+<text x="220" y="352" class="t t-s t-m" text-anchor="middle">cizallas, estirar en un eje</text>
+<text x="220" y="374" class="t t-s t-m" text-anchor="middle">homografías (capítulo 11)</text>
+<text x="440" y="74" class="t t-xs t-b k-red" text-anchor="start">LO QUE CADA GRUPO CONSERVA</text>
+<circle cx="447" cy="108" r="7" style="fill:var(--c-enl)"/>
+<text x="464" y="112" class="t t-b" text-anchor="start">Isometrías</text>
+<text x="464" y="132" class="t t-s" text-anchor="start">distancias, ángulos, áreas, paralelismo</text>
+<circle cx="447" cy="174" r="7" style="fill:var(--c-apl)"/>
+<text x="464" y="178" class="t t-b" text-anchor="start">Semejanzas</text>
+<text x="464" y="198" class="t t-s" text-anchor="start">ángulos y razones entre longitudes</text>
+<circle cx="447" cy="240" r="7" style="fill:var(--c-tra)"/>
+<text x="464" y="244" class="t t-b" text-anchor="start">Afines</text>
+<text x="464" y="264" class="t t-s" text-anchor="start">paralelismo, razón simple y razón de áreas</text>
+<circle cx="447" cy="306" r="7" style="fill:var(--c-red)"/>
+<text x="464" y="310" class="t t-b" text-anchor="start">Proyectivas</text>
+<text x="464" y="330" class="t t-s" text-anchor="start">colinealidad y razón doble</text>
+<text x="440" y="352" class="t t-s t-m" text-anchor="start">Más transformaciones,</text>
+<text x="440" y="370" class="t t-s t-b" text-anchor="start">menos invariantes.</text>
+</svg></div><figcaption><b>Grupos dentro de grupos.</b> Cada anillo es un subgrupo del siguiente: isometrías <span class="math">\subset</span> semejanzas <span class="math">\subset</span> afines <span class="math">\subset</span> proyectivas (el grupo <span class="math">PGL(3,\mathbb R)</span> del capítulo 11). A la derecha, lo que cada grupo deja quieto.</figcaption></figure><div class="prose"><p>No todo es una cadena. Las afines con <span class="math">\lvert\det A\rvert=1</span> (las <b>equiafines</b>) forman otro subgrupo que contiene a las isometrías pero no a las semejanzas: la homotecia de razón 2 amplía áreas, y la cizalla <span class="math">\begin{pmatrix}1&amp;1\\0&amp;1\end{pmatrix}</span> conserva áreas pero rompe ángulos, así que no es semejanza.</p></div></section>
+<section><h2>Clasificación afín de las cónicas: todas las elipses son la misma</h2><div class="prose"><p>El capítulo 5 clasificó las cónicas con las isometrías: dos elipses se distinguen por sus semiejes <span class="math">a</span> y <span class="math">b</span>. Con un grupo más grande hay menos clases, y la pregunta es cuántas.</p></div><div class="enunciado enunciado-teorema" id="c10-elipse"><p class="enunciado-t"><b>Teorema 10.12</b> <span class="nombre">(la elipse es la circunferencia afín)</span></p><p>(a) La imagen de la circunferencia <span class="math">x^2+y^2=1</span> por una transformación afín es una elipse. (b) Toda elipse es la imagen de esa circunferencia por una transformación afín.</p></div><div class="prose"><p>La idea de (b): los ejes de la elipse ya se encontraron en el capítulo 5; basta estirar la circunferencia <span class="math">a</span> veces en un eje y <span class="math">b</span> en el otro.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c10-elipse">Teorema 10.12</a></summary><p><i>(b)</i> Por el <a class="ref" href="05-ecuacion-de-segundo-grado.html#c05-rotacion-teo">Teorema 5.4</a> y la traslación de ejes (una isometría, que es afín), toda elipse queda <span class="math">\frac{X^2}{a^2}+\frac{Y^2}{b^2}=1</span> en ejes adecuados. Es la imagen de la circunferencia unidad por <span class="math">(u,v)\mapsto(au,bv)</span>, que es afín con matriz <span class="math">\operatorname{diag}(a,b)</span>. Componer las dos transformaciones da una afín.</p><p><i>(a)</i> Sea <span class="math">f(\vec u)=M\vec u+\vec b</span>. Un punto <span class="math">\vec x</span> está en la imagen exactamente cuando <span class="math">M^{-1}(\vec x-\vec b)</span> está en la circunferencia, es decir, cuando <span class="math">(\vec x-\vec b)^{\mathsf T}N(\vec x-\vec b)=1</span> con <span class="math">N=(M^{-1})^{\mathsf T}M^{-1}</span>, simétrica. Es una ecuación de segundo grado con <span class="math">A=N_{11}</span>, <span class="math">B=2N_{12}</span>, <span class="math">C=N_{22}</span>, y <span class="math">B^2-4AC=-4\det N=-4/(\det M)^2&lt;0</span>. Por la tabla del <a class="ref" href="05-ecuacion-de-segundo-grado.html#c05-clasificacion">Teorema 5.12</a>, un conjunto con <span class="math">\delta&lt;0</span> es una elipse, un punto o el vacío; la imagen tiene infinitos puntos, luego es una elipse. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Todas las elipses son afínmente iguales, incluida la circunferencia: lo que las separa (las excentricidades, los focos) depende de medir distancias. Y el área sale gratis: la circunferencia unidad tiene área <span class="math">\pi</span> y <span class="math">f</span> la multiplica por <span class="math">\lvert\det M\rvert</span>, así que la elipse <span class="math">\frac{x^2}{a^2}+\frac{y^2}{b^2}=1</span> tiene área <span class="math">\pi\cdot ab</span>, sin integrales.</p></div><figure class="fig fig-comparacion" id="10-diagrama-7"><div class="lienzo"><svg viewBox="0 0 760 470" role="img" aria-label="La elipse como circunferencia estirada. Arriba, a la izquierda, la circunferencia unidad con dos diámetros perpendiculares; una flecha rotulada diag de cinco y tres; a la derecha, la elipse x cuadrado sobre veinticinco más y cuadrado sobre nueve igual a uno, con sus dos ejes, de área quince pi contra el área pi de la circunferencia. Abajo, la misma circunferencia y, tras la matriz tres, uno, uno, dos, una elipse inclinada de área cinco pi cuyos dos diámetros imagen ya no son perpendiculares.">
+<defs><marker id="m10-d7-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-red" text-anchor="start">TODA ELIPSE ES UNA CIRCUNFERENCIA ESTIRADA</text>
+<path d="M136 115 L136 113.6 L135.9 112.3 L135.7 110.9 L135.4 109.6 L135.1 108.3 L134.7 107 L134.3 105.7 L133.8 104.4 L133.2 103.2 L132.5 102 L131.8 100.8 L131 99.7 L130.2 98.6 L129.3 97.6 L128.4 96.6 L127.4 95.7 L126.4 94.8 L125.3 94 L124.2 93.2 L123 92.5 L121.8 91.8 L120.6 91.2 L119.3 90.7 L118 90.3 L116.7 89.9 L115.4 89.6 L114.1 89.3 L112.7 89.1 L111.4 89 L110 89 L108.6 89 L107.3 89.1 L105.9 89.3 L104.6 89.6 L103.3 89.9 L102 90.3 L100.7 90.7 L99.4 91.2 L98.2 91.8 L97 92.5 L95.8 93.2 L94.7 94 L93.6 94.8 L92.6 95.7 L91.6 96.6 L90.7 97.6 L89.8 98.6 L89 99.7 L88.2 100.8 L87.5 102 L86.8 103.2 L86.2 104.4 L85.7 105.7 L85.3 107 L84.9 108.3 L84.6 109.6 L84.3 110.9 L84.1 112.3 L84 113.6 L84 115 L84 116.4 L84.1 117.7 L84.3 119.1 L84.6 120.4 L84.9 121.7 L85.3 123 L85.7 124.3 L86.2 125.6 L86.8 126.8 L87.5 128 L88.2 129.2 L89 130.3 L89.8 131.4 L90.7 132.4 L91.6 133.4 L92.6 134.3 L93.6 135.2 L94.7 136 L95.8 136.8 L97 137.5 L98.2 138.2 L99.4 138.8 L100.7 139.3 L102 139.7 L103.3 140.1 L104.6 140.4 L105.9 140.7 L107.3 140.9 L108.6 141 L110 141 L111.4 141 L112.7 140.9 L114.1 140.7 L115.4 140.4 L116.7 140.1 L118 139.7 L119.3 139.3 L120.6 138.8 L121.8 138.2 L123 137.5 L124.2 136.8 L125.3 136 L126.4 135.2 L127.4 134.3 L128.4 133.4 L129.3 132.4 L130.2 131.4 L131 130.3 L131.8 129.2 L132.5 128 L133.2 126.8 L133.8 125.6 L134.3 124.3 L134.7 123 L135.1 121.7 L135.4 120.4 L135.7 119.1 L135.9 117.7 L136 116.4z" style="stroke:var(--muted);stroke-width:2;stroke-linejoin:round;fill:var(--muted);fill-opacity:0.1"/>
+<path d="M610 115 L609.8 110.9 L609.3 106.8 L608.4 102.8 L607.2 98.8 L605.6 94.8 L603.6 90.9 L601.4 87 L598.8 83.3 L595.8 79.6 L592.6 76 L589 72.5 L585.2 69.2 L581 65.9 L576.6 62.8 L571.9 59.8 L567 57 L561.8 54.4 L556.4 51.9 L550.8 49.6 L545 47.5 L539 45.5 L532.9 43.7 L526.6 42.2 L520.2 40.8 L513.6 39.7 L507 38.7 L500.3 38 L493.6 37.4 L486.8 37.1 L480 37 L473.2 37.1 L466.4 37.4 L459.7 38 L453 38.7 L446.4 39.7 L439.8 40.8 L433.4 42.2 L427.1 43.7 L421 45.5 L415 47.5 L409.2 49.6 L403.6 51.9 L398.2 54.4 L393 57 L388.1 59.8 L383.4 62.8 L379 65.9 L374.8 69.2 L371 72.5 L367.4 76 L364.2 79.6 L361.2 83.3 L358.6 87 L356.4 90.9 L354.4 94.8 L352.8 98.8 L351.6 102.8 L350.7 106.8 L350.2 110.9 L350 115 L350.2 119.1 L350.7 123.2 L351.6 127.2 L352.8 131.2 L354.4 135.2 L356.4 139.1 L358.6 143 L361.2 146.7 L364.2 150.4 L367.4 154 L371 157.5 L374.8 160.8 L379 164.1 L383.4 167.2 L388.1 170.2 L393 173 L398.2 175.6 L403.6 178.1 L409.2 180.4 L415 182.5 L421 184.5 L427.1 186.3 L433.4 187.8 L439.8 189.2 L446.4 190.3 L453 191.3 L459.7 192 L466.4 192.6 L473.2 192.9 L480 193 L486.8 192.9 L493.6 192.6 L500.3 192 L507 191.3 L513.6 190.3 L520.2 189.2 L526.6 187.8 L532.9 186.3 L539 184.5 L545 182.5 L550.8 180.4 L556.4 178.1 L561.8 175.6 L567 173 L571.9 170.2 L576.6 167.2 L581 164.1 L585.2 160.8 L589 157.5 L592.6 154 L595.8 150.4 L598.8 146.7 L601.4 143 L603.6 139.1 L605.6 135.2 L607.2 131.2 L608.4 127.2 L609.3 123.2 L609.8 119.1z" style="stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.14"/>
+<path d="M84 115 L136 115" class="ln" style="stroke:var(--c-apl);stroke-width:2;stroke-linejoin:round;fill:none"/>
+<path d="M350 115 L610 115" class="ln" style="stroke:var(--c-apl);stroke-width:2;stroke-linejoin:round;fill:none"/>
+<path d="M110 141 L110 89" class="ln" style="stroke:var(--good);stroke-width:2;stroke-linejoin:round;fill:none"/>
+<path d="M480 193 L480 37" class="ln" style="stroke:var(--good);stroke-width:2;stroke-linejoin:round;fill:none"/>
+<circle cx="110" cy="115" r="3" style="fill:var(--ink)"/>
+<circle cx="480" cy="115" r="3" style="fill:var(--ink)"/>
+<path d="M200 115 L330 115" class="ln" style="stroke:var(--muted);stroke-width:1.8;stroke-linejoin:round;fill:none" marker-end="url(#m10-d7-m)"/>
+<text x="265" y="101" class="t t-mono" text-anchor="middle">diag(5, 3)</text>
+<text x="110" y="167" class="t t-s t-mono" text-anchor="middle">x² + y² = 1</text>
+<text x="110" y="185" class="t t-s t-b" text-anchor="middle">área π</text>
+<text x="480" y="215" class="t t-s t-mono" text-anchor="middle">x²/25 + y²/9 = 1 · área 15π</text>
+<path d="M136 335 L136 333.6 L135.9 332.3 L135.7 330.9 L135.4 329.6 L135.1 328.3 L134.7 327 L134.3 325.7 L133.8 324.4 L133.2 323.2 L132.5 322 L131.8 320.8 L131 319.7 L130.2 318.6 L129.3 317.6 L128.4 316.6 L127.4 315.7 L126.4 314.8 L125.3 314 L124.2 313.2 L123 312.5 L121.8 311.8 L120.6 311.2 L119.3 310.7 L118 310.3 L116.7 309.9 L115.4 309.6 L114.1 309.3 L112.7 309.1 L111.4 309 L110 309 L108.6 309 L107.3 309.1 L105.9 309.3 L104.6 309.6 L103.3 309.9 L102 310.3 L100.7 310.7 L99.4 311.2 L98.2 311.8 L97 312.5 L95.8 313.2 L94.7 314 L93.6 314.8 L92.6 315.7 L91.6 316.6 L90.7 317.6 L89.8 318.6 L89 319.7 L88.2 320.8 L87.5 322 L86.8 323.2 L86.2 324.4 L85.7 325.7 L85.3 327 L84.9 328.3 L84.6 329.6 L84.3 330.9 L84.1 332.3 L84 333.6 L84 335 L84 336.4 L84.1 337.7 L84.3 339.1 L84.6 340.4 L84.9 341.7 L85.3 343 L85.7 344.3 L86.2 345.6 L86.8 346.8 L87.5 348 L88.2 349.2 L89 350.3 L89.8 351.4 L90.7 352.4 L91.6 353.4 L92.6 354.3 L93.6 355.2 L94.7 356 L95.8 356.8 L97 357.5 L98.2 358.2 L99.4 358.8 L100.7 359.3 L102 359.7 L103.3 360.1 L104.6 360.4 L105.9 360.7 L107.3 360.9 L108.6 361 L110 361 L111.4 361 L112.7 360.9 L114.1 360.7 L115.4 360.4 L116.7 360.1 L118 359.7 L119.3 359.3 L120.6 358.8 L121.8 358.2 L123 357.5 L124.2 356.8 L125.3 356 L126.4 355.2 L127.4 354.3 L128.4 353.4 L129.3 352.4 L130.2 351.4 L131 350.3 L131.8 349.2 L132.5 348 L133.2 346.8 L133.8 345.6 L134.3 344.3 L134.7 343 L135.1 341.7 L135.4 340.4 L135.7 339.1 L135.9 337.7 L136 336.4z" style="stroke:var(--muted);stroke-width:2;stroke-linejoin:round;fill:var(--muted);fill-opacity:0.1"/>
+<path d="M558 309 L559.3 306.3 L560.3 303.7 L561.1 301.2 L561.7 298.8 L562.1 296.4 L562.2 294.2 L562.1 292.1 L561.8 290.1 L561.3 288.2 L560.5 286.5 L559.6 284.9 L558.4 283.4 L557 282.1 L555.4 280.9 L553.5 279.8 L551.5 279 L549.3 278.2 L546.9 277.6 L544.3 277.2 L541.5 277 L538.6 276.9 L535.5 276.9 L532.2 277.1 L528.8 277.5 L525.3 278 L521.6 278.7 L517.9 279.6 L514 280.6 L510 281.7 L506 283 L501.9 284.4 L497.7 286 L493.5 287.7 L489.2 289.5 L484.9 291.5 L480.6 293.6 L476.3 295.8 L472 298.1 L467.8 300.5 L463.5 303 L459.3 305.5 L455.2 308.2 L451.1 311 L447.1 313.8 L443.2 316.6 L439.4 319.5 L435.7 322.5 L432.2 325.5 L428.7 328.5 L425.5 331.5 L422.3 334.6 L419.3 337.6 L416.5 340.6 L413.9 343.7 L411.4 346.7 L409.1 349.6 L407 352.5 L405.1 355.4 L403.5 358.2 L402 361 L400.7 363.7 L399.7 366.3 L398.9 368.8 L398.3 371.2 L397.9 373.6 L397.8 375.8 L397.9 377.9 L398.2 379.9 L398.7 381.8 L399.5 383.5 L400.4 385.1 L401.6 386.6 L403 387.9 L404.6 389.1 L406.5 390.2 L408.5 391 L410.7 391.8 L413.1 392.4 L415.7 392.8 L418.5 393 L421.4 393.1 L424.5 393.1 L427.8 392.9 L431.2 392.5 L434.7 392 L438.4 391.3 L442.1 390.4 L446 389.4 L450 388.3 L454 387 L458.1 385.6 L462.3 384 L466.5 382.3 L470.8 380.5 L475.1 378.5 L479.4 376.4 L483.7 374.2 L488 371.9 L492.2 369.5 L496.5 367 L500.7 364.5 L504.8 361.8 L508.9 359 L512.9 356.2 L516.8 353.4 L520.6 350.5 L524.3 347.5 L527.8 344.5 L531.3 341.5 L534.5 338.5 L537.7 335.4 L540.7 332.4 L543.5 329.4 L546.1 326.3 L548.6 323.3 L550.9 320.4 L553 317.5 L554.9 314.6 L556.5 311.8z" style="stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.14"/>
+<path d="M84 335 L136 335" class="ln" style="stroke:var(--c-apl);stroke-width:2;stroke-linejoin:round;fill:none"/>
+<path d="M402 361 L558 309" class="ln" style="stroke:var(--c-apl);stroke-width:2;stroke-linejoin:round;fill:none"/>
+<path d="M110 361 L110 309" class="ln" style="stroke:var(--good);stroke-width:2;stroke-linejoin:round;fill:none"/>
+<path d="M454 387 L506 283" class="ln" style="stroke:var(--good);stroke-width:2;stroke-linejoin:round;fill:none"/>
+<circle cx="110" cy="335" r="3" style="fill:var(--ink)"/>
+<circle cx="480" cy="335" r="3" style="fill:var(--ink)"/>
+<path d="M200 335 L330 335" class="ln" style="stroke:var(--muted);stroke-width:1.8;stroke-linejoin:round;fill:none" marker-end="url(#m10-d7-m)"/>
+<text x="265" y="321" class="t t-mono" text-anchor="middle">A = (3 1 ; 1 2)</text>
+<text x="110" y="387" class="t t-s t-mono" text-anchor="middle">x² + y² = 1</text>
+<text x="110" y="405" class="t t-s t-b" text-anchor="middle">área π</text>
+<text x="480" y="451" class="t t-s t-mono" text-anchor="middle">elipse inclinada · área 5π</text>
+<text x="480" y="235" class="t t-s t-m" text-anchor="middle">los diámetros perpendiculares van a diámetros conjugados</text>
+</svg></div><figcaption><b>La elipse como circunferencia estirada.</b> Arriba: la circunferencia unidad y la elipse de referencia <span class="math">\frac{x^2}{25}+\frac{y^2}{9}=1</span>, imagen por <span class="math">\operatorname{diag}(5,3)</span>; el área pasa de <span class="math">\pi</span> a <span class="math">15\pi</span>. Abajo: la misma circunferencia por la matriz <span class="math">\begin{pmatrix}3&amp;1\\1&amp;2\end{pmatrix}</span>, una elipse inclinada de área <span class="math">5\pi</span>. Los dos diámetros perpendiculares de la circunferencia van a dos diámetros de la elipse que ya no son perpendiculares.</figcaption></figure><div class="lab" id="10-lab-2"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Una circunferencia sometida a transformaciones afines: mira que siempre sale una elipse y nunca una parábola</h3></div><p class="hint">Mueve los dos puntos naranjas (las columnas de la matriz, adónde van <span class="math">\vec e_1</span> y <span class="math">\vec e_2</span>) o escribe sus coordenadas. La circunferencia se convierte en una elipse, y la lectura da el área <span class="math">\pi\lvert\det A\rvert</span> y el discriminante <span class="math">\delta</span> de la elipse resultante, siempre negativo. Prueba a juntar las dos columnas: el último momento antes del aplastamiento deja una elipse muy alargada, no una parábola.</p><style>
+[id="10-lab-2"] .g10b-mat{display:inline-grid;grid-template-columns:auto auto;gap:6px 8px;padding:8px 14px;border-left:3px solid var(--ink);border-right:3px solid var(--ink);border-radius:10px;justify-self:start;align-self:center}
+[id="10-lab-2"] .g10b-mat label{display:flex;align-items:center;gap:6px;font:600 .82rem var(--f-display);color:var(--muted)}
+[id="10-lab-2"] .g10b-mat input{width:4.6em;font:600 .95rem var(--f-mono);padding:5px 6px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);text-align:right}
+[id="10-lab-2"] .g10b-fila{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+</style>
+<div class="opciones">
+  <label>Transformación de partida
+    <select id="g10b-pre">
+      <option value="3,1,1,2" selected>La del capítulo: (3 1 ; 1 2)</option>
+      <option value="5,0,0,3">Estirar: diag(5, 3)</option>
+      <option value="1,0,0,1">Identidad (la circunferencia no cambia)</option>
+      <option value="r">Girar 30° (sigue siendo una circunferencia)</option>
+      <option value="1,1.5,0,1">Cizalla horizontal</option>
+      <option value="2,2,1,1.1">Columnas casi paralelas</option>
+    </select></label>
+</div>
+<div class="g10b-fila">
+  <div class="g10b-mat" role="group" aria-label="Entradas de la matriz A">
+    <label>a <input id="g10b-a" type="number" step="0.1" min="-3.5" max="3.5" value="3"></label>
+    <label>b <input id="g10b-b" type="number" step="0.1" min="-3.5" max="3.5" value="1"></label>
+    <label>c <input id="g10b-c" type="number" step="0.1" min="-3.5" max="3.5" value="1"></label>
+    <label>d <input id="g10b-d" type="number" step="0.1" min="-3.5" max="3.5" value="2"></label>
+  </div>
+  <div class="btns"><button type="button" id="g10b-ap">Casi aplastarla</button><button type="button" id="g10b-id">Volver a la circunferencia</button></div>
+</div>
+<canvas id="g10b-cv" role="img" aria-label="Plano con la circunferencia de radio uno en guiones grises con dos diámetros perpendiculares, y su imagen por la transformación afín, una elipse en azul, con las imágenes de los dos diámetros, que son dos diámetros de la elipse, y los dos ejes de la elipse en guiones. Dos puntos naranjas, en los extremos de las imágenes de los vectores e uno y e dos, se arrastran."></canvas>
+<p class="hint">Arrastra los dos puntos naranjas (adónde van e₁ y e₂) o escribe los cuatro números de la matriz. La circunferencia de radio 1 se transforma en una elipse centrada en el origen: sus dos diámetros perpendiculares van a dos diámetros que ya no lo son.</p>
+<div class="legend"><span><i style="background:var(--muted)"></i>la circunferencia y los ejes de la elipse</span><span><i style="background:var(--accent)"></i>la elipse imagen</span><span><i style="background:var(--c-apl)"></i>imagen del diámetro horizontal (T(e₁))</span><span><i style="background:var(--good)"></i>imagen del diámetro vertical (T(e₂))</span><span><i style="background:var(--warm)"></i>lo que arrastras</span></div>
+<div class="readout texto" id="g10b-out" aria-live="polite"></div></div><div class="prose"><p>Pero entonces, ¿las parábolas y las hipérbolas?</p></div><div class="enunciado enunciado-teorema" id="c10-clasificacion-afin"><p class="enunciado-t"><b>Teorema 10.13</b> <span class="nombre">(clasificación afín de las cónicas)</span></p><p>Toda cónica no degenerada es imagen afín de exactamente una de estas tres: la circunferencia <span class="math">x^2+y^2=1</span> (elipse), la parábola <span class="math">y=x^2</span> o la hipérbola <span class="math">x^2-y^2=1</span>. Dos cónicas no degeneradas son afínmente equivalentes si y solo si tienen el mismo tipo.</p></div><div class="prose"><p>La idea: el capítulo 5 deja toda cónica en forma reducida con una isometría, y un cambio de escala la lleva al modelo. Que las tres no se confunden lo dice el signo de <span class="math">\delta</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c10-clasificacion-afin">Teorema 10.13</a></summary><p><i>Existencia.</i> Por el <a class="ref" href="05-ecuacion-de-segundo-grado.html#c05-clasificacion">Teorema 5.12</a> y los cambios de ejes, una cónica no degenerada se reduce, con una isometría, a <span class="math">\frac{X^2}{a^2}+\frac{Y^2}{b^2}=1</span>, a <span class="math">\frac{X^2}{a^2}-\frac{Y^2}{b^2}=\pm1</span> o a <span class="math">Y^2=2pX</span>. La escala <span class="math">(x,y)=(X/a,Y/b)</span> lleva las dos primeras a <span class="math">x^2+y^2=1</span> y <span class="math">x^2-y^2=\pm1</span> (el signo <span class="math">-1</span> se arregla intercambiando los ejes), y <span class="math">(x,y)=(Y,\,2pX)</span> lleva la tercera a <span class="math">y=x^2</span>. Todo eso es afín.</p><p><i>Unicidad.</i> Si se cambia de variables con <span class="math">\vec x=M^{-1}(\vec x'-\vec b)</span>, la parte cuadrática de la ecuación pasa de la matriz <span class="math">N</span> a <span class="math">(M^{-1})^{\mathsf T}NM^{-1}</span>, de determinante <span class="math">\det N/(\det M)^2</span>. Como <span class="math">\delta=-4\det N</span>, resulta <span class="math">\delta'=\delta/(\det M)^2</span>: <b>el signo de <span class="math">\delta</span> no cambia</b> (tampoco que sea cero, ni que <span class="math">\Delta</span> sea o no cero). Elipse, parábola e hipérbola tienen <span class="math">\delta&lt;0</span>, <span class="math">\delta=0</span> y <span class="math">\delta&gt;0</span>, así que ninguna afín convierte una en otra. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Así, los tres invariantes del capítulo 5 bajan de categoría: <span class="math">A+C</span> cambia con cualquier cambio de escala, <span class="math">\delta</span> cambia por <span class="math">(\det M)^{-2}</span>, y solo sobreviven el signo de <span class="math">\delta</span> y el que <span class="math">\Delta</span> sea o no cero. Geométricamente se ven en el dibujo: la elipse es acotada, la parábola se escapa en una dirección y la hipérbola en dos (sus asíntotas).</p></div><figure class="fig fig-flujo" id="10-diagrama-8"><div class="lienzo"><svg viewBox="0 0 760 370" role="img" aria-label="Las tres clases afines de cónicas. Tres columnas. La primera, la elipse, representada por la circunferencia x cuadrado más y cuadrado igual a uno, con el ejemplo del curso x cuadrado sobre veinticinco más y cuadrado sobre nueve igual a uno y el cambio X igual x sobre cinco, Y igual y sobre tres; su discriminante es negativo y es acotada. La segunda, la parábola y igual x cuadrado, con el ejemplo y cuadrado igual ocho x y el cambio X, Y igual y, ocho x; discriminante cero y una dirección de escape. La tercera, la hipérbola x cuadrado menos y cuadrado igual a uno con asíntotas, con el ejemplo x cuadrado sobre dieciséis menos y cuadrado sobre nueve igual a uno y el cambio X igual x sobre cuatro, Y igual y sobre tres; discriminante positivo y dos asíntotas.">
+<text x="20" y="26" class="t t-xs t-b k-red" text-anchor="start">LAS TRES CLASES AFINES DE CÓNICAS NO DEGENERADAS</text>
+<path d="M47 112 L203 112" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M125 46 L125 178" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M175 112 L174.9 109.4 L174.7 106.8 L174.4 104.2 L173.9 101.6 L173.3 99.1 L172.6 96.5 L171.7 94.1 L170.7 91.7 L169.6 89.3 L168.3 87 L166.9 84.8 L165.5 82.6 L163.9 80.5 L162.2 78.5 L160.4 76.6 L158.5 74.8 L156.5 73.1 L154.4 71.5 L152.2 70.1 L150 68.7 L147.7 67.4 L145.3 66.3 L142.9 65.3 L140.5 64.4 L137.9 63.7 L135.4 63.1 L132.8 62.6 L130.2 62.3 L127.6 62.1 L125 62 L122.4 62.1 L119.8 62.3 L117.2 62.6 L114.6 63.1 L112.1 63.7 L109.5 64.4 L107.1 65.3 L104.7 66.3 L102.3 67.4 L100 68.7 L97.8 70.1 L95.6 71.5 L93.5 73.1 L91.5 74.8 L89.6 76.6 L87.8 78.5 L86.1 80.5 L84.5 82.6 L83.1 84.8 L81.7 87 L80.4 89.3 L79.3 91.7 L78.3 94.1 L77.4 96.5 L76.7 99.1 L76.1 101.6 L75.6 104.2 L75.3 106.8 L75.1 109.4 L75 112 L75.1 114.6 L75.3 117.2 L75.6 119.8 L76.1 122.4 L76.7 124.9 L77.4 127.5 L78.3 129.9 L79.3 132.3 L80.4 134.7 L81.7 137 L83.1 139.2 L84.5 141.4 L86.1 143.5 L87.8 145.5 L89.6 147.4 L91.5 149.2 L93.5 150.9 L95.6 152.5 L97.8 153.9 L100 155.3 L102.3 156.6 L104.7 157.7 L107.1 158.7 L109.5 159.6 L112.1 160.3 L114.6 160.9 L117.2 161.4 L119.8 161.7 L122.4 161.9 L125 162 L127.6 161.9 L130.2 161.7 L132.8 161.4 L135.4 160.9 L137.9 160.3 L140.5 159.6 L142.9 158.7 L145.3 157.7 L147.7 156.6 L150 155.3 L152.2 153.9 L154.4 152.5 L156.5 150.9 L158.5 149.2 L160.4 147.4 L162.2 145.5 L163.9 143.5 L165.5 141.4 L166.9 139.2 L168.3 137 L169.6 134.7 L170.7 132.3 L171.7 129.9 L172.6 127.5 L173.3 124.9 L173.9 122.4 L174.4 119.8 L174.7 117.2 L174.9 114.6z" style="stroke:var(--accent);stroke-width:2.6;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.14"/>
+<text x="125" y="212" class="t t-b" text-anchor="middle">elipse</text>
+<text x="125" y="234" class="t t-mono" text-anchor="middle" style="fill:var(--accent)">x² + y² = 1</text>
+<text x="125" y="270" class="t t-s t-m" text-anchor="middle">ejemplo del curso:</text>
+<text x="125" y="288" class="t t-s t-mono" text-anchor="middle">x²/25 + y²/9 = 1</text>
+<text x="125" y="308" class="t t-s t-mono" text-anchor="middle">(X, Y) = (x/5, y/3)</text>
+<text x="125" y="340" class="t t-s t-b" text-anchor="middle">δ &lt; 0 · acotada</text>
+<path d="M302 112 L458 112" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M380 46 L380 178" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M324.8 85.8 L327.1 91.2 L329.4 96.3 L331.7 101.3 L334 106 L336.3 110.5 L338.6 114.7 L340.9 118.8 L343.2 122.6 L345.5 126.1 L347.8 129.5 L350.1 132.6 L352.4 135.4 L354.7 138.1 L357 140.5 L359.3 142.7 L361.6 144.6 L363.9 146.4 L366.2 147.9 L368.5 149.1 L370.8 150.2 L373.1 151 L375.4 151.5 L377.7 151.9 L380 152 L382.3 151.9 L384.6 151.5 L386.9 151 L389.2 150.2 L391.5 149.1 L393.8 147.9 L396.1 146.4 L398.4 144.6 L400.7 142.7 L403 140.5 L405.3 138.1 L407.6 135.4 L409.9 132.6 L412.2 129.5 L414.5 126.1 L416.8 122.6 L419.1 118.8 L421.4 114.7 L423.7 110.5 L426 106 L428.3 101.3 L430.6 96.3 L432.9 91.2 L435.2 85.8" style="stroke:var(--accent);stroke-width:2.6;stroke-linejoin:round;fill:none"/>
+<text x="380" y="212" class="t t-b" text-anchor="middle">parábola</text>
+<text x="380" y="234" class="t t-mono" text-anchor="middle" style="fill:var(--accent)">y = x²</text>
+<text x="380" y="270" class="t t-s t-m" text-anchor="middle">ejemplo del curso:</text>
+<text x="380" y="288" class="t t-s t-mono" text-anchor="middle">y² = 8x</text>
+<text x="380" y="308" class="t t-s t-mono" text-anchor="middle">(X, Y) = (y, 8x)</text>
+<text x="380" y="340" class="t t-s t-b" text-anchor="middle">δ = 0 · una dirección de escape</text>
+<path d="M557 112 L713 112" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M635 46 L635 178" class="ln" style="stroke:var(--line);stroke-width:1.1;stroke-linejoin:round;fill:none"/>
+<path d="M700.2 166.3 L697.5 163.1 L695.1 160.1 L692.7 157.1 L690.6 154.3 L688.5 151.6 L686.6 149 L684.8 146.4 L683.1 144 L681.6 141.6 L680.2 139.3 L678.9 137.1 L677.7 134.9 L676.6 132.8 L675.6 130.8 L674.7 128.8 L673.9 126.8 L673.2 124.9 L672.6 123 L672.1 121.1 L671.7 119.2 L671.4 117.4 L671.2 115.6 L671 113.8 L671 112 L671 110.2 L671.2 108.4 L671.4 106.6 L671.7 104.8 L672.1 102.9 L672.6 101 L673.2 99.1 L673.9 97.2 L674.7 95.2 L675.6 93.2 L676.6 91.2 L677.7 89.1 L678.9 86.9 L680.2 84.7 L681.6 82.4 L683.1 80 L684.8 77.6 L686.6 75 L688.5 72.4 L690.6 69.7 L692.7 66.9 L695.1 63.9 L697.5 60.9 L700.2 57.7" style="stroke:var(--accent);stroke-width:2.6;stroke-linejoin:round;fill:none"/>
+<path d="M569.8 166.3 L572.5 163.1 L574.9 160.1 L577.3 157.1 L579.4 154.3 L581.5 151.6 L583.4 149 L585.2 146.4 L586.9 144 L588.4 141.6 L589.8 139.3 L591.1 137.1 L592.3 134.9 L593.4 132.8 L594.4 130.8 L595.3 128.8 L596.1 126.8 L596.8 124.9 L597.4 123 L597.9 121.1 L598.3 119.2 L598.6 117.4 L598.8 115.6 L599 113.8 L599 112 L599 110.2 L598.8 108.4 L598.6 106.6 L598.3 104.8 L597.9 102.9 L597.4 101 L596.8 99.1 L596.1 97.2 L595.3 95.2 L594.4 93.2 L593.4 91.2 L592.3 89.1 L591.1 86.9 L589.8 84.7 L588.4 82.4 L586.9 80 L585.2 77.6 L583.4 75 L581.5 72.4 L579.4 69.7 L577.3 66.9 L574.9 63.9 L572.5 60.9 L569.8 57.7" style="stroke:var(--accent);stroke-width:2.6;stroke-linejoin:round;fill:none"/>
+<path d="M567 180 L703 44" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;stroke-dasharray:4 4;fill:none"/>
+<path d="M567 44 L703 180" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;stroke-dasharray:4 4;fill:none"/>
+<text x="635" y="212" class="t t-b" text-anchor="middle">hipérbola</text>
+<text x="635" y="234" class="t t-mono" text-anchor="middle" style="fill:var(--accent)">x² − y² = 1</text>
+<text x="635" y="270" class="t t-s t-m" text-anchor="middle">ejemplo del curso:</text>
+<text x="635" y="288" class="t t-s t-mono" text-anchor="middle">x²/16 − y²/9 = 1</text>
+<text x="635" y="308" class="t t-s t-mono" text-anchor="middle">(X, Y) = (x/4, y/3)</text>
+<text x="635" y="340" class="t t-s t-b" text-anchor="middle">δ &gt; 0 · dos asíntotas</text>
+</svg></div><figcaption><b>Las tres clases afines.</b> Cada cónica de referencia del curso se lleva con un cambio de coordenadas afín a su modelo: la elipse <span class="math">\frac{x^2}{25}+\frac{y^2}{9}=1</span> a la circunferencia, la parábola <span class="math">y^2=8x</span> a <span class="math">y=x^2</span> y la hipérbola <span class="math">\frac{x^2}{16}-\frac{y^2}{9}=1</span> a <span class="math">x^2-y^2=1</span>. El signo de <span class="math">\delta</span> las separa y nada afín las mezcla.</figcaption></figure></section>
+<section><h2>El grupo afín en dimensión tres</h2><div class="prose"><p>Todo lo anterior se repite en el espacio, con una dimensión más. Una <b>transformación afín del espacio</b> (<i>affine transformation of space</i>) es <span class="math">f(\vec x)=A\vec x+\vec b</span> con <span class="math">A</span> de <span class="math">3\times3</span> y <span class="math">\det A\ne0</span>; el grupo es <span class="math">\operatorname{Af}(3)</span>.</p></div><div class="enunciado enunciado-teorema" id="c10-af3"><p class="enunciado-t"><b>Teorema 10.14</b> <span class="nombre">(el grupo afín del espacio)</span></p><p>(a) Dados cuatro puntos no coplanares <span class="math">P_0,\dots,P_3</span> y otros cuatro <span class="math">Q_0,\dots,Q_3</span>, hay una única afín con <span class="math">f(P_i)=Q_i</span>. (b) Una afín del espacio conserva rectas, planos, el paralelismo (de rectas y de planos) y la razón simple. (c) Multiplica todos los volúmenes por <span class="math">\lvert\det A\rvert</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c10-af3">Teorema 10.14</a></summary><p><i>(a)</i> Igual que en el plano: se llevan los vectores <span class="math">P_i-P_0</span> (<span class="math">i=1,2,3</span>) a <span class="math">Q_i-Q_0</span>, lo que fija <span class="math">A=VU^{-1}</span> con <span class="math">U,V</span> las matrices <span class="math">3\times3</span> de esas columnas (invertibles por no ser coplanares), y <span class="math">\vec b=Q_0-AP_0</span>. <i>(b)</i> Un plano es <span class="math">\{P+s\vec u+t\vec v\}</span> y <span class="math">f(P+s\vec u+t\vec v)=f(P)+s\,A\vec u+t\,A\vec v</span>, otro plano; el resto es como en el <a class="ref" href="#c10-invariantes">Teorema 10.6</a>. <i>(c)</i> El volumen del paralelepípedo de aristas <span class="math">\vec u,\vec v,\vec w</span> es <span class="math">\lvert[\vec u,\vec v,\vec w]\rvert=\lvert\det(\vec u\ \ \vec v\ \ \vec w)\rvert</span> (<a class="ref" href="06-vectores-en-el-espacio.html#c06-mixto">Definición 6.6</a>), y las aristas imagen <span class="math">A\vec u,A\vec v,A\vec w</span> dan <span class="math">\det A\cdot\det(\vec u\ \ \vec v\ \ \vec w)</span>, por la misma propiedad del determinante del producto, ahora de <span class="math">3\times3</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Con las columnas <span class="math">\vec e_1\mapsto(2,0,0)</span>, <span class="math">\vec e_2\mapsto(1,1,0)</span> y <span class="math">\vec e_3\mapsto(0,1,1)</span>, <span class="math">\det A=2</span>: el cubo unitario (volumen <span class="math">1</span>) pasa a un paralelepípedo de volumen <span class="math">2</span>, y el tetraedro <span class="math">O\,\vec e_1\,\vec e_2\,\vec e_3</span> (volumen <span class="math">\tfrac16</span>) a uno de <span class="math">\tfrac13</span>.</p></div><figure class="fig fig-esquema" id="10-diagrama-9"><div class="lienzo"><svg viewBox="0 0 760 340" role="img" aria-label="Una afín del espacio. A la izquierda, el cubo unitario con el tetraedro de vértices el origen y los tres vectores de la base, de volúmenes uno y un sexto. En el centro, la imagen por la matriz de columnas dos cero cero, uno uno cero, y cero uno uno: un paralelepípedo de volumen dos con el tetraedro imagen de volumen un tercio. A la derecha, el determinante, dos, y los volúmenes antes y después.">
+<defs><marker id="m10-d9-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-red" text-anchor="start">UNA AFÍN DEL ESPACIO MULTIPLICA LOS VOLÚMENES POR |det A|</text>
+<path d="M50 276 L81.9 255.5" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M50 276 L50 200" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M50 276 L126 276" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M81.9 255.5 L81.9 179.5" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M81.9 255.5 L157.9 255.5" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M50 200 L81.9 179.5" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M50 200 L126 200" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M81.9 179.5 L157.9 179.5" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M126 276 L157.9 255.5" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M126 276 L126 200" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M157.9 255.5 L157.9 179.5" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M126 200 L157.9 179.5" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M50 276 L126 276 L50 200z" style="stroke:var(--accent);stroke-width:2.2;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.09"/>
+<path d="M50 276 L126 276 L81.9 255.5z" style="stroke:var(--accent);stroke-width:2.2;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.09"/>
+<path d="M50 276 L50 200 L81.9 255.5z" style="stroke:var(--accent);stroke-width:2.2;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.09"/>
+<path d="M126 276 L50 200 L81.9 255.5z" style="stroke:var(--accent);stroke-width:2.2;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.09"/>
+<circle cx="50" cy="276" r="3.5" style="fill:var(--accent)"/>
+<text x="32" y="292" class="t t-b" text-anchor="start">O</text>
+<circle cx="126" cy="276" r="3.5" style="fill:var(--accent)"/>
+<text x="134" y="292" class="t t-b" text-anchor="start">e₁</text>
+<circle cx="50" cy="200" r="3.5" style="fill:var(--accent)"/>
+<text x="24" y="204" class="t t-b" text-anchor="start">e₂</text>
+<circle cx="81.9" cy="255.5" r="3.5" style="fill:var(--accent)"/>
+<text x="53.9" y="257.5" class="t t-b" text-anchor="start">e₃</text>
+<path d="M300 276 L331.9 179.5" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M300 276 L376 200" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M300 276 L452 276" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M331.9 179.5 L407.9 103.5" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M331.9 179.5 L483.9 179.5" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M376 200 L407.9 103.5" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M376 200 L528 200" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M407.9 103.5 L559.9 103.5" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M452 276 L483.9 179.5" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M452 276 L528 200" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M483.9 179.5 L559.9 103.5" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M528 200 L559.9 103.5" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;fill:none"/>
+<path d="M300 276 L452 276 L376 200z" style="stroke:var(--accent);stroke-width:2.2;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.09"/>
+<path d="M300 276 L452 276 L331.9 179.5z" style="stroke:var(--accent);stroke-width:2.2;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.09"/>
+<path d="M300 276 L376 200 L331.9 179.5z" style="stroke:var(--accent);stroke-width:2.2;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.09"/>
+<path d="M452 276 L376 200 L331.9 179.5z" style="stroke:var(--accent);stroke-width:2.2;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.09"/>
+<circle cx="300" cy="276" r="3.5" style="fill:var(--accent)"/>
+<text x="282" y="292" class="t t-b" text-anchor="start">O</text>
+<circle cx="452" cy="276" r="3.5" style="fill:var(--accent)"/>
+<text x="460" y="292" class="t t-b" text-anchor="start">Ae₁</text>
+<circle cx="376" cy="200" r="3.5" style="fill:var(--accent)"/>
+<text x="386" y="194" class="t t-b" text-anchor="start">Ae₂</text>
+<circle cx="331.9" cy="179.5" r="3.5" style="fill:var(--accent)"/>
+<text x="297.9" y="175.5" class="t t-b" text-anchor="start">Ae₃</text>
+<path d="M172 210 L262 210" class="ln" style="stroke:var(--muted);stroke-width:1.8;stroke-linejoin:round;fill:none" marker-end="url(#m10-d9-m)"/>
+<text x="217" y="196" class="t t-b t-mono" text-anchor="middle">f</text>
+<text x="600" y="76" class="t t-mono k-red" text-anchor="start">det A = 2</text>
+<text x="600" y="112" class="t t-s t-b" text-anchor="start">cubo</text>
+<text x="600" y="130" class="t t-s t-mono" text-anchor="start">volumen 1 → 2</text>
+<text x="600" y="164" class="t t-s t-b" text-anchor="start">tetraedro</text>
+<text x="600" y="182" class="t t-s t-mono" text-anchor="start">volumen 1/6 → 1/3</text>
+<text x="600" y="220" class="t t-s" text-anchor="start">Las aristas paralelas</text>
+<text x="600" y="236" class="t t-s" text-anchor="start">siguen paralelas.</text>
+<text x="600" y="262" class="t t-s t-m" text-anchor="start">Cuatro puntos no</text>
+<text x="600" y="278" class="t t-s t-m" text-anchor="start">coplanares fijan f.</text>
+<text x="40" y="322" class="t t-s t-mono" text-anchor="start">A: e₁ ↦ (2, 0, 0),  e₂ ↦ (1, 1, 0),  e₃ ↦ (0, 1, 1)</text>
+</svg></div><figcaption><b>Una afín del espacio.</b> El cubo unitario y su imagen, un paralelepípedo, con el tetraedro de vértices <span class="math">O</span>, <span class="math">\vec e_1</span>, <span class="math">\vec e_2</span> y <span class="math">\vec e_3</span> y su imagen. Las aristas paralelas siguen paralelas y todos los volúmenes se duplican (<span class="math">\det A=2</span>).</figcaption></figure><div class="prose"><p>Como en el plano, la esfera es la imagen «redonda» y todo elipsoide es su imagen: <span class="math">\frac{x^2}{a^2}+\frac{y^2}{b^2}+\frac{z^2}{c^2}=1</span> es la esfera unidad bajo <span class="math">\operatorname{diag}(a,b,c)</span>, de determinante <span class="math">abc</span>, y su volumen es <span class="math">\tfrac43\pi\cdot abc</span>, sin integrales. La lista completa de las cuádricas se ordena por esta vía en el <a href="11-geometria-proyectiva.html">capítulo 11</a>. Las isometrías y semejanzas del espacio (<span class="math">O(3)</span> y <span class="math">SO(3)</span> en el <a href="09-isometrias.html">capítulo 9</a>) son subgrupos de <span class="math">\operatorname{Af}(3)</span> como en el plano.</p></div></section>
+<section><h2>La idea de Klein (1872): una geometría es un grupo y sus invariantes</h2><div class="prose"><p>En 1872, Felix Klein, de 23 años, asumía una cátedra en la Universidad de Erlangen con un programa para ordenar las geometrías que habían ido apareciendo (la euclidiana, la afín, la proyectiva y otras). Su respuesta se conoce como <b>Programa de Erlangen</b> (<i>Erlangen Program</i>).</p></div><div class="enunciado enunciado-definicion" id="c10-klein"><p class="enunciado-t"><b>Definición 10.15</b> <span class="nombre">(la idea de Klein)</span></p><p>Una <b>geometría</b> es el estudio de las propiedades de las figuras que no cambian bajo un grupo <span class="math">G</span> de transformaciones: los <b>invariantes</b> de <span class="math">G</span>. Dos figuras son <i>iguales</i> para esa geometría si una es imagen de la otra por una transformación de <span class="math">G</span>.</p></div><div class="prose"><p>Cada capítulo de esta parte ha sido una entrada de esa tabla. Las filas son propiedades y las columnas, grupos de menor a mayor (el último se estudia en el <a href="11-geometria-proyectiva.html">capítulo 11</a>):</p><div class="tbl"><table><thead><tr><th>Propiedad</th><th><span class="math">\operatorname{Is}(2)</span></th><th><span class="math">\operatorname{Sim}(2)</span></th><th><span class="math">\operatorname{Af}(2)</span></th><th><span class="math">PGL(3,\mathbb R)</span></th></tr></thead><tbody><tr><td>Distancia</td><td>sí</td><td>no</td><td>no</td><td>no</td></tr><tr><td>Ángulo</td><td>sí</td><td>sí</td><td>no</td><td>no</td></tr><tr><td>Razón entre longitudes cualesquiera</td><td>sí</td><td>sí</td><td>no</td><td>no</td></tr><tr><td>Área</td><td>sí</td><td>no (se multiplica por <span class="math">k^2</span>)</td><td>no (por <span class="math">\lvert\det A\rvert</span>)</td><td>no</td></tr><tr><td>Razón entre áreas</td><td>sí</td><td>sí</td><td>sí</td><td>no</td></tr><tr><td>Paralelismo</td><td>sí</td><td>sí</td><td>sí</td><td>no</td></tr><tr><td>Colinealidad</td><td>sí</td><td>sí</td><td>sí</td><td>sí</td></tr><tr><td>Razón simple</td><td>sí</td><td>sí</td><td>sí</td><td>no</td></tr><tr><td>Razón doble (<i>cross-ratio</i>, el invariante de cuatro puntos del <a href="11-geometria-proyectiva.html">capítulo 11</a>)</td><td>sí</td><td>sí</td><td>sí</td><td>sí</td></tr></tbody></table></div><p>Se lee por columnas: al ensanchar el grupo, la lista de invariantes se acorta, y a cambio hay menos figuras distintas. Con <span class="math">\operatorname{Is}(2)</span> dos triángulos son iguales si tienen los mismos tres lados; con <span class="math">\operatorname{Sim}(2)</span>, si tienen los mismos ángulos; con <span class="math">\operatorname{Af}(2)</span> todos los triángulos son uno solo (<a class="ref" href="#c10-tres-puntos">Teorema 10.4</a>). Con <span class="math">\operatorname{Af}(2)</span> hay tres cónicas; con <span class="math">PGL(3,\mathbb R)</span> habrá una.</p></div><div class="lab" id="10-lab-4"><div class="lab-title"><span class="tag">Laboratorio</span><h3>La jerarquía de Klein: elige un grupo (isometrías, semejanzas o afín) y una propiedad (distancia, ángulo, paralelismo, razón de áreas), predice si se conserva y mira a la página comprobarlo</h3></div><p class="hint">Elige un grupo y una propiedad y apuesta si se conserva (con «Apuesto: se conserva» o «Apuesto: no se conserva»): la página aplica una transformación al azar de ese grupo (con semilla visible) al triángulo de referencia y mide la propiedad antes y después. Cada resultado llena una casilla de la tabla de Klein.</p><style>
+[id="10-lab-4"] .g10d-par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+[id="10-lab-4"] .g10d-par canvas{min-width:0}
+[id="10-lab-4"] .g10d-tit{font:700 .86rem var(--f-display);margin:0 0 4px}
+[id="10-lab-4"] .g10d-sem{width:5em;font:600 .95rem var(--f-mono);padding:5px 6px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);text-align:right}
+[id="10-lab-4"] .g10d-tw{overflow-x:auto;max-width:100%}
+[id="10-lab-4"] table.g10d-t{border-collapse:collapse;font:600 .82rem var(--f-display);min-width:560px;width:100%}
+[id="10-lab-4"] .g10d-t th,[id="10-lab-4"] .g10d-t td{border:1px solid var(--line);padding:5px 8px;text-align:center}
+[id="10-lab-4"] .g10d-t th{background:var(--card);color:var(--muted)}
+[id="10-lab-4"] .g10d-t th:first-child{text-align:left}
+[id="10-lab-4"] .g10d-t td.s{background:var(--good-soft);color:var(--ink)}
+[id="10-lab-4"] .g10d-t td.n{background:var(--warm-soft);color:var(--ink)}
+[id="10-lab-4"] .g10d-t td.q{color:var(--muted)}
+[id="10-lab-4"] .g10d-t td.sel{outline:2px solid var(--accent);outline-offset:-2px}
+@media (max-width:640px){[id="10-lab-4"] .g10d-par{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="opciones">
+  <label>Grupo de transformaciones
+    <select id="g10d-g">
+      <option value="0">Isometrías</option>
+      <option value="1">Semejanzas</option>
+      <option value="2" selected>Afines</option>
+    </select></label>
+  <label>Propiedad
+    <select id="g10d-p">
+      <option value="0">Distancia (AB)</option>
+      <option value="1">Ángulo (en B)</option>
+      <option value="2">Longitudes (AB / BC)</option>
+      <option value="3">Área (de ABC)</option>
+      <option value="4" selected>Paralelismo (segmento medio y AB)</option>
+      <option value="5">Razón entre áreas (medio y ABC)</option>
+      <option value="6">Razón simple (A, B; E)</option>
+    </select></label>
+  <label>Semilla (la misma semilla da la misma transformación)
+    <input id="g10d-s" class="g10d-sem" type="number" min="1" max="999" step="1" value="1"></label>
+</div>
+<div class="btns"><button type="button" id="g10d-si">Apuesto: se conserva</button><button type="button" id="g10d-no">Apuesto: no se conserva</button><button type="button" id="g10d-otra">Otra transformación</button><button type="button" id="g10d-todo">Ver toda la tabla</button></div>
+<div class="g10d-par">
+  <div><p class="g10d-tit">Antes</p><canvas id="g10d-c1" role="img" aria-label="Triángulo de referencia ABC en guiones grises con el segmento que une los puntos medios de BC y CA y el punto E sobre el lado AB."></canvas></div>
+  <div><p class="g10d-tit" id="g10d-t2">Después</p><canvas id="g10d-c2" role="img" aria-label="La misma escala con el triángulo de referencia en guiones grises y su imagen por una transformación al azar del grupo elegido, en azul, con el segmento medio y el punto E imagen."></canvas></div>
+</div>
+<p class="hint">Elige un grupo y una propiedad y apuesta si se conserva. La página aplica al triángulo una transformación al azar de ese grupo y mide la propiedad antes y después. Cada resultado llena una casilla de la tabla de abajo, que es la tabla de Klein.</p>
+<div class="legend"><span><i style="background:var(--muted)"></i>el triángulo original</span><span><i style="background:var(--accent)"></i>su imagen</span><span><i style="background:var(--good)"></i>el segmento medio y el punto E</span></div>
+<div class="readout texto" id="g10d-out" aria-live="polite"></div>
+<div class="g10d-tw"><table class="g10d-t" id="g10d-tabla"></table></div></div><div class="prose"><p><b>La estadística.</b> Cuando se cambian las unidades de una variable (metros por centímetros) o se combinan varias con una matriz, los datos sufren una transformación afín. La distancia ordinaria entre dos observaciones cambia con esos cambios; la de Mahalanobis (<i>Mahalanobis distance</i>), que usa la matriz de covarianzas de los datos, no. Eso es la idea de Klein aplicada: el grupo de los cambios de medida elige la geometría que le conviene a los datos. Se desarrolla en <a href="https://aaramirez.github.io/mate-multivariante/temario.html" target="_blank" rel="noopener">Análisis multivariante</a>.</p></div><div class="ml"><b>En la práctica</b><p><b>Afines en la pantalla, en el mapa y en la IA.</b> En CSS (<i>Cascading Style Sheets</i>, hojas de estilo en cascada) y en SVG (<i>Scalable Vector Graphics</i>, gráficos vectoriales escalables), <code>matrix(a, b, c, d, e, f)</code> es exactamente una afín (los seis números de las dos secciones, parte lineal y traslación), y los motores de videojuegos y de interfaces la usan para mover, girar, escalar e inclinar cada elemento. En bibliotecas de visión por computador, enderezar o alinear una imagen es calcular la afín que lleva tres puntos de una imagen a sus tres correspondientes en otra, como en el <a class="ref" href="#c10-tres-puntos">Teorema 10.4</a>. Para ampliar un conjunto de fotos de entrenamiento, los sistemas de aprendizaje automático (<i>machine learning</i>) aplican afines al azar. En cartografía, un mapa escaneado se georreferencia con un archivo de seis números (el <i>world file</i>) que es una afín de píxeles a coordenadas del terreno; y en imagen médica, se alinean dos tomografías del mismo paciente con una afín antes de compararlas.</p></div><div class="practica"><div class="practica-title"><span class="tag">En la terminal</span><h3>Aplicar una afín al azar a un polígono con NumPy y mirar qué razones se conservan</h3></div><p>Vas a aplicar una transformación afín al azar a un hexágono y a comparar, antes y después, las razones entre áreas de triángulos, las razones de longitudes sobre una recta y sobre rectas distintas, un ángulo, el paralelismo y un punto medio. Necesitas Python 3.10 o más reciente. Las prácticas de Python del curso usan una misma carpeta, <code>geometria</code>: si ya hiciste la práctica del capítulo 3, entra a la carpeta y activa el entorno; si no, los comandos de abajo la crean.</p><div class="cmds"><div class="cmd-tabs" role="tablist" aria-label="Sistema operativo"><button type="button" role="tab" data-so="win">Windows</button><button type="button" role="tab" data-so="mac linux">macOS y Linux</button></div><div class="cmd-panel" role="tabpanel" data-so="win"><div class="cmd-l"><code>mkdir $HOME\geometria</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>cd $HOME\geometria</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>python -m venv .venv</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>.venv\Scripts\activate</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>pip install numpy sympy matplotlib</code><button type="button" class="copiar">Copiar</button></div></div><div class="cmd-panel" role="tabpanel" data-so="mac linux"><div class="cmd-l"><code>mkdir -p ~/geometria</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>cd ~/geometria</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>python3 -m venv .venv</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>source .venv/bin/activate</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>pip install numpy sympy matplotlib</code><button type="button" class="copiar">Copiar</button></div></div></div><ol class="steps"><li><span>Guarda este programa como <code>afin.py</code> dentro de <code>geometria</code>.</span></li></ol><div class="code-copia code-lineas"><pre tabindex="0"><code><span class="ln">"""Una transformación afín al azar sobre un polígono: qué razones se conservan.</span>
+<span class="ln"></span>
+<span class="ln">Uso: python afin.py</span>
+<span class="ln">"""</span>
+<span class="ln">import numpy as np</span>
+<span class="ln"></span>
+<span class="ln">np.set_printoptions(precision=3, suppress=True)</span>
+<span class="ln">rng = np.random.default_rng(4)</span>
+<span class="ln"></span>
+<span class="ln"># Un hexágono con lados opuestos paralelos, un vértice por columna</span>
+<span class="ln">P = np.array([[0, 4, 6, 4, 0, -2],</span>
+<span class="ln">              [0, 0, 3, 6, 6, 3]], dtype=float)</span>
+<span class="ln"></span>
+<span class="ln"># Una transformación afín al azar: x -&gt; A x + b, con det A distinto de 0</span>
+<span class="ln">while True:</span>
+<span class="ln">    A = rng.uniform(-2, 2, (2, 2))</span>
+<span class="ln">    if abs(np.linalg.det(A)) &gt; 0.5:</span>
+<span class="ln">        break</span>
+<span class="ln">b = rng.uniform(-3, 3, (2, 1))</span>
+<span class="ln">Q = A @ P + b  # la imagen de cada vértice</span>
+<span class="ln"></span>
+<span class="ln">print("A =\n", A, "\nb =", b.ravel(), "\ndet A =", round(np.linalg.det(A), 3))</span>
+<span class="ln"></span>
+<span class="ln"></span>
+<span class="ln">def area(p, q, r):</span>
+<span class="ln">    """Área (sin signo) del triángulo pqr."""</span>
+<span class="ln">    return 0.5 * abs((q[0] - p[0]) * (r[1] - p[1]) - (r[0] - p[0]) * (q[1] - p[1]))</span>
+<span class="ln"></span>
+<span class="ln"></span>
+<span class="ln">def largo(p, q):</span>
+<span class="ln">    return float(np.hypot(*(q - p)))</span>
+<span class="ln"></span>
+<span class="ln"></span>
+<span class="ln"># 1. Áreas: los cuatro triángulos que salen del vértice 0</span>
+<span class="ln">print("\nÁrea de cada triángulo (0, i, i+1):")</span>
+<span class="ln">antes = [area(P[:, 0], P[:, i], P[:, i + 1]) for i in range(1, 5)]</span>
+<span class="ln">despues = [area(Q[:, 0], Q[:, i], Q[:, i + 1]) for i in range(1, 5)]</span>
+<span class="ln">for i, (a, d) in enumerate(zip(antes, despues), start=1):</span>
+<span class="ln">    print(f"  triángulo {i}: antes {a:6.2f}   después {d:6.2f}   cociente {d / a:5.2f}")</span>
+<span class="ln">print("  |det A| =", round(abs(np.linalg.det(A)), 2))</span>
+<span class="ln">print("  razón del triángulo 2 al 1:", round(antes[1] / antes[0], 3), "-&gt;", round(despues[1] / despues[0], 3))</span>
+<span class="ln"></span>
+<span class="ln"># 2. Razones de longitudes sobre una misma recta: cuatro puntos de la diagonal 0-3</span>
+<span class="ln">t = np.array([0.0, 0.25, 0.5, 1.0])</span>
+<span class="ln">R = P[:, [0]] + (P[:, [3]] - P[:, [0]]) * t  # cuatro puntos alineados, uno por columna</span>
+<span class="ln">S = A @ R + b</span>
+<span class="ln">print("\nSobre una misma recta (cuatro puntos alineados):")</span>
+<span class="ln">for (i, j), (k, l) in [((0, 1), (1, 3)), ((0, 2), (2, 3))]:</span>
+<span class="ln">    r0 = largo(R[:, i], R[:, j]) / largo(R[:, k], R[:, l])</span>
+<span class="ln">    r1 = largo(S[:, i], S[:, j]) / largo(S[:, k], S[:, l])</span>
+<span class="ln">    print(f"  longitud {i}{j} / longitud {k}{l}: antes {r0:.3f}   después {r1:.3f}")</span>
+<span class="ln"></span>
+<span class="ln"></span>
+<span class="ln">def razon_simple(X, i, j, k):</span>
+<span class="ln">    """(A,B;C) = (c - a)/(b - c), con las abscisas medidas sobre la recta desde el punto 0."""</span>
+<span class="ln">    d = X[:, 3] - X[:, 0]</span>
+<span class="ln">    s = lambda m: float((X[:, m] - X[:, 0]) @ d / (d @ d))</span>
+<span class="ln">    return (s(k) - s(i)) / (s(j) - s(k))</span>
+<span class="ln"></span>
+<span class="ln"></span>
+<span class="ln">print("  razón simple (A,B;C) con A=0, B=3, C=1:",</span>
+<span class="ln">      round(razon_simple(R, 0, 3, 1), 3), "-&gt;", round(razon_simple(S, 0, 3, 1), 3))</span>
+<span class="ln"></span>
+<span class="ln"># 3. Rectas distintas: longitudes y ángulos</span>
+<span class="ln">print("\nSobre rectas distintas:")</span>
+<span class="ln">print("  lado 01 / lado 12:", round(largo(P[:, 0], P[:, 1]) / largo(P[:, 1], P[:, 2]), 3),</span>
+<span class="ln">      "-&gt;", round(largo(Q[:, 0], Q[:, 1]) / largo(Q[:, 1], Q[:, 2]), 3))</span>
+<span class="ln"></span>
+<span class="ln"></span>
+<span class="ln">def angulo(X, i, j, k):</span>
+<span class="ln">    u, v = X[:, i] - X[:, j], X[:, k] - X[:, j]</span>
+<span class="ln">    return np.degrees(np.arccos(u @ v / (np.linalg.norm(u) * np.linalg.norm(v))))</span>
+<span class="ln"></span>
+<span class="ln"></span>
+<span class="ln">print("  ángulo en el vértice 1:", round(angulo(P, 0, 1, 2), 1), "-&gt;", round(angulo(Q, 0, 1, 2), 1))</span>
+<span class="ln"></span>
+<span class="ln"></span>
+<span class="ln"># 4. Paralelismo y punto medio: lados opuestos y centro del hexágono</span>
+<span class="ln">def cruz(u, v):</span>
+<span class="ln">    return u[0] * v[1] - u[1] * v[0]</span>
+<span class="ln"></span>
+<span class="ln"></span>
+<span class="ln">print("\nLados opuestos 01 y 43 (producto cruzado 0 = paralelos):")</span>
+<span class="ln">print("  antes:", round(cruz(P[:, 1] - P[:, 0], P[:, 3] - P[:, 4]), 6),</span>
+<span class="ln">      "  después:", round(cruz(Q[:, 1] - Q[:, 0], Q[:, 3] - Q[:, 4]), 6))</span>
+<span class="ln">centro = P.mean(axis=1, keepdims=True)</span>
+<span class="ln">print("Imagen del centro:", (A @ centro + b).ravel(), "  punto medio de los vértices 0 y 3 de la imagen:",</span>
+<span class="ln">      ((Q[:, 0] + Q[:, 3]) / 2))</span></code></pre><button type="button" class="ver-todo" aria-expanded="false">Ver las 88 líneas</button><button type="button" class="copiar copiar-todo">Copiar</button></div><ol class="steps" start="2" style="counter-reset:st 1"><li><span>Córrelo:</span></li></ol><div class="cmds"><div class="cmd-tabs" role="tablist" aria-label="Sistema operativo"><button type="button" role="tab" data-so="win">Windows</button><button type="button" role="tab" data-so="mac linux">macOS y Linux</button></div><div class="cmd-panel" role="tabpanel" data-so="win"><div class="cmd-l"><code>python afin.py</code><button type="button" class="copiar">Copiar</button></div></div><div class="cmd-panel" role="tabpanel" data-so="mac linux"><div class="cmd-l"><code>python3 afin.py</code><button type="button" class="copiar">Copiar</button></div></div></div><p>En esta máquina, la salida fue:</p><div class="code-copia code-lineas"><pre tabindex="0"><code><span class="ln">A =</span>
+<span class="ln"> [[ 1.772  0.045]</span>
+<span class="ln"> [ 1.905 -1.677]] </span>
+<span class="ln">b = [ 0.644 -0.741] </span>
+<span class="ln">det A = -3.058</span>
+<span class="ln"></span>
+<span class="ln">Área de cada triángulo (0, i, i+1):</span>
+<span class="ln">  triángulo 1: antes   6.00   después  18.35   cociente  3.06</span>
+<span class="ln">  triángulo 2: antes  12.00   después  36.69   cociente  3.06</span>
+<span class="ln">  triángulo 3: antes  12.00   después  36.69   cociente  3.06</span>
+<span class="ln">  triángulo 4: antes   6.00   después  18.35   cociente  3.06</span>
+<span class="ln">  |det A| = 3.06</span>
+<span class="ln">  razón del triángulo 2 al 1: 2.0 -&gt; 2.0</span>
+<span class="ln"></span>
+<span class="ln">Sobre una misma recta (cuatro puntos alineados):</span>
+<span class="ln">  longitud 01 / longitud 13: antes 0.333   después 0.333</span>
+<span class="ln">  longitud 02 / longitud 23: antes 1.000   después 1.000</span>
+<span class="ln">  razón simple (A,B;C) con A=0, B=3, C=1: 0.333 -&gt; 0.333</span>
+<span class="ln"></span>
+<span class="ln">Sobre rectas distintas:</span>
+<span class="ln">  lado 01 / lado 12: 1.109 -&gt; 2.684</span>
+<span class="ln">  ángulo en el vértice 1: 123.7 -&gt; 114.6</span>
+<span class="ln"></span>
+<span class="ln">Lados opuestos 01 y 43 (producto cruzado 0 = paralelos):</span>
+<span class="ln">  antes: 0.0   después: 0.0</span>
+<span class="ln">Imagen del centro: [ 4.325 -1.961]   punto medio de los vértices 0 y 3 de la imagen: [ 4.325 -1.961]</span></code></pre><button type="button" class="ver-todo" aria-expanded="false">Ver las 26 líneas</button><button type="button" class="copiar copiar-todo">Copiar</button></div><p><b>Qué observar:</b> el cociente entre el área de la imagen y la del triángulo original es el mismo número, <span class="math">\lvert\det A\rvert\approx3{,}06</span>, así que la razón entre las áreas de dos triángulos no cambia (<span class="math">2{,}0\to2{,}0</span>). Sobre la diagonal, las razones de longitudes (<span class="math">\tfrac13</span> y <span class="math">1</span>) y la razón simple se conservan, el centro del hexágono sigue siendo el punto medio de la diagonal y los lados opuestos siguen paralelos. En cambio, el cociente entre las longitudes de dos lados que no están en la misma recta pasa de <span class="math">1{,}109</span> a <span class="math">2{,}684</span> y el ángulo del vértice 1 de <span class="math">123{,}7^\circ</span> a <span class="math">114{,}6^\circ</span>. Cambia la semilla y comprueba que el cociente de áreas siempre es <span class="math">\lvert\det A\rvert</span>.</p></div></section>
+<section><h2>Ejercicios</h2><div class="ejercicio" id="c10-ejr-1"><p class="enunciado-t"><b>Ejercicio 10.1</b> <span class="nivel" aria-label="Dificultad 1 de 3">★☆☆</span></p><p>Halla la transformación afín que lleva <span class="math">A=(0,0)</span>, <span class="math">B=(6,0)</span> y <span class="math">C=(2,4)</span> a <span class="math">A'=(3,-1)</span>, <span class="math">B'=(3,2)</span> y <span class="math">C'=(-1,0)</span>. ¿Cuál es el área del triángulo imagen y se conserva la orientación?</p></div><details class="pista"><summary>Pista</summary><p><span class="math">M=VU^{-1}</span> con <span class="math">U</span> y <span class="math">V</span> las matrices de los lados desde el primer vértice, o resuelve directamente: <span class="math">M(6,0)=B'-A'</span> y <span class="math">M(2,4)=C'-A'</span>, con <span class="math">M</span> la matriz.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">M(6,0)=(0,3)</span> da la primera columna <span class="math">(0,\tfrac12)</span>; <span class="math">M(2,4)=(-4,1)</span> da <span class="math">2\cdot(0,\tfrac12)+4\vec c_2=(-4,1)</span>, luego <span class="math">\vec c_2=(-1,0)</span>. Así <span class="math">M=\begin{pmatrix}0&amp;-1\\1/2&amp;0\end{pmatrix}</span>, <span class="math">\vec b=A'=(3,-1)</span> y <span class="math">f(x,y)=\bigl(3-y,\ \tfrac x2-1\bigr)</span>. <span class="math">\det M=\tfrac12</span>: el área pasa de <span class="math">12</span> a <span class="math">6</span>, y como <span class="math">\det M&gt;0</span> la orientación se conserva.</p></details><div class="ejercicio" id="c10-ejr-2"><p class="enunciado-t"><b>Ejercicio 10.2</b> <span class="nivel" aria-label="Dificultad 1 de 3">★☆☆</span></p><p>Sean <span class="math">f(x,y)=(2x,\ y+1)</span> y <span class="math">g(x,y)=(x+y,\ y)</span>. Calcula <span class="math">g\circ f</span> y <span class="math">f^{-1}</span>.</p></div><details class="pista"><summary>Pista</summary><p>Usa <span class="math">g\circ f(\vec x)=BA\vec x+(B\vec b+\vec c)</span> y <span class="math">f^{-1}(\vec y)=A^{-1}\vec y-A^{-1}\vec b</span> del <a class="ref" href="#c10-grupo-afin">Proposición 10.3</a>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">g\circ f(x,y)=(2x+y+1,\ y+1)</span> (parte lineal <span class="math">\begin{pmatrix}2&amp;1\\0&amp;1\end{pmatrix}</span>, traslación <span class="math">(1,1)</span>). <span class="math">f^{-1}(x,y)=\bigl(\tfrac x2,\ y-1\bigr)</span>.</p></details><div class="ejercicio" id="c10-ejr-3"><p class="enunciado-t"><b>Ejercicio 10.3</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Sobre una recta con abscisas, <span class="math">A</span> está en <span class="math">a=-1</span> y <span class="math">B</span> en <span class="math">b=5</span>. (a) Calcula <span class="math">(A,B;C)</span> para <span class="math">C</span> en <span class="math">c=3</span>. (b) ¿En qué abscisa está <span class="math">C</span> si <span class="math">(A,B;C)=\tfrac13</span>? (c) Explica por qué <span class="math">(A,B;C)</span> nunca vale <span class="math">-1</span>.</p></div><details class="pista"><summary>Pista</summary><p>En (b) despeja <span class="math">c</span> de <span class="math">\frac{c-a}{b-c}=\lambda</span>. En (c) haz <span class="math">\lambda=-1</span>.</p></details><details class="solucion"><summary>Solución</summary><p>(a) <span class="math">\frac{3+1}{5-3}=2</span>. (b) <span class="math">c=\frac{a+\lambda b}{1+\lambda}=\frac{-1+5/3}{4/3}=\tfrac12</span>. (c) <span class="math">\frac{c-a}{b-c}=-1</span> da <span class="math">c-a=c-b</span>, es decir, <span class="math">a=b</span>: imposible para dos puntos distintos. El valor <span class="math">-1</span> queda reservado al «punto del infinito» de la recta (se verá en el capítulo 11).</p></details><div class="ejercicio" id="c10-ejr-4"><p class="enunciado-t"><b>Ejercicio 10.4</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Una afín lleva un triángulo de área <span class="math">12</span> a otro de área <span class="math">30</span> y cambia la orientación. ¿Cuánto vale <span class="math">\det A</span>? Una región de la figura original medía <span class="math">4</span>: ¿cuánto mide su imagen?</p></div><details class="pista"><summary>Pista</summary><p>El factor de área es <span class="math">\lvert\det A\rvert</span>, y el signo de <span class="math">\det A</span> cuenta la orientación.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">\lvert\det A\rvert=30/12=\tfrac52</span> y, al invertirse la orientación, <span class="math">\det A=-\tfrac52</span>. La región de área <span class="math">4</span> pasa a <span class="math">4\cdot\tfrac52=10</span>.</p></details><div class="ejercicio" id="c10-ejr-5"><p class="enunciado-t"><b>Ejercicio 10.5</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Decide cuáles son semejanzas y, si lo son, su razón <span class="math">k</span> y si invierten la orientación: (a) <span class="math">(x,y)\mapsto(3x-4y+1,\ 4x+3y+2)</span>; (b) <span class="math">(x,y)\mapsto(x+y,\ x-y)</span>; (c) <span class="math">(x,y)\mapsto(2x,\ y/2)</span>.</p></div><details class="pista"><summary>Pista</summary><p>Calcula <span class="math">A^{\mathsf T}A</span>: es <span class="math">k^2I</span> solo si las columnas son perpendiculares y de la misma longitud.</p></details><details class="solucion"><summary>Solución</summary><p>(a) <span class="math">A=\begin{pmatrix}3&amp;-4\\4&amp;3\end{pmatrix}</span>, <span class="math">A^{\mathsf T}A=25I</span>: semejanza de razón <span class="math">5</span>, <span class="math">\det A=25&gt;0</span>, conserva la orientación (es un giro de <span class="math">\arccos\tfrac35\approx53{,}1^\circ</span> seguido de una ampliación). (b) <span class="math">A^{\mathsf T}A=2I</span>: semejanza de razón <span class="math">\sqrt2</span>, <span class="math">\det A=-2</span>, invierte la orientación. (c) <span class="math">A^{\mathsf T}A=\operatorname{diag}(4,\tfrac14)</span>: no es semejanza. Su determinante es <span class="math">1</span>, así que es equiafín: conserva las áreas pero no los ángulos.</p></details><div class="ejercicio" id="c10-ejr-6"><p class="enunciado-t"><b>Ejercicio 10.6</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Halla una afín que lleve la circunferencia <span class="math">x^2+y^2=1</span> a la elipse <span class="math">\frac{(x-2)^2}{9}+\frac{(y+1)^2}{4}=1</span> y calcula el área de la elipse con el <a class="ref" href="#c10-areas">Teorema 10.8</a>.</p></div><details class="pista"><summary>Pista</summary><p>La elipse es la de semiejes <span class="math">3</span> y <span class="math">2</span> centrada en <span class="math">(2,-1)</span>: estira y después traslada.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">f(u,v)=(3u+2,\ 2v-1)</span>, con <span class="math">A=\operatorname{diag}(3,2)</span> y <span class="math">\vec b=(2,-1)</span>. El área es <span class="math">\pi\lvert\det A\rvert=6\pi</span>.</p></details><div class="ejercicio" id="c10-ejr-7"><p class="enunciado-t"><b>Ejercicio 10.7</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Clasifica y decide cuáles son afínmente equivalentes: (a) <span class="math">xy=1</span>; (b) <span class="math">x^2-4y^2=4</span>; (c) <span class="math">y^2=x+1</span>; (d) <span class="math">x^2+xy+y^2=3</span>. Para (b) da una afín que la lleve a <span class="math">x^2-y^2=1</span>.</p></div><details class="pista"><summary>Pista</summary><p>Usa <span class="math">\delta=B^2-4AC</span> del <a class="ref" href="05-ecuacion-de-segundo-grado.html#c05-clasificacion">Teorema 5.12</a>: su signo es un invariante afín.</p></details><details class="solucion"><summary>Solución</summary><p>(a) <span class="math">\delta=1&gt;0</span>, hipérbola. (b) <span class="math">\delta=16&gt;0</span>, hipérbola. (c) <span class="math">\delta=0</span>, parábola. (d) <span class="math">\delta=1-4=-3&lt;0</span> y es no vacía, elipse. Son equivalentes (a) y (b); (c) y (d) quedan solas. Para (b), <span class="math">(X,Y)=(x/2,\ y)</span> da <span class="math">X^2-Y^2=1</span>.</p></details><div class="ejercicio" id="c10-ejr-8"><p class="enunciado-t"><b>Ejercicio 10.8</b> <span class="nivel" aria-label="Dificultad 3 de 3">★★★</span></p><p>Calcula el volumen del elipsoide <span class="math">\frac{x^2}{9}+\frac{y^2}{4}+z^2=1</span> como imagen afín de la esfera unidad, de volumen <span class="math">\tfrac43\pi</span>.</p></div><details class="pista"><summary>Pista</summary><p>La afín <span class="math">\operatorname{diag}(3,2,1)</span> lleva la esfera al elipsoide. Usa el apartado (c) del <a class="ref" href="#c10-af3">Teorema 10.14</a>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">\det\operatorname{diag}(3,2,1)=6</span>, así que el volumen es <span class="math">6\cdot\tfrac43\pi=8\pi</span>.</p></details><div class="ejercicio" id="c10-ejr-9"><p class="enunciado-t"><b>Ejercicio 10.9</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Demuestra que dos transformaciones afines que coinciden en tres puntos no alineados son iguales. ¿Vale lo mismo para dos lineales invertibles que coinciden en dos vectores?</p></div><details class="pista"><summary>Pista</summary><p>Usa la unicidad del <a class="ref" href="#c10-tres-puntos">Teorema 10.4</a>. Para las lineales, la matriz queda fijada por las imágenes de una base.</p></details><details class="solucion"><summary>Solución</summary><p>Si <span class="math">f(P_i)=g(P_i)</span> para tres puntos no alineados, <span class="math">f</span> y <span class="math">g</span> son dos afines que llevan <span class="math">P_i</span> al mismo <span class="math">Q_i=f(P_i)</span>; por la unicidad, <span class="math">f=g</span>. Para lineales vale igual si los dos vectores no son paralelos (forman una base), por el <a class="ref" href="08-transformaciones-del-plano.html#c08-matriz">Teorema 8.5</a>; si son paralelos no basta: <span class="math">\operatorname{diag}(1,1)</span> y <span class="math">\operatorname{diag}(1,2)</span> coinciden en <span class="math">\vec e_1</span> y en <span class="math">2\vec e_1</span> y son distintas.</p></details></section>
+<section><h2>Con la IA</h2><div class="prompt"><div class="prompt-title"><span class="tag">Prompt para la IA</span><h3>Revisar mi demostración</h3></div><div class="code-copia"><pre><code>Te paso mi argumento de por qué una transformación afín conserva la razón simple de tres puntos alineados (o el paralelismo, o el punto medio). No me des la demostración: dime en qué paso uso algo que todavía no justifiqué, si usé que la matriz es invertible donde hacía falta, y qué pasaría con una matriz de determinante $0$.</code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div></div><div class="prompt"><div class="prompt-title"><span class="tag">Prompt para la IA</span><h3>La tabla de Klein</h3></div><div class="code-copia"><pre><code>Dame diez transformaciones del plano escritas como $\vec x\mapsto A\vec x+\vec b$ con matrices concretas, y para cada una dime a qué grupos pertenece (isometrías, semejanzas, afines) y qué propiedades conserva. Yo respondo primero; corrige mis errores con los cálculos de $A^{\mathsf T}A$ y de $\det A$.</code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div></div></section>
+<section><h2>La idea clave</h2><div class="prose"><p>Lo afín conserva el paralelismo y las proporciones sobre una recta, pero no las distancias ni los ángulos. Una afín <span class="math">\vec x\mapsto A\vec x+\vec b</span> queda fijada por tres puntos, multiplica todas las áreas por <span class="math">\lvert\det A\rvert</span> (y así conserva sus razones), y con ella toda elipse es la circunferencia estirada. Según Klein, una geometría es un grupo y los invariantes de ese grupo: cuanto más grande el grupo, menos invariantes y menos figuras distintas.</p></div></section>
+<section><h2>Pruébate</h2><div class="quiz"><h3>Pruébate</h3><details><summary>¿Qué se necesita para que una función <span class="math">\vec x\mapsto A\vec x+\vec b</span> sea una transformación afín?</summary><p>Que <span class="math">\det A\ne0</span>; <span class="math">\vec b</span> puede ser cualquiera.</p></details><details><summary>¿Cuántos puntos fijan una afín del plano y qué condición deben cumplir?</summary><p>Tres, no alineados (y sus imágenes también).</p></details><details><summary>Una afín lleva el punto medio de <span class="math">\overline{PQ}</span> a...</summary><p>El punto medio de <span class="math">\overline{f(P)f(Q)}</span>, porque conserva la razón simple.</p></details><details><summary>Si <span class="math">\det A=-3</span>, ¿qué pasa con las áreas y con la orientación?</summary><p>Las áreas se multiplican por <span class="math">3</span> y la orientación se invierte.</p></details><details><summary>¿Cuándo una afín es una semejanza?</summary><p>Cuando <span class="math">A^{\mathsf T}A=k^2I</span>, es decir, <span class="math">A=kQ</span> con <span class="math">Q</span> ortogonal.</p></details><details><summary>¿Por qué todas las elipses son afínmente iguales pero una elipse y una hipérbola no?</summary><p>Toda elipse es imagen de la circunferencia unidad, y el signo de <span class="math">\delta=B^2-4AC</span> no cambia con las afines.</p></details></div></section>
+<section><h2>Para investigar</h2><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>¿Qué son las coordenadas baricéntricas y cómo las usa una tarjeta gráfica para pintar un triángulo?<small>Pista: busca «barycentric coordinates triangle rasterization».</small></li><li>¿Qué es la descomposición en valores singulares y qué dice sobre los semiejes de la elipse en que una matriz convierte la circunferencia?<small>Pista: busca «singular value decomposition ellipse».</small></li><li>¿Qué otras geometrías (la hiperbólica y la esférica) encajan en el Programa de Erlangen y con qué grupo de transformaciones?<small>Pista: busca «Erlangen program hyperbolic geometry group».</small></li><li>¿Por qué la distancia de Mahalanobis no cambia al cambiar de unidades las variables?<small>Pista: busca «Mahalanobis distance affine invariance».</small></li><li>¿Qué significa cada uno de los seis números del <i>world file</i> y cómo se invierte la afín para pasar de coordenadas a píxeles?<small>Pista: busca «world file affine transformation georeferencing».</small></li></ol></div></section>
+<section><h2>Para saber más</h2><div class="vids"><span>Para saber más</span><a class="vid" href="https://en.wikipedia.org/wiki/Affine_transformation" target="_blank" rel="noopener">Affine transformation <small>las propiedades de una afín y sus representaciones con matrices, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Affine_geometry" target="_blank" rel="noopener">Affine geometry <small>la geometría que estudia los invariantes del grupo afín, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Erlangen_program" target="_blank" rel="noopener">Erlangen program <small>la propuesta de Klein de 1872 y su historia, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Mahalanobis_distance" target="_blank" rel="noopener">Mahalanobis distance <small>la distancia que no cambia con las afines, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/World_file" target="_blank" rel="noopener">World file <small>el archivo de seis números que georreferencia una imagen, en inglés</small></a><a class="vid" href="https://gdal.org/en/stable/tutorials/geotransforms_tut.html" target="_blank" rel="noopener">Geotransforms en GDAL (<i>Geospatial Data Abstraction Library</i>) <small>cómo una biblioteca de cartografía guarda la afín de píxeles a coordenadas, en inglés</small></a><a class="vid" href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/transform" target="_blank" rel="noopener"><code>transform</code> en SVG <small>cómo una página web aplica <code>matrix</code>, <code>rotate</code>, <code>scale</code> y <code>skewX</code>, en inglés</small></a></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,frame,dot,ring,label,hexRgb}=window.Lab;
+  const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+  const n2=v=>{const r=Math.round(v*100)/100;return String(Object.is(r,-0)?0:r).replace('.',',').replace('-','−');};
+  const rgba=(v,a)=>{const [r,g,b]=hexRgb(tok(v));return 'rgba('+r+','+g+','+b+','+a+')';};
+  const TRI=[[0,0],[6,0],[2,4]];
+  const Q=[[1,1],[7,1],[5,9]];
+  let F=null,quien=-1,afin=null;
+  const mid=(p,q)=>[(p[0]+q[0])/2,(p[1]+q[1])/2];
+  const cen=P=>[(P[0][0]+P[1][0]+P[2][0])/3,(P[0][1]+P[1][1]+P[2][1])/3];
+  // La afín: A = V U^-1 con U las columnas (6,0) y (2,4) y V las columnas Q1-Q0 y Q2-Q0; b = Q0
+  function calcular(){
+    const v1=[Q[1][0]-Q[0][0],Q[1][1]-Q[0][1]],v2=[Q[2][0]-Q[0][0],Q[2][1]-Q[0][1]];
+    const detV=v1[0]*v2[1]-v1[1]*v2[0];
+    if(Math.abs(detV)<1e-9){afin=null;return;}
+    // U^-1 = (1/24) [[4,-2],[0,6]]
+    const a=(v1[0]*4)/24,b=(v1[0]*-2+v2[0]*6)/24,c=(v1[1]*4)/24,d=(v1[1]*-2+v2[1]*6)/24;
+    afin={a,b,c,d,b0:[Q[0][0],Q[0][1]],det:a*d-b*c};
+  }
+  const T=([x,y])=>[afin.a*x+afin.b*y+afin.b0[0],afin.c*x+afin.d*y+afin.b0[1]];
+  const trazo=(ctx,pts)=>{ctx.beginPath();pts.forEach(([x,y],i)=>i?ctx.lineTo(F.X(x),F.Y(y)):ctx.moveTo(F.X(x),F.Y(y)));ctx.closePath();};
+  const medianas=(ctx,P,color,lw,dash)=>{
+    ctx.strokeStyle=color;ctx.lineWidth=lw;ctx.setLineDash(dash);
+    for(let i=0;i<3;i++){const m=mid(P[(i+1)%3],P[(i+2)%3]);ctx.beginPath();ctx.moveTo(F.X(P[i][0]),F.Y(P[i][1]));ctx.lineTo(F.X(m[0]),F.Y(m[1]));ctx.stroke();}
+    ctx.setLineDash([]);
+  };
+  const dibujar=canvasWidget($('#g10a-cv'),w=>w<520?1.0:0.8,(ctx,w,h)=>{
+    F=frame(ctx,w,h,{x0:-5,x1:15,cy:4,equal:true,etiqueta:coma});
+    ctx.lineJoin='round';
+    ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.5;ctx.setLineDash([6,5]);trazo(ctx,TRI);ctx.stroke();ctx.setLineDash([]);
+    medianas(ctx,TRI,tok('--muted'),1.2,[3,4]);
+    const g=cen(TRI);dot(ctx,F.X(g[0]),F.Y(g[1]),tok('--good'),4.5);
+    TRI.forEach((p,i)=>label(ctx,'ABC'[i],F.X(p[0])+(i===2?-14:8),F.Y(p[1])+(i===2?-10:14),tok('--muted')));
+    if(afin){
+      ctx.fillStyle=rgba('--accent',.16);trazo(ctx,Q);ctx.fill();
+      ctx.strokeStyle=tok('--accent');ctx.lineWidth=2.5;trazo(ctx,Q);ctx.stroke();
+      medianas(ctx,Q,tok('--accent'),1.5,[4,4]);
+      const gi=T(g);ring(ctx,F.X(gi[0]),F.Y(gi[1]),tok('--good'),tok('--card'));
+      label(ctx,'G′',F.X(gi[0])+10,F.Y(gi[1])-10,tok('--good'));
+    }else{
+      ctx.strokeStyle=tok('--warm');ctx.lineWidth=2;ctx.setLineDash([4,4]);ctx.beginPath();Q.forEach(([x,y],i)=>i?ctx.lineTo(F.X(x),F.Y(y)):ctx.moveTo(F.X(x),F.Y(y)));ctx.stroke();ctx.setLineDash([]);
+    }
+    Q.forEach((p,i)=>{dot(ctx,F.X(p[0]),F.Y(p[1]),tok('--warm'),7);label(ctx,'ABC'[i]+'′',F.X(p[0])+(i===0?-24:10),F.Y(p[1])+(i===2?-14:16),tok('--ink'));});
+    dot(ctx,F.X(0),F.Y(0),tok('--ink'),3);
+  });
+  const ids=['ax','ay','bx','by','cx','cy'];
+  function sync(){
+    ids.forEach((k,j)=>{const i=j>>1,c=j&1;$('#g10a-'+k).value=Q[i][c];$('#g10a-'+k+'-o').textContent=n2(Q[i][c]);});
+  }
+  const fm=M=>'<span class="g10a-m"><span>'+n2(M.a)+'</span><span>'+n2(M.b)+'</span><span>'+n2(M.c)+'</span><span>'+n2(M.d)+'</span></span>';
+  function leer(){
+    calcular();sync();
+    const L=[];
+    if(!afin){
+      L.push('<span class="warn">Los tres puntos A′, B′ y C′ están alineados: no hay ninguna transformación afín que lleve el triángulo a ellos. Una afín es invertible (det A ≠ 0), y aplastaría el triángulo sobre una recta.</span>');
+      L.push('<span>Mueve cualquiera de los tres puntos para separarlos de la recta: la transformación vuelve a existir.</span>');
+    }else{
+      const D=afin.det,gi=T(cen(TRI)),gq=cen(Q);
+      L.push('<span class="big">f(x) = A x + b con A = '+fm(afin)+', b = ('+n2(afin.b0[0])+'; '+n2(afin.b0[1])+'), det A = '+n2(D)+'</span>');
+      L.push('<span>El triángulo de referencia tiene área 12; su imagen, '+n2(12*Math.abs(D))+' = 12 · |det A|. '+(D>0?'Con det A > 0 se conserva la orientación (A′B′C′ gira como ABC).':'Con det A < 0 la orientación se invierte (A′B′C′ queda como en un espejo).')+'</span>');
+      const Ma=mid(TRI[1],TRI[2]);
+      L.push('<span>Medianas: el punto medio de BC es M = (4; 2) y f(M) = ('+n2(T(Ma)[0])+'; '+n2(T(Ma)[1])+'); el punto medio de B′C′ es ('+n2(mid(Q[1],Q[2])[0])+'; '+n2(mid(Q[1],Q[2])[1])+'). Son el mismo punto, y lo mismo pasa con los otros dos lados.</span>');
+      L.push('<span class="ok">Baricentro: f(G) = ('+n2(gi[0])+'; '+n2(gi[1])+') y el baricentro del triángulo A′B′C′ es ('+n2(gq[0])+'; '+n2(gq[1])+'). Las medianas de la imagen son las imágenes de las medianas.</span>');
+    }
+    $('#g10a-out').innerHTML=L.join('');
+    dibujar();
+  }
+  const poner=P=>{for(let i=0;i<3;i++){Q[i][0]=P[i][0];Q[i][1]=P[i][1];}leer();};
+  $('#g10a-ej').addEventListener('click',()=>poner([[1,1],[7,1],[5,9]]));
+  $('#g10a-id').addEventListener('click',()=>poner([[0,0],[6,0],[2,4]]));
+  $('#g10a-gir').addEventListener('click',()=>poner([[0,0],[0,6],[-4,2]]));
+  $('#g10a-ali').addEventListener('click',()=>poner([[0,0],[3,1.5],[6,3]]));
+  ids.forEach((k,j)=>$('#g10a-'+k).addEventListener('input',e=>{Q[j>>1][j&1]=+e.target.value;leer();}));
+  const cv=$('#g10a-cv');cv.style.touchAction='none';
+  const cerca=ev=>{const r=cv.getBoundingClientRect(),px=ev.clientX-r.left,py=ev.clientY-r.top;let best=-1,bd=24;
+    Q.forEach((p,i)=>{const d=Math.hypot(F.X(p[0])-px,F.Y(p[1])-py);if(d<bd){bd=d;best=i;}});return best;};
+  const mover=ev=>{const r=cv.getBoundingClientRect();
+    const x=Math.round(Math.max(-4,Math.min(14,F.IX(ev.clientX-r.left)))*2)/2,y=Math.round(Math.max(-3,Math.min(11,F.IY(ev.clientY-r.top)))*2)/2;
+    Q[quien][0]=x;Q[quien][1]=y;leer();};
+  cv.addEventListener('pointerdown',ev=>{if(!F)return;quien=cerca(ev);if(quien>=0){cv.setPointerCapture(ev.pointerId);mover(ev);}});
+  cv.addEventListener('pointermove',ev=>{if(quien>=0)mover(ev);});
+  const fin=()=>{quien=-1;};
+  cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+  leer();
+})();
+</script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,frame,dot,label}=window.Lab;
+  const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+  const n1=v=>{const r=Math.round(v*10)/10;return String(Object.is(r,-0)?0:r).replace('.',',').replace('-','−');};
+  const n2=v=>{const r=Math.round(v*100)/100;return String(Object.is(r,-0)?0:r).replace('.',',').replace('-','−');};
+  const RAD=Math.PI/180;
+  const P={A:[-3,-2],B:[3,1]};
+  let k=10,th=20,sx=1.5,sy=0.7,sh=0.5,F=null,quien=null;
+  const mat=()=>{const c=Math.cos(th*RAD),s=Math.sin(th*RAD);// R · [[sx,sh],[0,sy]]
+    return {a:c*sx,b:c*sh-s*sy,c:s*sx,d:s*sh+c*sy};};
+  const bvec=[1,1];
+  const T=(M,[x,y])=>[M.a*x+M.b*y+bvec[0],M.c*x+M.d*y+bvec[1]];
+  const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a);
+  const frac=(p,q)=>{if(q<0){p=-p;q=-q;}const g=gcd(p,q)||1;p/=g;q/=g;return q===1?String(p).replace('-','−'):String(p).replace('-','−')+'/'+q;};
+  const Cpt=()=>{const t=k/30;return [P.A[0]+t*(P.B[0]-P.A[0]),P.A[1]+t*(P.B[1]-P.A[1])];};
+  const largo=(p,q)=>Math.hypot(q[0]-p[0],q[1]-p[1]);
+  const flecha=(ctx,p,q)=>{ctx.beginPath();ctx.moveTo(F.X(p[0]),F.Y(p[1]));ctx.lineTo(F.X(q[0]),F.Y(q[1]));ctx.stroke();};
+  const dibujar=canvasWidget($('#g10c-cv'),w=>w<520?1.0:0.75,(ctx,w,h)=>{
+    F=frame(ctx,w,h,{x0:-12,x1:12,equal:true,etiqueta:coma});
+    const M=mat(),C=Cpt(),pts=[P.A,P.B,C],im=pts.map(p=>T(M,p));
+    const ext=(p,q,s)=>{const dx=q[0]-p[0],dy=q[1]-p[1],L=Math.hypot(dx,dy)||1;return [[p[0]-dx/L*s,p[1]-dy/L*s],[q[0]+dx/L*s,q[1]+dy/L*s]];};
+    ctx.lineJoin='round';
+    if(largo(P.A,P.B)>1e-6){
+      const e=ext(P.A,P.B,30),ei=ext(im[0],im[1],40);
+      F.clip();
+      ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.5;ctx.setLineDash([6,5]);flecha(ctx,e[0],e[1]);ctx.setLineDash([]);
+      ctx.strokeStyle=tok('--accent');ctx.lineWidth=2.5;flecha(ctx,ei[0],ei[1]);
+      ctx.restore();
+    }
+    // el segmento AB más grueso
+    ctx.strokeStyle=tok('--muted');ctx.lineWidth=3;flecha(ctx,P.A,P.B);
+    ctx.strokeStyle=tok('--accent');ctx.lineWidth=4;flecha(ctx,im[0],im[1]);
+    [['A',P.A,0],['B',P.B,0],['C',C,1]].forEach(([t,p,i])=>{dot(ctx,F.X(p[0]),F.Y(p[1]),i?tok('--warm'):tok('--warm'),7);label(ctx,t,F.X(p[0])+10,F.Y(p[1])+16,tok('--muted'));});
+    [['A′',im[0]],['B′',im[1]],['C′',im[2]]].forEach(([t,p],i)=>{dot(ctx,F.X(p[0]),F.Y(p[1]),i===2?tok('--good'):tok('--accent'),6);label(ctx,t,F.X(p[0])+10,F.Y(p[1])-12,tok('--accent'));});
+  });
+  const ang=(p,q)=>{let a=Math.atan2(q[1]-p[1],q[0]-p[0])/RAD;a=((a%180)+180)%180;return a;};
+  function leer(){
+    const M=mat(),C=Cpt(),A=P.A,B=P.B,im=[A,B,C].map(p=>T(M,p));
+    $('#g10c-t').value=k;$('#g10c-t-o').textContent=frac(k,30)+' del camino de A a B';
+    $('#g10c-th-o').textContent=th+'°';$('#g10c-sx-o').textContent=n1(sx);$('#g10c-sy-o').textContent=n1(sy);$('#g10c-h-o').textContent=n1(sh);
+    ['ax','ay'].forEach((q,i)=>{$('#g10c-'+q).value=A[i];});['bx','by'].forEach((q,i)=>{$('#g10c-'+q).value=B[i];});
+    const L=[];
+    if(largo(A,B)<0.5){
+      L.push('<span class="warn">A y B casi coinciden: la razón simple no está definida si A = B. Sepáralos.</span>');
+    }else if(k===30){
+      L.push('<span class="warn">C coincide con B: la razón simple (A, B; C) no está definida (habría que dividir por 0). Mueve C.</span>');
+    }else{
+      const t=k/30,r=t/(1-t);
+      const AC=largo(A,C),CB=largo(C,B),AC2=largo(im[0],im[2]),CB2=largo(im[2],im[1]);
+      const fr=frac(k,30-k),dd=[im[1][0]-im[0][0],im[1][1]-im[0][1]];
+      const r2=((im[2][0]-im[0][0])*dd[0]+(im[2][1]-im[0][1])*dd[1])/((im[1][0]-im[2][0])*dd[0]+(im[1][1]-im[2][1])*dd[1]);
+      L.push('<span class="big">(A, B; C) = (c − a)/(b − c) = '+fr+' = '+n2(r)+'   →   (A′, B′; C′) = '+fr+' = '+n2(r2)+'</span>');
+      L.push('<span>Antes: AC = '+n2(AC)+', CB = '+n2(CB)+'. Después: A′C′ = '+n2(AC2)+', C′B′ = '+n2(CB2)+'. Las longitudes cambiaron; el cociente de cada par, con su signo, es '+n2(r)+' antes y '+n2(r2)+' después.</span>');
+      L.push('<span>Lo que sí cambia: la longitud AB pasa de '+n2(largo(A,B))+' a '+n2(largo(im[0],im[1]))+' y la recta, que formaba '+n1(ang(A,B))+'° con el eje x, forma ahora '+n1(ang(im[0],im[1]))+'°.</span>');
+      if(k===15)L.push('<span class="ok">C es el punto medio de AB (razón 1), y C′ sigue siendo el punto medio de A′B′: el punto medio se conserva.</span>');
+      else if(k===10)L.push('<span class="ok">C divide a AB en razón 1 : 2 (razón simple 1/2): AC es la mitad de CB. Después de la transformación, A′C′ sigue siendo la mitad de C′B′.</span>');
+      else if(k<0||k>30)L.push('<span>C está fuera del segmento AB: la razón simple es negativa, y sigue siendo la misma después de la transformación.</span>');
+    }
+    $('#g10c-out').innerHTML=L.join('');
+    dibujar();
+  }
+  const lim=v=>Math.max(-3.5,Math.min(3.5,v));
+  const ctl=(id,f)=>$(id).addEventListener('input',e=>{f(+e.target.value);leer();});
+  ctl('#g10c-t',v=>k=v);ctl('#g10c-th',v=>th=v);ctl('#g10c-sx',v=>sx=v);ctl('#g10c-sy',v=>sy=v);ctl('#g10c-h',v=>sh=v);
+  const pun=(id,f)=>$(id).addEventListener('input',e=>{const v=parseFloat(e.target.value);if(Number.isFinite(v)){const act=document.activeElement,g=e.target.value;f(lim(v));leer();if(act===e.target)e.target.value=g;}});
+  pun('#g10c-ax',v=>P.A[0]=v);pun('#g10c-ay',v=>P.A[1]=v);pun('#g10c-bx',v=>P.B[0]=v);pun('#g10c-by',v=>P.B[1]=v);
+  $('#g10c-m').addEventListener('click',()=>{k=15;leer();});
+  $('#g10c-u').addEventListener('click',()=>{k=10;leer();});
+  $('#g10c-f').addEventListener('click',()=>{k=-15;leer();});
+  $('#g10c-i').addEventListener('click',()=>{th=0;sx=1;sy=1;sh=0;$('#g10c-th').value=0;$('#g10c-sx').value=1;$('#g10c-sy').value=1;$('#g10c-h').value=0;leer();});
+  const cv=$('#g10c-cv');cv.style.touchAction='none';
+  const cerca=ev=>{const r=cv.getBoundingClientRect(),px=ev.clientX-r.left,py=ev.clientY-r.top;let best=null,bd=24;
+    [['A',P.A],['B',P.B],['C',Cpt()]].forEach(([n,p])=>{const d=Math.hypot(F.X(p[0])-px,F.Y(p[1])-py);if(d<bd){bd=d;best=n;}});return best;};
+  const mover=ev=>{const r=cv.getBoundingClientRect();const x=F.IX(ev.clientX-r.left),y=F.IY(ev.clientY-r.top);
+    if(quien==='C'){const dx=P.B[0]-P.A[0],dy=P.B[1]-P.A[1],L2=dx*dx+dy*dy;if(L2<1e-6)return;
+      let t=((x-P.A[0])*dx+(y-P.A[1])*dy)/L2;k=Math.max(-30,Math.min(60,Math.round(t*30)));}
+    else{const p=quien==='A'?P.A:P.B;p[0]=lim(Math.round(x*2)/2);p[1]=lim(Math.round(y*2)/2);}
+    leer();};
+  cv.addEventListener('pointerdown',ev=>{if(!F)return;quien=cerca(ev);if(quien){cv.setPointerCapture(ev.pointerId);mover(ev);}});
+  cv.addEventListener('pointermove',ev=>{if(quien)mover(ev);});
+  const fin=()=>{quien=null;};
+  cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+  leer();
+})();
+</script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,frame,dot,arrow,label,hexRgb}=window.Lab;
+  const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+  const n2=v=>{const r=Math.round(v*100)/100;return String(Object.is(r,-0)?0:r).replace('.',',').replace('-','−');};
+  const n3=v=>{const r=Math.round(v*1000)/1000;return String(Object.is(r,-0)?0:r).replace('.',',').replace('-','−');};
+  const rgba=(v,a)=>{const [r,g,b]=hexRgb(tok(v));return 'rgba('+r+','+g+','+b+','+a+')';};
+  const A={a:3,b:1,c:1,d:2};
+  let F=null,quien=null;
+  const T=(x,y)=>[A.a*x+A.b*y,A.c*x+A.d*y];
+  const det=()=>A.a*A.d-A.b*A.c;
+  // semiejes: raíces de los valores propios de A A^T
+  function ejes(){
+    const p=A.a*A.a+A.b*A.b,q=A.a*A.c+A.b*A.d,r=A.c*A.c+A.d*A.d;
+    const tr=p+r,dt=p*r-q*q,disc=Math.sqrt(Math.max(0,tr*tr/4-dt));
+    const l1=tr/2+disc,l2=Math.max(0,tr/2-disc);
+    const phi=0.5*Math.atan2(2*q,p-r);
+    return {s1:Math.sqrt(l1),s2:Math.sqrt(l2),phi};
+  }
+  const trazo=(ctx,pts,cerrar)=>{ctx.beginPath();pts.forEach(([x,y],i)=>i?ctx.lineTo(F.X(x),F.Y(y)):ctx.moveTo(F.X(x),F.Y(y)));if(cerrar)ctx.closePath();};
+  const dibujar=canvasWidget($('#g10b-cv'),w=>w<520?1.0:0.8,(ctx,w,h)=>{
+    F=frame(ctx,w,h,{x0:-6,x1:6,equal:true,etiqueta:coma});
+    const N=120,circ=[],el=[];
+    for(let i=0;i<N;i++){const t=2*Math.PI*i/N,u=Math.cos(t),v=Math.sin(t);circ.push([u,v]);el.push(T(u,v));}
+    ctx.lineJoin='round';
+    ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.5;ctx.setLineDash([6,5]);trazo(ctx,circ,true);ctx.stroke();ctx.setLineDash([]);
+    const E=ejes();
+    // ejes de la elipse
+    ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.2;ctx.setLineDash([4,4]);
+    [[Math.cos(E.phi),Math.sin(E.phi),E.s1],[-Math.sin(E.phi),Math.cos(E.phi),E.s2]].forEach(([x,y,s])=>{trazo(ctx,[[-x*s,-y*s],[x*s,y*s]],false);ctx.stroke();});
+    ctx.setLineDash([]);
+    ctx.fillStyle=rgba('--accent',.14);trazo(ctx,el,true);ctx.fill();
+    ctx.strokeStyle=tok('--accent');ctx.lineWidth=2.5;trazo(ctx,el,true);ctx.stroke();
+    // diámetros originales (finos) e imágenes
+    ctx.strokeStyle=tok('--c-apl');ctx.lineWidth=1.2;trazo(ctx,[[-1,0],[1,0]],false);ctx.stroke();
+    ctx.strokeStyle=tok('--good');trazo(ctx,[[0,-1],[0,1]],false);ctx.stroke();
+    ctx.lineWidth=3;
+    ctx.strokeStyle=tok('--c-apl');trazo(ctx,[[-A.a,-A.c],[A.a,A.c]],false);ctx.stroke();
+    ctx.strokeStyle=tok('--good');trazo(ctx,[[-A.b,-A.d],[A.b,A.d]],false);ctx.stroke();
+    dot(ctx,F.X(A.a),F.Y(A.c),tok('--warm'),7);dot(ctx,F.X(A.b),F.Y(A.d),tok('--warm'),7);
+    label(ctx,'T(e₁)',F.X(A.a)+10,F.Y(A.c)-12,tok('--c-apl'));
+    label(ctx,'T(e₂)',F.X(A.b)+10,F.Y(A.d)-12,tok('--good'));
+    dot(ctx,F.X(0),F.Y(0),tok('--ink'),3.5);
+  });
+  const limpiar=v=>Math.max(-3.5,Math.min(3.5,v));
+  function leer(){
+    const D=det(),E=ejes();
+    ['a','b','c','d'].forEach(k=>{$('#g10b-'+k).value=String(Math.round(A[k]*100)/100);});
+    const L=[];
+    if(Math.abs(D)<0.005){
+      L.push('<span class="big">det A = '+n3(D)+': la circunferencia se aplasta sobre un segmento.</span>');
+      L.push('<span class="warn">Con det A = 0 la transformación no es afín (no se puede deshacer) y la «elipse» es un segmento. Pero fíjate en lo que pasó antes: al acercarse al aplastamiento la elipse se vuelve cada vez más alargada y más delgada, nunca se abre en una parábola.</span>');
+    }else{
+      const delta=-4/(D*D),e=Math.sqrt(1-(E.s2*E.s2)/(E.s1*E.s1));
+      L.push('<span class="big">Área de la elipse = π · |det A| = π · '+n2(Math.abs(D))+' = '+n2(Math.PI*Math.abs(D))+'</span>');
+      L.push('<span>Semiejes: '+n2(E.s1)+' y '+n2(E.s2)+' (su producto es |det A|). Inclinación del eje mayor: '+n2(E.phi*180/Math.PI)+'°. Excentricidad: '+n2(e)+' (la circunferencia tenía 0: la excentricidad no es un invariante afín).</span>');
+      L.push('<span class="ok">La ecuación de la imagen es de segundo grado con discriminante δ = B² − 4AC = −4/(det A)² = '+n3(delta)+' &lt; 0: siempre una elipse. Para que saliera una parábola haría falta δ = 0, y eso no ocurre con ninguna matriz invertible.</span>');
+      if(Math.abs(Math.abs(D)-1)<0.02)L.push('<span>|det A| ≈ 1: la elipse tiene el mismo área que la circunferencia (π).</span>');
+    }
+    $('#g10b-out').innerHTML=L.join('');
+    dibujar();
+  }
+  ['a','b','c','d'].forEach(k=>$('#g10b-'+k).addEventListener('input',e=>{const v=parseFloat(e.target.value);if(Number.isFinite(v)){A[k]=limpiar(v);const act=document.activeElement,g=e.target.value;leer();if(act===e.target)e.target.value=g;}}));
+  $('#g10b-pre').addEventListener('change',()=>{
+    const v=$('#g10b-pre').value;
+    if(v==='r'){const c=Math.round(Math.cos(Math.PI/6)*100)/100,s=Math.round(Math.sin(Math.PI/6)*100)/100;A.a=c;A.b=-s;A.c=s;A.d=c;}
+    else{const p=v.split(',').map(Number);A.a=p[0];A.b=p[1];A.c=p[2];A.d=p[3];}
+    leer();
+  });
+  $('#g10b-ap').addEventListener('click',()=>{A.a=2;A.b=2;A.c=1;A.d=1.05;leer();});
+  $('#g10b-id').addEventListener('click',()=>{A.a=1;A.b=0;A.c=0;A.d=1;$('#g10b-pre').value='1,0,0,1';leer();});
+  const cv=$('#g10b-cv');cv.style.touchAction='none';
+  const cerca=ev=>{const r=cv.getBoundingClientRect(),px=ev.clientX-r.left,py=ev.clientY-r.top;
+    const c1=Math.hypot(F.X(A.a)-px,F.Y(A.c)-py),c2=Math.hypot(F.X(A.b)-px,F.Y(A.d)-py);
+    if(Math.min(c1,c2)>24)return null;return c1<=c2?1:2;};
+  const mover=ev=>{const r=cv.getBoundingClientRect();const x=Math.round(limpiar(F.IX(ev.clientX-r.left))*10)/10,y=Math.round(limpiar(F.IY(ev.clientY-r.top))*10)/10;
+    if(quien===1){A.a=x;A.c=y;}else{A.b=x;A.d=y;}leer();};
+  cv.addEventListener('pointerdown',ev=>{if(!F)return;quien=cerca(ev);if(quien){cv.setPointerCapture(ev.pointerId);mover(ev);}});
+  cv.addEventListener('pointermove',ev=>{if(quien)mover(ev);});
+  const fin=()=>{quien=null;};
+  cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+  leer();
+})();
+</script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,frame,dot,label,hexRgb}=window.Lab;
+  const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+  const n2=v=>{const r=Math.round(v*100)/100;return String(Object.is(r,-0)?0:r).replace('.',',').replace('-','−');};
+  const rgba=(v,a)=>{const [r,g,b]=hexRgb(tok(v));return 'rgba('+r+','+g+','+b+','+a+')';};
+  function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+  const RAD=Math.PI/180;
+  const GRUPOS=['Isometrías','Semejanzas','Afines'];
+  const PROPS=['Distancia','Ángulo','Razón de longitudes','Área','Paralelismo','Razón de áreas','Razón simple'];
+  const FIG={A:[0,0],B:[6,0],C:[2,4],E:[2,0]};
+  const mid=(p,q)=>[(p[0]+q[0])/2,(p[1]+q[1])/2];
+  const dist=(p,q)=>Math.hypot(q[0]-p[0],q[1]-p[1]);
+  const cruz=(u,v)=>u[0]*v[1]-u[1]*v[0];
+  const sub=(p,q)=>[p[0]-q[0],p[1]-q[1]];
+  const area=(p,q,r)=>Math.abs(cruz(sub(q,p),sub(r,p)))/2;
+  const ap=(M,p)=>[M.a*p[0]+M.b*p[1]+M.e,M.c*p[0]+M.d*p[1]+M.f];
+  function imagen(M){const o={};for(const k in FIG)o[k]=ap(M,FIG[k]);return o;}
+  // Las siete medidas: devuelven un número y cómo escribirlo
+  function medir(P){
+    const Ma=mid(P.B,P.C),Mb=mid(P.C,P.A);
+    const uB=sub(P.A,P.B),vB=sub(P.C,P.B);
+    const ang=Math.acos((uB[0]*vB[0]+uB[1]*vB[1])/(dist(P.A,P.B)*dist(P.C,P.B)))/RAD;
+    const d1=sub(Ma,Mb),d2=sub(P.B,P.A);
+    const entre=Math.asin(Math.min(1,Math.abs(cruz(d1,d2))/(Math.hypot(d1[0],d1[1])*Math.hypot(d2[0],d2[1]))))/RAD;
+    const dd=sub(P.B,P.A),sE=((P.E[0]-P.A[0])*dd[0]+(P.E[1]-P.A[1])*dd[1])/(dd[0]*dd[0]+dd[1]*dd[1]);
+    return [
+      {v:dist(P.A,P.B),t:'AB = '+n2(dist(P.A,P.B))},
+      {v:ang,t:'ángulo en B = '+n2(ang)+'°'},
+      {v:dist(P.A,P.B)/dist(P.B,P.C),t:'AB / BC = '+n2(dist(P.A,P.B)/dist(P.B,P.C))},
+      {v:area(P.A,P.B,P.C),t:'área de ABC = '+n2(area(P.A,P.B,P.C))},
+      {v:entre,t:'ángulo entre el segmento medio y AB = '+n2(entre)+'°'},
+      {v:area(Mb,Ma,P.C)/area(P.A,P.B,P.C),t:'área(triángulo medio) / área(ABC) = '+n2(area(Mb,Ma,P.C)/area(P.A,P.B,P.C))},
+      {v:sE/(1-sE),t:'(A, B; E) = '+n2(sE/(1-sE))}
+    ];
+  }
+  function generar(g,sem){
+    const r=mulberry32(sem*7919+g*104729+17);
+    const tras=()=>[Math.round((r()*8-4)*2)/2,Math.round((r()*8-4)*2)/2];
+    if(g<2){
+      const th=(1+Math.floor(r()*23))*15*RAD,refl=r()<.5;
+      const k=g===0?1:[0.5,0.6,0.7,0.8,1.3,1.5,1.7,2][Math.floor(r()*8)];
+      const c=Math.cos(th),s=Math.sin(th),sg=refl?-1:1,[e,f]=tras();
+      return {a:k*c,b:-k*s*sg,c:k*s,d:k*c*sg,e,f,txt:(g===0?'':'ampliación de razón '+n2(k)+', ')+'giro de '+n2(th/RAD)+'°'+(refl?', una reflexión':'')+', traslación ('+n2(e)+'; '+n2(f)+')',k};
+    }
+    let a,b,c,d,det,sim;
+    do{a=Math.round((r()*4-2)*2)/2;b=Math.round((r()*4-2)*2)/2;c=Math.round((r()*4-2)*2)/2;d=Math.round((r()*4-2)*2)/2;
+      det=a*d-b*c;sim=Math.abs(a*a+c*c-b*b-d*d)<0.01&&Math.abs(a*b+c*d)<0.01;
+      if(!(Math.abs(det)<0.5||sim||Math.abs(Math.abs(det)-1)<0.15)){const q0=medir(FIG),q1=medir(imagen({a,b,c,d,e:0,f:0}));
+        sim=igual(q0[0].v,q1[0].v)||igual(q0[1].v,q1[1].v)||igual(q0[2].v,q1[2].v);}
+    }while(Math.abs(det)<0.5||sim||Math.abs(Math.abs(det)-1)<0.15);
+    const [e,f]=tras();
+    return {a,b,c,d,e,f,txt:'matriz A = ('+n2(a)+' '+n2(b)+' ; '+n2(c)+' '+n2(d)+'), det A = '+n2(det)+', traslación ('+n2(e)+'; '+n2(f)+')',k:Math.sqrt(Math.abs(det))};
+  }
+  const POR={
+    0:['Las isometrías son, por definición, las transformaciones que conservan las distancias.','Una semejanza de razón k multiplica toda distancia por k.','Una afín estira unas direcciones más que otras: las distancias cambian.'],
+    1:['Conservan las distancias, y con ellas los ángulos.','Con A = kQ, el producto escalar se multiplica por k² y las normas por k: el coseno del ángulo no cambia.','Una afín general no es de la forma kQ: las columnas de A no son perpendiculares o no miden lo mismo, y los ángulos cambian.'],
+    2:['Las dos longitudes se conservan, y también su cociente.','Las dos longitudes se multiplican por k y el cociente queda igual.','Dos segmentos de direcciones distintas se estiran distinto: su cociente cambia.'],
+    3:['Una isometría tiene |det A| = 1: conserva todas las áreas.','Una semejanza de razón k multiplica las áreas por k² = |det A|.','Una afín multiplica las áreas por |det A|, que aquí no es 1.'],
+    4:['Una isometría lleva paralelas a paralelas.','Una semejanza lleva paralelas a paralelas.','Una afín lleva paralelas a paralelas: A(λv) = λ·A v.'],
+    5:['Todas las áreas se multiplican por el mismo factor, así que su cociente no cambia.','Todas las áreas se multiplican por k²: el cociente no cambia.','Todas las áreas se multiplican por |det A|: el cociente no cambia.'],
+    6:['Una isometría conserva la razón simple.','Una semejanza conserva la razón simple.','Una afín lleva los parámetros de la recta a los parámetros de la recta imagen: la razón simple no cambia.']
+  };
+  let res=null,aciertos=0,total=0;
+  const tab=[[null,null,null,null,null,null,null],[null,null,null,null,null,null,null],[null,null,null,null,null,null,null]];
+  const sel=()=>({g:+$('#g10d-g').value,p:+$('#g10d-p').value,s:Math.max(1,Math.min(999,Math.round(+$('#g10d-s').value||1)))});
+  const igual=(x,y)=>Math.abs(x-y)<=1e-6*Math.max(1,Math.abs(x),Math.abs(y));
+  function calcular(g,p,s){
+    const M=generar(g,s),I=imagen(M),m0=medir(FIG),m1=medir(I);
+    return {g,p,s,M,I,antes:m0[p],desp:m1[p],ok:igual(m0[p].v,m1[p].v)};
+  }
+  // ventana común
+  function ventana(){
+    const pts=[];for(const k in FIG)pts.push(FIG[k]);
+    if(res)for(const k in res.I)pts.push(res.I[k]);
+    const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);
+    return {x0:Math.min(...xs)-1.5,x1:Math.max(...xs)+1.5,y0:Math.min(...ys)-1.5,y1:Math.max(...ys)+1.5};
+  }
+  const trazo=(ctx,F,pts)=>{ctx.beginPath();pts.forEach(([x,y],i)=>i?ctx.lineTo(F.X(x),F.Y(y)):ctx.moveTo(F.X(x),F.Y(y)));ctx.closePath();};
+  const dib=(canvas,despues)=>canvasWidget(canvas,w=>w<520?1.0:0.95,(ctx,w,h)=>{
+    const V=ventana(),pw=w-44,ph=h-32;
+    const ancho=Math.max(V.x1-V.x0,(V.y1-V.y0)*pw/ph),cx=(V.x0+V.x1)/2,cy=(V.y0+V.y1)/2;
+    const F=frame(ctx,w,h,{x0:cx-ancho/2,x1:cx+ancho/2,cy,equal:true,etiqueta:coma});
+    ctx.lineJoin='round';
+    const dibujaFig=(P,col,lw,dash,rell,pref)=>{
+      const Ma=mid(P.B,P.C),Mb=mid(P.C,P.A);
+      ctx.strokeStyle=col;ctx.lineWidth=lw;ctx.setLineDash(dash);
+      if(rell){ctx.fillStyle=rgba('--accent',.16);trazo(ctx,F,[P.A,P.B,P.C]);ctx.fill();}
+      trazo(ctx,F,[P.A,P.B,P.C]);ctx.stroke();ctx.setLineDash([]);
+      ctx.strokeStyle=tok('--good');ctx.lineWidth=2;
+      ctx.beginPath();ctx.moveTo(F.X(Mb[0]),F.Y(Mb[1]));ctx.lineTo(F.X(Ma[0]),F.Y(Ma[1]));ctx.stroke();
+      dot(ctx,F.X(P.E[0]),F.Y(P.E[1]),tok('--good'),4.5);
+      [['A',P.A],['B',P.B],['C',P.C],['E',P.E]].forEach(([t,q],i)=>{if(i<3)dot(ctx,F.X(q[0]),F.Y(q[1]),col,3.5);label(ctx,t+pref,F.X(q[0])+9,F.Y(q[1])+(t==='C'?-11:15),col);});
+    };
+    dibujaFig(FIG,tok('--muted'),1.8,[6,5],false,'');
+    if(despues&&res)dibujaFig(res.I,tok('--accent'),2.5,[],true,'′');
+  });
+  const d1=dib($('#g10d-c1'),false),d2=dib($('#g10d-c2'),true);
+  function pintaTabla(){
+    const s=sel();
+    let h='<tr><th>Grupo \\ Propiedad</th>'+PROPS.map(p=>'<th scope="col">'+p+'</th>').join('')+'</tr>';
+    for(let g=0;g<3;g++){
+      h+='<tr><th scope="row">'+GRUPOS[g]+'</th>';
+      for(let p=0;p<7;p++){const v=tab[g][p];h+='<td class="'+(v===null?'q':v?'s':'n')+(g===s.g&&p===s.p?' sel':'')+'">'+(v===null?'?':v?'sí':'no')+'</td>';}
+      h+='</tr>';
+    }
+    $('#g10d-tabla').innerHTML=h;
+  }
+  function pinta(){
+    const s=sel();
+    pintaTabla();
+    $('#g10d-t2').textContent=res?'Después de la transformación':'Después (apuesta para verla)';
+    const marc=total?'Llevas '+aciertos+(aciertos===1?' acierto':' aciertos')+' de '+total+(total===1?' apuesta.':' apuestas.'):'Todavía no has apostado.';
+    if(!res){$('#g10d-out').innerHTML='<span>'+marc+' Elige un grupo y una propiedad, y apuesta.</span>';}
+    else{
+      const r=res,L=[];
+      L.push('<span class="big">'+GRUPOS[r.g]+' y «'+PROPS[r.p].toLowerCase()+'»: '+(r.ok?'se conserva':'no se conserva')+'.</span>');
+      L.push('<span>Transformación (semilla '+r.s+'): '+r.M.txt+'.</span>');
+      L.push('<span>Antes: '+r.antes.t+'. Después: '+r.desp.t+'.</span>');
+      if(r.apuesta!==null)L.push(r.apuesta===r.ok?'<span class="ok">Acertaste: apostaste que '+(r.apuesta?'se conserva':'no se conserva')+'.</span>':'<span class="warn">Esta vez fallaste: apostaste que '+(r.apuesta?'se conserva':'no se conserva')+'.</span>');
+      L.push('<span>Por qué: '+POR[r.p][r.g]+'</span>');
+      L.push('<span>'+marc+'</span>');
+      $('#g10d-out').innerHTML=L.join('');
+    }
+    d1();d2();
+  }
+  function probar(apuesta){
+    const s=sel();
+    res=calcular(s.g,s.p,s.s);res.apuesta=apuesta;
+    tab[s.g][s.p]=res.ok;
+    if(apuesta!==null){total++;if(apuesta===res.ok)aciertos++;}
+    pinta();
+  }
+  $('#g10d-si').addEventListener('click',()=>probar(true));
+  $('#g10d-no').addEventListener('click',()=>probar(false));
+  $('#g10d-otra').addEventListener('click',()=>{$('#g10d-s').value=sel().s%999+1;res=null;pinta();});
+  $('#g10d-todo').addEventListener('click',()=>{const s=sel();for(let g=0;g<3;g++)for(let p=0;p<7;p++)tab[g][p]=calcular(g,p,s.s).ok;res=null;pinta();});
+  ['#g10d-g','#g10d-p','#g10d-s'].forEach(i=>$(i).addEventListener('change',()=>{res=null;pinta();}));
+  pinta();
+})();
+</script>
+</body>
+</html>

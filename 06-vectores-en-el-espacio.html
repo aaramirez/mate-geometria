@@ -1,0 +1,1320 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vectores en el espacio · Geometría · Geometría</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Geometría del plano y del espacio, de los triángulos y la circunferencia a los vectores, las cónicas y las cuádricas, y de las isometrías a las transformaciones afines y proyectivas, con sus clasificaciones.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous" referrerpolicy="no-referrer">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="vectores-en-el-espacio">
+<header class="topbar"><a class="brand" href="index.html"><b>Geometría</b></a><span class="eyebrow">Curso visual e interactivo · Matemática</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 06 DE 11</span><h1>Rectas y planos en el espacio: productos escalar, vectorial y mixto</h1><p class="lede">Para decir hacia dónde mira un panel solar, una pared o la cámara de un dron no basta un ángulo: hace falta una flecha perpendicular a su superficie, la normal. En el espacio esa flecha sale de un producto nuevo, el vectorial, que además da el área del paralelogramo que forman dos vectores; con el producto mixto da también el volumen de una caja torcida. Con esas tres herramientas se escriben las ecuaciones de rectas y planos, se miden ángulos y distancias (incluida la de dos rectas que se cruzan sin tocarse) y se entiende por qué ajustar un plano a una nube de puntos es una proyección ortogonal.</p><p class="descargas"><a href="06-vectores-en-el-espacio.md" download>Descargar en Markdown (.md)</a><a href="curso-completo.md" download>El curso completo (.md)</a></p></header>
+<p class="aviso-curado" role="note">El material de Matemática está en proceso de curado: puede tener errores.</p>
+<section><h2>Coordenadas ortogonales en el espacio y vectores en R³</h2><div class="prose"><p>Para ubicar un dron hacen falta tres datos: cuánto al este, cuánto al norte y a qué altura. En el plano bastaban dos ejes perpendiculares; en el espacio se agrega un tercero, perpendicular a los dos primeros.</p></div><div class="enunciado enunciado-definicion" id="c06-espacio"><p class="enunciado-t"><b>Definición 6.1</b> <span class="nombre">(coordenadas en el espacio)</span></p><p>Un <b>sistema de coordenadas ortogonales</b> del espacio son tres rectas perpendiculares dos a dos que se cortan en un punto <span class="math">O</span>, el origen, los ejes <span class="math">x</span>, <span class="math">y</span> y <span class="math">z</span>, con una unidad de longitud común. Cada punto <span class="math">P</span> se identifica con la terna <span class="math">(x,y,z)</span> de sus distancias con signo a los tres planos coordenados. El conjunto de ternas es <span class="math">\mathbb R^3</span>.</p></div><div class="prose"><p>Ejemplo: <span class="math">P=(3,2,4)</span> se alcanza caminando 3 sobre <span class="math">x</span>, 2 en la dirección de <span class="math">y</span> y subiendo 4. Contraejemplo: <span class="math">(3,2)</span> no es un punto del espacio, le falta una coordenada.</p><p>Un vector del espacio es un segmento dirigido, y se escribe con tres componentes: <span class="math">\vec u=(u_1,u_2,u_3)</span> y <span class="math">\overrightarrow{AB}=B-A</span>. Se suman y se multiplican por escalares componente a componente, como en el <a href="03-vectores-en-el-plano.html">capítulo 3</a> (<a class="ref" href="03-vectores-en-el-plano.html#c03-vector">Definición 3.4</a>). La <b>base canónica</b> (<i>standard basis</i>) es <span class="math">\vec e_1=(1,0,0)</span>, <span class="math">\vec e_2=(0,1,0)</span>, <span class="math">\vec e_3=(0,0,1)</span>, y todo vector es <span class="math">\vec u=u_1\vec e_1+u_2\vec e_2+u_3\vec e_3</span>. (En física estos tres se escriben <span class="math">\vec\imath,\vec\jmath,\vec k</span>.)</p><p>La distancia y la longitud salen de Pitágoras (<a class="ref" href="01-punto-recta-plano.html#c01-pitagoras">Teorema 1.22</a>) aplicado dos veces: en la base, <span class="math">OQ^2=3^2+2^2</span>, y después en el triángulo vertical, <span class="math">OP^2=OQ^2+4^2</span>.</p></div><figure class="fig fig-esquema" id="06-diagrama-1"><div class="lienzo"><svg viewBox="0 0 760 380" role="img" aria-label="Un punto del espacio y su distancia al origen. A la izquierda, ejes x, y, z y el punto P de coordenadas 3, 2 y 4 dentro de una caja: se camina 3 sobre el eje x, 2 en paralelo al eje y y 4 hacia arriba. A la derecha, dos triángulos rectángulos encadenados: el de la base, con catetos 3 y 2 e hipotenusa raíz de 13, y el vertical, con catetos raíz de 13 y 4 e hipotenusa raíz de 29. Por eso la distancia de P al origen es raíz de 29, y en general la distancia entre dos puntos es la raíz de la suma de los cuadrados de las diferencias de coordenadas.">
+<defs><marker id="m06-d1-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker><marker id="m06-d1-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker><marker id="m06-d1-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker><marker id="m06-d1-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m06-d1-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m06-d1-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-tra)"/></marker><marker id="m06-d1-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker></defs>
+<text x="20.0" y="26.0" class="t t-xs t-b k-red" text-anchor="start">COORDENADAS EN EL ESPACIO: UN PUNTO ES TRES NÚMEROS, Y LA DISTANCIA ES PITÁGORAS DOS VECES</text>
+<path d="M232.5 292.5 L56.8 333.2" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d1-muted)"/>
+<text x="40.6" y="340.9" class="t t-b" text-anchor="middle">x</text>
+<circle cx="167.5" cy="307.5" r="1.6" style="fill:var(--muted)"/>
+<circle cx="134.9" cy="315.1" r="1.6" style="fill:var(--muted)"/>
+<circle cx="102.4" cy="322.6" r="1.6" style="fill:var(--muted)"/>
+<path d="M176.7 289.5 L307.0 348.5" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d1-muted)"/>
+<text x="318.7" y="357.8" class="t t-b" text-anchor="middle">y</text>
+<circle cx="223.3" cy="310.5" r="1.6" style="fill:var(--muted)"/>
+<circle cx="246.5" cy="321.1" r="1.6" style="fill:var(--muted)"/>
+<circle cx="269.8" cy="331.6" r="1.6" style="fill:var(--muted)"/>
+<path d="M200.0 337.8 L200.0 110.8" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d1-muted)"/>
+<text x="200.0" y="95.9" class="t t-b" text-anchor="middle">z</text>
+<circle cx="200.0" cy="262.2" r="1.6" style="fill:var(--muted)"/>
+<circle cx="200.0" cy="224.3" r="1.6" style="fill:var(--muted)"/>
+<circle cx="200.0" cy="186.5" r="1.6" style="fill:var(--muted)"/>
+<circle cx="200.0" cy="148.6" r="1.6" style="fill:var(--muted)"/>
+<path d="M200.0 300.0 L102.4 322.6 L148.9 343.7 L246.5 321.1 Z" style="fill:var(--accent);fill-opacity:0.12;stroke:var(--accent);stroke-width:1;stroke-dasharray:4 4"/>
+<path d="M102.4 322.6 L148.9 343.7" class="ln" style="stroke:var(--muted);stroke-width:1.1;stroke-dasharray:3 4"/>
+<path d="M246.5 321.1 L148.9 343.7" class="ln" style="stroke:var(--muted);stroke-width:1.1;stroke-dasharray:3 4"/>
+<path d="M102.4 322.6 L102.4 171.3" class="ln" style="stroke:var(--muted);stroke-width:1.1;stroke-dasharray:3 4"/>
+<path d="M246.5 321.1 L246.5 169.7" class="ln" style="stroke:var(--muted);stroke-width:1.1;stroke-dasharray:3 4"/>
+<path d="M200.0 148.6 L102.4 171.3" class="ln" style="stroke:var(--muted);stroke-width:1.1;stroke-dasharray:3 4"/>
+<path d="M200.0 148.6 L246.5 169.7" class="ln" style="stroke:var(--muted);stroke-width:1.1;stroke-dasharray:3 4"/>
+<path d="M102.4 171.3 L148.9 192.3" class="ln" style="stroke:var(--muted);stroke-width:1.1;stroke-dasharray:3 4"/>
+<path d="M246.5 169.7 L148.9 192.3" class="ln" style="stroke:var(--muted);stroke-width:1.1;stroke-dasharray:3 4"/>
+<path d="M200.0 300.0 L148.9 343.7" class="ln" style="stroke:var(--c-apl);stroke-width:2.2"/>
+<path d="M148.9 343.7 L148.9 192.3" class="ln" style="stroke:var(--good);stroke-width:2.6"/>
+<path d="M200.0 300.0 L148.9 192.3" class="ln" style="stroke:var(--ink);stroke-width:2.6"/>
+<circle cx="200.0" cy="300.0" r="3.5" style="fill:var(--ink)"/>
+<circle cx="148.9" cy="343.7" r="4" style="fill:var(--c-apl)"/>
+<circle cx="148.9" cy="192.3" r="6.5" style="fill:var(--warm)"/>
+<text x="158.9" y="184.3" class="t t-b t-mono" text-anchor="start">P = (3, 2, 4)</text>
+<text x="156.9" y="359.7" class="t t-s t-mono" text-anchor="start">Q = (3, 2, 0)</text>
+<text x="192.0" y="316.0" class="t t-b" text-anchor="end">O</text>
+<text x="141.2" y="325.3" class="t t-s t-b k-red" text-anchor="end">3</text>
+<text x="135.7" y="347.2" class="t t-s t-b k-apl" text-anchor="start">2</text>
+<text x="158.9" y="272.0" class="t t-s t-b" text-anchor="start" style="fill:var(--good)">4</text>
+<text x="430.0" y="70.0" class="t t-b" text-anchor="start">Primero la base, en el plano xy</text>
+<path d="M470.0 160.0 L578.0 160.0 L578.0 88.0 Z" style="fill:var(--c-apl);fill-opacity:0.12;stroke:var(--c-apl);stroke-width:1.8"/>
+<path d="M569.0 160.0 L569.0 151.0 L578.0 151.0" class="ln" style="stroke:var(--ink);stroke-width:1.2"/>
+<text x="524.0" y="177.0" class="t t-b t-mono" text-anchor="middle">3</text>
+<text x="586.0" y="128.0" class="t t-b t-mono" text-anchor="start">2</text>
+<text x="518.0" y="116.0" class="t t-b t-mono" text-anchor="end">√13</text>
+<text x="430.0" y="200.0" class="t t-s t-mono" text-anchor="start">OQ² = 3² + 2² = 13</text>
+<text x="430.0" y="224.0" class="t t-b" text-anchor="start">Después el triángulo vertical</text>
+<path d="M470.0 330.0 L586.8 330.0 L586.8 200.4 Z" style="fill:var(--good);fill-opacity:0.12;stroke:var(--good);stroke-width:1.8"/>
+<path d="M577.8 330.0 L577.8 321.0 L586.8 321.0" class="ln" style="stroke:var(--ink);stroke-width:1.2"/>
+<text x="528.4" y="347.0" class="t t-b t-mono" text-anchor="middle">√13</text>
+<text x="594.8" y="269.2" class="t t-b t-mono" text-anchor="start">4</text>
+<text x="522.4" y="259.2" class="t t-b t-mono" text-anchor="end">√29</text>
+<text x="620.0" y="270.0" class="t t-s t-mono" text-anchor="start">OP² = OQ² + QP²</text>
+<text x="620.0" y="288.0" class="t t-s t-mono" text-anchor="start">     = 13 + 16 = 29</text>
+<text x="620.0" y="312.0" class="t t-s t-m" text-anchor="start">En general:</text>
+<text x="620.0" y="330.0" class="t t-s t-b t-mono" text-anchor="start">AB² = Δx² + Δy² + Δz²</text>
+</svg></div><figcaption><b>Un punto, tres números, y Pitágoras dos veces.</b> A la izquierda, el punto <span class="math">P=(3,2,4)</span> dentro de su caja y su proyección <span class="math">Q=(3,2,0)</span> en el plano <span class="math">xy</span>. A la derecha, los dos triángulos rectángulos encadenados: catetos <span class="math">3</span> y <span class="math">2</span> con hipotenusa <span class="math">\sqrt{13}</span>, y después catetos <span class="math">\sqrt{13}</span> y <span class="math">4</span> con hipotenusa <span class="math">\sqrt{29}</span>.</figcaption></figure><div class="prose"><p>Así, <span class="math">\lVert\vec u\rVert=\sqrt{u_1^2+u_2^2+u_3^2}</span> y la distancia entre <span class="math">A</span> y <span class="math">B</span> es <span class="math">\lVert\overrightarrow{AB}\rVert</span>. El <b>producto escalar</b> (<i>dot product</i>) es <span class="math">\vec u\cdot\vec v=u_1v_1+u_2v_2+u_3v_3</span>, y la demostración del <a href="03-vectores-en-el-plano.html">capítulo 3</a> sirve sin cambios (se apoya en el teorema del coseno, que vale en cualquier triángulo, plano o no): <span class="math">\vec u\cdot\vec v=\lVert\vec u\rVert\lVert\vec v\rVert\cos\theta</span> (<a class="ref" href="03-vectores-en-el-plano.html#c03-escalar-coseno">Proposición 3.11</a>). Con él, perpendicular quiere decir <span class="math">\vec u\cdot\vec v=0</span>, y la <b>proyección ortogonal</b> (<i>orthogonal projection</i>) y la descomposición (<a class="ref" href="03-vectores-en-el-plano.html#c03-proyeccion">Definición 3.14</a>, <a class="ref" href="03-vectores-en-el-plano.html#c03-descomposicion">Proposición 3.15</a>) funcionan igual.</p></div><div class="enunciado enunciado-ejemplo" id="c06-ej-escalar"><p class="enunciado-t"><b>Ejemplo 6.2</b> <span class="nombre">(un ángulo en el espacio)</span></p><p>Con <span class="math">\vec u=(2,1,0)</span> y <span class="math">\vec v=(0,1,3)</span> (los vectores que usaremos en todo el capítulo): <span class="math">\vec u\cdot\vec v=1</span>, <span class="math">\lVert\vec u\rVert=\sqrt5</span>, <span class="math">\lVert\vec v\rVert=\sqrt{10}</span>, y <span class="math">\cos\theta=1/\sqrt{50}\approx0{,}141</span>. Los vectores forman un ángulo de unos <span class="math">81{,}9^\circ</span>. En este capítulo los ángulos se dan en grados.</p></div><div class="prose"><p>El producto escalar entrega un número, y con él se miden ángulos y proyecciones. Falta algo que, dados dos vectores, entregue un tercer vector: la perpendicular a ambos.</p></div></section>
+<section><h2>Orientación y el producto vectorial</h2><div class="prose"><p>Un destornillador gira de <span class="math">x</span> hacia <span class="math">y</span>: el tornillo avanza hacia <span class="math">z</span> si la rosca es derecha, y retrocede si es izquierda. Esa elección, mano derecha o mano izquierda, es la <b>orientación</b> (<i>orientation</i>) del espacio. Con la mano derecha, los dedos giran de <span class="math">\vec e_1</span> a <span class="math">\vec e_2</span> y el pulgar apunta a <span class="math">\vec e_3</span>. Todo el curso usa ejes <b>dextrógiros</b> (<i>right-handed</i>), y la figura 2 compara con los <b>levógiros</b>.</p></div><figure class="fig fig-comparacion" id="06-diagrama-2"><div class="lienzo"><svg viewBox="0 0 760 400" role="img" aria-label="Orientación del espacio. A la izquierda, un sistema dextrógiro: con la mano derecha, los dedos giran de x a y y el pulgar apunta a z. En el centro, uno levógiro, con z hacia abajo, que es el espejo del anterior. A la derecha, el ciclo uno, dos, tres: seguir la flecha da un signo más, ir contra ella da un signo menos, y de ahí la tabla del producto vectorial de la base: e1 por e2 es e3, e2 por e3 es e1, e3 por e1 es e2.">
+<defs><marker id="m06-d2-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker><marker id="m06-d2-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker><marker id="m06-d2-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker><marker id="m06-d2-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m06-d2-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m06-d2-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-tra)"/></marker><marker id="m06-d2-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker></defs>
+<text x="20.0" y="26.0" class="t t-xs t-b k-red" text-anchor="start">ORIENTACIÓN: LA REGLA DE LA MANO DERECHA Y LA TABLA DE LA BASE</text>
+<text x="135.0" y="62.0" class="t t-b" text-anchor="middle">Dextrógira (la que usamos)</text>
+<path d="M154.2 205.4 L73.6 245.8" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d2-muted)"/>
+<text x="64.0" y="254.6" class="t t-b" text-anchor="middle">x</text>
+<path d="M106.9 208.4 L230.4 237.4" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d2-muted)"/>
+<text x="244.4" y="244.7" class="t t-b" text-anchor="middle">y</text>
+<path d="M135.0 246.9 L135.0 100.0" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d2-muted)"/>
+<text x="135.0" y="88.1" class="t t-b" text-anchor="middle">z</text>
+<path d="M106.2 229.4 L111.9 230.6 L118.1 231.5 L124.5 232.1 L131.1 232.4 L137.8 232.5 L144.4 232.2 L150.9 231.6 L157.1 230.8 L162.9 229.6 L168.2 228.3 L173.0 226.7 L177.1 224.9" style="fill:none;stroke:var(--warm);stroke-width:2.2"/>
+<path d="M174.0 226.3 L177.1 224.9" class="ln" style="stroke:var(--warm);stroke-width:2.2" marker-end="url(#m06-d2-warm)"/>
+<text x="154.7" y="240.8" class="t t-s" text-anchor="start" style="fill:var(--warm)">de x a y</text>
+<text x="135.0" y="330.0" class="t t-s t-b" text-anchor="middle">pulgar = z</text>
+<text x="135.0" y="350.0" class="t t-b t-mono" text-anchor="middle">e₁ × e₂ = e₃</text>
+<text x="395.0" y="62.0" class="t t-b" text-anchor="middle">Levógira (el espejo)</text>
+<path d="M395.0 215.0 L333.6 245.8" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d2-muted)"/>
+<text x="324.0" y="254.6" class="t t-b" text-anchor="middle">x</text>
+<path d="M395.0 215.0 L490.4 237.4" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d2-muted)"/>
+<text x="504.4" y="244.7" class="t t-b" text-anchor="middle">y</text>
+<path d="M395.0 215.0 L395.0 291.7" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d2-muted)"/>
+<text x="395.0" y="311.6" class="t t-b" text-anchor="middle">z</text>
+<path d="M366.2 229.4 L371.9 230.6 L378.1 231.5 L384.5 232.1 L391.1 232.4 L397.8 232.5 L404.4 232.2 L410.9 231.6 L417.1 230.8 L422.9 229.6 L428.2 228.3 L433.0 226.7 L437.1 224.9" style="fill:none;stroke:var(--warm);stroke-width:2.2"/>
+<path d="M434.0 226.3 L437.1 224.9" class="ln" style="stroke:var(--warm);stroke-width:2.2" marker-end="url(#m06-d2-warm)"/>
+<text x="395.0" y="330.0" class="t t-s t-b" text-anchor="middle">el pulgar derecho apunta a −z</text>
+<text x="395.0" y="350.0" class="t t-s t-mono" text-anchor="middle">e₁ × e₂ = −e₃ si z mira hacia abajo</text>
+<text x="395.0" y="370.0" class="t t-s t-m" text-anchor="middle">(se usa la mano izquierda)</text>
+<text x="622.0" y="62.0" class="t t-b" text-anchor="middle">El ciclo de la base</text>
+<path d="M611.0 144.1 L573.4 209.2" class="ln" style="stroke:var(--accent);stroke-width:2.4" marker-end="url(#m06-d2-accent)"/>
+<path d="M583.4 230.0 L658.6 230.0" class="ln" style="stroke:var(--accent);stroke-width:2.4" marker-end="url(#m06-d2-accent)"/>
+<path d="M671.6 210.9 L634.0 145.8" class="ln" style="stroke:var(--accent);stroke-width:2.4" marker-end="url(#m06-d2-accent)"/>
+<circle cx="622.0" cy="125.0" r="18" style="fill:var(--accent);fill-opacity:.15;stroke:var(--accent);stroke-width:1.8"/>
+<text x="622.0" y="130.0" class="t t-b" text-anchor="middle">e₁</text>
+<circle cx="561.4" cy="230.0" r="18" style="fill:var(--accent);fill-opacity:.15;stroke:var(--accent);stroke-width:1.8"/>
+<text x="561.4" y="235.0" class="t t-b" text-anchor="middle">e₂</text>
+<circle cx="682.6" cy="230.0" r="18" style="fill:var(--accent);fill-opacity:.15;stroke:var(--accent);stroke-width:1.8"/>
+<text x="682.6" y="235.0" class="t t-b" text-anchor="middle">e₃</text>
+<text x="622.0" y="306.0" class="t t-s t-b t-mono" text-anchor="middle">e₁ × e₂ = e₃</text>
+<text x="622.0" y="324.0" class="t t-s t-b t-mono" text-anchor="middle">e₂ × e₃ = e₁</text>
+<text x="622.0" y="342.0" class="t t-s t-b t-mono" text-anchor="middle">e₃ × e₁ = e₂</text>
+<text x="622.0" y="366.0" class="t t-s t-m" text-anchor="middle">contra la flecha, signo menos</text>
+<text x="622.0" y="384.0" class="t t-s t-mono t-m" text-anchor="middle">e₂ × e₁ = −e₃</text>
+</svg></div><figcaption><b>Dos orientaciones y la tabla de la base.</b> A la izquierda, ejes dextrógiros: los dedos de la mano derecha giran de <span class="math">x</span> a <span class="math">y</span> y el pulgar apunta a <span class="math">z</span>. En el centro, el espejo, con <span class="math">z</span> hacia abajo: la terna es levógira. A la derecha, el ciclo <span class="math">\vec e_1\to\vec e_2\to\vec e_3</span>: seguir la flecha da signo más, ir contra ella, signo menos.</figcaption></figure><div class="enunciado enunciado-definicion" id="c06-vectorial"><p class="enunciado-t"><b>Definición 6.3</b> <span class="nombre">(producto vectorial)</span></p><p>El <b>producto vectorial</b> (<i>cross product</i>) de <span class="math">\vec u=(u_1,u_2,u_3)</span> y <span class="math">\vec v=(v_1,v_2,v_3)</span> es el vector</p><div class="math-display" id="eq:c06-vectorial">\vec u\times\vec v=(u_2v_3-u_3v_2,\ u_3v_1-u_1v_3,\ u_1v_2-u_2v_1),\tag{6.1}</div><p>que se recuerda desarrollando el «determinante» <span class="math">\begin{vmatrix}\vec e_1&amp;\vec e_2&amp;\vec e_3\\u_1&amp;u_2&amp;u_3\\v_1&amp;v_2&amp;v_3\end{vmatrix}</span> por la primera fila.</p></div><div class="prose"><p>Ejemplo: <span class="math">(2,1,0)\times(0,1,3)=(1\cdot3-0\cdot1,\ 0\cdot0-2\cdot3,\ 2\cdot1-1\cdot0)=(3,-6,2)</span>. En la base, <span class="math">\vec e_1\times\vec e_2=\vec e_3</span>, <span class="math">\vec e_2\times\vec e_3=\vec e_1</span> y <span class="math">\vec e_3\times\vec e_1=\vec e_2</span>. Contraejemplo: el producto vectorial no es conmutativo, porque <span class="math">\vec e_2\times\vec e_1=-\vec e_3</span>.</p></div><div class="enunciado enunciado-teorema" id="c06-vect-geom"><p class="enunciado-t"><b>Teorema 6.4</b> <span class="nombre">(qué es el producto vectorial)</span></p><p>Sea <span class="math">\vec c=\vec u\times\vec v</span> y <span class="math">\theta</span> el ángulo entre <span class="math">\vec u</span> y <span class="math">\vec v</span>. Entonces:</p><ol class="steps"><li><span><b>Dirección:</b> <span class="math">\vec c</span> es perpendicular a <span class="math">\vec u</span> y a <span class="math">\vec v</span>.</span></li><li><span><b>Longitud:</b> <span class="math">\lVert\vec c\rVert=\lVert\vec u\rVert\lVert\vec v\rVert\operatorname{sen}\theta</span>, que es el <b>área del paralelogramo</b> de lados <span class="math">\vec u</span> y <span class="math">\vec v</span>.</span></li><li><span><b>Sentido:</b> si <span class="math">\vec c\neq\vec0</span>, la terna <span class="math">(\vec u,\vec v,\vec c)</span> es dextrógira.</span></li></ol></div><div class="prose"><p>La idea: la dirección es un cálculo directo, la longitud es la fórmula «base por altura» del área, y el sentido sale de que cierto determinante es positivo. Dos caminos para la longitud, el de Euclides y el de las coordenadas.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c06-vect-geom">Teorema 6.4</a></summary><p>(1) Desarrollando, <span class="math">\vec u\cdot\vec c=u_1(u_2v_3-u_3v_2)+u_2(u_3v_1-u_1v_3)+u_3(u_1v_2-u_2v_1)=0</span>, porque los seis términos se cancelan de a pares; igual con <span class="math">\vec v</span>. (2) <i>A la manera de Euclides:</i> el paralelogramo tiene base <span class="math">\lVert\vec u\rVert</span> y altura <span class="math">\lVert\vec v\rVert\operatorname{sen}\theta</span>, y su área es base por altura. <i>Con coordenadas:</i> desarrollando los cuadrados se comprueba la identidad de Lagrange <span class="math">\lVert\vec c\rVert^2=\lVert\vec u\rVert^2\lVert\vec v\rVert^2-(\vec u\cdot\vec v)^2</span>, y como <span class="math">\vec u\cdot\vec v=\lVert\vec u\rVert\lVert\vec v\rVert\cos\theta</span> queda <span class="math">\lVert\vec u\rVert^2\lVert\vec v\rVert^2\operatorname{sen}^2\theta</span>. (3) El determinante cuyas columnas son <span class="math">\vec u</span>, <span class="math">\vec v</span> y <span class="math">\vec c</span>, desarrollado por la tercera columna, vale <span class="math">c_1(u_2v_3-u_3v_2)+c_2(u_3v_1-u_1v_3)+c_3(u_1v_2-u_2v_1)=\vec c\cdot\vec c&gt;0</span>, y un determinante positivo es la marca de una terna con la misma orientación que la base (<span class="math">\det(\vec e_1,\vec e_2,\vec e_3)=1</span>). <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><figure class="fig fig-esquema" id="06-diagrama-3"><div class="lienzo"><svg viewBox="0 0 760 400" role="img" aria-label="El producto vectorial de u igual 2, 1, 0 y v igual 0, 1, 3. A la izquierda, los dos vectores desde el origen, el paralelogramo sombreado que forman y una flecha verde perpendicular al paralelogramo, el producto vectorial 3, menos 6, 2, dibujado a la mitad de su tamaño. A la derecha, las tres cosas que dice el producto: su dirección es perpendicular a u y a v con el sentido de la mano derecha, su longitud es la del área del paralelogramo, 7, igual a norma de u por norma de v por seno del ángulo, y se calcula con el determinante simbólico de la base.">
+<defs><marker id="m06-d3-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker><marker id="m06-d3-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker><marker id="m06-d3-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker><marker id="m06-d3-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m06-d3-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m06-d3-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-tra)"/></marker><marker id="m06-d3-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker></defs>
+<text x="20.0" y="26.0" class="t t-xs t-b k-red" text-anchor="start">EL PRODUCTO VECTORIAL: DIRECCIÓN, SENTIDO Y ÁREA</text>
+<path d="M225.4 262.8 L76.7 293.0" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d3-muted)"/>
+<text x="59.0" y="300.6" class="t t-b" text-anchor="middle">x</text>
+<path d="M176.2 251.5 L234.1 329.2" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d3-muted)"/>
+<text x="240.9" y="342.5" class="t t-b" text-anchor="middle">y</text>
+<path d="M190.0 302.4 L190.0 153.4" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d3-muted)"/>
+<text x="190.0" y="141.2" class="t t-b" text-anchor="middle">z</text>
+<path d="M190.0 270.0 L132.9 302.9 L146.7 224.2 L203.8 191.3 Z" style="fill:var(--accent);fill-opacity:0.2;stroke:var(--accent);stroke-width:1.5"/>
+<path d="M190.0 270.0 L114.5 208.3" class="ln" style="stroke:var(--good);stroke-width:3.4" marker-end="url(#m06-d3-good)"/>
+<path d="M190.0 270.0 L132.9 302.9" class="ln" style="stroke:var(--accent);stroke-width:3" marker-end="url(#m06-d3-accent)"/>
+<path d="M190.0 270.0 L203.8 191.3" class="ln" style="stroke:var(--c-apl);stroke-width:3" marker-end="url(#m06-d3-apl)"/>
+<circle cx="190.0" cy="270.0" r="3.5" style="fill:var(--ink)"/>
+<text x="140.9" y="318.9" class="t t-b" text-anchor="start" style="fill:var(--accent)">u</text>
+<text x="213.8" y="197.3" class="t t-b" text-anchor="start" style="fill:var(--c-apl)">v</text>
+<text x="106.5" y="202.3" class="t t-b" text-anchor="end" style="fill:var(--good)">u × v</text>
+<text x="190.0" y="372.0" class="t t-s t-m" text-anchor="middle">dibujado a la mitad: u × v = (3, −6, 2)</text>
+<text x="400.0" y="70.0" class="t t-b" text-anchor="start">1. Dirección</text>
+<text x="400.0" y="88.0" class="t t-s" text-anchor="start">perpendicular a u y a v: u · (u × v) = 0 y v · (u × v) = 0</text>
+<text x="400.0" y="120.0" class="t t-b" text-anchor="start">2. Sentido</text>
+<text x="400.0" y="138.0" class="t t-s" text-anchor="start">el de la mano derecha: de u a v, el pulgar da u × v</text>
+<text x="400.0" y="156.0" class="t t-s t-mono" text-anchor="start">y v × u = −(u × v)</text>
+<text x="400.0" y="190.0" class="t t-b" text-anchor="start">3. Longitud = área del paralelogramo</text>
+<text x="400.0" y="208.0" class="t t-s t-mono" text-anchor="start">‖u × v‖ = ‖u‖ ‖v‖ sen θ</text>
+<text x="400.0" y="226.0" class="t t-s t-mono" text-anchor="start">√5 · √10 · sen θ = 7   (cos θ = 1/√50)</text>
+<rect x="392.0" y="250.0" width="370.0" height="116.0" rx="8" class="c-red"/>
+<text x="404.0" y="274.0" class="t t-s t-b" text-anchor="start">Cálculo con el «determinante» de la base</text>
+<text x="404.0" y="296.0" class="t t-mono" text-anchor="start">| e₁  e₂  e₃ |</text>
+<text x="404.0" y="314.0" class="t t-mono" text-anchor="start">| 2   1   0  | = 3 e₁ − 6 e₂ + 2 e₃</text>
+<text x="404.0" y="332.0" class="t t-mono" text-anchor="start">| 0   1   3  |</text>
+<text x="404.0" y="354.0" class="t t-s t-m" text-anchor="start">e₁: 1·3 − 0·1 = 3 · e₂: −(2·3 − 0·0) = −6 · e₃: 2·1 − 1·0 = 2</text>
+</svg></div><figcaption><b>Las tres cosas que dice <span class="math">\vec u\times\vec v</span>.</b> El paralelogramo de <span class="math">\vec u=(2,1,0)</span> y <span class="math">\vec v=(0,1,3)</span> con la flecha verde perpendicular, que es <span class="math">(3,-6,2)</span> dibujado a la mitad, y a la derecha la dirección, el sentido, la longitud <span class="math">7</span> (el área) y el cálculo con el determinante de la base.</figcaption></figure><div class="prose"><p>En el ejemplo, <span class="math">\lVert(3,-6,2)\rVert=\sqrt{9+36+4}=7</span>, y se comprueba con la longitud: <span class="math">\sqrt5\cdot\sqrt{10}\cdot\operatorname{sen}\theta=7</span> cuando <span class="math">\cos\theta=1/\sqrt{50}</span>. El paralelogramo tiene área <span class="math">7</span> y el triángulo con los mismos lados, <span class="math">7/2</span>.</p></div><div class="lab" id="06-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Producto vectorial: arrastra dos vectores en 3D y mira el paralelogramo que forman y el vector perpendicular con su longitud</h3></div><p class="hint">Arrastra la punta naranja de <span class="math">\vec u</span> o de <span class="math">\vec v</span> (o usa los deslizadores de sus componentes). El paralelogramo se sombrea, la flecha verde es <span class="math">\vec u\times\vec v</span> y la lectura da sus componentes, su longitud y el área. Cambia el orden a <span class="math">\vec v\times\vec u</span> y mira cómo la flecha se da vuelta; pon <span class="math">\vec v</span> paralelo a <span class="math">\vec u</span> y mira cómo el área se anula.</p><style>
+[id="06-lab-1"] canvas{max-width:660px;margin:0 auto}
+[id="06-lab-1"] .g6a-chk{display:flex;gap:8px;align-items:center}
+</style>
+<div class="opciones">
+  <label>Qué vector mueves
+    <select id="g6a-sel">
+      <option value="u" selected>u (azul)</option>
+      <option value="v">v (rosa)</option>
+    </select></label>
+  <label>Qué producto calculas
+    <select id="g6a-ord">
+      <option value="uv" selected>u × v</option>
+      <option value="vu">v × u</option>
+    </select></label>
+  <label class="g6a-chk"><span><input type="checkbox" id="g6a-par" checked> sombrear el paralelogramo</span></label>
+</div>
+<div class="ctls">
+  <label class="ctl">componente x <output id="g6a-x-o"></output>
+    <input id="g6a-x" type="range" min="-3" max="3" step="0.25" value="2"></label>
+  <label class="ctl">componente y <output id="g6a-y-o"></output>
+    <input id="g6a-y" type="range" min="-3" max="3" step="0.25" value="-1"></label>
+  <label class="ctl">componente z <output id="g6a-z-o"></output>
+    <input id="g6a-z" type="range" min="-3" max="3" step="0.25" value="0"></label>
+  <label class="ctl">Girar la vista <output id="g6a-az-o"></output>
+    <input id="g6a-az" type="range" min="0" max="6.28" step="0.02" value="0.6"></label>
+</div>
+<div class="btns"><button type="button" id="g6a-ej" class="primary">Un ejemplo: u = (2, −1, 0), v = (0, 1, 3)</button><button type="button" id="g6a-ej0">El del capítulo: u = (2, 1, 0)</button><button type="button" id="g6a-pa">Poner v paralelo a u</button><button type="button" id="g6a-pe">Poner v perpendicular a u</button></div>
+<canvas id="g6a-cv" role="img" aria-label="Espacio con ejes x, y, z. Dos vectores desde el origen, u en azul y v en rosa, con sus puntas naranjas que se arrastran. El paralelogramo que forman está sombreado, y una flecha verde sale del origen perpendicular al paralelogramo: es el producto vectorial, con la longitud igual al área."></canvas>
+<p class="hint">Arrastra la punta naranja de u o de v (se mueve en el plano de la pantalla), o usa los deslizadores de la componente. Arrastrar en un lugar vacío gira la vista. Los vectores del texto están en el botón «El del capítulo». La flecha verde se dibuja a escala reducida cuando es muy larga; la lectura da su longitud real.</p>
+<div class="legend"><span><i style="background:var(--accent)"></i>u</span><span><i style="background:var(--c-apl)"></i>v</span><span><i style="background:var(--good)"></i>el producto vectorial</span><span><i style="background:var(--warm)"></i>puntas que se arrastran</span></div>
+<div class="readout texto" id="g6a-out" aria-live="polite"></div></div><div class="enunciado enunciado-proposicion" id="c06-prop-vectorial"><p class="enunciado-t"><b>Proposición 6.5</b> <span class="nombre">(reglas del producto vectorial)</span></p><p>Para todos los vectores y escalares: (a) <span class="math">\vec v\times\vec u=-\,\vec u\times\vec v</span> (anticonmutativo); (b) <span class="math">\vec u\times(\vec v+\vec w)=\vec u\times\vec v+\vec u\times\vec w</span> y <span class="math">(\lambda\vec u)\times\vec v=\lambda(\vec u\times\vec v)</span>; (c) <span class="math">\vec u\times\vec v=\vec0</span> si y solo si <span class="math">\vec u</span> y <span class="math">\vec v</span> son paralelos (o uno es nulo).</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c06-prop-vectorial">Proposición 6.5</a></summary><p>(a) y (b) se comprueban componente a componente en <a class="ref" href="#eq:c06-vectorial">(6.1)</a>: intercambiar <span class="math">\vec u</span> y <span class="math">\vec v</span> cambia el signo de cada diferencia. (c) Por la longitud, <span class="math">\vec u\times\vec v=\vec0</span> equivale a <span class="math">\lVert\vec u\rVert\lVert\vec v\rVert\operatorname{sen}\theta=0</span>: un vector nulo o <span class="math">\theta\in\{0^\circ,180^\circ\}</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Hay una trampa: el producto vectorial tampoco es asociativo. Con la base, <span class="math">(\vec e_1\times\vec e_1)\times\vec e_2=\vec0</span>, pero <span class="math">\vec e_1\times(\vec e_1\times\vec e_2)=\vec e_1\times\vec e_3=-\vec e_2</span>. Por eso hay que poner los paréntesis.</p></div></section>
+<section><h2>El producto mixto y el volumen; el área del triángulo como determinante</h2><div class="prose"><p>Tres vectores con la cola en el mismo punto son las tres aristas de una caja torcida, un <b>paralelepípedo</b> (<i>parallelepiped</i>). Su volumen se calcula con el producto escalar de uno de ellos con el vectorial de los otros dos.</p></div><div class="enunciado enunciado-definicion" id="c06-mixto"><p class="enunciado-t"><b>Definición 6.6</b> <span class="nombre">(producto mixto)</span></p><p>El <b>producto mixto</b> (<i>scalar triple product</i>) de <span class="math">\vec u</span>, <span class="math">\vec v</span> y <span class="math">\vec w</span> es el número</p><div class="math-display" id="eq:c06-mixto">[\vec u,\vec v,\vec w]=\vec u\cdot(\vec v\times\vec w)=\det\begin{pmatrix}u_1&amp;v_1&amp;w_1\\u_2&amp;v_2&amp;w_2\\u_3&amp;v_3&amp;w_3\end{pmatrix}.\tag{6.2}</div></div><div class="prose"><p>La segunda igualdad es el desarrollo del determinante por la primera columna. Ejemplo: con <span class="math">\vec u=(2,1,0)</span>, <span class="math">\vec v=(0,1,3)</span> y <span class="math">\vec w=(1,0,1)</span>, es <span class="math">\vec v\times\vec w=(1,3,-1)</span> y <span class="math">[\vec u,\vec v,\vec w]=2+3+0=5</span>.</p></div><div class="enunciado enunciado-teorema" id="c06-volumen"><p class="enunciado-t"><b>Teorema 6.7</b> <span class="nombre">(el volumen del paralelepípedo)</span></p><p>El volumen del paralelepípedo de aristas <span class="math">\vec u</span>, <span class="math">\vec v</span>, <span class="math">\vec w</span> es <span class="math">\lvert[\vec u,\vec v,\vec w]\rvert</span>. El signo es <span class="math">+</span> si la terna es dextrógira y <span class="math">-</span> si es levógira, y el producto vale <span class="math">0</span> exactamente cuando los tres vectores son coplanares.</p></div><div class="prose"><p>La idea: volumen es área de la base por altura, y la altura es lo que mide <span class="math">\vec u</span> en la dirección perpendicular a la base.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c06-volumen">Teorema 6.7</a></summary><p>Tómese como base el paralelogramo de <span class="math">\vec v</span> y <span class="math">\vec w</span>, de área <span class="math">\lVert\vec v\times\vec w\rVert</span> por el teorema anterior. El vector <span class="math">\vec v\times\vec w</span> es perpendicular a la base, así que la altura es la longitud de la proyección de <span class="math">\vec u</span> sobre él (<a class="ref" href="03-vectores-en-el-plano.html#c03-proyeccion">Definición 3.14</a>): <span class="math">h=\lvert\vec u\cdot(\vec v\times\vec w)\rvert/\lVert\vec v\times\vec w\rVert</span>. El volumen, base por altura, es <span class="math">\lvert\vec u\cdot(\vec v\times\vec w)\rvert</span>. El signo es el del determinante, que es el de la orientación. Si <span class="math">\vec u</span> está en el plano de <span class="math">\vec v</span> y <span class="math">\vec w</span>, la altura es <span class="math">0</span>; y al revés. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><figure class="fig fig-esquema" id="06-diagrama-4"><div class="lienzo"><svg viewBox="0 0 760 420" role="img" aria-label="El producto mixto y el volumen. A la izquierda, el paralelepípedo de aristas u igual 2, 1, 0, v igual 0, 1, 3 y w igual 1, 0, 1. La base es el paralelogramo de v y w, de área norma de v por w, y la altura es lo que sube u sobre la dirección perpendicular a la base. El volumen es base por altura y vale 5, que es el valor absoluto del determinante. A la derecha, el determinante de 3 por 3, el volumen del tetraedro como una sexta parte y el signo: la terna es dextrógira si el producto mixto es positivo y levógira si es negativo, y vale cero si los tres vectores caen en un plano.">
+<defs><marker id="m06-d4-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker><marker id="m06-d4-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker><marker id="m06-d4-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker><marker id="m06-d4-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m06-d4-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m06-d4-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-tra)"/></marker><marker id="m06-d4-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker></defs>
+<text x="20.0" y="26.0" class="t t-xs t-b k-red" text-anchor="start">EL PRODUCTO MIXTO: UN VOLUMEN CON SIGNO</text>
+<path d="M233.6 306.2 L110.6 331.2" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d4-muted)"/>
+<text x="92.0" y="339.0" class="t t-b" text-anchor="middle">x</text>
+<path d="M207.8 300.3 L255.6 364.6" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d4-muted)"/>
+<text x="262.8" y="378.3" class="t t-b" text-anchor="middle">y</text>
+<path d="M215.0 327.1 L215.0 166.8" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d4-muted)"/>
+<text x="215.0" y="153.7" class="t t-b" text-anchor="middle">z</text>
+<path d="M215.0 310.0 L154.9 344.6 L117.6 318.1 L177.7 283.5 Z" style="fill:var(--accent);fill-opacity:0.1;stroke:var(--accent);stroke-width:1.0"/>
+<path d="M215.0 310.0 L229.5 227.2 L192.2 200.7 L177.7 283.5 Z" style="fill:var(--accent);fill-opacity:0.1;stroke:var(--accent);stroke-width:1.0"/>
+<path d="M215.0 310.0 L154.9 344.6 L169.4 261.8 L229.5 227.2 Z" style="fill:var(--accent);fill-opacity:0.1;stroke:var(--accent);stroke-width:1.0"/>
+<path d="M177.7 283.5 L117.6 318.1 L132.1 235.3 L192.2 200.7 Z" style="fill:var(--accent);fill-opacity:0.1;stroke:var(--accent);stroke-width:1.0"/>
+<path d="M154.9 344.6 L169.4 261.8 L132.1 235.3 L117.6 318.1 Z" style="fill:var(--accent);fill-opacity:0.1;stroke:var(--accent);stroke-width:1.0"/>
+<path d="M229.5 227.2 L169.4 261.8 L132.1 235.3 L192.2 200.7 Z" style="fill:var(--accent);fill-opacity:0.1;stroke:var(--accent);stroke-width:1.0"/>
+<path d="M215.0 310.0 L229.5 227.2 L192.2 200.7 L177.7 283.5 Z" style="fill:var(--c-apl);fill-opacity:0.3;stroke:var(--c-apl);stroke-width:1.8"/>
+<path d="M215.0 310.0 L217.2 345.0" class="ln" style="stroke:var(--good);stroke-width:2.6" marker-end="url(#m06-d4-good)"/>
+<path d="M215.0 310.0 L154.9 344.6" class="ln" style="stroke:var(--accent);stroke-width:3" marker-end="url(#m06-d4-accent)"/>
+<path d="M215.0 310.0 L229.5 227.2" class="ln" style="stroke:var(--c-apl);stroke-width:3" marker-end="url(#m06-d4-apl)"/>
+<path d="M215.0 310.0 L177.7 283.5" class="ln" style="stroke:var(--c-tra);stroke-width:3" marker-end="url(#m06-d4-tra)"/>
+<circle cx="215.0" cy="310.0" r="3.5" style="fill:var(--ink)"/>
+<text x="144.9" y="352.6" class="t t-b" text-anchor="end" style="fill:var(--accent)">u</text>
+<text x="239.5" y="231.2" class="t t-b" text-anchor="start" style="fill:var(--c-apl)">v</text>
+<text x="165.7" y="277.5" class="t t-b" text-anchor="end" style="fill:var(--c-tra)">w</text>
+<text x="225.2" y="347.0" class="t t-s t-b" text-anchor="start" style="fill:var(--good)">v × w</text>
+<text x="204.5" y="261.9" class="t t-s t-b" text-anchor="middle" style="fill:var(--c-apl)">base</text>
+<text x="215.0" y="408.0" class="t t-s t-m" text-anchor="middle">volumen = base × altura = ‖v × w‖ · (altura de u)</text>
+<text x="420.0" y="62.0" class="t t-b" text-anchor="start">Cuatro formas de decir lo mismo</text>
+<text x="420.0" y="90.0" class="t t-b t-mono" text-anchor="start">[u, v, w] = u · (v × w)</text>
+<text x="420.0" y="114.0" class="t t-s t-mono" text-anchor="start">         = det de las columnas u, v, w</text>
+<text x="420.0" y="142.0" class="t t-s t-mono" text-anchor="start">| 2  0  1 |</text>
+<text x="420.0" y="160.0" class="t t-s t-mono" text-anchor="start">| 1  1  0 |  = 2(1·1 − 0·3) + 1(1·3 − 1·0) = 5</text>
+<text x="420.0" y="178.0" class="t t-s t-mono" text-anchor="start">| 0  3  1 |</text>
+<text x="420.0" y="208.0" class="t t-s t-mono" text-anchor="start">v × w = (1, 3, −1)</text>
+<text x="420.0" y="226.0" class="t t-s t-mono" text-anchor="start">u · (v × w) = 2 + 3 + 0 = 5</text>
+<rect x="412.0" y="246.0" width="350.0" height="134.0" rx="8" class="c-red"/>
+<text x="424.0" y="270.0" class="t t-s t-b" text-anchor="start">Volumen del paralelepípedo = |[u, v, w]| = 5</text>
+<text x="424.0" y="290.0" class="t t-s t-b" text-anchor="start">Volumen del tetraedro = 5/6</text>
+<text x="424.0" y="316.0" class="t t-s" text-anchor="start" style="fill:var(--accent)">Signo +: terna dextrógira</text>
+<text x="424.0" y="334.0" class="t t-s" text-anchor="start" style="fill:var(--warm)">Signo −: terna levógira (se intercambian dos)</text>
+<text x="424.0" y="352.0" class="t t-s" text-anchor="start" style="fill:var(--good)">Valor 0: u, v, w en un plano (coplanares)</text>
+</svg></div><figcaption><b>El producto mixto como volumen.</b> El paralelepípedo de <span class="math">\vec u=(2,1,0)</span>, <span class="math">\vec v=(0,1,3)</span> y <span class="math">\vec w=(1,0,1)</span>, con la base de <span class="math">\vec v</span> y <span class="math">\vec w</span> sombreada y la flecha <span class="math">\vec v\times\vec w</span> perpendicular a ella. A la derecha, el determinante, el volumen <span class="math">5</span>, el del tetraedro y qué dice el signo.</figcaption></figure><div class="prose"><p>Del teorema salen las reglas del determinante: intercambiar dos vectores cambia el signo del volumen, y permutar los tres «en círculo» (<span class="math">[\vec u,\vec v,\vec w]=[\vec v,\vec w,\vec u]</span>) no lo cambia. Y el <b>tetraedro</b> (<i>tetrahedron</i>) con aristas <span class="math">\vec u,\vec v,\vec w</span> vale la sexta parte. <i>Por Euclides:</i> un plano diagonal parte el paralelepípedo en dos prismas triangulares, cada uno se parte en tres tetraedros de igual volumen (tienen bases de igual área y la misma altura), y quedan seis. <i>Con coordenadas:</i> es <span class="math">\tfrac16\lvert\det\rvert</span>, aquí <span class="math">5/6</span>.</p></div><div class="lab" id="06-lab-3"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Producto mixto: arrastra tres vectores en 3D y mira el paralelepípedo con su volumen y su signo, que se anula cuando los tres caen en un plano</h3></div><p class="hint">Mueve un vector a la vez (arrastrando su punta o con los deslizadores). Las caras son azules con volumen positivo y rojizas con negativo. Pulsa «Intercambiar <span class="math">\vec v</span> y <span class="math">\vec w</span>» y mira el signo cambiar sin que el volumen cambie, y «Poner <span class="math">\vec w</span> en el plano de <span class="math">\vec u</span> y <span class="math">\vec v</span>» para ver el paralelepípedo aplastarse.</p><style>
+[id="06-lab-3"] canvas{max-width:660px;margin:0 auto}
+</style>
+<div class="opciones">
+  <label>Qué vector mueves
+    <select id="g6c-sel">
+      <option value="u" selected>u (azul)</option>
+      <option value="v">v (rosa)</option>
+      <option value="w">w (violeta)</option>
+    </select></label>
+</div>
+<div class="ctls">
+  <label class="ctl">componente x <output id="g6c-x-o"></output>
+    <input id="g6c-x" type="range" min="-3" max="3" step="0.25" value="2"></label>
+  <label class="ctl">componente y <output id="g6c-y-o"></output>
+    <input id="g6c-y" type="range" min="-3" max="3" step="0.25" value="-1"></label>
+  <label class="ctl">componente z <output id="g6c-z-o"></output>
+    <input id="g6c-z" type="range" min="-3" max="3" step="0.25" value="0"></label>
+  <label class="ctl">Girar la vista <output id="g6c-az-o"></output>
+    <input id="g6c-az" type="range" min="0" max="6.28" step="0.02" value="0.6"></label>
+</div>
+<div class="btns"><button type="button" id="g6c-ej" class="primary">Un ejemplo: volumen 5</button><button type="button" id="g6c-ej0">El del capítulo: u = (2, 1, 0)</button><button type="button" id="g6c-sw">Intercambiar v y w</button><button type="button" id="g6c-pl">Poner w en el plano de u y v</button></div>
+<canvas id="g6c-cv" role="img" aria-label="Espacio con ejes x, y, z. Tres vectores desde el origen, u azul, v rosa y w violeta, con sus puntas naranjas que se arrastran. Forman un paralelepípedo con caras sombreadas: azul si la terna es dextrógira, rojiza si es levógira. La lectura da el volumen con su signo."></canvas>
+<p class="hint">Arrastra las puntas naranjas (se mueven en el plano de la pantalla) o usa los deslizadores del vector elegido. Arrastrar en un lugar vacío gira la vista. Los vectores del texto están en el botón «El del capítulo». Al intercambiar dos vectores el volumen cambia de signo; si w cae en el plano de u y v, el paralelepípedo se aplasta y el volumen es 0.</p>
+<div class="legend"><span><i style="background:var(--accent)"></i>u</span><span><i style="background:var(--c-apl)"></i>v</span><span><i style="background:var(--c-tra)"></i>w</span><span><i style="background:var(--warm)"></i>puntas que se arrastran; caras rojizas = signo negativo</span></div>
+<div class="readout texto" id="g6c-out" aria-live="polite"></div></div><div class="prose"><p>El caso plano da el área de un triángulo con un determinante. Si <span class="math">A</span>, <span class="math">B</span>, <span class="math">C</span> están en el plano, el triángulo es la mitad del paralelogramo de <span class="math">\overrightarrow{AB}</span> y <span class="math">\overrightarrow{AC}</span>:</p><div class="math-display" id="eq:c06-area">\text{área}(\triangle ABC)=\tfrac12\left\lvert\det\begin{pmatrix}x_B-x_A&amp;x_C-x_A\\y_B-y_A&amp;y_C-y_A\end{pmatrix}\right\rvert=\tfrac12\lVert\overrightarrow{AB}\times\overrightarrow{AC}\rVert,\tag{6.3}</div><p>donde en la segunda forma el plano se mira dentro del espacio con <span class="math">z=0</span>. Para el triángulo de referencia, <span class="math">A=(0,0)</span>, <span class="math">B=(6,0)</span>, <span class="math">C=(2,4)</span>: <span class="math">\overrightarrow{AB}=(6,0)</span>, <span class="math">\overrightarrow{AC}=(2,4)</span> y <span class="math">\det\begin{pmatrix}6&amp;2\\0&amp;4\end{pmatrix}=24</span>, luego el área es <span class="math">12</span>, como en el <a href="01-punto-recta-plano.html">capítulo 1</a>. En el espacio, <span class="math">\overrightarrow{AB}\times\overrightarrow{AC}=(0,0,24)</span>, de longitud <span class="math">24</span>. Tres puntos están <b>alineados</b> si y solo si el determinante es <span class="math">0</span>: el triángulo se aplasta.</p></div><figure class="fig fig-comparacion" id="06-diagrama-5"><div class="lienzo"><svg viewBox="0 0 760 410" role="img" aria-label="El área de un triángulo con determinantes. A la izquierda, el triángulo de referencia con A en 0, 0, B en 6, 0 y C en 2, 4 en el plano, con los vectores AB igual 6, 0 y AC igual 2, 4. El paralelogramo que forman tiene área igual al valor absoluto del determinante de 6, 0, 2, 4, que es 24, y el triángulo es la mitad: 12. A la derecha, el mismo triángulo en el plano xy del espacio: el producto vectorial AB por AC es el vector 0, 0, 24, vertical, de longitud 24, y la mitad de esa longitud es el área, 12.">
+<defs><marker id="m06-d5-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker><marker id="m06-d5-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker><marker id="m06-d5-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker><marker id="m06-d5-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m06-d5-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m06-d5-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-tra)"/></marker><marker id="m06-d5-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker></defs>
+<text x="20.0" y="26.0" class="t t-xs t-b k-red" text-anchor="start">EL ÁREA DEL TRIÁNGULO: LA MITAD DE UN DETERMINANTE</text>
+<path d="M40.0 300.0 L300.0 300.0" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d5-muted)"/>
+<path d="M50.0 310.0 L50.0 95.0" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d5-muted)"/>
+<text x="304.0" y="314.0" class="t t-b" text-anchor="start">x</text>
+<text x="58.0" y="95.0" class="t t-b" text-anchor="start">y</text>
+<path d="M50.0 300.0 L254.0 300.0 L322.0 164.0 L118.0 164.0 Z" style="fill:var(--accent);fill-opacity:0.1;stroke:var(--accent);stroke-width:1.2;stroke-dasharray:5 4"/>
+<path d="M50.0 300.0 L254.0 300.0 L118.0 164.0 Z" style="fill:var(--accent);fill-opacity:0.28;stroke:var(--accent);stroke-width:2.5"/>
+<path d="M50.0 300.0 L254.0 300.0" class="ln" style="stroke:var(--accent);stroke-width:3" marker-end="url(#m06-d5-accent)"/>
+<path d="M50.0 300.0 L118.0 164.0" class="ln" style="stroke:var(--c-apl);stroke-width:3" marker-end="url(#m06-d5-apl)"/>
+<circle cx="50.0" cy="300.0" r="4" style="fill:var(--ink)"/>
+<text x="42.0" y="316.0" class="t t-s t-b t-mono" text-anchor="end">A(0, 0)</text>
+<circle cx="254.0" cy="300.0" r="4" style="fill:var(--ink)"/>
+<text x="260.0" y="316.0" class="t t-s t-b t-mono" text-anchor="start">B(6, 0)</text>
+<circle cx="118.0" cy="164.0" r="4" style="fill:var(--ink)"/>
+<text x="112.0" y="154.0" class="t t-s t-b t-mono" text-anchor="end">C(2, 4)</text>
+<circle cx="322.0" cy="164.0" r="4" style="fill:var(--ink)"/>
+<text x="330.0" y="158.0" class="t t-s t-b t-mono" text-anchor="start">B + C − A = (8, 4)</text>
+<text x="152.0" y="334.0" class="t t-s t-b t-mono" text-anchor="middle" style="fill:var(--accent)">AB = (6, 0)</text>
+<text x="76.0" y="230.0" class="t t-s t-b t-mono" text-anchor="end" style="fill:var(--c-apl)">AC = (2, 4)</text>
+<text x="158.8" y="245.6" class="t t-s t-b" text-anchor="middle">triángulo</text>
+<text x="158.8" y="261.6" class="t t-b" text-anchor="middle">12</text>
+<text x="40.0" y="360.0" class="t t-mono" text-anchor="start">| 6 2 |</text>
+<text x="40.0" y="378.0" class="t t-s t-mono" text-anchor="start">| 0 4 | = 6·4 − 2·0 = 24 = área del paralelogramo</text>
+<path d="M609.0 266.1 L450.6 298.3" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d5-muted)"/>
+<text x="434.7" y="305.6" class="t t-b" text-anchor="middle">x</text>
+<path d="M582.6 260.1 L639.3 336.3" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d5-muted)"/>
+<text x="645.4" y="348.5" class="t t-b" text-anchor="middle">y</text>
+<path d="M590.0 287.4 L590.0 125.1" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d5-muted)"/>
+<text x="590.0" y="114.6" class="t t-b" text-anchor="middle">z</text>
+<path d="M590.0 270.0 L399.9 308.6 L575.9 349.1 Z" style="fill:var(--accent);fill-opacity:0.28;stroke:var(--accent);stroke-width:2.2"/>
+<path d="M590.0 270.0 L590.0 154.1" class="ln" style="stroke:var(--good);stroke-width:3.4" marker-end="url(#m06-d5-good)"/>
+<path d="M590.0 270.0 L399.9 308.6" class="ln" style="stroke:var(--accent);stroke-width:2.4" marker-end="url(#m06-d5-accent)"/>
+<path d="M590.0 270.0 L575.9 349.1" class="ln" style="stroke:var(--c-apl);stroke-width:2.4" marker-end="url(#m06-d5-apl)"/>
+<circle cx="590.0" cy="270.0" r="3.5" style="fill:var(--ink)"/>
+<text x="600.0" y="158.1" class="t t-s t-b t-mono" text-anchor="start" style="fill:var(--good)">AB × AC = (0, 0, 24)</text>
+<text x="518.2" y="334.5" class="t t-s t-b" text-anchor="middle">área 12</text>
+<text x="590.0" y="372.0" class="t t-s t-m" text-anchor="middle">dibujado a un sexto de su largo</text>
+<text x="590.0" y="392.0" class="t t-s t-b t-mono" text-anchor="middle">‖AB × AC‖ = 24  →  área = ½ · 24 = 12</text>
+</svg></div><figcaption><b>El área del triángulo de referencia.</b> A la izquierda, <span class="math">A(0,0)</span>, <span class="math">B(6,0)</span> y <span class="math">C(2,4)</span> en el plano: el determinante de <span class="math">\overrightarrow{AB}</span> y <span class="math">\overrightarrow{AC}</span> es <span class="math">24</span>, el área del paralelogramo, y el triángulo vale la mitad, <span class="math">12</span>. A la derecha, el mismo triángulo en el plano <span class="math">xy</span> del espacio, con <span class="math">\overrightarrow{AB}\times\overrightarrow{AC}=(0,0,24)</span> vertical.</figcaption></figure></section>
+<section><h2>Rectas y planos: ecuaciones vectoriales, paramétricas y cartesianas, y el plano por tres puntos</h2><div class="prose"><p>Una recta del espacio se fija con un punto y una dirección. Un plano, con un punto y una dirección <b>perpendicular</b>, la normal: es la flecha que dice hacia dónde mira. Es el lugar de la sección anterior donde el producto vectorial da frutos.</p></div><div class="enunciado enunciado-definicion" id="c06-recta"><p class="enunciado-t"><b>Definición 6.8</b> <span class="nombre">(ecuaciones de la recta)</span></p><p>La recta <span class="math">r</span> que pasa por <span class="math">P_0=(x_0,y_0,z_0)</span> con dirección <span class="math">\vec d=(d_1,d_2,d_3)\neq\vec0</span> es el conjunto de los puntos <span class="math">X=P_0+t\vec d</span>, <span class="math">t\in\mathbb R</span> (<b>ecuación vectorial</b>). En coordenadas son las <b>ecuaciones paramétricas</b> (<i>parametric equations</i>) <span class="math">x=x_0+td_1</span>, <span class="math">y=y_0+td_2</span>, <span class="math">z=z_0+td_3</span>, y si ninguna <span class="math">d_i</span> es <span class="math">0</span>, eliminando <span class="math">t</span> quedan las <b>simétricas</b> (<i>symmetric equations</i>)</p><div class="math-display">\frac{x-x_0}{d_1}=\frac{y-y_0}{d_2}=\frac{z-z_0}{d_3}.</div></div><div class="enunciado enunciado-definicion" id="c06-plano"><p class="enunciado-t"><b>Definición 6.9</b> <span class="nombre">(ecuaciones del plano)</span></p><p>El plano <span class="math">\pi</span> que pasa por <span class="math">P_0</span> con dirección normal (<i>normal vector</i>) <span class="math">\vec n=(a,b,c)\neq\vec0</span> es el conjunto de los puntos <span class="math">X</span> con <span class="math">\vec n\cdot(X-P_0)=0</span>, es decir, la <b>ecuación cartesiana</b> (<i>Cartesian equation</i>)</p><div class="math-display" id="eq:c06-plano">ax+by+cz=D,\qquad D=\vec n\cdot P_0.\tag{6.4}</div><p>También se describe con dos direcciones independientes <span class="math">\vec a,\vec b</span> del plano: <span class="math">X=P_0+s\vec a+t\vec b</span> (<b>ecuación vectorial</b> y <b>paramétricas</b>). La normal es entonces <span class="math">\vec n=\vec a\times\vec b</span>.</p></div><div class="prose"><p>Que <span class="math">\vec n\cdot(X-P_0)=0</span> describa el plano es exactamente la perpendicularidad con el producto escalar: <span class="math">X</span> está en el plano cuando el vector <span class="math">\overrightarrow{P_0X}</span> es perpendicular a <span class="math">\vec n</span>. Ejemplo: la recta por <span class="math">(1,0,0)</span> con dirección <span class="math">(1,2,2)</span> tiene paramétricas <span class="math">x=1+t</span>, <span class="math">y=2t</span>, <span class="math">z=2t</span>. Contraejemplo: <span class="math">ax+by+cz=D</span> con <span class="math">a=b=c=0</span> no es un plano. Y una sola ecuación <span class="math">ax+by=D</span> en el espacio no es una recta, sino un plano paralelo al eje <span class="math">z</span>.</p><p>Una recta también es la intersección de dos planos no paralelos, <span class="math">\pi_1\cap\pi_2</span>, y su dirección es perpendicular a las dos normales: <span class="math">\vec d=\vec n_1\times\vec n_2</span>. Con <span class="math">x+y+z=3</span> y <span class="math">x-y+2z=2</span>: <span class="math">\vec d=(1,1,1)\times(1,-1,2)=(3,-1,-2)</span>, y con <span class="math">z=0</span> salen <span class="math">x=2{,}5</span>, <span class="math">y=0{,}5</span>, luego un punto es <span class="math">(2{,}5;\ 0{,}5;\ 0)</span>.</p><p>Un plano queda determinado por tres puntos no alineados. El método es siempre el mismo.</p></div><div class="enunciado enunciado-ejemplo" id="c06-ej-plano"><p class="enunciado-t"><b>Ejemplo 6.10</b> <span class="nombre">(el plano por tres puntos)</span></p><p>Sean <span class="math">A=(1,0,0)</span>, <span class="math">B=(0,2,0)</span> y <span class="math">C=(0,0,3)</span>. Dos vectores del plano: <span class="math">\overrightarrow{AB}=(-1,2,0)</span> y <span class="math">\overrightarrow{AC}=(-1,0,3)</span>. La normal: <span class="math">\vec n=\overrightarrow{AB}\times\overrightarrow{AC}=(6,3,2)</span>. Entonces el plano es <span class="math">6x+3y+2z=D</span>, y como <span class="math">A</span> lo cumple, <span class="math">D=6</span>. Se comprueba con <span class="math">B</span> (<span class="math">6=6</span>) y con <span class="math">C</span> (<span class="math">6=6</span>): el plano es <span class="math">6x+3y+2z=6</span>, o <span class="math">\tfrac x1+\tfrac y2+\tfrac z3=1</span> (la forma con los cortes con los ejes). Es el plano que usaremos en lo que sigue.</p></div><figure class="fig fig-flujo" id="06-diagrama-6"><div class="lienzo"><svg viewBox="0 0 760 430" role="img" aria-label="Cómo se halla la ecuación de un plano por tres puntos. A la izquierda, el triángulo con vértices A en 1, 0, 0, B en 0, 2, 0 y C en 0, 0, 3, sobre los ejes, el plano que determinan y el vector normal 6, 3, 2 que sale de A. A la derecha, cuatro pasos: restar para obtener los vectores AB y AC, el producto vectorial para obtener la normal, imponer que el punto A cumpla la ecuación para hallar el término independiente y comprobar con los otros dos puntos. El resultado es el plano 6x más 3y más 2z igual a 6, o x entre 1 más y entre 2 más z entre 3 igual a 1.">
+<defs><marker id="m06-d6-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker><marker id="m06-d6-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker><marker id="m06-d6-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker><marker id="m06-d6-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m06-d6-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m06-d6-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-tra)"/></marker><marker id="m06-d6-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker></defs>
+<text x="20.0" y="26.0" class="t t-xs t-b k-red" text-anchor="start">EL PLANO POR TRES PUNTOS EN CUATRO PASOS</text>
+<path d="M186.3 325.0 L104.8 350.1" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d6-muted)"/>
+<text x="84.5" y="360.4" class="t t-b" text-anchor="middle">x</text>
+<path d="M157.1 323.7 L267.0 377.6" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d6-muted)"/>
+<text x="283.1" y="389.5" class="t t-b" text-anchor="middle">y</text>
+<path d="M170.0 349.2 L170.0 148.0" class="ln" style="stroke:var(--muted);stroke-width:1.3" marker-end="url(#m06-d6-muted)"/>
+<text x="170.0" y="128.1" class="t t-b" text-anchor="middle">z</text>
+<path d="M129.3 342.6 L234.6 361.7 L170.0 186.3 Z" style="fill:var(--accent);fill-opacity:0.22;stroke:var(--accent);stroke-width:2.2"/>
+<path d="M178.0 296.9 L133.7 305.1" class="ln" style="stroke:var(--good);stroke-width:3" marker-end="url(#m06-d6-good)"/>
+<circle cx="129.3" cy="342.6" r="5" style="fill:var(--warm)"/>
+<text x="141.3" y="362.6" class="t t-s t-b t-mono" text-anchor="start">A(1, 0, 0)</text>
+<circle cx="234.6" cy="361.7" r="5" style="fill:var(--warm)"/>
+<text x="246.6" y="353.7" class="t t-s t-b t-mono" text-anchor="start">B(0, 2, 0)</text>
+<circle cx="170.0" cy="186.3" r="5" style="fill:var(--warm)"/>
+<text x="180.0" y="190.3" class="t t-s t-b t-mono" text-anchor="start">C(0, 0, 3)</text>
+<text x="129.7" y="295.1" class="t t-s t-b t-mono" text-anchor="end" style="fill:var(--good)">n = (6, 3, 2)</text>
+<rect x="330.0" y="52.0" width="410.0" height="80.0" rx="8" class="c-red"/>
+<text x="342.0" y="76.0" class="t t-s t-b" text-anchor="start">1  Dos vectores del plano</text>
+<text x="342.0" y="98.0" class="t t-s t-mono" text-anchor="start">AB = B − A = (−1, 2, 0)</text>
+<text x="342.0" y="118.0" class="t t-s t-mono" text-anchor="start">AC = C − A = (−1, 0, 3)</text>
+<path d="M535.0 132.0 L535.0 144.0" class="ln" style="stroke:var(--accent);stroke-width:2" marker-end="url(#m06-d6-accent)"/>
+<rect x="330.0" y="144.0" width="410.0" height="80.0" rx="8" class="c-apl"/>
+<text x="342.0" y="168.0" class="t t-s t-b" text-anchor="start">2  La normal con el producto vectorial</text>
+<text x="342.0" y="190.0" class="t t-s t-mono" text-anchor="start">n = AB × AC = (6, 3, 2)</text>
+<text x="342.0" y="210.0" class="t t-s t-mono" text-anchor="start">perpendicular a los dos, luego al plano</text>
+<path d="M535.0 224.0 L535.0 236.0" class="ln" style="stroke:var(--accent);stroke-width:2" marker-end="url(#m06-d6-accent)"/>
+<rect x="330.0" y="236.0" width="410.0" height="80.0" rx="8" class="c-tra"/>
+<text x="342.0" y="260.0" class="t t-s t-b" text-anchor="start">3  Ecuación con esa normal: 6x + 3y + 2z = D</text>
+<text x="342.0" y="282.0" class="t t-s t-mono" text-anchor="start">el punto A la cumple: 6·1 + 0 + 0 = D</text>
+<text x="342.0" y="302.0" class="t t-s t-mono" text-anchor="start">entonces D = 6</text>
+<path d="M535.0 316.0 L535.0 328.0" class="ln" style="stroke:var(--accent);stroke-width:2" marker-end="url(#m06-d6-accent)"/>
+<rect x="330.0" y="328.0" width="410.0" height="80.0" rx="8" class="c-enl"/>
+<text x="342.0" y="352.0" class="t t-s t-b" text-anchor="start">4  Comprobar con B y con C</text>
+<text x="342.0" y="374.0" class="t t-s t-mono" text-anchor="start">6·0 + 3·2 + 0 = 6   y   0 + 0 + 2·3 = 6</text>
+<text x="342.0" y="394.0" class="t t-s t-mono" text-anchor="start">6x + 3y + 2z = 6   (o   x/1 + y/2 + z/3 = 1)</text>
+</svg></div><figcaption><b>El plano por tres puntos en cuatro pasos.</b> A la izquierda, el triángulo <span class="math">ABC</span> sobre los ejes y la normal <span class="math">(6,3,2)</span>. A la derecha, los pasos: restar para tener dos vectores del plano, el producto vectorial para tener la normal, imponer que <span class="math">A</span> cumpla la ecuación y comprobar con <span class="math">B</span> y <span class="math">C</span>.</figcaption></figure><div class="prose"><p>Dos planos con normales paralelas son paralelos. Una recta de dirección <span class="math">\vec d</span> es paralela a un plano de normal <span class="math">\vec n</span> cuando <span class="math">\vec d\cdot\vec n=0</span>; si además un punto de la recta está en el plano, está contenida; si no, el choque da un solo punto, que se halla sustituyendo las paramétricas en la ecuación del plano.</p></div></section>
+<section><h2>Ángulos entre planos y entre recta y plano</h2><div class="prose"><p>Un ángulo entre dos planos se mide sobre un corte perpendicular a su recta común: es el que forma una rampa con el piso. Pero en lugar de buscar el corte, se usan las normales, que giran igual que los planos.</p></div><div class="enunciado enunciado-proposicion" id="c06-angulos"><p class="enunciado-t"><b>Proposición 6.11</b> <span class="nombre">(los ángulos con las normales)</span></p><p>(a) El ángulo <span class="math">\theta</span> entre dos planos de normales <span class="math">\vec n_1</span> y <span class="math">\vec n_2</span> (el agudo) cumple <span class="math">\cos\theta=\dfrac{\lvert\vec n_1\cdot\vec n_2\rvert}{\lVert\vec n_1\rVert\lVert\vec n_2\rVert}</span>. (b) El ángulo <span class="math">\varphi</span> entre una recta de dirección <span class="math">\vec d</span> y un plano de normal <span class="math">\vec n</span> cumple <span class="math">\operatorname{sen}\varphi=\dfrac{\lvert\vec d\cdot\vec n\rvert}{\lVert\vec d\rVert\lVert\vec n\rVert}</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c06-angulos">Proposición 6.11</a></summary><p>(a) Vista de canto, desde la dirección de la recta común, cada plano es una recta, y cada normal es perpendicular a la suya. Dos rectas giradas un ángulo <span class="math">\theta</span> tienen normales giradas el mismo ángulo <span class="math">\theta</span> (lados perpendiculares a lados): el ángulo entre las normales es el de los planos, y se toma el agudo con el valor absoluto. (b) El ángulo entre la recta y el plano es el que forma la recta con su sombra sobre el plano, y la normal es perpendicular a esa sombra: la recta forma con la normal <span class="math">90^\circ-\varphi</span>, y <span class="math">\cos(90^\circ-\varphi)=\operatorname{sen}\varphi</span>. El resto es <a class="ref" href="03-vectores-en-el-plano.html#c03-escalar-coseno">Proposición 3.11</a>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="enunciado enunciado-ejemplo" id="c06-ej-angulos"><p class="enunciado-t"><b>Ejemplo 6.12</b> <span class="nombre">(un plano inclinado y una recta que lo atraviesa)</span></p><p>Entre <span class="math">6x+3y+2z=6</span> y el plano horizontal <span class="math">z=0</span> (normales <span class="math">(6,3,2)</span> y <span class="math">(0,0,1)</span>): <span class="math">\cos\theta=2/7</span>, así que <span class="math">\theta\approx73{,}4^\circ</span>. Entre la recta de dirección <span class="math">(1,2,2)</span> y el mismo plano <span class="math">6x+3y+2z=6</span>: <span class="math">\vec d\cdot\vec n=6+6+4=16</span>, <span class="math">\lVert\vec d\rVert=3</span>, <span class="math">\lVert\vec n\rVert=7</span> y <span class="math">\operatorname{sen}\varphi=16/21</span>, o sea <span class="math">\varphi\approx49{,}6^\circ</span>. Con la recta se usa el seno, no el coseno: es el error más común.</p></div><figure class="fig fig-comparacion" id="06-diagrama-7"><div class="lienzo"><svg viewBox="0 0 760 420" role="img" aria-label="Ángulos entre planos y entre recta y plano, vistos de canto. A la izquierda, dos planos vistos de canto como dos rectas que se cortan, con sus vectores normales; el ángulo entre los planos es el ángulo entre las normales. Para el plano 6x más 3y más 2z igual a 6 y el plano z igual a cero, el coseno es 2 sobre 7 y el ángulo mide unos 73,4 grados. A la derecha, un plano visto de canto con su normal y una recta de dirección 1, 2, 2: el ángulo entre la recta y el plano es el complemento del que forma la recta con la normal, su seno es 16 sobre 21 y mide unos 49,6 grados.">
+<defs><marker id="m06-d7-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker><marker id="m06-d7-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker><marker id="m06-d7-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker><marker id="m06-d7-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m06-d7-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m06-d7-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-tra)"/></marker><marker id="m06-d7-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker></defs>
+<text x="20.0" y="26.0" class="t t-xs t-b k-red" text-anchor="start">ÁNGULOS: SE MIDEN CON LAS NORMALES</text>
+<text x="190.0" y="62.0" class="t t-b" text-anchor="middle">Entre dos planos (vistos de canto)</text>
+<path d="M40.0 240.0 L340.0 240.0" class="ln" style="stroke:var(--c-apl);stroke-width:3"/>
+<path d="M165.7 321.5 L232.9 96.3" class="ln" style="stroke:var(--accent);stroke-width:3"/>
+<text x="344.0" y="244.0" class="t t-s t-b t-mono" text-anchor="start" style="fill:var(--c-apl)">z = 0</text>
+<text x="236.9" y="86.3" class="t t-s t-b t-mono" text-anchor="end" style="fill:var(--accent)">6x + 3y + 2z = 6</text>
+<path d="M190.0 240.0 L190.0 135.0" class="ln" style="stroke:var(--c-apl);stroke-width:2.6" marker-end="url(#m06-d7-apl)"/>
+<text x="182.0" y="143.0" class="t t-s t-b t-mono" text-anchor="end" style="fill:var(--c-apl)">n₂ = (0, 0, 1)</text>
+<path d="M190.0 240.0 L89.4 210.0" class="ln" style="stroke:var(--accent);stroke-width:2.6" marker-end="url(#m06-d7-accent)"/>
+<text x="83.4" y="206.0" class="t t-s t-b t-mono" text-anchor="end" style="fill:var(--accent)">n₁ = (6, 3, 2)</text>
+<path d="M190.0 180.0 A60 60 0 0 0 132.5 222.9" style="fill:none;stroke:var(--warm);stroke-width:2.4"/>
+<text x="164.0" y="174.0" class="t t-b" text-anchor="middle" style="fill:var(--warm)">θ</text>
+<path d="M232.0 240.0 A42 42 0 0 0 202.0 199.8" style="fill:none;stroke:var(--warm);stroke-width:2.4"/>
+<text x="246.0" y="228.0" class="t t-b" text-anchor="middle" style="fill:var(--warm)">θ</text>
+<text x="190.0" y="350.0" class="t t-s t-b t-mono" text-anchor="middle">cos θ = |n₁ · n₂| / (‖n₁‖ ‖n₂‖) = 2/7</text>
+<text x="190.0" y="370.0" class="t t-s t-b t-mono" text-anchor="middle">θ ≈ 73,4°</text>
+<text x="190.0" y="392.0" class="t t-s t-m" text-anchor="middle">el ángulo entre los planos es el de sus normales</text>
+<text x="570.0" y="62.0" class="t t-b" text-anchor="middle">Entre una recta y un plano</text>
+<path d="M400.0 240.0 L720.0 240.0" class="ln" style="stroke:var(--accent);stroke-width:3"/>
+<text x="720.0" y="258.0" class="t t-s t-b" text-anchor="end" style="fill:var(--accent)">plano (de canto)</text>
+<path d="M497.1 325.7 L642.9 154.3" class="ln" style="stroke:var(--good);stroke-width:3" marker-end="url(#m06-d7-good)"/>
+<text x="511.1" y="329.7" class="t t-s t-b t-mono" text-anchor="start" style="fill:var(--good)">recta, d = (1, 2, 2)</text>
+<path d="M570.0 240.0 L570.0 120.0" class="ln" style="stroke:var(--accent);stroke-width:2.6" marker-end="url(#m06-d7-accent)"/>
+<text x="578.0" y="128.0" class="t t-s t-b t-mono" text-anchor="start" style="fill:var(--accent)">n = (6, 3, 2)</text>
+<path d="M640.0 240.0 A70 70 0 0 0 615.3 186.7" style="fill:none;stroke:var(--warm);stroke-width:2.4"/>
+<text x="654.0" y="218.0" class="t t-b" text-anchor="middle" style="fill:var(--warm)">φ</text>
+<path d="M598.5 206.5 A44 44 0 0 0 570.0 196.0" style="fill:none;stroke:var(--muted);stroke-width:1.8"/>
+<text x="560.0" y="184.0" class="t t-s" text-anchor="end" style="fill:var(--muted)">90° − φ</text>
+<text x="570.0" y="350.0" class="t t-s t-b t-mono" text-anchor="middle">sen φ = |d · n| / (‖d‖ ‖n‖) = 16/21</text>
+<text x="570.0" y="370.0" class="t t-s t-b t-mono" text-anchor="middle">φ ≈ 49,6°</text>
+<text x="570.0" y="392.0" class="t t-s t-m" text-anchor="middle">con la recta se usa el seno, porque la normal da el complemento</text>
+</svg></div><figcaption><b>Los ángulos se miden con las normales.</b> A la izquierda, dos planos vistos de canto y sus normales: el ángulo entre los planos es el de las normales, con <span class="math">\cos\theta=2/7</span>. A la derecha, un plano de canto con su normal y una recta: el ángulo con la normal es el complemento del ángulo con el plano, y <span class="math">\operatorname{sen}\varphi=16/21</span>.</figcaption></figure></section>
+<section><h2>Distancia de un punto a un plano y distancia entre rectas alabeadas</h2><div class="prose"><p>Si se deja caer una plomada desde <span class="math">P</span> hasta un plano, la cuerda cae perpendicular y mide la distancia. El teorema de la distancia punto-recta del <a href="03-vectores-en-el-plano.html">capítulo 3</a> (<a class="ref" href="03-vectores-en-el-plano.html#c03-dist-recta">Teorema 3.17</a>) se generaliza con el mismo argumento.</p></div><div class="enunciado enunciado-teorema" id="c06-dist-plano"><p class="enunciado-t"><b>Teorema 6.13</b> <span class="nombre">(distancia de un punto a un plano)</span></p><p>La distancia de <span class="math">P=(x_0,y_0,z_0)</span> al plano <span class="math">\pi:\ ax+by+cz=D</span> es</p><div class="math-display">d(P,\pi)=\frac{\lvert ax_0+by_0+cz_0-D\rvert}{\sqrt{a^2+b^2+c^2}}.</div></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c06-dist-plano">Teorema 6.13</a></summary><p><i>A la manera de Euclides:</i> de todos los puntos <span class="math">R</span> del plano, el pie <span class="math">F</span> de la perpendicular es el más cercano, porque <span class="math">PR</span> es la hipotenusa del triángulo rectángulo <span class="math">PFR</span>, mayor que el cateto <span class="math">PF</span>. <i>Con vectores:</i> sea <span class="math">Q</span> un punto del plano, de modo que <span class="math">\vec n\cdot Q=D</span>. <span class="math">PF</span> es la proyección de <span class="math">\overrightarrow{QP}</span> sobre <span class="math">\vec n</span>, de longitud <span class="math">\lvert\overrightarrow{QP}\cdot\vec n\rvert/\lVert\vec n\rVert=\lvert\vec n\cdot P-D\rvert/\lVert\vec n\rVert</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Con <span class="math">P=(2,1,3)</span> y el plano <span class="math">6x+3y+2z=6</span>: <span class="math">d=\lvert12+3+6-6\rvert/7=15/7\approx2{,}14</span>. Dos planos paralelos <span class="math">ax+by+cz=D_1</span> y <span class="math">=D_2</span> están a distancia <span class="math">\lvert D_1-D_2\rvert/\lVert\vec n\rVert</span>.</p><p>En el espacio hay una situación nueva: dos rectas pueden no cortarse y no ser paralelas. Piensa en un paso a desnivel: la carretera de arriba y la de abajo no se tocan y no van en la misma dirección. Se llaman <b>alabeadas</b> (<i>skew lines</i>): no hay ningún plano que las contenga a las dos.</p></div><div class="enunciado enunciado-teorema" id="c06-dist-alabeadas"><p class="enunciado-t"><b>Teorema 6.14</b> <span class="nombre">(distancia entre rectas alabeadas)</span></p><p>Sean <span class="math">r:\ X=P_1+t\vec d_1</span> y <span class="math">s:\ X=P_2+t\vec d_2</span> con <span class="math">\vec d_1\times\vec d_2\neq\vec0</span>. Existe una única recta que corta a las dos y es perpendicular a ambas (la <b>perpendicular común</b>), y el segmento que determina entre ellas es el más corto posible entre un punto de <span class="math">r</span> y uno de <span class="math">s</span>. Su longitud es</p><div class="math-display" id="eq:c06-alabeadas">d(r,s)=\frac{\lvert(P_2-P_1)\cdot(\vec d_1\times\vec d_2)\rvert}{\lVert\vec d_1\times\vec d_2\rVert}.\tag{6.5}</div></div><div class="prose"><p>La idea: por <span class="math">s</span> pasa un plano paralelo a <span class="math">r</span>, y la distancia entre las rectas es la de cualquier punto de <span class="math">r</span> a ese plano.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c06-dist-alabeadas">Teorema 6.14</a></summary><p>El plano <span class="math">\sigma</span> que contiene a <span class="math">s</span> y es paralelo a <span class="math">r</span> tiene normal <span class="math">\vec n=\vec d_1\times\vec d_2</span> y pasa por <span class="math">P_2</span>. Todos los puntos de <span class="math">r</span> están a la misma distancia de <span class="math">\sigma</span>, porque <span class="math">r\parallel\sigma</span>; esa es la del teorema anterior con <span class="math">P=P_1</span>: <span class="math">\lvert\vec n\cdot(P_1-P_2)\rvert/\lVert\vec n\rVert</span>, que es <a class="ref" href="#eq:c06-alabeadas">(6.5)</a>. Los pies de la perpendicular común son <span class="math">F_1=P_1+t\vec d_1</span> y <span class="math">F_2=P_2+u\vec d_2</span> con <span class="math">\overrightarrow{F_1F_2}\cdot\vec d_1=0</span> y <span class="math">\overrightarrow{F_1F_2}\cdot\vec d_2=0</span>: un sistema de dos ecuaciones lineales para <span class="math">t</span> y <span class="math">u</span>, de determinante <span class="math">\pm\big(\lVert\vec d_1\rVert^2\lVert\vec d_2\rVert^2-(\vec d_1\cdot\vec d_2)^2\big)=\pm\lVert\vec n\rVert^2\neq0</span>, y tiene una sola solución. Como <span class="math">\overrightarrow{F_1F_2}</span> es perpendicular a <span class="math">\vec d_1</span> y a <span class="math">\vec d_2</span>, es paralelo a <span class="math">\vec n</span>, y al estar <span class="math">F_2</span> en <span class="math">\sigma</span> su longitud es la distancia de <span class="math">F_1</span> a <span class="math">\sigma</span>: la de arriba. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Como el numerador es un producto mixto, la distancia es el <b>volumen del paralelepípedo</b> de <span class="math">\vec d_1</span>, <span class="math">\vec d_2</span> y <span class="math">P_2-P_1</span> <b>dividido entre el área de su base</b>. Si las rectas son paralelas, <span class="math">\vec d_1\times\vec d_2=\vec0</span> y la fórmula da <span class="math">0/0</span>: se usa la distancia de un punto a una recta.</p></div><div class="enunciado enunciado-ejemplo" id="c06-ej-alabeadas"><p class="enunciado-t"><b>Ejemplo 6.15</b> <span class="nombre">(dos rectas que se cruzan)</span></p><p><span class="math">r</span> pasa por el origen con dirección <span class="math">\vec d_1=(1,2,2)</span> y <span class="math">s</span> por <span class="math">P_2=(3,0,0)</span> con <span class="math">\vec d_2=(2,1,-2)</span>. Es <span class="math">\vec d_1\times\vec d_2=(-6,6,-3)</span>, de longitud <span class="math">9</span>, y <span class="math">(P_2-P_1)\cdot(-6,6,-3)=-18</span>, luego <span class="math">d(r,s)=18/9=2</span>. Los pies son <span class="math">F_1=(\tfrac13,\tfrac23,\tfrac23)</span> en <span class="math">r</span> y <span class="math">F_2=(\tfrac53,-\tfrac23,\tfrac43)</span> en <span class="math">s</span>, y <span class="math">F_2-F_1=(\tfrac43,-\tfrac43,\tfrac23)</span> mide <span class="math">2</span> y es paralelo a <span class="math">\vec d_1\times\vec d_2</span>.</p></div><figure class="fig fig-comparacion" id="06-diagrama-8"><div class="lienzo"><svg viewBox="0 0 760 430" role="img" aria-label="Dos distancias. A la izquierda, la distancia de un punto P a un plano, vista de canto: se toma un punto Q cualquiera del plano y se proyecta el vector QP sobre la normal unitaria; la longitud de la proyección es la distancia, P y su pie F. Para P igual 2, 1, 3 y el plano 6x más 3y más 2z igual a 6 vale 15 sobre 7. A la derecha, dos rectas alabeadas: r por el origen con dirección 1, 2, 2 y s por 3, 0, 0 con dirección 2, 1, menos 2, y el segmento verde de pies F1 y F2 perpendicular a las dos; su longitud, 2, es el volumen del paralelepípedo de u, v y P2 menos P1 dividido por el área de la base.">
+<defs><marker id="m06-d8-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker><marker id="m06-d8-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker><marker id="m06-d8-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker><marker id="m06-d8-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m06-d8-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m06-d8-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-tra)"/></marker><marker id="m06-d8-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker></defs>
+<text x="20.0" y="26.0" class="t t-xs t-b k-red" text-anchor="start">DISTANCIAS: UN PUNTO A UN PLANO Y DOS RECTAS ALABEADAS</text>
+<text x="185.0" y="62.0" class="t t-b" text-anchor="middle">Punto a plano (de canto)</text>
+<path d="M30.0 300.0 L340.0 280.0" class="ln" style="stroke:var(--accent);stroke-width:3"/>
+<path d="M250.0 285.8 L240.3 136.1" class="ln" style="stroke:var(--good);stroke-width:3"/>
+<path d="M260.0 285.2 L259.3 275.2 L249.4 275.8" class="ln" style="stroke:var(--ink);stroke-width:1.2"/>
+<path d="M90.0 296.1 L240.3 136.1" class="ln" style="stroke:var(--muted);stroke-width:1.6;stroke-dasharray:5 4"/>
+<path d="M90.0 296.1 L86.1 236.3" class="ln" style="stroke:var(--accent);stroke-width:2.6" marker-end="url(#m06-d8-accent)"/>
+<circle cx="90.0" cy="296.1" r="4" style="fill:var(--ink)"/>
+<circle cx="250.0" cy="285.8" r="5" style="fill:var(--good)"/>
+<circle cx="240.3" cy="136.1" r="6.5" style="fill:var(--warm)"/>
+<text x="84.0" y="316.1" class="t t-s t-b" text-anchor="start">Q (en el plano)</text>
+<text x="250.3" y="136.1" class="t t-s t-b t-mono" text-anchor="start">P = (2, 1, 3)</text>
+<text x="260.0" y="303.8" class="t t-s t-b" text-anchor="start" style="fill:var(--good)">F (pie)</text>
+<text x="96.1" y="240.3" class="t t-s t-b t-mono" text-anchor="start" style="fill:var(--accent)">n/‖n‖ (normal unitaria)</text>
+<text x="272.0" y="211.0" class="t t-b" text-anchor="start" style="fill:var(--good)">d</text>
+<text x="185.0" y="340.0" class="t t-s t-b t-mono" text-anchor="middle">d = |(P − Q) · n| / ‖n‖ = |6x₀ + 3y₀ + 2z₀ − 6| / 7</text>
+<text x="185.0" y="360.0" class="t t-s t-b t-mono" text-anchor="middle">= |12 + 3 + 6 − 6| / 7 = 15/7 ≈ 2,14</text>
+<text x="185.0" y="384.0" class="t t-s t-m" text-anchor="middle">la proyección de QP sobre la normal mide d</text>
+<text x="575.0" y="62.0" class="t t-b" text-anchor="middle">Dos rectas alabeadas</text>
+<path d="M564.0 250.4 L603.7 177.0" class="ln" style="stroke:var(--accent);stroke-width:3"/>
+<path d="M503.0 153.1 L425.9 371.9" class="ln" style="stroke:var(--c-apl);stroke-width:3"/>
+<path d="M582.4 216.4 L492.4 183.1" class="ln" style="stroke:var(--good);stroke-width:3.6"/>
+<circle cx="582.4" cy="216.4" r="5" style="fill:var(--good)"/>
+<circle cx="492.4" cy="183.1" r="5" style="fill:var(--good)"/>
+<circle cx="462.2" cy="268.9" r="5.5" style="fill:var(--warm)"/>
+<text x="609.7" y="171.0" class="t t-b" text-anchor="start" style="fill:var(--accent)">r</text>
+<text x="511.0" y="159.1" class="t t-b" text-anchor="start" style="fill:var(--c-apl)">s</text>
+<text x="590.4" y="208.4" class="t t-s t-b" text-anchor="start" style="fill:var(--good)">F₁</text>
+<text x="484.4" y="177.1" class="t t-s t-b" text-anchor="end" style="fill:var(--good)">F₂</text>
+<text x="472.2" y="284.9" class="t t-s t-b t-mono" text-anchor="start">P₂ = (3, 0, 0)</text>
+<text x="575.0" y="340.0" class="t t-s t-b t-mono" text-anchor="middle">d = |(P₂ − P₁) · (d₁ × d₂)| / ‖d₁ × d₂‖</text>
+<text x="575.0" y="360.0" class="t t-s t-mono" text-anchor="middle">d₁ × d₂ = (−6, 6, −3), ‖·‖ = 9</text>
+<text x="575.0" y="380.0" class="t t-s t-b t-mono" text-anchor="middle">|(3, 0, 0) · (−6, 6, −3)| / 9 = 18/9 = 2</text>
+<text x="575.0" y="404.0" class="t t-s t-m" text-anchor="middle">volumen del paralelepípedo ÷ área de su base</text>
+</svg></div><figcaption><b>Dos distancias.</b> A la izquierda, un punto <span class="math">P</span> y un plano de canto: la distancia es la proyección de <span class="math">\overrightarrow{QP}</span> sobre la normal, <span class="math">15/7</span> en el ejemplo. A la derecha, las rectas alabeadas del ejemplo con su perpendicular común: la distancia es el volumen del paralelepípedo dividido entre el área de la base, <span class="math">18/9=2</span>.</figcaption></figure><div class="lab" id="06-lab-2"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Rectas alabeadas: mueve dos rectas que no se cortan y mira el segmento perpendicular común que mide su distancia</h3></div><p class="hint">Elige qué mueves (la dirección de <span class="math">r</span>, la de <span class="math">s</span> o la posición de <span class="math">s</span>) y usa los deslizadores, o arrastra el punto naranja de <span class="math">s</span>. El segmento verde es la perpendicular común y la lectura compara su longitud con la fórmula. «Que se corten» y «Que sean paralelas» muestran los dos casos límite, y el plano sombreado es el paralelo a <span class="math">r</span> que contiene a <span class="math">s</span>.</p><style>
+[id="06-lab-2"] canvas{max-width:660px;margin:0 auto}
+[id="06-lab-2"] [hidden]{display:none}
+[id="06-lab-2"] .g6b-chk{display:flex;gap:8px;align-items:center}
+</style>
+<div class="opciones">
+  <label>Qué mueves
+    <select id="g6b-sel">
+      <option value="d1" selected>la dirección de r</option>
+      <option value="d2">la dirección de s</option>
+      <option value="p2">la posición de s</option>
+    </select></label>
+  <label class="g6b-chk"><span><input type="checkbox" id="g6b-pl" checked> mostrar el plano que contiene a s y es paralelo a r</span></label>
+</div>
+<div class="ctls">
+  <label class="ctl"><span id="g6b-l1">giro</span> <output id="g6b-a-o"></output>
+    <input id="g6b-a" type="range" min="-3.14" max="3.14" step="0.01" value="0"></label>
+  <label class="ctl"><span id="g6b-l2">inclinación</span> <output id="g6b-b-o"></output>
+    <input id="g6b-b" type="range" min="-1.57" max="1.57" step="0.01" value="0"></label>
+  <label class="ctl" id="g6b-c3" hidden><span id="g6b-l3">altura</span> <output id="g6b-c-o"></output>
+    <input id="g6b-c" type="range" min="-3" max="3" step="0.1" value="0"></label>
+  <label class="ctl">Girar la vista <output id="g6b-az-o"></output>
+    <input id="g6b-az" type="range" min="0" max="6.28" step="0.02" value="0.6"></label>
+</div>
+<div class="btns"><button type="button" id="g6b-ej" class="primary">Las del capítulo: distancia 2</button><button type="button" id="g6b-co">Que se corten</button><button type="button" id="g6b-pa">Que sean paralelas</button></div>
+<canvas id="g6b-cv" role="img" aria-label="Espacio con ejes x, y, z y dos rectas, r en azul que pasa por el origen y s en rosa. Si no se cortan ni son paralelas, un segmento verde las une con el menor largo posible y es perpendicular a las dos. Un plano sombreado contiene a s y es paralelo a r. Un punto naranja sobre s se puede arrastrar."></canvas>
+<p class="hint">Elige qué mueves y usa los deslizadores, o arrastra el punto naranja de s (se mueve en el plano de la pantalla). Arrastrar en un lugar vacío gira la vista. Si el segmento verde se sale de la vista, gira o mueve s.</p>
+<div class="legend"><span><i style="background:var(--accent)"></i>recta r, por el origen</span><span><i style="background:var(--c-apl)"></i>recta s</span><span><i style="background:var(--good)"></i>perpendicular común y sus pies</span><span><i style="background:var(--warm)"></i>punto de s que se arrastra</span></div>
+<div class="readout texto" id="g6b-out" aria-live="polite"></div></div></section>
+<section><h2>Rectas y planos en Rⁿ, proyección ortogonal sobre un plano y el plano de mejor ajuste por mínimos cuadrados</h2><div class="prose"><p>Los datos reales rara vez tienen tres números: una fila con treinta mediciones es un punto de <span class="math">\mathbb R^{30}</span>. Casi todo lo de este capítulo que no usó el producto vectorial funciona igual con <span class="math">n</span> componentes: <span class="math">\lVert\vec u\rVert=\sqrt{u_1^2+\cdots+u_n^2}</span>, <span class="math">\vec u\cdot\vec v=u_1v_1+\cdots+u_nv_n</span>, las rectas <span class="math">X=P_0+t\vec d</span> y los planos <span class="math">X=P_0+s\vec a+t\vec b</span>. El producto vectorial y el mixto, en cambio, son de <span class="math">\mathbb R^3</span> (se pregunta por qué en «Para investigar»), y en <span class="math">\mathbb R^n</span> una sola ecuación <span class="math">\vec n\cdot X=d</span> ya no da un plano sino un <b>hiperplano</b> (<i>hyperplane</i>), de dimensión <span class="math">n-1</span>. La teoría general de espacios vectoriales, bases y dimensión está en <a href="https://aaramirez.github.io/mate-algebra-lineal/temario.html" target="_blank" rel="noopener">Álgebra lineal</a>; aquí solo hace falta la idea geométrica.</p><p>Sea <span class="math">\pi</span> el subespacio por el origen generado por <span class="math">k</span> vectores independientes <span class="math">\vec a_1,\dots,\vec a_k</span> de <span class="math">\mathbb R^n</span> (para <span class="math">k=2</span>, un plano), que se ponen como columnas de una matriz <span class="math">A</span> de <span class="math">n\times k</span>. Dado un vector <span class="math">\vec b</span> de <span class="math">\mathbb R^n</span>, ¿cuál es el punto de <span class="math">\pi</span> más cercano?</p></div><div class="enunciado enunciado-teorema" id="c06-proyeccion-plano"><p class="enunciado-t"><b>Teorema 6.16</b> <span class="nombre">(proyección ortogonal sobre un plano)</span></p><p>Existe un único <span class="math">\vec p</span> en <span class="math">\pi</span> tal que <span class="math">\vec r=\vec b-\vec p</span> es perpendicular a <span class="math">\vec a_1,\dots,\vec a_k</span>. Cumple: (i) <span class="math">\vec p=A\hat x</span> donde <span class="math">\hat x</span> resuelve las <b>ecuaciones normales</b> (<i>normal equations</i>) <span class="math">A^{\mathsf T}A\,\hat x=A^{\mathsf T}\vec b</span>; (ii) <span class="math">\vec p</span> es el punto de <span class="math">\pi</span> más cercano a <span class="math">\vec b</span>: <span class="math">\lVert\vec b-\vec q\rVert\ge\lVert\vec b-\vec p\rVert</span> para todo <span class="math">\vec q</span> de <span class="math">\pi</span>.</p></div><div class="prose"><p>La idea: el punto más cercano es el pie de la perpendicular, igual que con una recta; pedir <span class="math">\vec r\perp\vec a_1,\dots,\vec a_k</span> es pedir <span class="math">A^{\mathsf T}\vec r=\vec0</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c06-proyeccion-plano">Teorema 6.16</a></summary><p>(i) Un punto de <span class="math">\pi</span> es <span class="math">A\vec x</span> (el argumento no depende de <span class="math">k</span>). Que <span class="math">\vec b-A\vec x</span> sea perpendicular a cada columna es <span class="math">A^{\mathsf T}(\vec b-A\vec x)=\vec0</span>, es decir, las ecuaciones normales. La matriz <span class="math">A^{\mathsf T}A</span> es invertible porque las columnas son independientes (si <span class="math">A^{\mathsf T}A\vec x=\vec0</span>, entonces <span class="math">\lVert A\vec x\rVert^2=\vec x\cdot A^{\mathsf T}A\vec x=0</span>, así que <span class="math">A\vec x=\vec0</span> y <span class="math">\vec x=\vec0</span>), de modo que hay una única solución. (ii) Para <span class="math">\vec q</span> en <span class="math">\pi</span>, <span class="math">\vec p-\vec q</span> está en <span class="math">\pi</span> y es perpendicular a <span class="math">\vec r</span>; por Pitágoras, <span class="math">\lVert\vec b-\vec q\rVert^2=\lVert\vec r\rVert^2+\lVert\vec p-\vec q\rVert^2\ge\lVert\vec r\rVert^2</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><figure class="fig fig-esquema" id="06-diagrama-9"><div class="lienzo"><svg viewBox="0 0 760 420" role="img" aria-label="Proyección ortogonal sobre un plano y mínimos cuadrados. Un plano que pasa por el origen, generado por dos columnas a1 y a2, un vector b fuera del plano, su proyección ortogonal p sobre el plano y el residuo r igual a b menos p, perpendicular al plano y por lo tanto a cada columna. Entre todos los puntos del plano, p es el más cercano a b. A la derecha, el significado: con muchos datos el espacio es R a la n pero el dibujo es el mismo; el ajuste elige los coeficientes x para que A por x sea p, y los residuos cumplen que A transpuesta por r vale cero.">
+<defs><marker id="m06-d9-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker><marker id="m06-d9-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker><marker id="m06-d9-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker><marker id="m06-d9-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m06-d9-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m06-d9-tra" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-tra)"/></marker><marker id="m06-d9-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--ink)"/></marker></defs>
+<text x="20.0" y="26.0" class="t t-xs t-b k-red" text-anchor="start">MÍNIMOS CUADRADOS ES UNA PROYECCIÓN ORTOGONAL</text>
+<path d="M180.5 274.4 L54.0 302.4 L176.9 383.7 L303.4 355.7 Z" style="fill:var(--accent);fill-opacity:0.14;stroke:var(--accent);stroke-width:1.4"/>
+<path d="M180.0 290.0 L89.6 310.0" class="ln" style="stroke:var(--accent);stroke-width:2.6" marker-end="url(#m06-d9-accent)"/>
+<path d="M180.0 290.0 L267.8 348.1" class="ln" style="stroke:var(--c-tra);stroke-width:2.6" marker-end="url(#m06-d9-tra)"/>
+<path d="M180.0 290.0 L184.6 236.9" class="ln" style="stroke:var(--ink);stroke-width:2.2" marker-end="url(#m06-d9-ink)"/>
+<path d="M180.0 290.0 L160.9 327.3" class="ln" style="stroke:var(--accent);stroke-width:3.2" marker-end="url(#m06-d9-accent)"/>
+<path d="M160.9 327.3 L184.6 236.9" class="ln" style="stroke:var(--c-apl);stroke-width:3.2"/>
+<path d="M163.2 318.6 L154.4 320.5 L152.1 329.2" class="ln" style="stroke:var(--ink);stroke-width:1.2"/>
+<circle cx="180.0" cy="290.0" r="3.5" style="fill:var(--ink)"/>
+<circle cx="160.9" cy="327.3" r="5.5" style="fill:var(--good)"/>
+<circle cx="184.6" cy="236.9" r="6" style="fill:var(--warm)"/>
+<text x="97.6" y="326.0" class="t t-b" text-anchor="start" style="fill:var(--accent)">a₁</text>
+<text x="275.8" y="354.1" class="t t-b" text-anchor="start" style="fill:var(--c-tra)">a₂</text>
+<text x="194.6" y="234.9" class="t t-s t-b" text-anchor="start">b (los datos)</text>
+<text x="148.9" y="345.3" class="t t-s t-b" text-anchor="end" style="fill:var(--good)">p = Ax̂ (el ajuste)</text>
+<text x="184.8" y="278.1" class="t t-s t-b" text-anchor="start" style="fill:var(--c-apl)">r = b − p</text>
+<text x="190.0" y="400.0" class="t t-s t-m" text-anchor="middle">el plano de todas las combinaciones de las columnas (con 2 columnas)</text>
+<text x="400.0" y="70.0" class="t t-b" text-anchor="start">Qué dice el dibujo</text>
+<rect x="392.0" y="84.0" width="366.0" height="112.0" rx="8" class="c-red"/>
+<text x="404.0" y="108.0" class="t t-s" text-anchor="start">p es el punto del plano más cercano a b:</text>
+<text x="404.0" y="128.0" class="t t-s t-b t-mono" text-anchor="start">‖b − p‖ ≤ ‖b − q‖ para todo q del plano</text>
+<text x="404.0" y="152.0" class="t t-s" text-anchor="start">porque r es perpendicular al plano y,</text>
+<text x="404.0" y="170.0" class="t t-s t-mono" text-anchor="start">por Pitágoras, ‖b − q‖² = ‖r‖² + ‖p − q‖²</text>
+<rect x="392.0" y="214.0" width="366.0" height="82.0" rx="8" class="c-apl"/>
+<text x="404.0" y="238.0" class="t t-s t-b t-mono" text-anchor="start">r ⟂ a₁ y r ⟂ a₂ equivale a  Aᵀ r = 0</text>
+<text x="404.0" y="260.0" class="t t-s t-mono" text-anchor="start">Aᵀ(b − Ax̂) = 0   →   AᵀA x̂ = Aᵀb</text>
+<text x="404.0" y="280.0" class="t t-s t-m" text-anchor="start">(las ecuaciones normales)</text>
+<rect x="392.0" y="314.0" width="366.0" height="82.0" rx="8" class="c-enl"/>
+<text x="404.0" y="338.0" class="t t-s" text-anchor="start">Con 30 puntos, b vive en R³⁰ y p está en</text>
+<text x="404.0" y="356.0" class="t t-s" text-anchor="start">el subespacio de las columnas 1, x, y.</text>
+<text x="404.0" y="374.0" class="t t-s" text-anchor="start">No se puede dibujar, pero es la misma idea.</text>
+</svg></div><figcaption><b>Mínimos cuadrados es una proyección.</b> El plano de las combinaciones de dos columnas <span class="math">\vec a_1</span> y <span class="math">\vec a_2</span> (con más columnas es un subespacio), el vector de datos <span class="math">\vec b</span>, su proyección <span class="math">\vec p=A\hat x</span> y el residuo <span class="math">\vec r=\vec b-\vec p</span>, perpendicular al plano. A la derecha, qué dice el dibujo, las ecuaciones normales y por qué sirve aunque los datos vivan en <span class="math">\mathbb R^{30}</span>.</figcaption></figure><div class="prose"><p>Esto resuelve un problema práctico. Se miden <span class="math">N</span> puntos <span class="math">(x_i,y_i,z_i)</span> que casi están en un plano, y se busca <span class="math">z=ax+by+c</span>. Con <span class="math">A</span> de columnas <span class="math">\vec x</span>, <span class="math">\vec y</span> y <span class="math">\vec 1</span> (de <span class="math">N\times3</span>) y <span class="math">\vec z</span> el vector de las alturas, los <b>residuos</b> (<i>residuals</i>) <span class="math">r_i=z_i-(ax_i+by_i+c)</span> son las distancias verticales de los puntos al plano. El <b>plano de mínimos cuadrados</b> (<i>least squares</i>) es el que minimiza <span class="math">\sum r_i^2=\lVert\vec z-A\vec x\rVert^2</span>, y por el teorema, con <span class="math">k=3</span>, es la proyección de <span class="math">\vec z</span> sobre el subespacio generado por las tres columnas (un plano solo cuando <span class="math">k=2</span>). Consecuencia verificable: <span class="math">A^{\mathsf T}\vec r=\vec0</span>, o sea <span class="math">\sum r_i=0</span>, <span class="math">\sum r_ix_i=0</span> y <span class="math">\sum r_iy_i=0</span>.</p></div><div class="lab" id="06-lab-4"><div class="lab-title"><span class="tag">Laboratorio</span><h3>El plano de mejor ajuste: genera una nube de puntos con semilla y mira el plano de mínimos cuadrados y las distancias verticales que minimiza</h3></div><p class="hint">La semilla (visible y editable) fija la nube: con el mismo número, dos lectores ven los mismos puntos. «Otra» sortea una semilla nueva. Cambia el ruido y la cantidad de puntos, y pasa a «el mío» para mover <span class="math">a</span>, <span class="math">b</span> y <span class="math">c</span> y comprobar que ningún otro plano baja la suma de cuadrados. La lectura muestra los tres residuos ortogonales.</p><style>
+[id="06-lab-4"] canvas{max-width:660px;margin:0 auto}
+[id="06-lab-4"] [hidden]{display:none}
+[id="06-lab-4"] .g6d-sem{display:flex;gap:8px;align-items:center}
+[id="06-lab-4"] .g6d-sem input[type=number]{width:7.5em;font:500 .92rem var(--f-mono);padding:5px 7px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+[id="06-lab-4"] .g6d-chk{display:flex;gap:8px;align-items:center}
+</style>
+<div class="opciones">
+  <label>Semilla de la nube de puntos
+    <span class="g6d-sem"><input type="number" id="g6d-sem" min="0" max="99999999" step="1" value="2024"><button type="button" id="g6d-otra">Otra</button></span></label>
+  <label>Qué plano ves
+    <select id="g6d-m">
+      <option value="ls" selected>el de mínimos cuadrados</option>
+      <option value="mio">el mío (ajusto a, b y c)</option>
+    </select></label>
+  <label class="g6d-chk"><span><input type="checkbox" id="g6d-ver"> mostrar el plano verdadero (sin ruido)</span></label>
+</div>
+<div class="ctls">
+  <label class="ctl">Ruido de los datos (σ) <output id="g6d-s-o"></output>
+    <input id="g6d-s" type="range" min="0" max="1.5" step="0.05" value="0.5"></label>
+  <label class="ctl">Número de puntos <output id="g6d-n-o"></output>
+    <input id="g6d-n" type="range" min="6" max="60" step="1" value="30"></label>
+  <label class="ctl" id="g6d-ma" hidden>Mi plano: a (pendiente en x) <output id="g6d-a-o"></output>
+    <input id="g6d-a" type="range" min="-1.5" max="1.5" step="0.02" value="0"></label>
+  <label class="ctl" id="g6d-mb" hidden>Mi plano: b (pendiente en y) <output id="g6d-b-o"></output>
+    <input id="g6d-b" type="range" min="-1.5" max="1.5" step="0.02" value="0"></label>
+  <label class="ctl" id="g6d-mc" hidden>Mi plano: c (altura en el origen) <output id="g6d-c-o"></output>
+    <input id="g6d-c" type="range" min="-3" max="3" step="0.02" value="0"></label>
+  <label class="ctl">Girar la vista <output id="g6d-az-o"></output>
+    <input id="g6d-az" type="range" min="0" max="6.28" step="0.02" value="0.6"></label>
+</div>
+<div class="btns"><button type="button" id="g6d-copiar" hidden>Poner mi plano en el de mínimos cuadrados</button></div>
+<canvas id="g6d-cv" role="img" aria-label="Espacio con ejes x, y, z. Una nube de puntos cerca de un plano sombreado. De cada punto sale un segmento vertical rosa hasta el plano: son las distancias que el plano de mínimos cuadrados hace lo más pequeñas posible, en suma de cuadrados."></canvas>
+<p class="hint">Cambia la semilla (o pulsa «Otra») para otra nube; dos lectores con la misma semilla ven los mismos puntos. Con «el mío», mueve a, b y c e intenta bajar la suma de cuadrados por debajo de la del plano de mínimos cuadrados: no se puede. Arrastrar en un lugar vacío gira la vista.</p>
+<div class="legend"><span><i style="background:var(--ink)"></i>puntos de datos</span><span><i style="background:var(--accent)"></i>plano de mínimos cuadrados</span><span><i style="background:var(--c-apl)"></i>distancias verticales (y mi plano)</span><span><i style="background:var(--good)"></i>plano verdadero</span></div>
+<div class="readout texto" id="g6d-out" aria-live="polite"></div></div><div class="practica"><div class="practica-title"><span class="tag">En la terminal</span><h3>Productos vectoriales y un plano de mejor ajuste con NumPy</h3></div><p>Vas a verificar con NumPy los productos del capítulo, a ajustar con <code>numpy.linalg.lstsq</code> un plano a una nube de puntos y a comprobar que el vector de residuos es ortogonal a cada columna del ajuste. Necesitas Python 3.10 o más reciente. Las prácticas de Python del curso usan una misma carpeta, <code>geometria</code>: si ya hiciste la práctica del capítulo 3, entra a ella y activa el entorno.</p><div class="cmds"><div class="cmd-tabs" role="tablist" aria-label="Sistema operativo"><button type="button" role="tab" data-so="win">Windows</button><button type="button" role="tab" data-so="mac linux">macOS y Linux</button></div><div class="cmd-panel" role="tabpanel" data-so="win"><div class="cmd-l"><code>mkdir $HOME\geometria</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>cd $HOME\geometria</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>python -m venv .venv</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>.venv\Scripts\activate</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>pip install numpy sympy matplotlib</code><button type="button" class="copiar">Copiar</button></div></div><div class="cmd-panel" role="tabpanel" data-so="mac linux"><div class="cmd-l"><code>mkdir -p ~/geometria</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>cd ~/geometria</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>python3 -m venv .venv</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>source .venv/bin/activate</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>pip install numpy sympy matplotlib</code><button type="button" class="copiar">Copiar</button></div></div></div><ol class="steps"><li><span>Guarda este programa como <code>plano_ajuste.py</code> dentro de <code>geometria</code>.</span></li></ol><div class="code-copia code-lineas"><pre tabindex="0"><code><span class="ln">"""Productos vectorial y mixto con NumPy y plano de mejor ajuste por mínimos cuadrados.</span>
+<span class="ln"></span>
+<span class="ln">Uso: python plano_ajuste.py</span>
+<span class="ln">"""</span>
+<span class="ln">import numpy as np</span>
+<span class="ln"></span>
+<span class="ln"># 1. Los productos del capítulo</span>
+<span class="ln">u, v, w = np.array([2, 1, 0]), np.array([0, 1, 3]), np.array([1, 0, 1])</span>
+<span class="ln">c = np.cross(u, v)</span>
+<span class="ln">print("u x v =", c, " longitud =", np.linalg.norm(c))</span>
+<span class="ln">print("u . (u x v), v . (u x v) =", u @ c, v @ c)</span>
+<span class="ln">print("producto mixto u . (v x w) =", u @ np.cross(v, w), " det =", round(np.linalg.det(np.array([u, v, w]).T)))</span>
+<span class="ln"></span>
+<span class="ln"># distancia entre las rectas alabeadas del capítulo</span>
+<span class="ln">d1, d2, p = np.array([1, 2, 2]), np.array([2, 1, -2]), np.array([3, 0, 0])</span>
+<span class="ln">n = np.cross(d1, d2)</span>
+<span class="ln">print("distancia entre alabeadas =", abs(p @ n) / np.linalg.norm(n))</span>
+<span class="ln"></span>
+<span class="ln"># 2. Una nube de puntos cerca del plano z = 0.5x - 0.3y + 1</span>
+<span class="ln">rng = np.random.default_rng(2024)</span>
+<span class="ln">N = 30</span>
+<span class="ln">x, y = rng.uniform(-3, 3, N), rng.uniform(-3, 3, N)</span>
+<span class="ln">z = 0.5 * x - 0.3 * y + 1 + rng.normal(0, 0.5, N)</span>
+<span class="ln"></span>
+<span class="ln"># 3. Mínimos cuadrados: z ~ a x + b y + c</span>
+<span class="ln">A = np.column_stack([x, y, np.ones(N)])</span>
+<span class="ln">coef, _, rango, _ = np.linalg.lstsq(A, z, rcond=None)</span>
+<span class="ln">a, b, c0 = coef</span>
+<span class="ln">print(f"plano ajustado: z = {a:.3f} x {b:+.3f} y {c0:+.3f}   (rango de A: {rango})")</span>
+<span class="ln"></span>
+<span class="ln"># 4. Los residuos son ortogonales a cada columna de A</span>
+<span class="ln">r = z - A @ coef</span>
+<span class="ln">print("A^T r =", np.round(A.T @ r, 12))</span>
+<span class="ln">print("r . (A coef) =", round(float(r @ (A @ coef)), 12))</span>
+<span class="ln">print("||z||^2 =", round(float(z @ z), 6), " ||A coef||^2 + ||r||^2 =", round(float((A @ coef) @ (A @ coef) + r @ r), 6))</span>
+<span class="ln"></span>
+<span class="ln"># 5. Es una proyección: P = A (A^T A)^-1 A^T lleva z a A coef</span>
+<span class="ln">P = A @ np.linalg.inv(A.T @ A) @ A.T</span>
+<span class="ln">print("P z = A coef:", np.allclose(P @ z, A @ coef), "  P P = P:", np.allclose(P @ P, P))</span>
+<span class="ln"></span>
+<span class="ln"># 6. Cualquier otro plano deja una suma de cuadrados mayor</span>
+<span class="ln">for d in ([0.1, 0, 0], [0, -0.1, 0], [0, 0, 0.2]):</span>
+<span class="ln">    otro = z - A @ (coef + np.array(d))</span>
+<span class="ln">    print("plano cambiado", d, "-&gt; suma de cuadrados", round(float(otro @ otro), 4), "&gt;", round(float(r @ r), 4))</span></code></pre><button type="button" class="ver-todo" aria-expanded="false">Ver las 44 líneas</button><button type="button" class="copiar copiar-todo">Copiar</button></div><ol class="steps" start="2" style="counter-reset:st 1"><li><span>Córrelo:</span></li></ol><div class="cmds"><div class="cmd-tabs" role="tablist" aria-label="Sistema operativo"><button type="button" role="tab" data-so="win">Windows</button><button type="button" role="tab" data-so="mac linux">macOS y Linux</button></div><div class="cmd-panel" role="tabpanel" data-so="win"><div class="cmd-l"><code>python plano_ajuste.py</code><button type="button" class="copiar">Copiar</button></div></div><div class="cmd-panel" role="tabpanel" data-so="mac linux"><div class="cmd-l"><code>python3 plano_ajuste.py</code><button type="button" class="copiar">Copiar</button></div></div></div><p>En esta máquina, la salida fue:</p><div class="code-copia code-lineas"><pre tabindex="0"><code><span class="ln">u x v = [ 3 -6  2]  longitud = 7.0</span>
+<span class="ln">u . (u x v), v . (u x v) = 0 0</span>
+<span class="ln">producto mixto u . (v x w) = 5  det = 5</span>
+<span class="ln">distancia entre alabeadas = 2.0</span>
+<span class="ln">plano ajustado: z = 0.506 x -0.356 y +1.032   (rango de A: 3)</span>
+<span class="ln">A^T r = [0. 0. 0.]</span>
+<span class="ln">r . (A coef) = 0.0</span>
+<span class="ln">||z||^2 = 60.585648  ||A coef||^2 + ||r||^2 = 60.585648</span>
+<span class="ln">P z = A coef: True   P P = P: True</span>
+<span class="ln">plano cambiado [0.1, 0, 0] -&gt; suma de cuadrados 4.4668 &gt; 3.5297</span>
+<span class="ln">plano cambiado [0, -0.1, 0] -&gt; suma de cuadrados 4.2593 &gt; 3.5297</span>
+<span class="ln">plano cambiado [0, 0, 0.2] -&gt; suma de cuadrados 4.7297 &gt; 3.5297</span></code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div><ol class="steps" start="3" style="counter-reset:st 2"><li><span>Cambia la semilla <code>2024</code>, el ruido <code>0.5</code> o <code>N</code> y vuelve a correrlo. Para ver vectores y planos mientras tanto, abre <a href="https://www.geogebra.org/3d" target="_blank" rel="noopener">GeoGebra 3D</a>.</span></li></ol><p><b>Qué observar:</b> <code>A^T r</code> sale cero (hasta el redondeo): el vector de residuos es perpendicular a cada columna de <span class="math">A</span>, la columna de unos, la de <span class="math">x</span> y la de <span class="math">y</span>. Esa es la condición del <a class="ref" href="#c06-proyeccion-plano">Teorema 6.16</a>, y por eso <span class="math">\lVert\vec z\rVert^2=\lVert A\hat x\rVert^2+\lVert\vec r\rVert^2</span>, un Pitágoras en <span class="math">\mathbb R^{30}</span>. <span class="math">P</span> cumple <span class="math">P^2=P</span>: proyectar dos veces es proyectar una, la marca de una proyección. Y moviendo cualquier coeficiente sube la suma de cuadrados. Cambia la semilla, el ruido o <span class="math">N</span> y mira que lo ortogonal siempre se cumple.</p></div><div class="ml"><b>En la práctica</b><p><b>Normales, volúmenes y planos en la tecnología.</b> En los gráficos por computador y los motores de videojuegos, cada cara de una malla es un triángulo, su normal sale de un producto vectorial y el brillo de la cara es un producto escalar de esa normal con la dirección de la luz; las caras cuya normal mira de espaldas a la cámara no se dibujan. En el diseño asistido por computador (CAD, <i>computer-aided design</i>) y en la impresión 3D el orden de los vértices de cada triángulo (su orientación) dice cuál es el exterior del sólido. En robótica, el torque de una fuerza es el producto vectorial <span class="math">\vec r\times\vec F</span>. En el sistema de posicionamiento global (GPS, <i>Global Positioning System</i>), restar las ecuaciones de dos esferas da un plano, y la posición sale de intersecar planos. Y la visión por computador ajusta planos por mínimos cuadrados a nubes de puntos de un escáner láser para hallar el suelo o una pared.</p></div></section>
+<section><h2>Ejercicios</h2><div class="ejercicio" id="c06-ejr-1"><p class="enunciado-t"><b>Ejercicio 6.1</b> <span class="nivel" aria-label="Dificultad 1 de 3">★☆☆</span></p><p>Calcula <span class="math">\vec u\times\vec v</span> para <span class="math">\vec u=(1,2,3)</span> y <span class="math">\vec v=(2,-1,1)</span>, comprueba que es perpendicular a los dos y da el área del paralelogramo.</p></div><details class="pista"><summary>Pista</summary><p>Aplica la fórmula <a class="ref" href="#eq:c06-vectorial">(6.1)</a> y haz dos productos escalares.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">\vec u\times\vec v=(2\cdot1-3\cdot(-1),\ 3\cdot2-1\cdot1,\ 1\cdot(-1)-2\cdot2)=(5,5,-5)</span>. Los productos escalares son <span class="math">5+10-15=0</span> y <span class="math">10-5-5=0</span>. El área es <span class="math">\lVert(5,5,-5)\rVert=5\sqrt3\approx8{,}66</span>.</p></details><div class="ejercicio" id="c06-ejr-2"><p class="enunciado-t"><b>Ejercicio 6.2</b> <span class="nivel" aria-label="Dificultad 1 de 3">★☆☆</span></p><p>Halla el área del triángulo de vértices <span class="math">P=(1,0,0)</span>, <span class="math">Q=(0,2,0)</span> y <span class="math">R=(0,0,3)</span>, y el volumen del tetraedro <span class="math">OPQR</span>, con <span class="math">O</span> el origen.</p></div><details class="pista"><summary>Pista</summary><p>Usa <span class="math">\tfrac12\lVert\overrightarrow{PQ}\times\overrightarrow{PR}\rVert</span>. Para el volumen, <span class="math">\tfrac16\lvert[\overrightarrow{OP},\overrightarrow{OQ},\overrightarrow{OR}]\rvert</span>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">\overrightarrow{PQ}\times\overrightarrow{PR}=(6,3,2)</span>, de longitud <span class="math">7</span>: el área es <span class="math">7/2</span>. El determinante de <span class="math">(1,0,0),(0,2,0),(0,0,3)</span> es <span class="math">6</span>, así que el volumen es <span class="math">1</span>.</p></details><div class="ejercicio" id="c06-ejr-3"><p class="enunciado-t"><b>Ejercicio 6.3</b> <span class="nivel" aria-label="Dificultad 1 de 3">★☆☆</span></p><p>Escribe la ecuación cartesiana del plano que pasa por <span class="math">(1,2,3)</span> y tiene normal <span class="math">(2,-1,4)</span>, y da la distancia del origen a ese plano.</p></div><details class="pista"><summary>Pista</summary><p><span class="math">D=\vec n\cdot P_0</span>. La distancia del origen es <span class="math">\lvert D\rvert/\lVert\vec n\rVert</span>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">D=2-2+12=12</span>: el plano es <span class="math">2x-y+4z=12</span>. La distancia es <span class="math">12/\sqrt{21}\approx2{,}62</span>.</p></details><div class="ejercicio" id="c06-ejr-4"><p class="enunciado-t"><b>Ejercicio 6.4</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Halla la ecuación del plano por <span class="math">A=(1,2,3)</span>, <span class="math">B=(2,0,1)</span> y <span class="math">C=(0,1,1)</span>.</p></div><details class="pista"><summary>Pista</summary><p>Calcula <span class="math">\overrightarrow{AB}\times\overrightarrow{AC}</span>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">\overrightarrow{AB}=(1,-2,-2)</span> y <span class="math">\overrightarrow{AC}=(-1,-1,-2)</span>. Su producto es <span class="math">(2,4,-3)</span>, el plano es <span class="math">2x+4y-3z=D</span> y con <span class="math">A</span>: <span class="math">D=2+8-9=1</span>. Plano: <span class="math">2x+4y-3z=1</span>; <span class="math">B</span> da <span class="math">4+0-3=1</span> y <span class="math">C</span> da <span class="math">0+4-3=1</span>.</p></details><div class="ejercicio" id="c06-ejr-5"><p class="enunciado-t"><b>Ejercicio 6.5</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Halla el ángulo entre los planos <span class="math">x+2y-2z=4</span> y <span class="math">2x+y+2z=1</span>, y entre la recta de dirección <span class="math">(1,1,1)</span> y el plano <span class="math">2x-y+z=4</span>.</p></div><details class="pista"><summary>Pista</summary><p>Entre planos, coseno con las normales. Entre recta y plano, seno con la dirección y la normal.</p></details><details class="solucion"><summary>Solución</summary><p>Normales <span class="math">(1,2,-2)</span> y <span class="math">(2,1,2)</span>: producto escalar <span class="math">2+2-4=0</span>, así que son perpendiculares: <span class="math">\theta=90^\circ</span>. Con la recta: <span class="math">\vec d\cdot\vec n=2-1+1=2</span>, <span class="math">\lVert\vec d\rVert=\sqrt3</span>, <span class="math">\lVert\vec n\rVert=\sqrt6</span>, <span class="math">\operatorname{sen}\varphi=2/\sqrt{18}\approx0{,}471</span> y <span class="math">\varphi\approx28{,}1^\circ</span>.</p></details><div class="ejercicio" id="c06-ejr-6"><p class="enunciado-t"><b>Ejercicio 6.6</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Las rectas <span class="math">r:\ X=(0,0,0)+t(1,0,0)</span> y <span class="math">s:\ X=(0,0,3)+t(0,1,1)</span> ¿se cortan, son paralelas o alabeadas? Halla su distancia.</p></div><details class="pista"><summary>Pista</summary><p>Calcula <span class="math">\vec d_1\times\vec d_2</span> y el producto mixto con <span class="math">P_2-P_1</span>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">\vec d_1\times\vec d_2=(0,-1,1)\neq\vec0</span>, no son paralelas. <span class="math">(P_2-P_1)\cdot(0,-1,1)=3\neq0</span>, no se cortan: son alabeadas. La distancia es <span class="math">3/\sqrt2\approx2{,}12</span>.</p></details><div class="ejercicio" id="c06-ejr-7"><p class="enunciado-t"><b>Ejercicio 6.7</b> <span class="nivel" aria-label="Dificultad 3 de 3">★★★</span></p><p>Demuestra que <span class="math">\lvert\vec u\cdot\vec v\rvert^2+\lVert\vec u\times\vec v\rVert^2=\lVert\vec u\rVert^2\lVert\vec v\rVert^2</span> y úsala para probar que <span class="math">\lvert\vec u\cdot\vec v\rvert\le\lVert\vec u\rVert\lVert\vec v\rVert</span> en <span class="math">\mathbb R^3</span>.</p></div><details class="pista"><summary>Pista</summary><p>Escribe <span class="math">\vec u\cdot\vec v</span> y <span class="math">\lVert\vec u\times\vec v\rVert</span> con el ángulo y suma los cuadrados.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">(\lVert\vec u\rVert\lVert\vec v\rVert\cos\theta)^2+(\lVert\vec u\rVert\lVert\vec v\rVert\operatorname{sen}\theta)^2=\lVert\vec u\rVert^2\lVert\vec v\rVert^2</span> por <span class="math">\cos^2+\operatorname{sen}^2=1</span>. Como <span class="math">\lVert\vec u\times\vec v\rVert^2\ge0</span>, queda <span class="math">\lvert\vec u\cdot\vec v\rvert^2\le\lVert\vec u\rVert^2\lVert\vec v\rVert^2</span>, y se saca la raíz.</p></details><div class="ejercicio" id="c06-ejr-8"><p class="enunciado-t"><b>Ejercicio 6.8</b> <span class="nivel" aria-label="Dificultad 3 de 3">★★★</span></p><p>Sea <span class="math">A</span> la matriz de columnas <span class="math">(1,1,1)</span> y <span class="math">(0,1,2)</span>, y <span class="math">\vec b=(1,3,2)</span>. Halla la proyección ortogonal de <span class="math">\vec b</span> sobre el plano de las columnas y comprueba que el residuo es perpendicular a ambas.</p></div><details class="pista"><summary>Pista</summary><p>Resuelve las ecuaciones normales <span class="math">A^{\mathsf T}A\hat x=A^{\mathsf T}\vec b</span> (un sistema de <span class="math">2\times2</span>).</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">A^{\mathsf T}A=\begin{pmatrix}3&amp;3\\3&amp;5\end{pmatrix}</span> y <span class="math">A^{\mathsf T}\vec b=(6,7)</span>. De <span class="math">3x_1+3x_2=6</span> y <span class="math">3x_1+5x_2=7</span>: <span class="math">x_2=\tfrac12</span>, <span class="math">x_1=\tfrac32</span>. Entonces <span class="math">\vec p=\tfrac32(1,1,1)+\tfrac12(0,1,2)=(\tfrac32,2,\tfrac52)</span> y <span class="math">\vec r=\vec b-\vec p=(-\tfrac12,1,-\tfrac12)</span>. Se tiene <span class="math">\vec r\cdot(1,1,1)=0</span> y <span class="math">\vec r\cdot(0,1,2)=1-1=0</span>.</p></details></section>
+<section><h2>Con la IA</h2><div class="prompt"><div class="prompt-title"><span class="tag">Prompt para la IA</span><h3>Ver el producto vectorial con la mano</h3></div><div class="code-copia"><pre><code>Explícame el producto vectorial de $(2,1,0)$ y $(0,1,3)$ sin dar la fórmula primero: con la regla de la mano derecha, el área del paralelogramo y una figura que yo pueda imaginar. Después dame tres pares de vectores, de uno en uno, y espera mi cálculo del resultado, su longitud y su sentido antes de corregirme.</code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div></div><div class="prompt"><div class="prompt-title"><span class="tag">Prompt para la IA</span><h3>Revisar mi distancia entre rectas</h3></div><div class="code-copia"><pre><code>Voy a pasarte dos rectas del espacio en forma paramétrica y mi cálculo de su distancia. No me lo resuelvas: dime si me equivoqué al decidir si son paralelas, se cortan o son alabeadas, y si el producto mixto o la norma del producto vectorial están bien. Después dame otro par de rectas alabeadas con una distancia entera para que lo intente yo.</code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div></div></section>
+<section><h2>La idea clave</h2><div class="prose"><p>El producto escalar mide ángulos y proyecciones, el vectorial da a la vez una dirección perpendicular y un área, y el mixto, un volumen con signo; de la normal <span class="math">\vec n</span> de un plano y de la dirección <span class="math">\vec d</span> de una recta salen sus ecuaciones, sus ángulos y sus distancias, incluida la perpendicular común de dos rectas alabeadas. Y ajustar un plano a una nube de puntos es proyectar ortogonalmente: el error es perpendicular a lo que genera el ajuste.</p></div></section>
+<section><h2>Pruébate</h2><div class="quiz"><h3>Pruébate</h3><details><summary>¿Qué vale <span class="math">\vec e_2\times\vec e_1</span> y por qué no es <span class="math">\vec e_3</span>?</summary><p><span class="math">-\vec e_3</span>: el producto vectorial es anticonmutativo; con el orden invertido el sentido de la mano derecha se da vuelta.</p></details><details><summary>Si <span class="math">\vec u\times\vec v=\vec0</span> con ambos vectores no nulos, ¿qué se sabe de <span class="math">\vec u</span> y <span class="math">\vec v</span>?</summary><p>Que son paralelos, porque <span class="math">\lVert\vec u\times\vec v\rVert=\lVert\vec u\rVert\lVert\vec v\rVert\operatorname{sen}\theta=0</span> obliga a <span class="math">\theta=0^\circ</span> o <span class="math">180^\circ</span>.</p></details><details><summary>¿Qué dice que el producto mixto de tres vectores sea <span class="math">0</span>?</summary><p>Que son coplanares: el paralelepípedo se aplasta y su volumen es cero.</p></details><details><summary>¿Cuál es la normal del plano <span class="math">3x-2y+z=7</span> y cuál la distancia del origen al plano?</summary><p>La normal es <span class="math">(3,-2,1)</span> y la distancia es <span class="math">7/\sqrt{14}\approx1{,}87</span>.</p></details><details><summary>¿Por qué el ángulo entre una recta y un plano usa el seno y el de dos planos, el coseno?</summary><p>Porque los planos se miden con sus normales, que forman el mismo ángulo; la recta forma con la normal el complemento del ángulo con el plano.</p></details><details><summary>¿Por qué el residuo de mínimos cuadrados es perpendicular a las columnas de <span class="math">A</span>?</summary><p>Porque el ajuste es la proyección ortogonal del vector de datos sobre el subespacio de las columnas, y el residuo es la parte que sobra, perpendicular a él.</p></details></div></section>
+<section><h2>Para investigar</h2><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>¿Por qué el producto vectorial, como vector, solo existe en <span class="math">\mathbb R^3</span> (y, de otra manera, en <span class="math">\mathbb R^7</span>)?<small>Pista: busca «producto vectorial dimensión siete octoniones».</small></li><li>¿Qué es el producto cuña y cómo generaliza el producto vectorial a cualquier dimensión?<small>Pista: busca «producto exterior wedge product bivector».</small></li><li>¿Cómo se resuelven en la práctica los mínimos cuadrados sin formar <span class="math">A^{\mathsf T}A</span>, y por qué esa matriz puede dar problemas numéricos?<small>Pista: busca «mínimos cuadrados factorización QR número de condición».</small></li><li>¿Qué cambia si en vez de las distancias verticales se minimizan las distancias perpendiculares al plano?<small>Pista: busca «total least squares plano mejor ajuste SVD».</small></li><li>¿Qué hacer cuando algunos puntos son errores groseros, que arrastran el plano de mínimos cuadrados?<small>Pista: busca «RANSAC ajuste de plano valores atípicos».</small></li></ol></div></section>
+<section><h2>Para saber más</h2><div class="vids"><span>Para saber más</span><a class="vid" href="https://www.geogebra.org/3d" target="_blank" rel="noopener">GeoGebra 3D <small>la herramienta gratuita, en el navegador, para dibujar vectores, planos y rectas en el espacio</small></a><a class="vid" href="https://www.3blue1brown.com/lessons/cross-products" target="_blank" rel="noopener">Producto vectorial (3Blue1Brown) <small>la lección visual del producto vectorial y su relación con el determinante, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Cross_product" target="_blank" rel="noopener">Cross product (Wikipedia) <small>propiedades, historia y generalizaciones, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Triple_product" target="_blank" rel="noopener">Triple product (Wikipedia) <small>el producto mixto y su interpretación como volumen, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Skew_lines" target="_blank" rel="noopener">Skew lines (Wikipedia) <small>rectas alabeadas y la fórmula de su distancia, en inglés</small></a><a class="vid" href="https://numpy.org/doc/stable/reference/generated/numpy.linalg.lstsq.html" target="_blank" rel="noopener">numpy.linalg.lstsq <small>la documentación de la función de mínimos cuadrados de la práctica, en inglés</small></a></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function(){
+// Vista 3D común del curso «Geometría» (mate-geometria).
+// Se copia TAL CUAL dentro del <script> de cada laboratorio que dibuja en el espacio
+// (no hay dependencias externas). z hacia arriba; proyección ortográfica.
+//
+// Uso:
+//   const cam={az:0.6,el:0.35};               // radianes: giro alrededor de z e inclinación
+//   const V=vista3d(w,h,cam,5);              // 5 = radio visible en unidades
+//   const [px,py]=V.P([x,y,z]);              // punto de la pantalla
+//   V.prof([x,y,z])                          // profundidad: mayor = más cerca del lector
+//   ejes3d(ctx,V,4,coma)                     // ejes x, y, z de −4 a 4 con marcas
+//   linea3d(ctx,V,A,B,color,grosor,guiones)
+//   poli3d(ctx,V,[A,B,C,...],relleno,borde)  // polígono plano (relleno con alfa: usa Lab.hexRgb)
+//   malla3d(ctx,V,(u,v)=>[x,y,z],[u0,u1],[v0,v1],nu,nv,color,grosor)  // superficie en alambre
+//   girar3d(canvas,cam,redibujar,()=>arrastrandoAlgoMas) // arrastrar en vacío gira la vista
+//
+// Las superficies se dibujan en alambre (sin relleno) o con caras ordenadas por profundidad
+// (caras3d), nunca con un relleno opaco sin ordenar.
+function vista3d(w,h,cam,radio){
+  const s=Math.min(w,h)/(2*radio)*0.92,cx=w/2,cy=h/2;
+  const ca=Math.cos(cam.az),sa=Math.sin(cam.az),ce=Math.cos(cam.el),se=Math.sin(cam.el);
+  // d: hacia el lector; r: derecha de la pantalla; u: arriba de la pantalla
+  const d=[ce*ca,ce*sa,se],r=[-sa,ca,0],u=[-se*ca,-se*sa,ce];
+  const dot3=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+  return {s,cx,cy,d,r,u,
+    P:p=>[cx+s*dot3(p,r),cy-s*dot3(p,u)],
+    prof:p=>dot3(p,d),
+    // inversa sobre un plano: el punto del plano {X : n·X = k} bajo el píxel (px,py), o null
+    IP:(px,py,n,k)=>{const a=(px-cx)/s,b=(cy-py)/s;const q=[a*r[0]+b*u[0],a*r[1]+b*u[1],a*r[2]+b*u[2]];
+      const nd=dot3(n,d);if(Math.abs(nd)<1e-6)return null;const t=(k-dot3(n,q))/nd;return [q[0]+t*d[0],q[1]+t*d[1],q[2]+t*d[2]];}};
+}
+function linea3d(ctx,V,A,B,color,lw,dash){
+  const a=V.P(A),b=V.P(B);ctx.save();ctx.strokeStyle=color;ctx.lineWidth=lw||2;ctx.setLineDash(dash||[]);
+  ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.stroke();ctx.restore();
+}
+function poli3d(ctx,V,pts,fill,stroke,lw){
+  ctx.save();ctx.beginPath();pts.forEach((p,i)=>{const q=V.P(p);i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]);});ctx.closePath();
+  if(fill){ctx.fillStyle=fill;ctx.fill();}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=lw||1.5;ctx.setLineDash([]);ctx.stroke();}ctx.restore();
+}
+function ejes3d(ctx,V,L,et){
+  const tok=window.Lab.tok;const m=tok('--muted');
+  ctx.save();ctx.font='11px '+tok('--f-mono');ctx.fillStyle=m;ctx.textAlign='center';ctx.textBaseline='middle';
+  [[1,0,0,'x'],[0,1,0,'y'],[0,0,1,'z']].forEach(([a,b,c,n])=>{
+    linea3d(ctx,V,[-a*L,-b*L,-c*L],[a*L,b*L,c*L],m,1.2);
+    const f=V.P([a*(L+0.45),b*(L+0.45),c*(L+0.45)]);ctx.font='600 13px '+tok('--f-body');ctx.fillText(n,f[0],f[1]);ctx.font='11px '+tok('--f-mono');
+    if(et)for(let k=-L;k<=L;k++){if(!k)continue;const p=V.P([a*k,b*k,c*k]);ctx.beginPath();ctx.arc(p[0],p[1],1.6,0,7);ctx.fill();
+      if(k===L||k===-L){const q=V.P([a*k+0.0,b*k+0.0,c*k+0.0]);ctx.fillText(et(k),q[0]+(n==='z'?14:0),q[1]+(n==='z'?0:12));}}
+  });ctx.restore();
+}
+function malla3d(ctx,V,f,ur,vr,nu,nv,color,lw){
+  ctx.save();ctx.strokeStyle=color;ctx.lineWidth=lw||1;ctx.setLineDash([]);
+  const traza=(fijo,esU)=>{ctx.beginPath();let pen=false;const N=60;
+    for(let i=0;i<=N;i++){const t=(esU?vr[0]+(vr[1]-vr[0])*i/N:ur[0]+(ur[1]-ur[0])*i/N);
+      const p=esU?f(fijo,t):f(t,fijo);if(!p||!p.every(Number.isFinite)){pen=false;continue;}const q=V.P(p);pen?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]);pen=true;}ctx.stroke();};
+  for(let i=0;i<=nu;i++)traza(ur[0]+(ur[1]-ur[0])*i/nu,true);
+  for(let j=0;j<=nv;j++)traza(vr[0]+(vr[1]-vr[0])*j/nv,false);
+  ctx.restore();
+}
+// caras3d: superficie con caras rellenas, ordenadas de atrás hacia adelante (algoritmo del pintor).
+// rgb: [r,g,b]; alfa: 0..1. La cara se aclara según su orientación para que se lea el volumen.
+function caras3d(ctx,V,f,ur,vr,nu,nv,rgb,alfa,borde){
+  const Q=[];
+  for(let i=0;i<nu;i++)for(let j=0;j<nv;j++){
+    const u0=ur[0]+(ur[1]-ur[0])*i/nu,u1=ur[0]+(ur[1]-ur[0])*(i+1)/nu,v0=vr[0]+(vr[1]-vr[0])*j/nv,v1=vr[0]+(vr[1]-vr[0])*(j+1)/nv;
+    const c=[f(u0,v0),f(u1,v0),f(u1,v1),f(u0,v1)];if(c.some(p=>!p||!p.every(Number.isFinite)))continue;
+    const z=c.reduce((s,p)=>s+V.prof(p),0)/4;
+    const a=[c[1][0]-c[0][0],c[1][1]-c[0][1],c[1][2]-c[0][2]],b=[c[3][0]-c[0][0],c[3][1]-c[0][1],c[3][2]-c[0][2]];
+    const n=[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],nn=Math.hypot(...n)||1;
+    const luz=Math.abs((n[0]*V.d[0]+n[1]*V.d[1]+n[2]*V.d[2])/nn);
+    Q.push([z,c,luz]);}
+  Q.sort((p,q)=>p[0]-q[0]);
+  Q.forEach(([,c,luz])=>{const k=0.55+0.45*luz;poli3d(ctx,V,c,'rgba('+rgb.map(x=>Math.round(x*k)).join(',')+','+alfa+')',borde||null,0.6);});
+}
+// Arrastrar en una zona vacía gira la vista (horizontal: az; vertical: el, entre −85° y 85°).
+// ocupado(): devuelve true si el puntero está arrastrando otra cosa (un punto), para no girar a la vez.
+function girar3d(cv,cam,redibujar,ocupado){
+  let ini=null;cv.style.touchAction='none';
+  cv.addEventListener('pointerdown',ev=>{if(ocupado&&ocupado())return;ini=[ev.clientX,ev.clientY,cam.az,cam.el];cv.setPointerCapture(ev.pointerId);});
+  cv.addEventListener('pointermove',ev=>{if(!ini)return;cam.az=ini[2]-(ev.clientX-ini[0])*0.01;
+    cam.el=Math.max(-1.48,Math.min(1.48,ini[3]+(ev.clientY-ini[1])*0.01));redibujar();});
+  const fin=()=>{ini=null;};cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+}
+// Ayudas comunes de los laboratorios del capítulo 6 (se pegan después del núcleo vista3d).
+const {$,tok,canvasWidget,dot,label}=window.Lab;
+const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+const ncoma=n=>coma(Math.abs(n)<5e-7?0:n);
+const vtxt=a=>'('+a.map(x=>ncoma(x)).join(a.every(x=>Math.abs(x-Math.round(x))<1e-6)?', ':'; ')+')';
+const sub3=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]];
+const add3=(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]];
+const mul3=(k,a)=>[k*a[0],k*a[1],k*a[2]];
+const dot3=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+const cruz3=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const norma3=a=>Math.hypot(a[0],a[1],a[2]);
+const rgba=(token,a)=>{const c=Lab.hexRgb(tok(token));return 'rgba('+c[0]+','+c[1]+','+c[2]+','+a+')';};
+function flecha3d(ctx,V,A,B,color,lw){
+  linea3d(ctx,V,A,B,color,lw);
+  const a=V.P(A),b=V.P(B),dx=b[0]-a[0],dy=b[1]-a[1],L=Math.hypot(dx,dy);if(L<3)return;
+  const ang=Math.atan2(dy,dx),hd=Math.min(13,L*0.4);
+  ctx.save();ctx.fillStyle=color;ctx.beginPath();ctx.moveTo(b[0],b[1]);
+  ctx.lineTo(b[0]-hd*Math.cos(ang-0.4),b[1]-hd*Math.sin(ang-0.4));ctx.lineTo(b[0]-hd*Math.cos(ang+0.4),b[1]-hd*Math.sin(ang+0.4));
+  ctx.closePath();ctx.fill();ctx.restore();
+}
+function etiq3d(ctx,V,P,t,color,dx,dy,al){const q=V.P(P);label(ctx,t,q[0]+(dx===undefined?9:dx),q[1]+(dy===undefined?-9:dy),color,al||'left');}
+function punto3d(ctx,V,P,color,r){const q=V.P(P);dot(ctx,q[0],q[1],color,r||5);}
+// Recorta la recta P + t d a la caja [-L, L]^3 y devuelve [t0, t1] (o null).
+function recorte3d(P,d,L){let t0=-1e9,t1=1e9;
+  for(let i=0;i<3;i++){if(Math.abs(d[i])<1e-9){if(Math.abs(P[i])>L)return null;continue;}
+    let a=(-L-P[i])/d[i],b=(L-P[i])/d[i];if(a>b){const c=a;a=b;b=c;}t0=Math.max(t0,a);t1=Math.min(t1,b);}
+  return t0<t1?[t0,t1]:null;}
+// Botón «girar la vista» (deslizador) sincronizado con cam.az
+function sincronizarGiro(cam,idSlider,idOut,redibujar){
+  const s=$(idSlider),o=$(idOut);
+  const poner=()=>{const a=((cam.az%(2*Math.PI))+2*Math.PI)%(2*Math.PI);s.value=a;o.textContent=Math.round(a*180/Math.PI)+'°';};
+  s.addEventListener('input',()=>{cam.az=+s.value;poner();redibujar();});
+  poner();return poner;
+}
+  const cam={az:0.6,el:0.35};
+  let u=[2,-1,0],v=[0,1,3],V=null,arr=null;
+  const cur=()=>$('#g6a-sel').value==='u'?u:v;
+  const leerSliders=()=>{const w=cur();w[0]=+$('#g6a-x').value;w[1]=+$('#g6a-y').value;w[2]=+$('#g6a-z').value;};
+  const ponerSliders=()=>{const w=cur();['x','y','z'].forEach((k,i)=>{$('#g6a-'+k).value=w[i];$('#g6a-'+k+'-o').textContent=coma(w[i]);});};
+  const dibujar=canvasWidget($('#g6a-cv'),w=>w<520?1.0:.78,(ctx,w,h)=>{
+    V=vista3d(w,h,cam,4.6);
+    const A=tok('--accent'),R=tok('--c-apl'),G=tok('--good'),W=tok('--warm'),M=tok('--muted');
+    const inv=$('#g6a-ord').value==='vu';
+    const a=inv?v:u,b=inv?u:v,c=cruz3(a,b),O=[0,0,0],uv=add3(u,v);
+    ejes3d(ctx,V,4,coma);
+    if($('#g6a-par').checked)poli3d(ctx,V,[O,u,uv,v],rgba('--accent',0.2),A,1.5);
+    else{linea3d(ctx,V,u,uv,M,1.2,[4,4]);linea3d(ctx,V,v,uv,M,1.2,[4,4]);}
+    const nc=norma3(c),esc=nc>3.5?3.5/nc:1;
+    if(nc>1e-9)flecha3d(ctx,V,O,mul3(esc,c),G,3.5);
+    flecha3d(ctx,V,O,u,A,3);flecha3d(ctx,V,O,v,R,3);
+    punto3d(ctx,V,O,tok('--ink'),3.5);
+    punto3d(ctx,V,u,W,7);punto3d(ctx,V,v,W,7);
+    etiq3d(ctx,V,u,'u',A);etiq3d(ctx,V,v,'v',R);
+    if(nc>1e-9)etiq3d(ctx,V,mul3(esc,c),inv?'v × u':'u × v',G);
+  });
+  const reponer=sincronizarGiro(cam,'#g6a-az','#g6a-az-o',()=>dibujar());
+  function leer(){
+    ponerSliders();
+    const inv=$('#g6a-ord').value==='vu',a=inv?v:u,b=inv?u:v,c=cruz3(a,b),nu=norma3(u),nv=norma3(v),nc=norma3(c);
+    const nom=inv?'v × u':'u × v';
+    const L=['<span class="big">'+nom+' = '+vtxt(c)+', de longitud '+coma(Math.round(nc*100)/100)+'</span>'];
+    L.push('<span>u = '+vtxt(u)+' y v = '+vtxt(v)+'. Componente a componente: ('+
+      ['u₂v₃ − u₃v₂','u₃v₁ − u₁v₃','u₁v₂ − u₂v₁'].join(', ')+') con los factores en el orden '+(inv?'v, u':'u, v')+'.</span>');
+    if(nu<1e-9||nv<1e-9){L.push('<span class="warn">Un vector es cero: el paralelogramo no existe y el producto es 0.</span>');}
+    else{
+      const cs=Math.max(-1,Math.min(1,dot3(u,v)/(nu*nv))),th=Math.acos(cs),sn=Math.sin(th);
+      L.push('<span>Ángulo entre u y v: '+coma(Math.round(th*1800/Math.PI)/10)+'°. ‖u‖ ‖v‖ sen θ = '+coma(Math.round(nu*100)/100)+' · '+coma(Math.round(nv*100)/100)+' · '+coma(Math.round(sn*1000)/1000)+' = '+coma(Math.round(nu*nv*sn*100)/100)+'</span>');
+      if(nc<1e-6)L.push('<span class="warn">u y v son paralelos: el paralelogramo se aplasta en un segmento, su área es 0 y '+nom+' es el vector cero (no hay una única dirección perpendicular).</span>');
+      else{
+        L.push('<span class="ok">Área del paralelogramo = ‖'+nom+'‖ = '+coma(Math.round(nc*100)/100)+'; área del triángulo O, u, v = '+coma(Math.round(nc*50)/100)+'</span>');
+        L.push('<span>Perpendicular a los dos: u · ('+nom+') = '+ncoma(Math.round(dot3(u,c)*1e6)/1e6)+' y v · ('+nom+') = '+ncoma(Math.round(dot3(v,c)*1e6)/1e6)+'.</span>');
+      }
+    }
+    if(inv)L.push('<span>Compara con u × v = '+vtxt(cruz3(u,v))+': el orden invertido cambia el signo (el producto vectorial no es conmutativo).</span>');
+    $('#g6a-out').innerHTML=L.join('');dibujar();
+  }
+  ['x','y','z'].forEach(k=>$('#g6a-'+k).addEventListener('input',()=>{leerSliders();leer();}));
+  $('#g6a-sel').addEventListener('change',leer);$('#g6a-ord').addEventListener('change',leer);$('#g6a-par').addEventListener('change',leer);
+  const poner=(a,b)=>{u=a;v=b;leer();};
+  $('#g6a-ej').addEventListener('click',()=>poner([2,-1,0],[0,1,3]));
+  $('#g6a-ej0').addEventListener('click',()=>poner([2,1,0],[0,1,3]));
+  $('#g6a-pa').addEventListener('click',()=>{v=mul3(-0.5,u);leer();});
+  $('#g6a-pe').addEventListener('click',()=>{const e=Math.abs(u[0])<=Math.abs(u[1])&&Math.abs(u[0])<=Math.abs(u[2])?[1,0,0]:(Math.abs(u[1])<=Math.abs(u[2])?[0,1,0]:[0,0,1]);
+    const t=cruz3(u,e),n=norma3(t);v=n<1e-9?[0,0,0]:mul3(2.5/n,t);leer();});
+  const cv=$('#g6a-cv');
+  cv.addEventListener('pointerdown',ev=>{if(!V)return;const r=cv.getBoundingClientRect(),mx=ev.clientX-r.left,my=ev.clientY-r.top;
+    const du=Math.hypot(mx-V.P(u)[0],my-V.P(u)[1]),dv=Math.hypot(mx-V.P(v)[0],my-V.P(v)[1]);
+    if(Math.min(du,dv)<=24){arr=du<=dv?'u':'v';$('#g6a-sel').value=arr;cv.setPointerCapture(ev.pointerId);leer();}});
+  cv.addEventListener('pointermove',ev=>{if(!arr||!V)return;const r=cv.getBoundingClientRect(),w=arr==='u'?u:v;
+    const p=V.IP(ev.clientX-r.left,ev.clientY-r.top,V.d,dot3(V.d,w));if(!p)return;
+    for(let i=0;i<3;i++)w[i]=Math.max(-3,Math.min(3,Math.round(p[i]*4)/4));leer();});
+  const fin=()=>{arr=null;};cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+  girar3d(cv,cam,()=>{reponer();dibujar();},()=>arr!==null);
+  leer();
+})();
+</script>
+<script>
+(function(){
+// Vista 3D común del curso «Geometría» (mate-geometria).
+// Se copia TAL CUAL dentro del <script> de cada laboratorio que dibuja en el espacio
+// (no hay dependencias externas). z hacia arriba; proyección ortográfica.
+//
+// Uso:
+//   const cam={az:0.6,el:0.35};               // radianes: giro alrededor de z e inclinación
+//   const V=vista3d(w,h,cam,5);              // 5 = radio visible en unidades
+//   const [px,py]=V.P([x,y,z]);              // punto de la pantalla
+//   V.prof([x,y,z])                          // profundidad: mayor = más cerca del lector
+//   ejes3d(ctx,V,4,coma)                     // ejes x, y, z de −4 a 4 con marcas
+//   linea3d(ctx,V,A,B,color,grosor,guiones)
+//   poli3d(ctx,V,[A,B,C,...],relleno,borde)  // polígono plano (relleno con alfa: usa Lab.hexRgb)
+//   malla3d(ctx,V,(u,v)=>[x,y,z],[u0,u1],[v0,v1],nu,nv,color,grosor)  // superficie en alambre
+//   girar3d(canvas,cam,redibujar,()=>arrastrandoAlgoMas) // arrastrar en vacío gira la vista
+//
+// Las superficies se dibujan en alambre (sin relleno) o con caras ordenadas por profundidad
+// (caras3d), nunca con un relleno opaco sin ordenar.
+function vista3d(w,h,cam,radio){
+  const s=Math.min(w,h)/(2*radio)*0.92,cx=w/2,cy=h/2;
+  const ca=Math.cos(cam.az),sa=Math.sin(cam.az),ce=Math.cos(cam.el),se=Math.sin(cam.el);
+  // d: hacia el lector; r: derecha de la pantalla; u: arriba de la pantalla
+  const d=[ce*ca,ce*sa,se],r=[-sa,ca,0],u=[-se*ca,-se*sa,ce];
+  const dot3=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+  return {s,cx,cy,d,r,u,
+    P:p=>[cx+s*dot3(p,r),cy-s*dot3(p,u)],
+    prof:p=>dot3(p,d),
+    // inversa sobre un plano: el punto del plano {X : n·X = k} bajo el píxel (px,py), o null
+    IP:(px,py,n,k)=>{const a=(px-cx)/s,b=(cy-py)/s;const q=[a*r[0]+b*u[0],a*r[1]+b*u[1],a*r[2]+b*u[2]];
+      const nd=dot3(n,d);if(Math.abs(nd)<1e-6)return null;const t=(k-dot3(n,q))/nd;return [q[0]+t*d[0],q[1]+t*d[1],q[2]+t*d[2]];}};
+}
+function linea3d(ctx,V,A,B,color,lw,dash){
+  const a=V.P(A),b=V.P(B);ctx.save();ctx.strokeStyle=color;ctx.lineWidth=lw||2;ctx.setLineDash(dash||[]);
+  ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.stroke();ctx.restore();
+}
+function poli3d(ctx,V,pts,fill,stroke,lw){
+  ctx.save();ctx.beginPath();pts.forEach((p,i)=>{const q=V.P(p);i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]);});ctx.closePath();
+  if(fill){ctx.fillStyle=fill;ctx.fill();}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=lw||1.5;ctx.setLineDash([]);ctx.stroke();}ctx.restore();
+}
+function ejes3d(ctx,V,L,et){
+  const tok=window.Lab.tok;const m=tok('--muted');
+  ctx.save();ctx.font='11px '+tok('--f-mono');ctx.fillStyle=m;ctx.textAlign='center';ctx.textBaseline='middle';
+  [[1,0,0,'x'],[0,1,0,'y'],[0,0,1,'z']].forEach(([a,b,c,n])=>{
+    linea3d(ctx,V,[-a*L,-b*L,-c*L],[a*L,b*L,c*L],m,1.2);
+    const f=V.P([a*(L+0.45),b*(L+0.45),c*(L+0.45)]);ctx.font='600 13px '+tok('--f-body');ctx.fillText(n,f[0],f[1]);ctx.font='11px '+tok('--f-mono');
+    if(et)for(let k=-L;k<=L;k++){if(!k)continue;const p=V.P([a*k,b*k,c*k]);ctx.beginPath();ctx.arc(p[0],p[1],1.6,0,7);ctx.fill();
+      if(k===L||k===-L){const q=V.P([a*k+0.0,b*k+0.0,c*k+0.0]);ctx.fillText(et(k),q[0]+(n==='z'?14:0),q[1]+(n==='z'?0:12));}}
+  });ctx.restore();
+}
+function malla3d(ctx,V,f,ur,vr,nu,nv,color,lw){
+  ctx.save();ctx.strokeStyle=color;ctx.lineWidth=lw||1;ctx.setLineDash([]);
+  const traza=(fijo,esU)=>{ctx.beginPath();let pen=false;const N=60;
+    for(let i=0;i<=N;i++){const t=(esU?vr[0]+(vr[1]-vr[0])*i/N:ur[0]+(ur[1]-ur[0])*i/N);
+      const p=esU?f(fijo,t):f(t,fijo);if(!p||!p.every(Number.isFinite)){pen=false;continue;}const q=V.P(p);pen?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]);pen=true;}ctx.stroke();};
+  for(let i=0;i<=nu;i++)traza(ur[0]+(ur[1]-ur[0])*i/nu,true);
+  for(let j=0;j<=nv;j++)traza(vr[0]+(vr[1]-vr[0])*j/nv,false);
+  ctx.restore();
+}
+// caras3d: superficie con caras rellenas, ordenadas de atrás hacia adelante (algoritmo del pintor).
+// rgb: [r,g,b]; alfa: 0..1. La cara se aclara según su orientación para que se lea el volumen.
+function caras3d(ctx,V,f,ur,vr,nu,nv,rgb,alfa,borde){
+  const Q=[];
+  for(let i=0;i<nu;i++)for(let j=0;j<nv;j++){
+    const u0=ur[0]+(ur[1]-ur[0])*i/nu,u1=ur[0]+(ur[1]-ur[0])*(i+1)/nu,v0=vr[0]+(vr[1]-vr[0])*j/nv,v1=vr[0]+(vr[1]-vr[0])*(j+1)/nv;
+    const c=[f(u0,v0),f(u1,v0),f(u1,v1),f(u0,v1)];if(c.some(p=>!p||!p.every(Number.isFinite)))continue;
+    const z=c.reduce((s,p)=>s+V.prof(p),0)/4;
+    const a=[c[1][0]-c[0][0],c[1][1]-c[0][1],c[1][2]-c[0][2]],b=[c[3][0]-c[0][0],c[3][1]-c[0][1],c[3][2]-c[0][2]];
+    const n=[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],nn=Math.hypot(...n)||1;
+    const luz=Math.abs((n[0]*V.d[0]+n[1]*V.d[1]+n[2]*V.d[2])/nn);
+    Q.push([z,c,luz]);}
+  Q.sort((p,q)=>p[0]-q[0]);
+  Q.forEach(([,c,luz])=>{const k=0.55+0.45*luz;poli3d(ctx,V,c,'rgba('+rgb.map(x=>Math.round(x*k)).join(',')+','+alfa+')',borde||null,0.6);});
+}
+// Arrastrar en una zona vacía gira la vista (horizontal: az; vertical: el, entre −85° y 85°).
+// ocupado(): devuelve true si el puntero está arrastrando otra cosa (un punto), para no girar a la vez.
+function girar3d(cv,cam,redibujar,ocupado){
+  let ini=null;cv.style.touchAction='none';
+  cv.addEventListener('pointerdown',ev=>{if(ocupado&&ocupado())return;ini=[ev.clientX,ev.clientY,cam.az,cam.el];cv.setPointerCapture(ev.pointerId);});
+  cv.addEventListener('pointermove',ev=>{if(!ini)return;cam.az=ini[2]-(ev.clientX-ini[0])*0.01;
+    cam.el=Math.max(-1.48,Math.min(1.48,ini[3]+(ev.clientY-ini[1])*0.01));redibujar();});
+  const fin=()=>{ini=null;};cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+}
+// Ayudas comunes de los laboratorios del capítulo 6 (se pegan después del núcleo vista3d).
+const {$,tok,canvasWidget,dot,label}=window.Lab;
+const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+const ncoma=n=>coma(Math.abs(n)<5e-7?0:n);
+const vtxt=a=>'('+a.map(x=>ncoma(x)).join(a.every(x=>Math.abs(x-Math.round(x))<1e-6)?', ':'; ')+')';
+const sub3=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]];
+const add3=(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]];
+const mul3=(k,a)=>[k*a[0],k*a[1],k*a[2]];
+const dot3=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+const cruz3=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const norma3=a=>Math.hypot(a[0],a[1],a[2]);
+const rgba=(token,a)=>{const c=Lab.hexRgb(tok(token));return 'rgba('+c[0]+','+c[1]+','+c[2]+','+a+')';};
+function flecha3d(ctx,V,A,B,color,lw){
+  linea3d(ctx,V,A,B,color,lw);
+  const a=V.P(A),b=V.P(B),dx=b[0]-a[0],dy=b[1]-a[1],L=Math.hypot(dx,dy);if(L<3)return;
+  const ang=Math.atan2(dy,dx),hd=Math.min(13,L*0.4);
+  ctx.save();ctx.fillStyle=color;ctx.beginPath();ctx.moveTo(b[0],b[1]);
+  ctx.lineTo(b[0]-hd*Math.cos(ang-0.4),b[1]-hd*Math.sin(ang-0.4));ctx.lineTo(b[0]-hd*Math.cos(ang+0.4),b[1]-hd*Math.sin(ang+0.4));
+  ctx.closePath();ctx.fill();ctx.restore();
+}
+function etiq3d(ctx,V,P,t,color,dx,dy,al){const q=V.P(P);label(ctx,t,q[0]+(dx===undefined?9:dx),q[1]+(dy===undefined?-9:dy),color,al||'left');}
+function punto3d(ctx,V,P,color,r){const q=V.P(P);dot(ctx,q[0],q[1],color,r||5);}
+// Recorta la recta P + t d a la caja [-L, L]^3 y devuelve [t0, t1] (o null).
+function recorte3d(P,d,L){let t0=-1e9,t1=1e9;
+  for(let i=0;i<3;i++){if(Math.abs(d[i])<1e-9){if(Math.abs(P[i])>L)return null;continue;}
+    let a=(-L-P[i])/d[i],b=(L-P[i])/d[i];if(a>b){const c=a;a=b;b=c;}t0=Math.max(t0,a);t1=Math.min(t1,b);}
+  return t0<t1?[t0,t1]:null;}
+// Botón «girar la vista» (deslizador) sincronizado con cam.az
+function sincronizarGiro(cam,idSlider,idOut,redibujar){
+  const s=$(idSlider),o=$(idOut);
+  const poner=()=>{const a=((cam.az%(2*Math.PI))+2*Math.PI)%(2*Math.PI);s.value=a;o.textContent=Math.round(a*180/Math.PI)+'°';};
+  s.addEventListener('input',()=>{cam.az=+s.value;poner();redibujar();});
+  poner();return poner;
+}
+  const cam={az:0.6,el:0.35};
+  let U=[2,-1,0],Vv=[0,1,3],W=[1,-1,1],VW=null,arr=null;
+  const vec=()=>({u:U,v:Vv,w:W});
+  const cur=()=>vec()[$('#g6c-sel').value];
+  const ponerSliders=()=>{const w=cur();['x','y','z'].forEach((k,i)=>{$('#g6c-'+k).value=w[i];$('#g6c-'+k+'-o').textContent=coma(w[i]);});};
+  const dibujar=canvasWidget($('#g6c-cv'),w=>w<520?1.0:.78,(ctx,w,h)=>{
+    VW=vista3d(w,h,cam,5.6);
+    const A=tok('--accent'),R=tok('--c-apl'),T=tok('--c-tra'),Wm=tok('--warm'),M=tok('--muted');
+    const O=[0,0,0],uv=add3(U,Vv),uw=add3(U,W),vw=add3(Vv,W),uvw=add3(uv,W);
+    const det=dot3(U,cruz3(Vv,W)),pos=det>=0;
+    ejes3d(ctx,VW,4,coma);
+    const caras=[[O,U,uv,Vv],[O,U,uw,W],[O,Vv,vw,W],[W,uw,uvw,vw],[Vv,uv,uvw,vw],[U,uv,uvw,uw]];
+    const col=pos?'--accent':'--warm';
+    caras.map(c=>[c.reduce((s,p)=>s+VW.prof(p),0)/4,c]).sort((p,q)=>p[0]-q[0])
+      .forEach(([,c])=>poli3d(ctx,VW,c,rgba(col,0.17),rgba(col,0.55),1));
+    flecha3d(ctx,VW,O,U,A,3);flecha3d(ctx,VW,O,Vv,R,3);flecha3d(ctx,VW,O,W,T,3);
+    punto3d(ctx,VW,O,tok('--ink'),3.5);
+    [[U,A,'u'],[Vv,R,'v'],[W,T,'w']].forEach(([p,c,t])=>{punto3d(ctx,VW,p,Wm,7);etiq3d(ctx,VW,p,t,c);});
+  });
+  const reponer=sincronizarGiro(cam,'#g6c-az','#g6c-az-o',()=>dibujar());
+  const r2=x=>coma(Math.round(x*100)/100);
+  function leer(){
+    ponerSliders();
+    const vw=cruz3(Vv,W),det=dot3(U,vw),nb=norma3(vw);
+    const L=['<span class="big">[u, v, w] = u · (v × w) = '+r2(det)+(Math.abs(det)<0.005?'':(det>0?'   (positivo)':'   (negativo)'))+'</span>'];
+    L.push('<span>u = '+vtxt(U)+', v = '+vtxt(Vv)+', w = '+vtxt(W)+'. v × w = '+vtxt(vw)+', y u · (v × w) = '+vtxt(U)+' · '+vtxt(vw)+' = '+r2(det)+'.</span>');
+    if(nb<1e-6){L.push('<span class="warn">v y w son paralelos: la base es un segmento, el área es 0 y el volumen también.</span>');}
+    else{
+      const alt=Math.abs(dot3(U,vw))/nb;
+      L.push('<span>Base: el paralelogramo de v y w, de área ‖v × w‖ = '+r2(nb)+'. Altura: lo que sube u sobre la dirección de v × w = '+r2(alt)+'. Volumen = base · altura = '+r2(nb*alt)+' = |det|.</span>');
+    }
+    if(Math.abs(det)<0.005)L.push('<span class="warn">Volumen 0: u, v y w están en un mismo plano (son coplanares) y el paralelepípedo se aplasta.</span>');
+    else{
+      L.push('<span class="ok">Volumen = '+r2(Math.abs(det))+'; tetraedro de aristas u, v, w = '+r2(Math.abs(det)/6)+' (la sexta parte).</span>');
+      L.push('<span>'+(det>0?'Terna dextrógira: u, v, w se ordenan como los dedos de la mano derecha (pulgar, índice, medio).':'Terna levógira: el orden u, v, w es el de la mano izquierda; al intercambiar dos vectores pasa a dextrógira.')+'</span>');
+    }
+    $('#g6c-out').innerHTML=L.join('');dibujar();
+  }
+  ['x','y','z'].forEach((k,i)=>$('#g6c-'+k).addEventListener('input',()=>{cur()[i]=+$('#g6c-'+k).value;leer();}));
+  $('#g6c-sel').addEventListener('change',leer);
+  $('#g6c-ej').addEventListener('click',()=>{U=[2,-1,0];Vv=[0,1,3];W=[1,-1,1];leer();});
+  $('#g6c-ej0').addEventListener('click',()=>{U=[2,1,0];Vv=[0,1,3];W=[1,0,1];leer();});
+  $('#g6c-sw').addEventListener('click',()=>{const t=Vv;Vv=W;W=t;leer();});
+  $('#g6c-pl').addEventListener('click',()=>{W=add3(U,Vv).map(x=>Math.max(-3,Math.min(3,x)));
+    if(Math.abs(dot3(U,cruz3(Vv,W)))>1e-9)W=mul3(0.5,add3(U,Vv));leer();});
+  const cv=$('#g6c-cv');
+  cv.addEventListener('pointerdown',ev=>{if(!VW)return;const r=cv.getBoundingClientRect(),mx=ev.clientX-r.left,my=ev.clientY-r.top;
+    let best=null,bd=1e9;['u','v','w'].forEach(k=>{const p=VW.P(vec()[k]),d=Math.hypot(mx-p[0],my-p[1]);if(d<bd){bd=d;best=k;}});
+    if(bd<=24){arr=best;$('#g6c-sel').value=best;cv.setPointerCapture(ev.pointerId);leer();}});
+  cv.addEventListener('pointermove',ev=>{if(!arr||!VW)return;const r=cv.getBoundingClientRect(),w=vec()[arr];
+    const p=VW.IP(ev.clientX-r.left,ev.clientY-r.top,VW.d,dot3(VW.d,w));if(!p)return;
+    for(let i=0;i<3;i++)w[i]=Math.max(-3,Math.min(3,Math.round(p[i]*4)/4));leer();});
+  const fin=()=>{arr=null;};cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+  girar3d(cv,cam,()=>{reponer();dibujar();},()=>arr!==null);
+  leer();
+})();
+</script>
+<script>
+(function(){
+// Vista 3D común del curso «Geometría» (mate-geometria).
+// Se copia TAL CUAL dentro del <script> de cada laboratorio que dibuja en el espacio
+// (no hay dependencias externas). z hacia arriba; proyección ortográfica.
+//
+// Uso:
+//   const cam={az:0.6,el:0.35};               // radianes: giro alrededor de z e inclinación
+//   const V=vista3d(w,h,cam,5);              // 5 = radio visible en unidades
+//   const [px,py]=V.P([x,y,z]);              // punto de la pantalla
+//   V.prof([x,y,z])                          // profundidad: mayor = más cerca del lector
+//   ejes3d(ctx,V,4,coma)                     // ejes x, y, z de −4 a 4 con marcas
+//   linea3d(ctx,V,A,B,color,grosor,guiones)
+//   poli3d(ctx,V,[A,B,C,...],relleno,borde)  // polígono plano (relleno con alfa: usa Lab.hexRgb)
+//   malla3d(ctx,V,(u,v)=>[x,y,z],[u0,u1],[v0,v1],nu,nv,color,grosor)  // superficie en alambre
+//   girar3d(canvas,cam,redibujar,()=>arrastrandoAlgoMas) // arrastrar en vacío gira la vista
+//
+// Las superficies se dibujan en alambre (sin relleno) o con caras ordenadas por profundidad
+// (caras3d), nunca con un relleno opaco sin ordenar.
+function vista3d(w,h,cam,radio){
+  const s=Math.min(w,h)/(2*radio)*0.92,cx=w/2,cy=h/2;
+  const ca=Math.cos(cam.az),sa=Math.sin(cam.az),ce=Math.cos(cam.el),se=Math.sin(cam.el);
+  // d: hacia el lector; r: derecha de la pantalla; u: arriba de la pantalla
+  const d=[ce*ca,ce*sa,se],r=[-sa,ca,0],u=[-se*ca,-se*sa,ce];
+  const dot3=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+  return {s,cx,cy,d,r,u,
+    P:p=>[cx+s*dot3(p,r),cy-s*dot3(p,u)],
+    prof:p=>dot3(p,d),
+    // inversa sobre un plano: el punto del plano {X : n·X = k} bajo el píxel (px,py), o null
+    IP:(px,py,n,k)=>{const a=(px-cx)/s,b=(cy-py)/s;const q=[a*r[0]+b*u[0],a*r[1]+b*u[1],a*r[2]+b*u[2]];
+      const nd=dot3(n,d);if(Math.abs(nd)<1e-6)return null;const t=(k-dot3(n,q))/nd;return [q[0]+t*d[0],q[1]+t*d[1],q[2]+t*d[2]];}};
+}
+function linea3d(ctx,V,A,B,color,lw,dash){
+  const a=V.P(A),b=V.P(B);ctx.save();ctx.strokeStyle=color;ctx.lineWidth=lw||2;ctx.setLineDash(dash||[]);
+  ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.stroke();ctx.restore();
+}
+function poli3d(ctx,V,pts,fill,stroke,lw){
+  ctx.save();ctx.beginPath();pts.forEach((p,i)=>{const q=V.P(p);i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]);});ctx.closePath();
+  if(fill){ctx.fillStyle=fill;ctx.fill();}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=lw||1.5;ctx.setLineDash([]);ctx.stroke();}ctx.restore();
+}
+function ejes3d(ctx,V,L,et){
+  const tok=window.Lab.tok;const m=tok('--muted');
+  ctx.save();ctx.font='11px '+tok('--f-mono');ctx.fillStyle=m;ctx.textAlign='center';ctx.textBaseline='middle';
+  [[1,0,0,'x'],[0,1,0,'y'],[0,0,1,'z']].forEach(([a,b,c,n])=>{
+    linea3d(ctx,V,[-a*L,-b*L,-c*L],[a*L,b*L,c*L],m,1.2);
+    const f=V.P([a*(L+0.45),b*(L+0.45),c*(L+0.45)]);ctx.font='600 13px '+tok('--f-body');ctx.fillText(n,f[0],f[1]);ctx.font='11px '+tok('--f-mono');
+    if(et)for(let k=-L;k<=L;k++){if(!k)continue;const p=V.P([a*k,b*k,c*k]);ctx.beginPath();ctx.arc(p[0],p[1],1.6,0,7);ctx.fill();
+      if(k===L||k===-L){const q=V.P([a*k+0.0,b*k+0.0,c*k+0.0]);ctx.fillText(et(k),q[0]+(n==='z'?14:0),q[1]+(n==='z'?0:12));}}
+  });ctx.restore();
+}
+function malla3d(ctx,V,f,ur,vr,nu,nv,color,lw){
+  ctx.save();ctx.strokeStyle=color;ctx.lineWidth=lw||1;ctx.setLineDash([]);
+  const traza=(fijo,esU)=>{ctx.beginPath();let pen=false;const N=60;
+    for(let i=0;i<=N;i++){const t=(esU?vr[0]+(vr[1]-vr[0])*i/N:ur[0]+(ur[1]-ur[0])*i/N);
+      const p=esU?f(fijo,t):f(t,fijo);if(!p||!p.every(Number.isFinite)){pen=false;continue;}const q=V.P(p);pen?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]);pen=true;}ctx.stroke();};
+  for(let i=0;i<=nu;i++)traza(ur[0]+(ur[1]-ur[0])*i/nu,true);
+  for(let j=0;j<=nv;j++)traza(vr[0]+(vr[1]-vr[0])*j/nv,false);
+  ctx.restore();
+}
+// caras3d: superficie con caras rellenas, ordenadas de atrás hacia adelante (algoritmo del pintor).
+// rgb: [r,g,b]; alfa: 0..1. La cara se aclara según su orientación para que se lea el volumen.
+function caras3d(ctx,V,f,ur,vr,nu,nv,rgb,alfa,borde){
+  const Q=[];
+  for(let i=0;i<nu;i++)for(let j=0;j<nv;j++){
+    const u0=ur[0]+(ur[1]-ur[0])*i/nu,u1=ur[0]+(ur[1]-ur[0])*(i+1)/nu,v0=vr[0]+(vr[1]-vr[0])*j/nv,v1=vr[0]+(vr[1]-vr[0])*(j+1)/nv;
+    const c=[f(u0,v0),f(u1,v0),f(u1,v1),f(u0,v1)];if(c.some(p=>!p||!p.every(Number.isFinite)))continue;
+    const z=c.reduce((s,p)=>s+V.prof(p),0)/4;
+    const a=[c[1][0]-c[0][0],c[1][1]-c[0][1],c[1][2]-c[0][2]],b=[c[3][0]-c[0][0],c[3][1]-c[0][1],c[3][2]-c[0][2]];
+    const n=[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],nn=Math.hypot(...n)||1;
+    const luz=Math.abs((n[0]*V.d[0]+n[1]*V.d[1]+n[2]*V.d[2])/nn);
+    Q.push([z,c,luz]);}
+  Q.sort((p,q)=>p[0]-q[0]);
+  Q.forEach(([,c,luz])=>{const k=0.55+0.45*luz;poli3d(ctx,V,c,'rgba('+rgb.map(x=>Math.round(x*k)).join(',')+','+alfa+')',borde||null,0.6);});
+}
+// Arrastrar en una zona vacía gira la vista (horizontal: az; vertical: el, entre −85° y 85°).
+// ocupado(): devuelve true si el puntero está arrastrando otra cosa (un punto), para no girar a la vez.
+function girar3d(cv,cam,redibujar,ocupado){
+  let ini=null;cv.style.touchAction='none';
+  cv.addEventListener('pointerdown',ev=>{if(ocupado&&ocupado())return;ini=[ev.clientX,ev.clientY,cam.az,cam.el];cv.setPointerCapture(ev.pointerId);});
+  cv.addEventListener('pointermove',ev=>{if(!ini)return;cam.az=ini[2]-(ev.clientX-ini[0])*0.01;
+    cam.el=Math.max(-1.48,Math.min(1.48,ini[3]+(ev.clientY-ini[1])*0.01));redibujar();});
+  const fin=()=>{ini=null;};cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+}
+// Ayudas comunes de los laboratorios del capítulo 6 (se pegan después del núcleo vista3d).
+const {$,tok,canvasWidget,dot,label}=window.Lab;
+const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+const ncoma=n=>coma(Math.abs(n)<5e-7?0:n);
+const vtxt=a=>'('+a.map(x=>ncoma(x)).join(a.every(x=>Math.abs(x-Math.round(x))<1e-6)?', ':'; ')+')';
+const sub3=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]];
+const add3=(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]];
+const mul3=(k,a)=>[k*a[0],k*a[1],k*a[2]];
+const dot3=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+const cruz3=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const norma3=a=>Math.hypot(a[0],a[1],a[2]);
+const rgba=(token,a)=>{const c=Lab.hexRgb(tok(token));return 'rgba('+c[0]+','+c[1]+','+c[2]+','+a+')';};
+function flecha3d(ctx,V,A,B,color,lw){
+  linea3d(ctx,V,A,B,color,lw);
+  const a=V.P(A),b=V.P(B),dx=b[0]-a[0],dy=b[1]-a[1],L=Math.hypot(dx,dy);if(L<3)return;
+  const ang=Math.atan2(dy,dx),hd=Math.min(13,L*0.4);
+  ctx.save();ctx.fillStyle=color;ctx.beginPath();ctx.moveTo(b[0],b[1]);
+  ctx.lineTo(b[0]-hd*Math.cos(ang-0.4),b[1]-hd*Math.sin(ang-0.4));ctx.lineTo(b[0]-hd*Math.cos(ang+0.4),b[1]-hd*Math.sin(ang+0.4));
+  ctx.closePath();ctx.fill();ctx.restore();
+}
+function etiq3d(ctx,V,P,t,color,dx,dy,al){const q=V.P(P);label(ctx,t,q[0]+(dx===undefined?9:dx),q[1]+(dy===undefined?-9:dy),color,al||'left');}
+function punto3d(ctx,V,P,color,r){const q=V.P(P);dot(ctx,q[0],q[1],color,r||5);}
+// Recorta la recta P + t d a la caja [-L, L]^3 y devuelve [t0, t1] (o null).
+function recorte3d(P,d,L){let t0=-1e9,t1=1e9;
+  for(let i=0;i<3;i++){if(Math.abs(d[i])<1e-9){if(Math.abs(P[i])>L)return null;continue;}
+    let a=(-L-P[i])/d[i],b=(L-P[i])/d[i];if(a>b){const c=a;a=b;b=c;}t0=Math.max(t0,a);t1=Math.min(t1,b);}
+  return t0<t1?[t0,t1]:null;}
+// Botón «girar la vista» (deslizador) sincronizado con cam.az
+function sincronizarGiro(cam,idSlider,idOut,redibujar){
+  const s=$(idSlider),o=$(idOut);
+  const poner=()=>{const a=((cam.az%(2*Math.PI))+2*Math.PI)%(2*Math.PI);s.value=a;o.textContent=Math.round(a*180/Math.PI)+'°';};
+  s.addEventListener('input',()=>{cam.az=+s.value;poner();redibujar();});
+  poner();return poner;
+}
+  const cam={az:0.6,el:0.35};
+  const dir=(az,el)=>[Math.cos(el)*Math.cos(az),Math.cos(el)*Math.sin(az),Math.sin(el)];
+  // estado: direcciones por ángulos (giro, inclinación) y punto de s
+  const S={a1:Math.atan2(2,1),e1:Math.asin(2/3),a2:Math.atan2(1,2),e2:Math.asin(-2/3),p2:[3,0,0]};
+  let VW=null,arr=false;
+  const cfg=()=>{const k=$('#g6b-sel').value;
+    return k==='d1'?{t:['giro de r','inclinación de r'],r:[[-3.14,3.14,0.01],[-1.57,1.57,0.01]],g:()=>[S.a1,S.e1],s:(x,y)=>{S.a1=x;S.e1=y;}}
+     :k==='d2'?{t:['giro de s','inclinación de s'],r:[[-3.14,3.14,0.01],[-1.57,1.57,0.01]],g:()=>[S.a2,S.e2],s:(x,y)=>{S.a2=x;S.e2=y;}}
+     :{t:['posición x de s','posición y de s','posición z de s'],r:[[-3,3,0.1],[-3,3,0.1],[-3,3,0.1]],g:()=>S.p2,s:(x,y,z)=>{S.p2=[x,y,z];}};};
+  function armarSliders(){
+    const c=cfg(),n=c.t.length,vals=c.g();
+    [['a','g6b-l1'],['b','g6b-l2'],['c','g6b-l3']].forEach(([k,l],i)=>{
+      if(i<n){const s=$('#g6b-'+k);s.min=c.r[i][0];s.max=c.r[i][1];s.step=c.r[i][2];s.value=vals[i];$('#'+l).textContent=c.t[i];}});
+    $('#g6b-c3').hidden=n<3;
+  }
+  const ang=(x)=>Math.round(x*180/Math.PI)+'°';
+  function etSliders(){const k=$('#g6b-sel').value;
+    const v=[+$('#g6b-a').value,+$('#g6b-b').value,+$('#g6b-c').value];
+    $('#g6b-a-o').textContent=k==='p2'?coma(v[0]):ang(v[0]);$('#g6b-b-o').textContent=k==='p2'?coma(v[1]):ang(v[1]);$('#g6b-c-o').textContent=coma(v[2]);}
+  function calcular(){
+    const d1=dir(S.a1,S.e1),d2=dir(S.a2,S.e2),P1=[0,0,0],P2=S.p2,c=cruz3(d1,d2),nc=norma3(c),w=sub3(P1,P2);
+    let t,s,dist,F1,F2,tipo;
+    if(nc<1e-6){ // paralelas
+      t=dot3(sub3(P2,P1),d1);F1=mul3(t,d1);F2=P2;dist=norma3(sub3(F2,F1));tipo=dist<1e-3?'coinciden':'paralelas';}
+    else{
+      const a=1,b=dot3(d1,d2),cc=1,d=dot3(d1,w),e=dot3(d2,w),den=a*cc-b*b;
+      t=(b*e-cc*d)/den;s=(a*e-b*d)/den;F1=mul3(t,d1);F2=add3(P2,mul3(s,d2));dist=Math.abs(dot3(sub3(P2,P1),c))/nc;
+      tipo=dist<0.005?'se cortan':'alabeadas';}
+    return {d1,d2,P1,P2,c,nc,F1,F2,dist,tipo};
+  }
+  const dibujar=canvasWidget($('#g6b-cv'),w=>w<520?1.0:.78,(ctx,w,h)=>{
+    if(!S)return;
+    VW=vista3d(w,h,cam,5.0);
+    const A=tok('--accent'),R=tok('--c-apl'),G=tok('--good'),Wm=tok('--warm');
+    const q=calcular();
+    ejes3d(ctx,VW,4,coma);
+    if($('#g6b-pl').checked&&q.nc>1e-6){const e=2.4;poli3d(ctx,VW,[[-e,-e],[e,-e],[e,e],[-e,e]].map(([a,b])=>add3(q.P2,add3(mul3(a*1.2,q.d1),mul3(b*1.2,q.d2)))),rgba('--c-apl',0.13),rgba('--c-apl',0.4),1);}
+    [[q.P1,q.d1,A],[q.P2,q.d2,R]].forEach(([P,d,col])=>{const tt=recorte3d(P,d,4.4);if(tt)linea3d(ctx,VW,add3(P,mul3(tt[0],d)),add3(P,mul3(tt[1],d)),col,3);});
+    punto3d(ctx,VW,q.P1,tok('--ink'),3.5);
+    punto3d(ctx,VW,q.P2,Wm,7);
+    const e1=recorte3d(q.P1,q.d1,4.4),e2=recorte3d(q.P2,q.d2,4.4);
+    if(e1)etiq3d(ctx,VW,add3(q.P1,mul3(e1[1]-0.3,q.d1)),'r',A);
+    if(e2)etiq3d(ctx,VW,add3(q.P2,mul3(e2[1]-0.3,q.d2)),'s',R);
+    etiq3d(ctx,VW,q.P2,'P₂',R,9,12);
+    if(q.tipo!=='se cortan'&&q.tipo!=='coinciden'&&Math.max(...q.F1.map(Math.abs),...q.F2.map(Math.abs))<6){linea3d(ctx,VW,q.F1,q.F2,G,3.5);punto3d(ctx,VW,q.F1,G,5);punto3d(ctx,VW,q.F2,G,5);
+      const m=mul3(0.5,add3(q.F1,q.F2));etiq3d(ctx,VW,m,'d = '+coma(Math.round(q.dist*100)/100),G,10,0);}
+    else if(q.tipo==='se cortan')punto3d(ctx,VW,q.F1,G,6);
+  });
+  const reponer=sincronizarGiro(cam,'#g6b-az','#g6b-az-o',()=>dibujar());
+  const r2=x=>coma(Math.round(x*100)/100);
+  function leer(){
+    etSliders();
+    const q=calcular(),L=[];
+    const dd=[q.d1,q.d2].map(vtxt);
+    if(q.tipo==='alabeadas'){
+      L.push('<span class="big">Alabeadas: distancia = '+r2(q.dist)+'</span>');
+      L.push('<span>Direcciones (de largo 1): d₁ = '+dd[0]+', d₂ = '+dd[1]+'. d₁ × d₂ = '+vtxt(q.c)+', de longitud '+r2(q.nc)+'.</span>');
+      L.push('<span>(P₂ − P₁) · (d₁ × d₂) = '+vtxt(q.P2)+' · '+vtxt(q.c)+' = '+r2(dot3(q.P2,q.c))+'. Distancia = |'+r2(dot3(q.P2,q.c))+'| / '+r2(q.nc)+' = '+r2(q.dist)+'.</span>');
+      L.push('<span class="ok">Pies de la perpendicular común: F₁ = '+vtxt(q.F1)+' en r y F₂ = '+vtxt(q.F2)+' en s. Su separación mide '+r2(norma3(sub3(q.F2,q.F1)))+', lo mismo que la fórmula; y F₂ − F₁ es paralelo a d₁ × d₂.</span>');
+      if(Math.max(...q.F1.map(Math.abs),...q.F2.map(Math.abs))>=6)L.push('<span class="warn">Los pies quedan fuera de la vista: las rectas son casi paralelas y la perpendicular común está lejos del origen.</span>');
+      L.push('<span>Ninguna otra pareja de puntos, uno en r y otro en s, está más cerca.</span>');
+    }else if(q.tipo==='se cortan'){
+      L.push('<span class="big">Las rectas se cortan: distancia 0</span>');
+      L.push('<span>Punto común: '+vtxt(q.F1)+'. (P₂ − P₁) · (d₁ × d₂) = '+r2(dot3(q.P2,q.c))+': los tres vectores están en un plano, el paralelepípedo es plano.</span>');
+    }else if(q.tipo==='paralelas'){
+      L.push('<span class="big">Paralelas: distancia = '+r2(q.dist)+'</span>');
+      L.push('<span>d₁ × d₂ = 0, así que la fórmula de las alabeadas no sirve (daría 0/0). Se usa la distancia de un punto a una recta: P₂ al pie F₁ = '+vtxt(q.F1)+' en r. Hay infinitas perpendiculares comunes, todas de ese largo.</span>');
+    }else{L.push('<span class="big">Las rectas coinciden: distancia 0</span>');}
+    $('#g6b-out').innerHTML=L.join('');dibujar();
+  }
+  ['a','b','c'].forEach((k,i)=>$('#g6b-'+k).addEventListener('input',()=>{const c=cfg(),v=[+$('#g6b-a').value,+$('#g6b-b').value,+$('#g6b-c').value];c.s(v[0],v[1],v[2]);leer();}));
+  $('#g6b-sel').addEventListener('change',()=>{armarSliders();leer();});
+  $('#g6b-pl').addEventListener('change',leer);
+  const sinc=()=>{armarSliders();leer();};
+  $('#g6b-ej').addEventListener('click',()=>{Object.assign(S,{a1:Math.atan2(2,1),e1:Math.asin(2/3),a2:Math.atan2(1,2),e2:Math.asin(-2/3),p2:[3,0,0]});sinc();});
+  $('#g6b-co').addEventListener('click',()=>{const d=dir(S.a1,S.e1);S.p2=mul3(2,d);if(norma3(cruz3(d,dir(S.a2,S.e2)))<0.2){S.a2=S.a1+0.9;}sinc();});
+  $('#g6b-pa').addEventListener('click',()=>{S.a2=S.a1;S.e2=S.e1;if(norma3(cruz3(S.p2,dir(S.a1,S.e1)))<0.5)S.p2=[2,1,0];sinc();});
+  const cv=$('#g6b-cv');
+  cv.addEventListener('pointerdown',ev=>{if(!VW)return;const r=cv.getBoundingClientRect(),p=VW.P(S.p2);
+    if(Math.hypot(ev.clientX-r.left-p[0],ev.clientY-r.top-p[1])<=24){arr=true;$('#g6b-sel').value='p2';armarSliders();cv.setPointerCapture(ev.pointerId);}});
+  cv.addEventListener('pointermove',ev=>{if(!arr||!VW)return;const r=cv.getBoundingClientRect();
+    const p=VW.IP(ev.clientX-r.left,ev.clientY-r.top,VW.d,dot3(VW.d,S.p2));if(!p)return;
+    S.p2=p.map(x=>Math.max(-3,Math.min(3,Math.round(x*10)/10)));armarSliders();leer();});
+  const fin=()=>{arr=false;};cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+  girar3d(cv,cam,()=>{reponer();dibujar();},()=>arr);
+  armarSliders();leer();
+})();
+</script>
+<script>
+(function(){
+// Vista 3D común del curso «Geometría» (mate-geometria).
+// Se copia TAL CUAL dentro del <script> de cada laboratorio que dibuja en el espacio
+// (no hay dependencias externas). z hacia arriba; proyección ortográfica.
+//
+// Uso:
+//   const cam={az:0.6,el:0.35};               // radianes: giro alrededor de z e inclinación
+//   const V=vista3d(w,h,cam,5);              // 5 = radio visible en unidades
+//   const [px,py]=V.P([x,y,z]);              // punto de la pantalla
+//   V.prof([x,y,z])                          // profundidad: mayor = más cerca del lector
+//   ejes3d(ctx,V,4,coma)                     // ejes x, y, z de −4 a 4 con marcas
+//   linea3d(ctx,V,A,B,color,grosor,guiones)
+//   poli3d(ctx,V,[A,B,C,...],relleno,borde)  // polígono plano (relleno con alfa: usa Lab.hexRgb)
+//   malla3d(ctx,V,(u,v)=>[x,y,z],[u0,u1],[v0,v1],nu,nv,color,grosor)  // superficie en alambre
+//   girar3d(canvas,cam,redibujar,()=>arrastrandoAlgoMas) // arrastrar en vacío gira la vista
+//
+// Las superficies se dibujan en alambre (sin relleno) o con caras ordenadas por profundidad
+// (caras3d), nunca con un relleno opaco sin ordenar.
+function vista3d(w,h,cam,radio){
+  const s=Math.min(w,h)/(2*radio)*0.92,cx=w/2,cy=h/2;
+  const ca=Math.cos(cam.az),sa=Math.sin(cam.az),ce=Math.cos(cam.el),se=Math.sin(cam.el);
+  // d: hacia el lector; r: derecha de la pantalla; u: arriba de la pantalla
+  const d=[ce*ca,ce*sa,se],r=[-sa,ca,0],u=[-se*ca,-se*sa,ce];
+  const dot3=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+  return {s,cx,cy,d,r,u,
+    P:p=>[cx+s*dot3(p,r),cy-s*dot3(p,u)],
+    prof:p=>dot3(p,d),
+    // inversa sobre un plano: el punto del plano {X : n·X = k} bajo el píxel (px,py), o null
+    IP:(px,py,n,k)=>{const a=(px-cx)/s,b=(cy-py)/s;const q=[a*r[0]+b*u[0],a*r[1]+b*u[1],a*r[2]+b*u[2]];
+      const nd=dot3(n,d);if(Math.abs(nd)<1e-6)return null;const t=(k-dot3(n,q))/nd;return [q[0]+t*d[0],q[1]+t*d[1],q[2]+t*d[2]];}};
+}
+function linea3d(ctx,V,A,B,color,lw,dash){
+  const a=V.P(A),b=V.P(B);ctx.save();ctx.strokeStyle=color;ctx.lineWidth=lw||2;ctx.setLineDash(dash||[]);
+  ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.stroke();ctx.restore();
+}
+function poli3d(ctx,V,pts,fill,stroke,lw){
+  ctx.save();ctx.beginPath();pts.forEach((p,i)=>{const q=V.P(p);i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]);});ctx.closePath();
+  if(fill){ctx.fillStyle=fill;ctx.fill();}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=lw||1.5;ctx.setLineDash([]);ctx.stroke();}ctx.restore();
+}
+function ejes3d(ctx,V,L,et){
+  const tok=window.Lab.tok;const m=tok('--muted');
+  ctx.save();ctx.font='11px '+tok('--f-mono');ctx.fillStyle=m;ctx.textAlign='center';ctx.textBaseline='middle';
+  [[1,0,0,'x'],[0,1,0,'y'],[0,0,1,'z']].forEach(([a,b,c,n])=>{
+    linea3d(ctx,V,[-a*L,-b*L,-c*L],[a*L,b*L,c*L],m,1.2);
+    const f=V.P([a*(L+0.45),b*(L+0.45),c*(L+0.45)]);ctx.font='600 13px '+tok('--f-body');ctx.fillText(n,f[0],f[1]);ctx.font='11px '+tok('--f-mono');
+    if(et)for(let k=-L;k<=L;k++){if(!k)continue;const p=V.P([a*k,b*k,c*k]);ctx.beginPath();ctx.arc(p[0],p[1],1.6,0,7);ctx.fill();
+      if(k===L||k===-L){const q=V.P([a*k+0.0,b*k+0.0,c*k+0.0]);ctx.fillText(et(k),q[0]+(n==='z'?14:0),q[1]+(n==='z'?0:12));}}
+  });ctx.restore();
+}
+function malla3d(ctx,V,f,ur,vr,nu,nv,color,lw){
+  ctx.save();ctx.strokeStyle=color;ctx.lineWidth=lw||1;ctx.setLineDash([]);
+  const traza=(fijo,esU)=>{ctx.beginPath();let pen=false;const N=60;
+    for(let i=0;i<=N;i++){const t=(esU?vr[0]+(vr[1]-vr[0])*i/N:ur[0]+(ur[1]-ur[0])*i/N);
+      const p=esU?f(fijo,t):f(t,fijo);if(!p||!p.every(Number.isFinite)){pen=false;continue;}const q=V.P(p);pen?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]);pen=true;}ctx.stroke();};
+  for(let i=0;i<=nu;i++)traza(ur[0]+(ur[1]-ur[0])*i/nu,true);
+  for(let j=0;j<=nv;j++)traza(vr[0]+(vr[1]-vr[0])*j/nv,false);
+  ctx.restore();
+}
+// caras3d: superficie con caras rellenas, ordenadas de atrás hacia adelante (algoritmo del pintor).
+// rgb: [r,g,b]; alfa: 0..1. La cara se aclara según su orientación para que se lea el volumen.
+function caras3d(ctx,V,f,ur,vr,nu,nv,rgb,alfa,borde){
+  const Q=[];
+  for(let i=0;i<nu;i++)for(let j=0;j<nv;j++){
+    const u0=ur[0]+(ur[1]-ur[0])*i/nu,u1=ur[0]+(ur[1]-ur[0])*(i+1)/nu,v0=vr[0]+(vr[1]-vr[0])*j/nv,v1=vr[0]+(vr[1]-vr[0])*(j+1)/nv;
+    const c=[f(u0,v0),f(u1,v0),f(u1,v1),f(u0,v1)];if(c.some(p=>!p||!p.every(Number.isFinite)))continue;
+    const z=c.reduce((s,p)=>s+V.prof(p),0)/4;
+    const a=[c[1][0]-c[0][0],c[1][1]-c[0][1],c[1][2]-c[0][2]],b=[c[3][0]-c[0][0],c[3][1]-c[0][1],c[3][2]-c[0][2]];
+    const n=[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],nn=Math.hypot(...n)||1;
+    const luz=Math.abs((n[0]*V.d[0]+n[1]*V.d[1]+n[2]*V.d[2])/nn);
+    Q.push([z,c,luz]);}
+  Q.sort((p,q)=>p[0]-q[0]);
+  Q.forEach(([,c,luz])=>{const k=0.55+0.45*luz;poli3d(ctx,V,c,'rgba('+rgb.map(x=>Math.round(x*k)).join(',')+','+alfa+')',borde||null,0.6);});
+}
+// Arrastrar en una zona vacía gira la vista (horizontal: az; vertical: el, entre −85° y 85°).
+// ocupado(): devuelve true si el puntero está arrastrando otra cosa (un punto), para no girar a la vez.
+function girar3d(cv,cam,redibujar,ocupado){
+  let ini=null;cv.style.touchAction='none';
+  cv.addEventListener('pointerdown',ev=>{if(ocupado&&ocupado())return;ini=[ev.clientX,ev.clientY,cam.az,cam.el];cv.setPointerCapture(ev.pointerId);});
+  cv.addEventListener('pointermove',ev=>{if(!ini)return;cam.az=ini[2]-(ev.clientX-ini[0])*0.01;
+    cam.el=Math.max(-1.48,Math.min(1.48,ini[3]+(ev.clientY-ini[1])*0.01));redibujar();});
+  const fin=()=>{ini=null;};cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+}
+// Ayudas comunes de los laboratorios del capítulo 6 (se pegan después del núcleo vista3d).
+const {$,tok,canvasWidget,dot,label}=window.Lab;
+const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+const ncoma=n=>coma(Math.abs(n)<5e-7?0:n);
+const vtxt=a=>'('+a.map(x=>ncoma(x)).join(a.every(x=>Math.abs(x-Math.round(x))<1e-6)?', ':'; ')+')';
+const sub3=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]];
+const add3=(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]];
+const mul3=(k,a)=>[k*a[0],k*a[1],k*a[2]];
+const dot3=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+const cruz3=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const norma3=a=>Math.hypot(a[0],a[1],a[2]);
+const rgba=(token,a)=>{const c=Lab.hexRgb(tok(token));return 'rgba('+c[0]+','+c[1]+','+c[2]+','+a+')';};
+function flecha3d(ctx,V,A,B,color,lw){
+  linea3d(ctx,V,A,B,color,lw);
+  const a=V.P(A),b=V.P(B),dx=b[0]-a[0],dy=b[1]-a[1],L=Math.hypot(dx,dy);if(L<3)return;
+  const ang=Math.atan2(dy,dx),hd=Math.min(13,L*0.4);
+  ctx.save();ctx.fillStyle=color;ctx.beginPath();ctx.moveTo(b[0],b[1]);
+  ctx.lineTo(b[0]-hd*Math.cos(ang-0.4),b[1]-hd*Math.sin(ang-0.4));ctx.lineTo(b[0]-hd*Math.cos(ang+0.4),b[1]-hd*Math.sin(ang+0.4));
+  ctx.closePath();ctx.fill();ctx.restore();
+}
+function etiq3d(ctx,V,P,t,color,dx,dy,al){const q=V.P(P);label(ctx,t,q[0]+(dx===undefined?9:dx),q[1]+(dy===undefined?-9:dy),color,al||'left');}
+function punto3d(ctx,V,P,color,r){const q=V.P(P);dot(ctx,q[0],q[1],color,r||5);}
+// Recorta la recta P + t d a la caja [-L, L]^3 y devuelve [t0, t1] (o null).
+function recorte3d(P,d,L){let t0=-1e9,t1=1e9;
+  for(let i=0;i<3;i++){if(Math.abs(d[i])<1e-9){if(Math.abs(P[i])>L)return null;continue;}
+    let a=(-L-P[i])/d[i],b=(L-P[i])/d[i];if(a>b){const c=a;a=b;b=c;}t0=Math.max(t0,a);t1=Math.min(t1,b);}
+  return t0<t1?[t0,t1]:null;}
+// Botón «girar la vista» (deslizador) sincronizado con cam.az
+function sincronizarGiro(cam,idSlider,idOut,redibujar){
+  const s=$(idSlider),o=$(idOut);
+  const poner=()=>{const a=((cam.az%(2*Math.PI))+2*Math.PI)%(2*Math.PI);s.value=a;o.textContent=Math.round(a*180/Math.PI)+'°';};
+  s.addEventListener('input',()=>{cam.az=+s.value;poner();redibujar();});
+  poner();return poner;
+}
+  const cam={az:0.6,el:0.35};
+  const mulberry32=a=>function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};
+  let D=null; // {a,b,c verdaderos, X,Y,G}
+  function generar(seed){
+    const R=mulberry32(seed),gauss=()=>{const u=1-R(),v=R();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v);};
+    const d={a:(R()-0.5)*1.0,b:(R()-0.5)*1.0,c:(R()-0.5)*2.0,X:[],Y:[],G:[]};
+    for(let i=0;i<60;i++){d.X.push((R()*2-1)*3);d.Y.push((R()*2-1)*3);d.G.push(gauss());}
+    D=d;
+  }
+  const sigma=()=>+$('#g6d-s').value,N=()=>+$('#g6d-n').value;
+  const zs=()=>{const s=sigma(),n=N(),z=[];for(let i=0;i<n;i++)z.push(D.a*D.X[i]+D.b*D.Y[i]+D.c+s*D.G[i]);return z;};
+  // mínimos cuadrados: resuelve las ecuaciones normales (3×3) por eliminación
+  function ajustar(X,Y,Z){
+    const M=[[0,0,0,0],[0,0,0,0],[0,0,0,0]];
+    for(let i=0;i<X.length;i++){const f=[X[i],Y[i],1];for(let r=0;r<3;r++){for(let c=0;c<3;c++)M[r][c]+=f[r]*f[c];M[r][3]+=f[r]*Z[i];}}
+    for(let p=0;p<3;p++){let m=p;for(let r=p+1;r<3;r++)if(Math.abs(M[r][p])>Math.abs(M[m][p]))m=r;[M[p],M[m]]=[M[m],M[p]];
+      for(let r=0;r<3;r++)if(r!==p){const k=M[r][p]/M[p][p];for(let c=p;c<4;c++)M[r][c]-=k*M[p][c];}}
+    return [M[0][3]/M[0][0],M[1][3]/M[1][1],M[2][3]/M[2][2]];
+  }
+  const resid=(X,Y,Z,p)=>Z.map((z,i)=>z-(p[0]*X[i]+p[1]*Y[i]+p[2]));
+  const scr=r=>r.reduce((s,x)=>s+x*x,0);
+  const plano=(ctx,V,p,col,rel,dash)=>{
+    const e=3.2,P=[[-e,-e],[e,-e],[e,e],[-e,e]].map(([x,y])=>[x,y,p[0]*x+p[1]*y+p[2]]);
+    if(rel)poli3d(ctx,V,P,rgba(col,rel),rgba(col,0.6),1.2);
+    else for(let i=0;i<4;i++)linea3d(ctx,V,P[i],P[(i+1)%4],tok(col),1.6,dash||[]);
+  };
+  const ec=p=>'z = '+ncoma(Math.round(p[0]*100)/100)+'x '+(p[1]<0?'− ':'+ ')+ncoma(Math.abs(Math.round(p[1]*100)/100))+'y '+(p[2]<0?'− ':'+ ')+ncoma(Math.abs(Math.round(p[2]*100)/100));
+  const mio=()=>[+$('#g6d-a').value,+$('#g6d-b').value,+$('#g6d-c').value];
+  const dibujar=canvasWidget($('#g6d-cv'),w=>w<520?1.0:.78,(ctx,w,h)=>{
+    if(!D)return;
+    const V=vista3d(w,h,cam,4.8),n=N(),X=D.X.slice(0,n),Y=D.Y.slice(0,n),Z=zs(),pl=ajustar(X,Y,Z),m=$('#g6d-m').value==='mio',pa=m?mio():pl;
+    ejes3d(ctx,V,4,coma);
+    if($('#g6d-ver').checked)plano(ctx,V,[D.a,D.b,D.c],'--good',0,[5,4]);
+    if(m){plano(ctx,V,pa,'--c-apl',0.16);plano(ctx,V,pl,'--accent',0,[6,4]);}else plano(ctx,V,pa,'--accent',0.2);
+    const R=tok('--c-apl'),I=tok('--ink');
+    for(let i=0;i<n;i++)linea3d(ctx,V,[X[i],Y[i],pa[0]*X[i]+pa[1]*Y[i]+pa[2]],[X[i],Y[i],Z[i]],R,1.6);
+    for(let i=0;i<n;i++)punto3d(ctx,V,[X[i],Y[i],Z[i]],I,3.4);
+  });
+  const reponer=sincronizarGiro(cam,'#g6d-az','#g6d-az-o',()=>dibujar());
+  const r2=x=>coma(Math.round(x*100)/100),r3=x=>coma(Math.round(x*1000)/1000);
+  function leer(){
+    $('#g6d-s-o').textContent=coma(sigma());$('#g6d-n-o').textContent=N();
+    ['a','b','c'].forEach(k=>$('#g6d-'+k+'-o').textContent=coma(+$('#g6d-'+k).value));
+    const m=$('#g6d-m').value==='mio';['ma','mb','mc'].forEach(k=>$('#g6d-'+k).hidden=!m);$('#g6d-copiar').hidden=!m;
+    const n=N(),X=D.X.slice(0,n),Y=D.Y.slice(0,n),Z=zs(),pl=ajustar(X,Y,Z),r=resid(X,Y,Z,pl),S0=scr(r);
+    const sx=r.reduce((s,e,i)=>s+e*X[i],0),sy=r.reduce((s,e,i)=>s+e*Y[i],0),s1=r.reduce((s,e)=>s+e,0);
+    const L=['<span class="big">Semilla '+(+$('#g6d-sem').value)+': '+n+' puntos. Plano de mínimos cuadrados: '+ec(pl)+'</span>'];
+    L.push('<span>Plano verdadero (el que generó los datos, antes del ruido): '+ec([D.a,D.b,D.c])+'.</span>');
+    L.push('<span>Suma de los cuadrados de las distancias verticales: '+r3(S0)+' (en promedio, cada punto queda a '+r2(Math.sqrt(S0/n))+' del plano).</span>');
+    if(m){const mp=mio(),Sm=scr(resid(X,Y,Z,mp));
+      L.push('<span>Mi plano: '+ec(mp)+'. Su suma de cuadrados es '+r3(Sm)+(Sm>S0+1e-9?', es decir '+r3(Sm-S0)+' más que el mínimo.':', igual que el mínimo.')+'</span>');}
+    L.push('<span class="ok">Ortogonalidad de los residuos (plano de mínimos cuadrados): Σ r = '+ncoma(Math.round(s1*1e6)/1e6)+', Σ r·x = '+ncoma(Math.round(sx*1e6)/1e6)+', Σ r·y = '+ncoma(Math.round(sy*1e6)/1e6)+'. El vector de residuos es perpendicular a las columnas 1, x e y: así se llega al mínimo.</span>');
+    $('#g6d-out').innerHTML=L.join('');dibujar();
+  }
+  const nueva=()=>{generar(+$('#g6d-sem').value||0);leer();};
+  $('#g6d-sem').addEventListener('change',nueva);
+  $('#g6d-otra').addEventListener('click',()=>{$('#g6d-sem').value=Math.floor(Math.random()*99999999);nueva();});
+  ['s','n','a','b','c'].forEach(k=>$('#g6d-'+k).addEventListener('input',leer));
+  $('#g6d-m').addEventListener('change',leer);$('#g6d-ver').addEventListener('change',leer);
+  $('#g6d-copiar').addEventListener('click',()=>{const n=N(),pl=ajustar(D.X.slice(0,n),D.Y.slice(0,n),zs());
+    ['a','b','c'].forEach((k,i)=>$('#g6d-'+k).value=pl[i]);leer();});
+  girar3d($('#g6d-cv'),cam,()=>{reponer();dibujar();});
+  nueva();
+})();
+</script>
+</body>
+</html>

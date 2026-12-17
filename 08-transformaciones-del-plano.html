@@ -1,0 +1,947 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Transformaciones del plano · Geometría · Geometría</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Geometría del plano y del espacio, de los triángulos y la circunferencia a los vectores, las cónicas y las cuádricas, y de las isometrías a las transformaciones afines y proyectivas, con sus clasificaciones.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous" referrerpolicy="no-referrer">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="transformaciones-del-plano">
+<header class="topbar"><a class="brand" href="index.html"><b>Geometría</b></a><span class="eyebrow">Curso visual e interactivo · Matemática</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 08 DE 11</span><h1>Transformaciones del plano y sus matrices</h1><p class="lede">Girar una foto, agrandarla, voltearla o moverla es hacerle algo a cada punto del plano. Cada uno de esos gestos es una función de R² en R², y los que dejan el origen quieto se resumen en cuatro números: una matriz. Componer dos gestos es multiplicar sus matrices, el determinante dice cuánto cambia el área y si la figura sale reflejada, y el conjunto de todos los gestos con sus composiciones es la idea que ordena el resto del curso: un grupo.</p><p class="descargas"><a href="08-transformaciones-del-plano.md" download>Descargar en Markdown (.md)</a><a href="curso-completo.md" download>El curso completo (.md)</a></p></header>
+<p class="aviso-curado" role="note">El material de Matemática está en proceso de curado: puede tener errores.</p>
+<section><h2>Transformar el plano: funciones de R² en R²</h2><div class="prose"><p>Cuando giras una foto en tu teléfono, la agrandas con dos dedos o la volteas como en un espejo, el programa no le hace algo a la foto «en general»: le hace algo a cada punto de la pantalla, y a todos con la misma regla. Esa regla es una función cuyas entradas y salidas son puntos del plano.</p></div><div class="enunciado enunciado-definicion" id="c08-transformacion"><p class="enunciado-t"><b>Definición 8.1</b> <span class="nombre">(transformación del plano)</span></p><p>Una <b>transformación del plano</b> (<i>plane transformation</i>) es una función <span class="math">T:\mathbb R^2\to\mathbb R^2</span> que a cada punto <span class="math">P=(x,y)</span> le asigna su <b>imagen</b> <span class="math">T(P)</span>. La imagen de una figura es el conjunto de las imágenes de todos sus puntos. Cuando <span class="math">T</span> se puede deshacer (cada punto de llegada viene de uno solo), se dice que es <b>invertible</b>.</p></div><div class="prose"><p>Como en el resto del curso, un punto <span class="math">(x,y)</span> también se escribe como la columna <span class="math">\begin{pmatrix}x\\y\end{pmatrix}</span> cuando va a multiplicarse por una matriz. En el curso de <a href="https://aaramirez.github.io/mate-funciones/03-transformaciones-de-graficas.html" target="_blank" rel="noopener">Funciones</a> se movían y estiraban las gráficas de funciones; aquí se mueve el plano entero, y la figura que haya en él se mueve con el plano.</p></div><div class="enunciado enunciado-ejemplo" id="c08-ej-t"><p class="enunciado-t"><b>Ejemplo 8.2</b> <span class="nombre">(una transformación concreta)</span></p><p>Sea <span class="math">T(x,y)=(2x-y,\ x+y)</span> y el triángulo de referencia <span class="math">A=(0,0)</span>, <span class="math">B=(6,0)</span>, <span class="math">C=(2,4)</span>. Entonces <span class="math">T(A)=(0,0)</span>, <span class="math">T(B)=(12,6)</span> y <span class="math">T(C)=(0,6)</span>. El triángulo imagen tiene área <span class="math">\tfrac12\,\lvert12\cdot6-0\cdot6\rvert=36</span>, el triple del original (que mide 12). Más adelante se verá de dónde sale ese <span class="math">3</span>.</p></div><figure class="fig fig-esquema" id="08-diagrama-1"><div class="lienzo"><svg viewBox="0 0 760 330" role="img" aria-label="Una transformación del plano lleva cada punto a un punto. Un plano con el triángulo de referencia de vértices A en el origen, B en seis y cero, y C en dos y cuatro, dibujado en guiones grises, y su imagen en azul, el triángulo de vértices A prima en el origen, B prima en doce y seis, y C prima en cero y seis. Flechas curvas unen cada vértice con su imagen. A la derecha, la fórmula T de x y es igual a dos x menos y, x más y, y la tabla de los tres vértices.">
+<defs><marker id="m08-d1-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker><marker id="m08-d1-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-red" text-anchor="start">UNA TRANSFORMACIÓN LLEVA CADA PUNTO A UN PUNTO</text>
+<path d="M22 314 L22 38" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M46 314 L46 38" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M70 314 L70 38" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M94 314 L94 38" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M118 314 L118 38" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M142 314 L142 38" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M166 314 L166 38" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M190 314 L190 38" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M214 314 L214 38" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M238 314 L238 38" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M262 314 L262 38" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M286 314 L286 38" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M310 314 L310 38" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M334 314 L334 38" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M358 314 L358 38" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M382 314 L382 38" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M22 314 L382 314" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M22 290 L382 290" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M22 266 L382 266" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M22 242 L382 242" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M22 218 L382 218" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M22 194 L382 194" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M22 170 L382 170" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M22 146 L382 146" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M22 122 L382 122" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M22 98 L382 98" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M22 74 L382 74" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M22 50 L382 50" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M22 290 L382 290" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M70 314 L70 38" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M66 290 L382 290" class="ln" style="stroke:var(--muted);stroke-width:1.2" marker-end="url(#m08-d1-muted)"/>
+<path d="M70 290 L214 290 L118 194z" style="stroke:var(--muted);stroke-width:1.6;stroke-linejoin:round;stroke-dasharray:6 5;fill:none"/>
+<path d="M70 290 L358 146 L70 146z" style="stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.18"/>
+<path d="M214 290 L358 146" class="ln" style="stroke:var(--warm);stroke-width:1.6;stroke-dasharray:3 4" marker-end="url(#m08-d1-warm)"/>
+<path d="M118 194 L70 146" class="ln" style="stroke:var(--warm);stroke-width:1.6;stroke-dasharray:3 4" marker-end="url(#m08-d1-warm)"/>
+<circle cx="70" cy="290" r="3.5" style="fill:var(--ink)"/>
+<text x="52" y="306" class="t t-b" text-anchor="start">A = A′</text>
+<circle cx="214" cy="290" r="3.5" style="fill:var(--ink)"/>
+<text x="218" y="306" class="t t-b" text-anchor="start">B</text>
+<circle cx="118" cy="194" r="3.5" style="fill:var(--ink)"/>
+<text x="104" y="188" class="t t-b" text-anchor="start">C</text>
+<circle cx="358" cy="146" r="3.5" style="fill:var(--good)"/>
+<text x="366" y="150" class="t t-b" text-anchor="start">B′</text>
+<circle cx="70" cy="146" r="3.5" style="fill:var(--good)"/>
+<text x="46" y="140" class="t t-b" text-anchor="start">C′</text>
+<text x="400" y="70" class="t t-b t-mono k-red" text-anchor="start">T : R² → R²</text>
+<text x="400" y="96" class="t t-mono" text-anchor="start">T(x, y) = (2x − y,  x + y)</text>
+<text x="400" y="128" class="t t-s t-m" text-anchor="start">punto</text>
+<text x="520" y="128" class="t t-s t-m" text-anchor="start">su imagen</text>
+<text x="400" y="156" class="t t-mono" text-anchor="start">A = (0, 0)</text>
+<text x="480" y="156" class="t t-b" text-anchor="start">↦</text>
+<text x="520" y="156" class="t t-mono" text-anchor="start" style="fill:var(--accent)">A′ = (0, 0)</text>
+<text x="400" y="184" class="t t-mono" text-anchor="start">B = (6, 0)</text>
+<text x="480" y="184" class="t t-b" text-anchor="start">↦</text>
+<text x="520" y="184" class="t t-mono" text-anchor="start" style="fill:var(--accent)">B′ = (12, 6)</text>
+<text x="400" y="212" class="t t-mono" text-anchor="start">C = (2, 4)</text>
+<text x="480" y="212" class="t t-b" text-anchor="start">↦</text>
+<text x="520" y="212" class="t t-mono" text-anchor="start" style="fill:var(--accent)">C′ = (0, 6)</text>
+<text x="400" y="262" class="t t-s" text-anchor="start">Cada punto tiene una sola imagen.</text>
+<text x="400" y="282" class="t t-s" text-anchor="start">La figura entera cambia de forma, de lugar y de tamaño.</text>
+<text x="400" y="302" class="t t-s t-b" text-anchor="start">El área del triángulo pasa de 12 a 36.</text>
+</svg></div><figcaption><b>Una transformación lleva puntos a puntos.</b> El triángulo de referencia (guiones grises) y su imagen por <span class="math">T(x,y)=(2x-y,\ x+y)</span> (azul). Las flechas unen <span class="math">B</span> con <span class="math">B'</span> y <span class="math">C</span> con <span class="math">C'</span>; la tabla da las imágenes de los tres vértices.</figcaption></figure><div class="prose"><p>Casi todas las transformaciones del curso salen de cuatro gestos. Conviene verlos antes de medirlos.</p></div></section>
+<section><h2>Homotecias, rotaciones, reflexiones y traslaciones</h2><div class="prose"><p>Cada gesto se define con una frase geométrica y se traduce a coordenadas. En este capítulo los ángulos se dan en grados.</p></div><div class="enunciado enunciado-definicion" id="c08-cuatro"><p class="enunciado-t"><b>Definición 8.3</b> <span class="nombre">(los cuatro gestos)</span></p><ul><li>La <b>homotecia</b> (<i>dilation, scaling</i>) <span class="math">H_{O,k}</span> de centro <span class="math">O</span> y razón <span class="math">k\neq0</span> lleva <span class="math">P</span> al punto <span class="math">P'</span> de la recta <span class="math">OP</span> con <span class="math">\overrightarrow{OP'}=k\,\overrightarrow{OP}</span>: aleja o acerca todo respecto de <span class="math">O</span> (y con <span class="math">k&lt;0</span> lo pasa al otro lado).</li><li>La <b>rotación</b> (<i>rotation</i>) <span class="math">R_\theta</span> de centro el origen gira cada punto un ángulo <span class="math">\theta</span> en sentido antihorario (<i>counterclockwise</i>).</li><li>La <b>reflexión</b> (<i>reflection</i>) <span class="math">S_\alpha</span> en la recta por el origen que forma el ángulo <span class="math">\alpha</span> con el eje <span class="math">x</span> lleva cada punto a su simétrico respecto de esa recta.</li><li>La <b>traslación</b> (<i>translation</i>) <span class="math">\tau_{\vec v}</span> desplaza todos los puntos según el vector <span class="math">\vec v</span>: <span class="math">P\mapsto P+\vec v</span>.</li></ul></div><div class="prose"><p>Sus fórmulas en coordenadas, para la homotecia de centro el origen y para la traslación:</p><div class="math-display" id="eq:c08-h-t">H_{O,k}(x,y)=(kx,\ ky),\qquad \tau_{\vec v}(x,y)=(x+v_1,\ y+v_2).\tag{8.1}</div><p>Para la rotación y la reflexión se usan las coordenadas polares del <a href="03-vectores-en-el-plano.html">capítulo 3</a>. Un punto <span class="math">P=(r\cos\varphi,\ r\operatorname{sen}\varphi)</span> gira a la dirección <span class="math">\varphi+\theta</span> sin cambiar su distancia <span class="math">r</span> al origen, así que</p><div class="math-display">R_\theta(P)=\bigl(r\cos(\varphi+\theta),\ r\operatorname{sen}(\varphi+\theta)\bigr)=(x\cos\theta-y\operatorname{sen}\theta,\ \ x\operatorname{sen}\theta+y\cos\theta),</div><p>por las fórmulas del coseno y del seno de una suma. La reflexión <span class="math">S_\alpha</span> conserva la distancia <span class="math">r</span> y lleva la dirección <span class="math">\varphi</span> a <span class="math">2\alpha-\varphi</span> (queda a la misma distancia angular de la recta, del otro lado); con <span class="math">\cos(2\alpha-\varphi)=\cos2\alpha\cos\varphi+\operatorname{sen}2\alpha\operatorname{sen}\varphi</span> y la fórmula análoga del seno,</p><div class="math-display">S_\alpha(x,y)=(x\cos2\alpha+y\operatorname{sen}2\alpha,\ \ x\operatorname{sen}2\alpha-y\cos2\alpha).</div><p>Con <span class="math">\alpha=0</span> da <span class="math">(x,-y)</span>, la reflexión en el eje <span class="math">x</span>; con <span class="math">\alpha=45^\circ</span>, <span class="math">(y,x)</span>.</p></div><figure class="fig fig-comparacion" id="08-diagrama-2"><div class="lienzo"><svg viewBox="0 0 760 330" role="img" aria-label="Las cuatro transformaciones básicas aplicadas a la letra F, en cuatro paneles. Homotecia de centro el origen y razón uno coma cinco: la F se agranda y se aleja del origen. Rotación de noventa grados: la F gira un cuarto de vuelta. Reflexión en el eje y: la F aparece como en un espejo, del otro lado. Traslación por el vector dos, menos tres: la F se desplaza sin girar ni cambiar de tamaño. Las tres primeras son lineales, la traslación no.">
+<defs></defs>
+<text x="20" y="26" class="t t-xs t-b k-red" text-anchor="start">CUATRO TRANSFORMACIONES BÁSICAS SOBRE LA LETRA F</text>
+<path d="M16 172 L184 172" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M100 256 L100 88" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<text x="100" y="52" class="t t-b" text-anchor="middle">Homotecia H</text>
+<text x="100" y="70" class="t t-s t-m" text-anchor="middle">razón 1,5</text>
+<path d="M109.5 164.4 L117 164.4 L117 150.6 L127 150.6 L127 144.2 L117 144.2 L117 134.2 L132.1 134.2 L132.1 126.6 L109.5 126.6z" style="stroke:var(--muted);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:5 4;fill:none"/>
+<path d="M114.2 160.7 L125.5 160.7 L125.5 140 L140.5 140 L140.5 130.3 L125.5 130.3 L125.5 115.3 L148.2 115.3 L148.2 104 L114.2 104z" style="stroke:var(--accent);stroke-width:2.2;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.18"/>
+<text x="100" y="272" class="t t-s t-mono" text-anchor="middle">(x, y) ↦ (1,5x, 1,5y)</text>
+<text x="100" y="294" class="t t-s t-b" text-anchor="middle" style="fill:var(--good)">lineal</text>
+<path d="M198 172 L366 172" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M282 256 L282 88" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<text x="282" y="52" class="t t-b" text-anchor="middle">Rotación R</text>
+<text x="282" y="70" class="t t-s t-m" text-anchor="middle">90°</text>
+<path d="M291.4 164.4 L299 164.4 L299 150.6 L309 150.6 L309 144.2 L299 144.2 L299 134.2 L314.1 134.2 L314.1 126.6 L291.4 126.6z" style="stroke:var(--muted);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:5 4;fill:none"/>
+<path d="M274.4 162.6 L274.4 155 L260.6 155 L260.6 145 L254.2 145 L254.2 155 L244.2 155 L244.2 139.9 L236.6 139.9 L236.6 162.6z" style="stroke:var(--accent);stroke-width:2.2;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.18"/>
+<text x="282" y="272" class="t t-s t-mono" text-anchor="middle">(x, y) ↦ (−y, x)</text>
+<text x="282" y="294" class="t t-s t-b" text-anchor="middle" style="fill:var(--good)">lineal</text>
+<path d="M380 172 L548 172" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M464 256 L464 88" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<text x="464" y="52" class="t t-b" text-anchor="middle">Reflexión</text>
+<text x="464" y="70" class="t t-s t-m" text-anchor="middle">en el eje y</text>
+<path d="M473.4 164.4 L481 164.4 L481 150.6 L491 150.6 L491 144.2 L481 144.2 L481 134.2 L496.1 134.2 L496.1 126.6 L473.4 126.6z" style="stroke:var(--muted);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:5 4;fill:none"/>
+<path d="M454.6 164.4 L447 164.4 L447 150.6 L437 150.6 L437 144.2 L447 144.2 L447 134.2 L431.9 134.2 L431.9 126.6 L454.6 126.6z" style="stroke:var(--accent);stroke-width:2.2;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.18"/>
+<text x="464" y="272" class="t t-s t-mono" text-anchor="middle">(x, y) ↦ (−x, y)</text>
+<text x="464" y="294" class="t t-s t-b" text-anchor="middle" style="fill:var(--good)">lineal</text>
+<path d="M562 172 L730 172" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M646 256 L646 88" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<text x="646" y="52" class="t t-b" text-anchor="middle">Traslación τ</text>
+<text x="646" y="70" class="t t-s t-m" text-anchor="middle">v = (2, −3)</text>
+<path d="M655.5 164.4 L663 164.4 L663 150.6 L673 150.6 L673 144.2 L663 144.2 L663 134.2 L678.1 134.2 L678.1 126.6 L655.5 126.6z" style="stroke:var(--muted);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:5 4;fill:none"/>
+<path d="M697.5 227.4 L705 227.4 L705 213.6 L715 213.6 L715 207.2 L705 207.2 L705 197.2 L720.1 197.2 L720.1 189.6 L697.5 189.6z" style="stroke:var(--accent);stroke-width:2.2;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.18"/>
+<text x="646" y="272" class="t t-s t-mono" text-anchor="middle">(x, y) ↦ (x+2, y−3)</text>
+<text x="646" y="294" class="t t-s t-b" text-anchor="middle" style="fill:var(--warm)">no lineal</text>
+</svg></div><figcaption><b>Los cuatro gestos sobre una letra F.</b> La F original, en guiones, y su imagen, en azul: la homotecia la agranda y la aleja del centro; la rotación la gira un cuarto de vuelta; la reflexión la voltea como un espejo; la traslación la corre sin girarla ni cambiarla. Las tres primeras dejan el origen en su sitio; la última no.</figcaption></figure><div class="prose"><p>Los tres primeros gestos dejan fijo el origen y tienen algo en común que la traslación no tiene. Eso es lo que la siguiente sección pone en palabras.</p></div></section>
+<section><h2>Transformaciones lineales de Rⁿ en Rᵐ y su matriz asociada</h2><div class="prose"><p>Mira lo que hacen la homotecia, la rotación y la reflexión con una suma de vectores y con un estiramiento: girar dos vectores y sumarlos da lo mismo que sumarlos y girar el resultado. Esa propiedad se llama linealidad.</p></div><div class="enunciado enunciado-definicion" id="c08-lineal"><p class="enunciado-t"><b>Definición 8.4</b> <span class="nombre">(transformación lineal)</span></p><p>Una función <span class="math">T:\mathbb R^n\to\mathbb R^m</span> es una <b>transformación lineal</b> (<i>linear transformation</i>) si, para todos los vectores <span class="math">\vec u,\vec v</span> y todo número <span class="math">c</span>,</p><div class="math-display">T(\vec u+\vec v)=T(\vec u)+T(\vec v),\qquad T(c\,\vec u)=c\,T(\vec u).</div></div><div class="prose"><p>Las homotecias de centro <span class="math">O</span>, las rotaciones alrededor de <span class="math">O</span> y las reflexiones en rectas por <span class="math">O</span> son lineales (se verá en un momento). La traslación <b>no</b> lo es: <span class="math">\tau_{\vec v}(\vec 0)=\vec v\ne\vec 0</span>, y una lineal siempre deja el origen en su sitio, porque <span class="math">T(\vec 0)=T(0\cdot\vec 0)=0\cdot T(\vec 0)=\vec 0</span>. Por eso las traslaciones necesitan un tratamiento aparte: el <a href="10-geometria-afin.html">capítulo 10</a> las junta con las lineales en el grupo afín.</p><p>El resultado central de la sección dice que una transformación lineal se reduce a una tabla de números. Para escribirlo hace falta el producto de una matriz por un vector, que se lee por columnas:</p><div class="math-display">\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}=x\begin{pmatrix}a\\c\end{pmatrix}+y\begin{pmatrix}b\\d\end{pmatrix}=\begin{pmatrix}ax+by\\cx+dy\end{pmatrix}.</div></div><div class="enunciado enunciado-teorema" id="c08-matriz"><p class="enunciado-t"><b>Teorema 8.5</b> <span class="nombre">(la matriz de una transformación lineal)</span></p><p>Sea <span class="math">T:\mathbb R^2\to\mathbb R^2</span> lineal. Entonces existe una única matriz <span class="math">A</span> de <span class="math">2\times2</span> tal que <span class="math">T(\vec x)=A\vec x</span> para todo <span class="math">\vec x</span>, y sus columnas son las imágenes de los vectores de la base canónica: <span class="math">A=\bigl(T(\vec e_1)\ \ T(\vec e_2)\bigr)</span>.</p></div><div class="prose"><p>La idea: todo vector es una combinación de <span class="math">\vec e_1</span> y <span class="math">\vec e_2</span>, y la linealidad reparte <span class="math">T</span> sobre esa combinación.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c08-matriz">Teorema 8.5</a></summary><p>Todo <span class="math">\vec x=(x,y)</span> se escribe <span class="math">\vec x=x\,\vec e_1+y\,\vec e_2</span>. Por linealidad, <span class="math">T(\vec x)=x\,T(\vec e_1)+y\,T(\vec e_2)</span>, que es el producto por columnas de <span class="math">A=\bigl(T(\vec e_1)\ \ T(\vec e_2)\bigr)</span> y <span class="math">\vec x</span>. La unicidad es inmediata: <span class="math">A\vec e_1</span> y <span class="math">A\vec e_2</span> son la primera y la segunda columna de <span class="math">A</span>, así que <span class="math">A</span> queda determinada por <span class="math">T(\vec e_1)</span> y <span class="math">T(\vec e_2)</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Con eso, las matrices de los gestos salen de mirar adónde van <span class="math">\vec e_1</span> y <span class="math">\vec e_2</span>. La homotecia los multiplica por <span class="math">k</span>: <span class="math">H_{O,k}=kI</span>, con <span class="math">I</span> la <b>matriz identidad</b> (<i>identity matrix</i>). La rotación lleva <span class="math">\vec e_1</span> a <span class="math">(\cos\theta,\operatorname{sen}\theta)</span> y <span class="math">\vec e_2</span>, que está <span class="math">90^\circ</span> más adelante, a <span class="math">(-\operatorname{sen}\theta,\cos\theta)</span>. La reflexión lleva <span class="math">\vec e_1</span> (que forma ángulo <span class="math">0</span> con el eje) a la dirección <span class="math">2\alpha</span> y <span class="math">\vec e_2</span> a la dirección <span class="math">2\alpha-90^\circ</span>:</p><div class="math-display" id="eq:c08-r-s">R_\theta=\begin{pmatrix}\cos\theta&amp;-\operatorname{sen}\theta\\ \operatorname{sen}\theta&amp;\cos\theta\end{pmatrix},\qquad
+S_\alpha=\begin{pmatrix}\cos2\alpha&amp;\operatorname{sen}2\alpha\\ \operatorname{sen}2\alpha&amp;-\cos2\alpha\end{pmatrix}.\tag{8.2}</div><p>Son las mismas fórmulas de la sección anterior: las lineales quedan en una tabla de cuatro números.</p></div><figure class="fig fig-esquema" id="08-diagrama-3"><div class="lienzo"><svg viewBox="0 0 760 360" role="img" aria-label="La matriz de una transformación lineal son las imágenes de los vectores de la base. A la izquierda, el plano con el cuadrado unitario en guiones y los vectores e uno, de uno a cero, y e dos, de cero a uno. A la derecha, la imagen: un paralelogramo con las columnas de la matriz, T de e uno igual a dos, uno, y T de e dos igual a menos uno, uno. El punto tres, dos, que es tres e uno más dos e dos, va al punto cuatro, cinco, que es tres veces T de e uno más dos veces T de e dos.">
+<defs><marker id="m08-d3-c-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m08-d3-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m08-d3-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-red" text-anchor="start">LA MATRIZ SON LAS IMÁGENES DE e₁ Y e₂, EN COLUMNAS</text>
+<path d="M-8 332 L-8 101.6" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M24 332 L24 101.6" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M56 332 L56 101.6" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M88 332 L88 101.6" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M120 332 L120 101.6" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M152 332 L152 101.6" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M184 332 L184 101.6" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M216 332 L216 101.6" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M-8 332 L216 332" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M-8 300 L216 300" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M-8 268 L216 268" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M-8 236 L216 236" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M-8 204 L216 204" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M-8 172 L216 172" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M-8 140 L216 140" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M-8 108 L216 108" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M-8 300 L216 300" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M56 332 L56 101.6" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M414 332 L414 101.6" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M446 332 L446 101.6" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M478 332 L478 101.6" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M510 332 L510 101.6" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M542 332 L542 101.6" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M574 332 L574 101.6" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M606 332 L606 101.6" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M638 332 L638 101.6" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M414 332 L638 332" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M414 300 L638 300" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M414 268 L638 268" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M414 236 L638 236" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M414 204 L638 204" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M414 172 L638 172" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M414 140 L638 140" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M414 108 L638 108" class="ln" style="stroke:var(--line);stroke-width:0.8"/>
+<path d="M414 300 L638 300" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M478 332 L478 101.6" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M56 300 L88 300 L88 268 L56 268z" style="stroke:var(--muted);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:5 4;fill:var(--muted);fill-opacity:0.15"/>
+<path d="M56 300 L88 300" class="ln" style="stroke:var(--c-apl);stroke-width:3" marker-end="url(#m08-d3-c-apl)"/>
+<path d="M56 300 L56 268" class="ln" style="stroke:var(--good);stroke-width:3" marker-end="url(#m08-d3-good)"/>
+<circle cx="152" cy="236" r="5.5" style="fill:var(--warm)"/>
+<text x="94" y="318" class="t t-b" text-anchor="start" style="fill:var(--c-apl)">e₁</text>
+<text x="50" y="262" class="t t-b" text-anchor="end" style="fill:var(--good)">e₂</text>
+<text x="160" y="228" class="t t-s t-b" text-anchor="start">P = (3, 2)</text>
+<path d="M478 300 L542 268 L510 236 L446 268z" style="stroke:var(--accent);stroke-width:2;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.18"/>
+<path d="M478 300 L414 236" class="ln" style="stroke:var(--accent);stroke-width:0.9;stroke-dasharray:2 3"/>
+<path d="M542 268 L478 204" class="ln" style="stroke:var(--accent);stroke-width:0.9;stroke-dasharray:2 3"/>
+<path d="M606 236 L542 172" class="ln" style="stroke:var(--accent);stroke-width:0.9;stroke-dasharray:2 3"/>
+<path d="M670 204 L606 140" class="ln" style="stroke:var(--accent);stroke-width:0.9;stroke-dasharray:2 3"/>
+<path d="M478 300 L670 204" class="ln" style="stroke:var(--accent);stroke-width:0.9;stroke-dasharray:2 3"/>
+<path d="M446 268 L638 172" class="ln" style="stroke:var(--accent);stroke-width:0.9;stroke-dasharray:2 3"/>
+<path d="M414 236 L606 140" class="ln" style="stroke:var(--accent);stroke-width:0.9;stroke-dasharray:2 3"/>
+<path d="M478 300 L542 268" class="ln" style="stroke:var(--c-apl);stroke-width:3" marker-end="url(#m08-d3-c-apl)"/>
+<path d="M478 300 L446 268" class="ln" style="stroke:var(--good);stroke-width:3" marker-end="url(#m08-d3-good)"/>
+<circle cx="606" cy="140" r="5.5" style="fill:var(--warm)"/>
+<text x="550" y="282" class="t t-s t-b" text-anchor="start" style="fill:var(--c-apl)">T(e₁) = (2, 1)</text>
+<text x="440" y="284" class="t t-s t-b" text-anchor="end" style="fill:var(--good)">T(e₂) = (−1, 1)</text>
+<text x="598" y="134" class="t t-s t-b" text-anchor="end">T(P) = (4, 5)</text>
+<text x="150" y="86" class="t t-b t-m" text-anchor="middle">antes</text>
+<text x="600" y="86" class="t t-b t-m" text-anchor="middle">después de T</text>
+<text x="316" y="150" class="t t-b t-mono" text-anchor="middle">A =</text>
+<path d="M278 162 Q270 182 278 202" style="fill:none;stroke:var(--ink);stroke-width:1.6"/>
+<path d="M350 162 Q358 182 350 202" style="fill:none;stroke:var(--ink);stroke-width:1.6"/>
+<text x="295" y="176" class="t t-mono" text-anchor="middle" style="fill:var(--c-apl)">2</text>
+<text x="329" y="176" class="t t-mono" text-anchor="middle" style="fill:var(--good)">−1</text>
+<text x="295" y="196" class="t t-mono" text-anchor="middle" style="fill:var(--c-apl)">1</text>
+<text x="329" y="196" class="t t-mono" text-anchor="middle" style="fill:var(--good)">1</text>
+<path d="M272 206 L360 206" class="ln" style="stroke:var(--muted);stroke-width:1.6" marker-end="url(#m08-d3-muted)"/>
+<text x="316" y="226" class="t t-b t-mono" text-anchor="middle">T</text>
+</svg></div><figcaption><b>La matriz son las imágenes de <span class="math">\vec e_1</span> y <span class="math">\vec e_2</span>.</b> Con <span class="math">A=\begin{pmatrix}2&amp;-1\\1&amp;1\end{pmatrix}</span>, el cuadrado unitario pasa al paralelogramo de lados las columnas, y el punto <span class="math">(3,2)=3\vec e_1+2\vec e_2</span> pasa a <span class="math">3\,T(\vec e_1)+2\,T(\vec e_2)=(4,5)</span>.</figcaption></figure><figure class="fig fig-comparacion" id="08-diagrama-4"><div class="lienzo"><svg viewBox="0 0 760 400" role="img" aria-label="Las matrices de la rotación y de la reflexión salen de las imágenes de e uno y e dos. A la izquierda, la rotación de ángulo theta de treinta y cinco grados: e uno va a coseno theta, seno theta y e dos va a menos seno theta, coseno theta. A la derecha, la reflexión en la recta que forma el ángulo alfa de veinticinco grados con el eje x: e uno va al punto de ángulo dos alfa, coseno de dos alfa, seno de dos alfa, y e dos va a seno de dos alfa, menos coseno de dos alfa. Debajo de cada dibujo, la matriz con esas imágenes como columnas.">
+<defs><marker id="m08-d4-c-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m08-d4-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-red" text-anchor="start">LAS MATRICES DE R(θ) Y S(α), COLUMNA POR COLUMNA</text>
+<circle cx="190" cy="170" r="95" style="stroke:var(--line);stroke-width:1.2;fill:none"/>
+<path d="M83 170 L297 170" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M190 277 L190 63" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<circle cx="570" cy="170" r="95" style="stroke:var(--line);stroke-width:1.2;fill:none"/>
+<path d="M463 170 L677 170" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M570 277 L570 63" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<text x="190" y="56" class="t t-b" text-anchor="middle">Rotación de ángulo θ</text>
+<path d="M190 170 L267.8 115.5" class="ln" style="stroke:var(--c-apl);stroke-width:3" marker-end="url(#m08-d4-c-apl)"/>
+<path d="M190 170 L135.5 92.2" class="ln" style="stroke:var(--good);stroke-width:3" marker-end="url(#m08-d4-good)"/>
+<path d="M224 170 A34 34 0 0 0 217.9 150.5" style="fill:none;stroke:var(--warm);stroke-width:2"/>
+<path d="M190 146 A24 24 0 0 0 176.2 150.3" style="fill:none;stroke:var(--warm);stroke-width:2"/>
+<text x="228" y="164" class="t t-b" text-anchor="start" style="fill:var(--warm)">θ</text>
+<text x="160" y="138" class="t t-b" text-anchor="end" style="fill:var(--warm)">θ</text>
+<text x="275.8" y="119.5" class="t t-s t-b" text-anchor="start" style="fill:var(--c-apl)">R(e₁)</text>
+<text x="127.5" y="88.2" class="t t-s t-b" text-anchor="end" style="fill:var(--good)">R(e₂)</text>
+<text x="299" y="186" class="t t-s t-m" text-anchor="end">e₁</text>
+<text x="198" y="71" class="t t-s t-m" text-anchor="start">e₂</text>
+<text x="190" y="292" class="t t-s t-b t-mono" text-anchor="middle" style="fill:var(--c-apl)">R(e₁) = (cos θ, sen θ)</text>
+<text x="190" y="310" class="t t-s t-b t-mono" text-anchor="middle" style="fill:var(--good)">R(e₂) = (−sen θ, cos θ)</text>
+<text x="90" y="356" class="t t-s t-b t-mono" text-anchor="middle">R(θ) =</text>
+<path d="M128 336 Q120 356 128 376" style="fill:none;stroke:var(--ink);stroke-width:1.6"/>
+<path d="M256 336 Q264 356 256 376" style="fill:none;stroke:var(--ink);stroke-width:1.6"/>
+<text x="159" y="350" class="t t-s t-mono" text-anchor="middle" style="fill:var(--c-apl)">cos θ</text>
+<text x="221" y="350" class="t t-s t-mono" text-anchor="middle" style="fill:var(--good)">−sen θ</text>
+<text x="159" y="370" class="t t-s t-mono" text-anchor="middle" style="fill:var(--c-apl)">sen θ</text>
+<text x="221" y="370" class="t t-s t-mono" text-anchor="middle" style="fill:var(--good)">cos θ</text>
+<text x="570" y="56" class="t t-b" text-anchor="middle">Reflexión en la recta s, a un ángulo α del eje x</text>
+<path d="M469.4 216.9 L670.6 123.1" class="ln" style="stroke:var(--muted);stroke-width:1.5;stroke-dasharray:4 4"/>
+<text x="674.6" y="117.1" class="t t-s t-b" text-anchor="start">s</text>
+<path d="M570 170 L631.1 97.2" class="ln" style="stroke:var(--c-apl);stroke-width:3" marker-end="url(#m08-d4-c-apl)"/>
+<path d="M570 170 L642.8 231.1" class="ln" style="stroke:var(--good);stroke-width:3" marker-end="url(#m08-d4-good)"/>
+<path d="M614 170 A44 44 0 0 0 609.9 151.4" style="fill:none;stroke:var(--warm);stroke-width:2"/>
+<path d="M632 170 A62 62 0 0 0 609.9 122.5" style="fill:none;stroke:var(--warm);stroke-width:2"/>
+<text x="618" y="162" class="t t-s t-b" text-anchor="start" style="fill:var(--warm)">α</text>
+<text x="622" y="130" class="t t-s t-b" text-anchor="start" style="fill:var(--warm)">2α</text>
+<text x="623.1" y="89.2" class="t t-s t-b" text-anchor="end" style="fill:var(--c-apl)">S(e₁)</text>
+<text x="650.8" y="245.1" class="t t-s t-b" text-anchor="start" style="fill:var(--good)">S(e₂)</text>
+<text x="570" y="292" class="t t-s t-b t-mono" text-anchor="middle" style="fill:var(--c-apl)">S(e₁) = (cos 2α, sen 2α)</text>
+<text x="570" y="310" class="t t-s t-b t-mono" text-anchor="middle" style="fill:var(--good)">S(e₂) = (sen 2α, −cos 2α)</text>
+<text x="470" y="356" class="t t-s t-b t-mono" text-anchor="middle">S(α) =</text>
+<path d="M508 336 Q500 356 508 376" style="fill:none;stroke:var(--ink);stroke-width:1.6"/>
+<path d="M636 336 Q644 356 636 376" style="fill:none;stroke:var(--ink);stroke-width:1.6"/>
+<text x="539" y="350" class="t t-s t-mono" text-anchor="middle" style="fill:var(--c-apl)">cos 2α</text>
+<text x="601" y="350" class="t t-s t-mono" text-anchor="middle" style="fill:var(--good)">sen 2α</text>
+<text x="539" y="370" class="t t-s t-mono" text-anchor="middle" style="fill:var(--c-apl)">sen 2α</text>
+<text x="601" y="370" class="t t-s t-mono" text-anchor="middle" style="fill:var(--good)">−cos 2α</text>
+</svg></div><figcaption><b>Las matrices de <span class="math">R_\theta</span> y <span class="math">S_\alpha</span>, columna por columna.</b> Izquierda: <span class="math">\vec e_1\mapsto(\cos\theta,\operatorname{sen}\theta)</span> y <span class="math">\vec e_2\mapsto(-\operatorname{sen}\theta,\cos\theta)</span>. Derecha: <span class="math">\vec e_1\mapsto(\cos2\alpha,\operatorname{sen}2\alpha)</span> y <span class="math">\vec e_2\mapsto(\operatorname{sen}2\alpha,-\cos2\alpha)</span>; el vector sale al doble del ángulo de la recta.</figcaption></figure><div class="prose"><p>La idea no se limita al plano. Una transformación lineal <span class="math">\mathbb R^n\to\mathbb R^m</span> tiene una matriz de <span class="math">m</span> filas y <span class="math">n</span> columnas, con las imágenes de <span class="math">\vec e_1,\dots,\vec e_n</span> como columnas. Con <span class="math">n,m\le3</span> hay ejemplos cotidianos: proyectar el espacio sobre el piso, <span class="math">(x,y,z)\mapsto(x,y)</span>, es la matriz <span class="math">\begin{pmatrix}1&amp;0&amp;0\\0&amp;1&amp;0\end{pmatrix}</span> de <span class="math">2\times3</span>; meter el plano en el espacio, <span class="math">(x,y)\mapsto(x,y,0)</span>, es una de <span class="math">3\times2</span>; y girar el espacio alrededor del eje <span class="math">z</span> es</p><div class="math-display">\begin{pmatrix}\cos\theta&amp;-\operatorname{sen}\theta&amp;0\\ \operatorname{sen}\theta&amp;\cos\theta&amp;0\\0&amp;0&amp;1\end{pmatrix}.</div><p>La teoría general (otras dimensiones, núcleo e imagen, bases) está en <a href="https://aaramirez.github.io/mate-algebra-lineal/temario.html" target="_blank" rel="noopener">Álgebra lineal</a>. Aquí se usan matrices de <span class="math">2\times2</span> y <span class="math">3\times3</span> concretas.</p></div><div class="lab" id="08-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Aplica a una imagen una matriz 2×2 que editas y mira cómo se transforman la cuadrícula y el cuadrado unitario, con el determinante como área</h3></div><p class="hint">Escribe los cuatro números de la matriz (o arrastra los dos puntos naranjas, que son sus columnas) y mira cómo cambian la cuadrícula, el cuadrado unitario y una casita. La lectura da el determinante y el área del paralelogramo, que es la de la casita multiplicada por el mismo factor. Prueba la cizalla (<i>shear</i>), una reflexión y las columnas casi alineadas.</p><style>
+[id="08-lab-1"] .g8a-mat{display:inline-grid;grid-template-columns:auto auto;gap:6px 8px;padding:8px 14px;border-left:3px solid var(--ink);border-right:3px solid var(--ink);border-radius:10px;justify-self:start;align-self:center}
+[id="08-lab-1"] .g8a-mat label{display:flex;align-items:center;gap:6px;font:600 .82rem var(--f-display);color:var(--muted)}
+[id="08-lab-1"] .g8a-mat input{width:4.6em;font:600 .95rem var(--f-mono);padding:5px 6px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);text-align:right}
+[id="08-lab-1"] .g8a-fila{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+</style>
+<div class="opciones">
+  <label>Matriz de partida
+    <select id="g8a-pre">
+      <option value="1,0,0,1">Identidad (no cambia nada)</option>
+      <option value="2,-1,1,1" selected>La del capítulo: (2 −1 ; 1 1)</option>
+      <option value="r30">Rotación de 30°</option>
+      <option value="0,-1,1,0">Rotación de 90°</option>
+      <option value="1,0,0,-1">Reflexión en el eje x</option>
+      <option value="0,1,1,0">Reflexión en la recta y = x</option>
+      <option value="1.5,0,0,1.5">Homotecia de razón 1,5</option>
+      <option value="1,1,0,1">Cizalla horizontal</option>
+      <option value="2,0,0,0.5">Alargar en x y achatar en y</option>
+      <option value="1,2,0.5,1.1">Columnas casi paralelas (det pequeño)</option>
+    </select></label>
+</div>
+<div class="g8a-fila">
+  <div class="g8a-mat" role="group" aria-label="Entradas de la matriz A">
+    <label>a <input id="g8a-a" type="number" step="0.1" min="-3.5" max="3.5" value="2"></label>
+    <label>b <input id="g8a-b" type="number" step="0.1" min="-3.5" max="3.5" value="-1"></label>
+    <label>c <input id="g8a-c" type="number" step="0.1" min="-3.5" max="3.5" value="1"></label>
+    <label>d <input id="g8a-d" type="number" step="0.1" min="-3.5" max="3.5" value="1"></label>
+  </div>
+  <div class="btns"><button type="button" id="g8a-reset">Volver a la identidad</button><button type="button" id="g8a-singular">Aplastar el plano (columnas paralelas)</button></div>
+</div>
+<canvas id="g8a-cv" role="img" aria-label="Plano con la cuadrícula original en gris, la cuadrícula transformada por la matriz en azul, el cuadrado unitario original en guiones y su imagen, un paralelogramo sombreado, una casita dibujada en guiones y su imagen transformada, y las dos flechas que son las columnas de la matriz con un punto naranja en cada extremo."></canvas>
+<p class="hint">Arrastra los dos puntos naranjas, que son las columnas de la matriz (a dónde van e₁ y e₂), o escribe los números. Todo lo demás se mueve con ellos.</p>
+<div class="legend"><span><i style="background:var(--accent)"></i>la casita y la cuadrícula transformadas</span><span><i style="background:var(--muted)"></i>lo original</span><span><i style="background:var(--c-apl)"></i>T(e₁), primera columna</span><span><i style="background:var(--good)"></i>T(e₂), segunda columna</span><span><i style="background:var(--warm)"></i>lo que arrastras</span></div>
+<div class="readout texto" id="g8a-out" aria-live="polite"></div></div><div class="ml"><b>En la práctica</b><p><b>Matrices en la pantalla.</b> En CSS (el lenguaje de estilo de las páginas web), <code>transform: matrix(a, b, c, d, e, f)</code> aplica exactamente la matriz <span class="math">\begin{pmatrix}a&amp;c\\b&amp;d\end{pmatrix}</span> más la traslación <span class="math">(e,f)</span>; <code>rotate</code>, <code>scale</code> y <code>translate</code> son casos particulares. Los motores de videojuegos y los programas de gráficos por computador guardan la posición de cada objeto como una matriz y las componen en cada cuadro; las pantallas tienen el eje <span class="math">y</span> hacia abajo, y eso invierte la orientación respecto de lo que se dibuja en este capítulo. En robótica, la pose de cada articulación de un brazo es una matriz de rotación y una traslación, y un programa de diseño asistido por computador (CAD, <i>computer-aided design</i>) que dibuja una pieza simétrica modela solo una mitad y aplica la reflexión. En visión por computador, enderezar una foto inclinada es aplicar una transformación a cada píxel.</p></div></section>
+<section><h2>Componer transformaciones es multiplicar matrices</h2><div class="prose"><p>Una cadena de gestos (girar, luego estirar, luego voltear) es una transformación, y su matriz no se halla de nuevo: se multiplican las matrices.</p></div><div class="enunciado enunciado-definicion" id="c08-producto"><p class="enunciado-t"><b>Definición 8.6</b> <span class="nombre">(producto de matrices)</span></p><p>Si <span class="math">A</span> y <span class="math">B</span> son matrices de <span class="math">2\times2</span>, su producto <span class="math">BA</span> es la matriz cuyas columnas son <span class="math">B</span> por cada columna de <span class="math">A</span>: <span class="math">BA=\bigl(B\vec a_1\ \ B\vec a_2\bigr)</span>. En coordenadas,</p><div class="math-display">\begin{pmatrix}p&amp;q\\r&amp;s\end{pmatrix}\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}=\begin{pmatrix}pa+qc&amp;pb+qd\\ra+sc&amp;rb+sd\end{pmatrix}.</div></div><div class="enunciado enunciado-teorema" id="c08-composicion"><p class="enunciado-t"><b>Teorema 8.7</b> <span class="nombre">(componer es multiplicar)</span></p><p>Si <span class="math">T_A(\vec x)=A\vec x</span> y <span class="math">T_B(\vec x)=B\vec x</span>, la transformación «primero <span class="math">T_A</span>, luego <span class="math">T_B</span>» es <span class="math">T_B\circ T_A</span> y tiene matriz <span class="math">BA</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c08-composicion">Teorema 8.7</a></summary><p>Es lineal, y por el <a class="ref" href="#c08-matriz">Teorema 8.5</a> su matriz tiene por columnas las imágenes de <span class="math">\vec e_1</span> y <span class="math">\vec e_2</span>. La imagen de <span class="math">\vec e_j</span> es <span class="math">B(A\vec e_j)=B\vec a_j</span>, que es la columna <span class="math">j</span> de <span class="math">BA</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>El orden se lee de derecha a izquierda, como en la composición de funciones: en <span class="math">BA</span> actúa primero <span class="math">A</span>. Y el orden importa. Con <span class="math">R=R_{90^\circ}</span> y <span class="math">S=S_0</span> (reflexión en el eje <span class="math">x</span>), <span class="math">RS=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}</span> y <span class="math">SR=\begin{pmatrix}0&amp;-1\\-1&amp;0\end{pmatrix}</span>: la primera es la reflexión en la recta <span class="math">y=x</span> y la segunda es la reflexión en <span class="math">y=-x</span>. Con el triángulo de referencia, <span class="math">RS</span> deja a <span class="math">C</span> en <span class="math">(4,2)</span> y <span class="math">SR</span> lo deja en <span class="math">(-4,-2)</span>.</p></div><figure class="fig fig-comparacion" id="08-diagrama-5"><div class="lienzo"><svg viewBox="0 0 760 390" role="img" aria-label="El orden de las transformaciones importa. A la izquierda, el triángulo de referencia se refleja primero en el eje x y después se rota noventa grados: queda con vértices en el origen, cero seis y cuatro dos, y el producto de matrices es cero uno, uno cero. A la derecha, se rota primero noventa grados y después se refleja en el eje x: queda con vértices en el origen, cero menos seis y menos cuatro menos dos, y el producto es cero menos uno, menos uno cero. Los dos resultados son triángulos distintos.">
+<defs></defs>
+<text x="20" y="26" class="t t-xs t-b k-red" text-anchor="start">EL ORDEN CAMBIA EL RESULTADO: R S ≠ S R</text>
+<path d="M7 210 L273 210" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M140 343 L140 77" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<text x="140" y="52" class="t t-b t-s" text-anchor="middle">Primero S (reflejar), luego R (rotar 90°)</text>
+<path d="M140 210 L254 210 L178 134z" style="stroke:var(--muted);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:5 4;fill:none"/>
+<path d="M140 210 L254 210 L178 286z" style="stroke:var(--c-apl);stroke-width:1.8;stroke-linejoin:round;fill:var(--c-apl);fill-opacity:0.12"/>
+<path d="M140 210 L140 96 L216 172z" style="stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.18"/>
+<circle cx="178" cy="134" r="3.5" style="fill:var(--good)"/>
+<circle cx="178" cy="286" r="3.5" style="fill:var(--good)"/>
+<circle cx="216" cy="172" r="3.5" style="fill:var(--good)"/>
+<text x="187" y="126" class="t t-s t-b" text-anchor="start" style="fill:var(--muted)">C</text>
+<text x="187" y="300" class="t t-s t-b" text-anchor="start" style="fill:var(--c-apl)">C′</text>
+<text x="225" y="164" class="t t-s t-b" text-anchor="start" style="fill:var(--accent)">C″</text>
+<text x="90" y="366" class="t t-b t-mono" text-anchor="start">R S =</text>
+<path d="M156 352 Q148 372 156 392" style="fill:none;stroke:var(--ink);stroke-width:1.6"/>
+<path d="M228 352 Q236 372 228 392" style="fill:none;stroke:var(--ink);stroke-width:1.6"/>
+<text x="173" y="366" class="t t-mono" text-anchor="middle">0</text>
+<text x="207" y="366" class="t t-mono" text-anchor="middle">1</text>
+<text x="173" y="386" class="t t-mono" text-anchor="middle">1</text>
+<text x="207" y="386" class="t t-mono" text-anchor="middle">0</text>
+<path d="M387 210 L653 210" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M520 343 L520 77" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<text x="520" y="52" class="t t-b t-s" text-anchor="middle">Primero R (rotar 90°), luego S (reflejar)</text>
+<path d="M520 210 L634 210 L558 134z" style="stroke:var(--muted);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:5 4;fill:none"/>
+<path d="M520 210 L520 96 L444 172z" style="stroke:var(--c-apl);stroke-width:1.8;stroke-linejoin:round;fill:var(--c-apl);fill-opacity:0.12"/>
+<path d="M520 210 L520 324 L444 248z" style="stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.18"/>
+<circle cx="558" cy="134" r="3.5" style="fill:var(--good)"/>
+<circle cx="444" cy="172" r="3.5" style="fill:var(--good)"/>
+<circle cx="444" cy="248" r="3.5" style="fill:var(--good)"/>
+<text x="567" y="126" class="t t-s t-b" text-anchor="start" style="fill:var(--muted)">C</text>
+<text x="435" y="164" class="t t-s t-b" text-anchor="end" style="fill:var(--c-apl)">C′</text>
+<text x="435" y="262" class="t t-s t-b" text-anchor="end" style="fill:var(--accent)">C″</text>
+<text x="470" y="366" class="t t-b t-mono" text-anchor="start">S R =</text>
+<path d="M536 352 Q528 372 536 392" style="fill:none;stroke:var(--ink);stroke-width:1.6"/>
+<path d="M608 352 Q616 372 608 392" style="fill:none;stroke:var(--ink);stroke-width:1.6"/>
+<text x="553" y="366" class="t t-mono" text-anchor="middle">0</text>
+<text x="587" y="366" class="t t-mono" text-anchor="middle">−1</text>
+<text x="553" y="386" class="t t-mono" text-anchor="middle">−1</text>
+<text x="587" y="386" class="t t-mono" text-anchor="middle">0</text>
+<path d="M395 90 L395 350" class="ln ln-d" style="stroke:var(--line)"/>
+</svg></div><figcaption><b>El orden cambia el resultado.</b> El mismo triángulo con las mismas dos transformaciones: a la izquierda se refleja primero en el eje <span class="math">x</span> (rosa) y luego se rota <span class="math">90^\circ</span> (azul), producto <span class="math">RS</span>; a la derecha se rota primero y se refleja después, producto <span class="math">SR</span>. Los triángulos finales son distintos.</figcaption></figure><div class="prose"><p>Hay excepciones que explican la regla: las homotecias <span class="math">kI</span> conmutan con todas las matrices, y dos rotaciones del mismo centro también (el <a class="ref" href="#c08-dos-reflexiones">Teorema 8.8</a> lo explica). Para ver cuándo conmutan y cuándo no, el siguiente laboratorio compara <span class="math">BA</span> con <span class="math">AB</span>.</p></div><div class="lab" id="08-lab-3"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Componer es multiplicar: elige dos transformaciones, aplícalas en los dos órdenes y mira que el resultado cambia igual que AB y BA</h3></div><p class="hint">Elige <span class="math">A</span> y <span class="math">B</span> entre siete transformaciones. A la izquierda se aplica primero <span class="math">A</span> y luego <span class="math">B</span>; a la derecha, al revés. Debajo se leen las dos matrices <span class="math">BA</span> y <span class="math">AB</span> y se compara con lo que le pasa al vértice <span class="math">C</span>. Prueba dos rotaciones, una homotecia con cualquier otra, y una rotación con una reflexión.</p><style>
+[id="08-lab-3"] .g8c-par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+[id="08-lab-3"] .g8c-par canvas{min-width:0}
+[id="08-lab-3"] .g8c-m{display:inline-grid;grid-template-columns:auto auto;gap:0 14px;padding:0 8px;border-left:2px solid var(--ink);border-right:2px solid var(--ink);border-radius:8px;vertical-align:middle;text-align:right;margin:0 4px;line-height:1.35}
+[id="08-lab-3"] .g8c-tit{font:700 .86rem var(--f-display);margin:0 0 4px}
+@media (max-width:640px){[id="08-lab-3"] .g8c-par{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="opciones">
+  <label>Transformación A
+    <select id="g8c-a"></select></label>
+  <label>Transformación B
+    <select id="g8c-b"></select></label>
+</div>
+<div class="btns"><button type="button" id="g8c-intercambiar">Intercambiar A y B</button><button type="button" id="g8c-si">Un par que conmuta</button><button type="button" id="g8c-no">Un par que no conmuta</button></div>
+<div class="g8c-par">
+  <div><p class="g8c-tit" id="g8c-t1"></p><canvas id="g8c-c1" role="img" aria-label="Triángulo de referencia en guiones grises, su imagen tras aplicar primero A, en rosa, y la imagen final tras aplicar después B, en azul."></canvas></div>
+  <div><p class="g8c-tit" id="g8c-t2"></p><canvas id="g8c-c2" role="img" aria-label="Triángulo de referencia en guiones grises, su imagen tras aplicar primero B, en rosa, y la imagen final tras aplicar después A, en azul."></canvas></div>
+</div>
+<p class="hint">Elige dos transformaciones. A la izquierda se aplica primero A y después B (el producto BA); a la derecha, al revés (el producto AB). Si las dos figuras azules coinciden, las matrices conmutan.</p>
+<div class="legend"><span><i style="background:var(--muted)"></i>el triángulo original</span><span><i style="background:var(--c-apl)"></i>después de la primera</span><span><i style="background:var(--accent)"></i>después de la segunda</span><span><i style="background:var(--good)"></i>el vértice C en cada paso</span></div>
+<div class="readout texto" id="g8c-out" aria-live="polite"></div></div><div class="prose"><p>Una composición especial resuelve un problema clásico: ¿qué resulta de reflejar dos veces? Una reflexión invierte el sentido de los ángulos y dos lo invierten de vuelta, así que el resultado no es una reflexión sino una rotación; falta saber cuál.</p></div><div class="enunciado enunciado-teorema" id="c08-dos-reflexiones"><p class="enunciado-t"><b>Teorema 8.8</b> <span class="nombre">(dos reflexiones son una rotación)</span></p><p>Sean <span class="math">r</span> y <span class="math">s</span> dos rectas por el origen que forman con el eje <span class="math">x</span> los ángulos <span class="math">\alpha</span> y <span class="math">\beta</span>. Reflejar primero en <span class="math">r</span> y luego en <span class="math">s</span> es la rotación de centro <span class="math">O</span> y ángulo el doble del ángulo entre las rectas:</p><div class="math-display">S_\beta S_\alpha=R_{2(\beta-\alpha)}.</div></div><div class="prose"><p>La idea es seguir un punto y contar ángulos desde cada recta. Se hace de dos maneras.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c08-dos-reflexiones">Teorema 8.8</a></summary><p><i>Con ángulos (a la manera de Euclides).</i> Sea <span class="math">P</span> a distancia <span class="math">d</span> de <span class="math">O</span> y en la dirección <span class="math">\varphi</span>. Una reflexión conserva la distancia a <span class="math">O</span>, así que los tres puntos siguen en la circunferencia de radio <span class="math">d</span>. La reflexión en <span class="math">r</span> lleva a <span class="math">P</span> al punto <span class="math">P'</span> que está a la misma distancia angular de <span class="math">r</span>, del otro lado: si <span class="math">P</span> está en <span class="math">\varphi</span> y <span class="math">r</span> en <span class="math">\alpha</span>, <span class="math">P'</span> queda en <span class="math">2\alpha-\varphi</span>. Igual con <span class="math">s</span>: <span class="math">P''</span> queda en <span class="math">2\beta-(2\alpha-\varphi)=\varphi+2(\beta-\alpha)</span>. Todo punto gira el mismo ángulo <span class="math">2(\beta-\alpha)</span> alrededor de <span class="math">O</span>, que es la rotación pedida.</p><p><i>Con matrices.</i> Se multiplican por el <a class="ref" href="#c08-producto">Definición 8.6</a>:</p><div class="math-display">S_\beta S_\alpha=\begin{pmatrix}\cos2\beta&amp;\operatorname{sen}2\beta\\ \operatorname{sen}2\beta&amp;-\cos2\beta\end{pmatrix}\begin{pmatrix}\cos2\alpha&amp;\operatorname{sen}2\alpha\\ \operatorname{sen}2\alpha&amp;-\cos2\alpha\end{pmatrix}
+=\begin{pmatrix}\cos(2\beta-2\alpha)&amp;-\operatorname{sen}(2\beta-2\alpha)\\ \operatorname{sen}(2\beta-2\alpha)&amp;\cos(2\beta-2\alpha)\end{pmatrix},</div><p>por las fórmulas del coseno y del seno de una diferencia (por ejemplo, el primer elemento es <span class="math">\cos2\beta\cos2\alpha+\operatorname{sen}2\beta\operatorname{sen}2\alpha=\cos(2\beta-2\alpha)</span>). Es <span class="math">R_{2(\beta-\alpha)}</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><figure class="fig fig-esquema" id="08-diagrama-6"><div class="lienzo"><svg viewBox="0 0 760 400" role="img" aria-label="Dos reflexiones seguidas son una rotación del doble del ángulo entre las rectas. Dos rectas por el origen, r a quince grados del eje x y s a sesenta grados. El punto P está a cero grados. Su reflejo P prima en r queda a treinta grados, a quince grados de la recta del otro lado. El reflejo de P prima en s, P segunda, queda a noventa grados, a treinta grados de s del otro lado. El giro total de P a P segunda es de noventa grados, que es dos veces sesenta menos quince.">
+<defs><marker id="m08-d6-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-red" text-anchor="start">DOS REFLEXIONES SON UNA ROTACIÓN: S(β) S(α) = R(2(β−α))</text>
+<circle cx="230" cy="215" r="150" style="stroke:var(--line);stroke-width:1.2;stroke-dasharray:3 4;fill:none"/>
+<path d="M68 215 L392 215" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M230 375 L230 55" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M56.1 261.6 L403.9 168.4" class="ln" style="stroke:var(--muted);stroke-width:1.5;stroke-dasharray:5 4"/>
+<path d="M140 370.9 L320 59.1" class="ln" style="stroke:var(--muted);stroke-width:1.5;stroke-dasharray:5 4"/>
+<text x="409.9" y="166.4" class="t t-b" text-anchor="start">r</text>
+<text x="326" y="55.1" class="t t-b" text-anchor="start">s</text>
+<path d="M290 215 A60 60 0 0 0 288 199.5" style="fill:none;stroke:var(--muted);stroke-width:2"/>
+<path d="M288 199.5 A60 60 0 0 0 282 185" style="fill:none;stroke:var(--c-apl);stroke-width:2"/>
+<path d="M302.7 173 A84 84 0 0 0 272 142.3" style="fill:none;stroke:var(--c-apl);stroke-width:2"/>
+<path d="M272 142.3 A84 84 0 0 0 230 131" style="fill:none;stroke:var(--accent);stroke-width:2"/>
+<path d="M342 215 A112 112 0 0 0 230 103" style="fill:none;stroke:var(--warm);stroke-width:3" marker-end="url(#m08-d6-warm)"/>
+<text x="296" y="209" class="t t-s" text-anchor="start">15°</text>
+<text x="290" y="191" class="t t-s t-m" text-anchor="start">15°</text>
+<text x="300" y="163" class="t t-s" text-anchor="start" style="fill:var(--c-apl)">30°</text>
+<text x="256" y="119" class="t t-s" text-anchor="start" style="fill:var(--accent)">30°</text>
+<text x="314" y="115" class="t t-b" text-anchor="start" style="fill:var(--warm)">90°</text>
+<path d="M230 215 L380 215" class="ln" style="stroke:var(--muted);stroke-width:1.6"/>
+<path d="M230 215 L359.9 140" class="ln" style="stroke:var(--c-apl);stroke-width:1.8"/>
+<path d="M230 215 L230 65" class="ln" style="stroke:var(--accent);stroke-width:1.8"/>
+<circle cx="380" cy="215" r="6" style="fill:var(--muted)"/>
+<circle cx="359.9" cy="140" r="6" style="fill:var(--c-apl)"/>
+<circle cx="230" cy="65" r="6" style="fill:var(--accent)"/>
+<text x="390" y="231" class="t t-b" text-anchor="start">P</text>
+<text x="369.9" y="136" class="t t-b" text-anchor="start" style="fill:var(--c-apl)">P′</text>
+<text x="240" y="59" class="t t-b" text-anchor="start" style="fill:var(--accent)">P″</text>
+<circle cx="230" cy="215" r="3.5" style="fill:var(--ink)"/>
+<text x="222" y="231" class="t t-b" text-anchor="end">O</text>
+<text x="470" y="80" class="t t-b" text-anchor="start">r forma α = 15° con el eje x y</text>
+<text x="470" y="100" class="t t-s" text-anchor="start">s forma β = 60°. Una reflexión en una</text>
+<text x="470" y="116" class="t t-s" text-anchor="start">recta a α lleva la dirección φ a 2α − φ.</text>
+<rect x="470" y="136" width="270" height="62" rx="8" class="caja" style="stroke:var(--c-apl)"/>
+<text x="482" y="156" class="t t-b" text-anchor="start" style="fill:var(--c-apl)">1. Reflejar P en r.</text>
+<text x="482" y="174" class="t t-s" text-anchor="start">P está a 0° y r a 15°:</text>
+<text x="482" y="190" class="t t-s" text-anchor="start">P′ queda a 15° al otro lado, en 30°.</text>
+<rect x="470" y="210" width="270" height="62" rx="8" class="caja" style="stroke:var(--accent)"/>
+<text x="482" y="230" class="t t-b" text-anchor="start" style="fill:var(--accent)">2. Reflejar P′ en s.</text>
+<text x="482" y="248" class="t t-s" text-anchor="start">P′ está a 30° y s a 60°:</text>
+<text x="482" y="264" class="t t-s" text-anchor="start">P″ queda a 30° al otro lado, en 90°.</text>
+<rect x="470" y="284" width="270" height="62" rx="8" class="caja" style="stroke:var(--warm)"/>
+<text x="482" y="304" class="t t-b" text-anchor="start" style="fill:var(--warm)">3. El giro total.</text>
+<text x="482" y="322" class="t t-s" text-anchor="start">De P (0°) a P″ (90°):</text>
+<text x="482" y="338" class="t t-s" text-anchor="start">90° = 2·(60° − 15°).</text>
+<text x="470" y="384" class="t t-s t-b" text-anchor="start">El giro vale el doble del ángulo entre las rectas.</text>
+</svg></div><figcaption><b>La demostración con ángulos.</b> Con <span class="math">r</span> a <span class="math">15^\circ</span> y <span class="math">s</span> a <span class="math">60^\circ</span>, el punto <span class="math">P</span> (a <span class="math">0^\circ</span>) pasa a <span class="math">P'</span> (a <span class="math">30^\circ</span>, a <span class="math">15^\circ</span> de <span class="math">r</span> del otro lado) y luego a <span class="math">P''</span> (a <span class="math">90^\circ</span>, a <span class="math">30^\circ</span> de <span class="math">s</span> del otro lado). El giro total es <span class="math">90^\circ=2(60^\circ-15^\circ)</span>.</figcaption></figure><div class="prose"><p>Del teorema salen consecuencias inmediatas. Si <span class="math">\alpha=\beta</span>, <span class="math">S_\alpha S_\alpha=I</span>: reflejar dos veces en la misma recta no hace nada, y <span class="math">S_\alpha</span> es su propia inversa. Si se intercambia el orden, el giro cambia de sentido, porque <span class="math">S_\alpha S_\beta=R_{2(\alpha-\beta)}=(S_\beta S_\alpha)^{-1}</span>. Y toda rotación es producto de dos reflexiones, de muchas maneras: basta que el ángulo entre las rectas sea la mitad del giro. Las rotaciones del mismo centro se componen sumando ángulos, <span class="math">R_\beta R_\alpha=R_{\alpha+\beta}</span> (la multiplicación de matrices da las fórmulas del coseno y del seno de una suma), de modo que conmutan, y <span class="math">R_\theta^{-1}=R_{-\theta}</span>.</p></div><div class="lab" id="08-lab-2"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Compón dos reflexiones en rectas que se cortan y descubre la rotación que resulta</h3></div><p class="hint">Mueve las dos rectas que pasan por el origen y mira el triángulo reflejarse en la primera (rosa) y el resultado reflejarse en la segunda (azul). El arco en el origen mide el giro del vértice <span class="math">C</span> y la lectura lo compara con el doble del ángulo entre las rectas, con el producto de matrices y con la matriz de esa rotación. Cambia el orden de las rectas y mira el giro invertirse.</p><div class="ctls">
+  <label class="ctl">Ángulo α de la recta r con el eje x <output id="g8b-a-o"></output>
+    <input id="g8b-a" type="range" min="0" max="180" step="1" value="15"></label>
+  <label class="ctl">Ángulo β de la recta s con el eje x <output id="g8b-b-o"></output>
+    <input id="g8b-b" type="range" min="0" max="180" step="1" value="60"></label>
+</div>
+<div class="btns"><button type="button" id="g8b-orden" class="primary">Orden: primero r, luego s</button><button type="button" id="g8b-90">Rectas perpendiculares</button><button type="button" id="g8b-igual">Rectas iguales</button></div>
+<canvas id="g8b-cv" role="img" aria-label="Plano con dos rectas que pasan por el origen, r y s. El triángulo de referencia en guiones grises, su reflejo en la primera recta en rosa y el reflejo de ese reflejo en la segunda recta en azul. Un arco en el origen mide el ángulo que gira el vértice C de la figura original a la final."></canvas>
+<p class="hint">Arrastra el punto naranja de cada recta para girarla, o usa los deslizadores. El triángulo gris se refleja en la primera recta (rosa) y el resultado se refleja en la segunda (azul): compara el ángulo del arco con el que hay entre las rectas.</p>
+<div class="legend"><span><i style="background:var(--muted)"></i>el triángulo original</span><span><i style="background:var(--c-apl)"></i>después de la primera reflexión</span><span><i style="background:var(--accent)"></i>después de la segunda</span><span><i style="background:var(--good)"></i>el vértice C y sus imágenes</span><span><i style="background:var(--warm)"></i>lo que arrastras</span></div>
+<div class="readout texto" id="g8b-out" aria-live="polite"></div></div><div class="practica"><div class="practica-title"><span class="tag">En la terminal</span><h3>Rotar, reflejar y ampliar un polígono con NumPy, y componer en distinto orden</h3></div><p>Vas a aplicar una rotación, una reflexión y una homotecia a las coordenadas de un triángulo, a componerlas en los dos órdenes y a comprobar el teorema de las dos reflexiones y el determinante como área. Necesitas Python 3.10 o más reciente. Las prácticas de Python del curso usan una misma carpeta, <code>geometria</code>: si ya hiciste la práctica del capítulo 3, entra a la carpeta y activa el entorno; si no, los comandos de abajo la crean.</p><div class="cmds"><div class="cmd-tabs" role="tablist" aria-label="Sistema operativo"><button type="button" role="tab" data-so="win">Windows</button><button type="button" role="tab" data-so="mac linux">macOS y Linux</button></div><div class="cmd-panel" role="tabpanel" data-so="win"><div class="cmd-l"><code>mkdir $HOME\geometria</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>cd $HOME\geometria</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>python -m venv .venv</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>.venv\Scripts\activate</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>pip install numpy sympy matplotlib</code><button type="button" class="copiar">Copiar</button></div></div><div class="cmd-panel" role="tabpanel" data-so="mac linux"><div class="cmd-l"><code>mkdir -p ~/geometria</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>cd ~/geometria</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>python3 -m venv .venv</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>source .venv/bin/activate</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>pip install numpy sympy matplotlib</code><button type="button" class="copiar">Copiar</button></div></div></div><ol class="steps"><li><span>Guarda este programa como <code>transformaciones.py</code> dentro de <code>geometria</code>.</span></li></ol><div class="code-copia code-lineas"><pre tabindex="0"><code><span class="ln">"""Transformaciones del plano con matrices y NumPy.</span>
+<span class="ln"></span>
+<span class="ln">Uso: python transformaciones.py</span>
+<span class="ln">"""</span>
+<span class="ln">import numpy as np</span>
+<span class="ln"></span>
+<span class="ln">np.set_printoptions(precision=3, suppress=True)</span>
+<span class="ln"></span>
+<span class="ln"></span>
+<span class="ln">def limpio(X):</span>
+<span class="ln">    """Redondea y quita los ceros negativos (-0.) para imprimir."""</span>
+<span class="ln">    return np.round(X, 3) + 0.0</span>
+<span class="ln"></span>
+<span class="ln"># El triángulo de referencia, un vértice por columna: A, B, C</span>
+<span class="ln">T = np.array([[0, 6, 2],</span>
+<span class="ln">              [0, 0, 4]], dtype=float)</span>
+<span class="ln"></span>
+<span class="ln"></span>
+<span class="ln">def rotacion(theta):</span>
+<span class="ln">    c, s = np.cos(theta), np.sin(theta)</span>
+<span class="ln">    return np.array([[c, -s], [s, c]])</span>
+<span class="ln"></span>
+<span class="ln"></span>
+<span class="ln">def reflexion(alfa):</span>
+<span class="ln">    c, s = np.cos(2 * alfa), np.sin(2 * alfa)</span>
+<span class="ln">    return np.array([[c, s], [s, -c]])</span>
+<span class="ln"></span>
+<span class="ln"></span>
+<span class="ln">def homotecia(k):</span>
+<span class="ln">    return k * np.eye(2)</span>
+<span class="ln"></span>
+<span class="ln"></span>
+<span class="ln">R90 = rotacion(np.pi / 2)  # rotación de 90 grados</span>
+<span class="ln">S0 = reflexion(0)          # reflexión en el eje x</span>
+<span class="ln">H2 = homotecia(2)          # homotecia de razón 2</span>
+<span class="ln"></span>
+<span class="ln">print("R90 @ T (rotar):\n", limpio(R90 @ T))</span>
+<span class="ln">print("S0 @ T (reflejar):\n", limpio(S0 @ T))</span>
+<span class="ln">print("H2 @ T (ampliar):\n", limpio(H2 @ T))</span>
+<span class="ln"></span>
+<span class="ln"># Componer: A @ B @ T aplica primero B y luego A</span>
+<span class="ln">reflejar_y_rotar = R90 @ S0 @ T</span>
+<span class="ln">rotar_y_reflejar = S0 @ R90 @ T</span>
+<span class="ln">print("\nreflejar y luego rotar:\n", limpio(reflejar_y_rotar))</span>
+<span class="ln">print("rotar y luego reflejar:\n", limpio(rotar_y_reflejar))</span>
+<span class="ln">print("¿Dan lo mismo?", np.allclose(reflejar_y_rotar, rotar_y_reflejar))</span>
+<span class="ln">print("R90 @ S0 =\n", limpio(R90 @ S0), "\nS0 @ R90 =\n", limpio(S0 @ R90))</span>
+<span class="ln"></span>
+<span class="ln"># La homotecia sí conmuta con todo, porque es un múltiplo de la identidad</span>
+<span class="ln">print("\n¿H2 conmuta con R90?", np.allclose(H2 @ R90, R90 @ H2))</span>
+<span class="ln"></span>
+<span class="ln"># Dos reflexiones: S_beta S_alfa es la rotación de ángulo 2(beta - alfa)</span>
+<span class="ln">alfa, beta = np.radians(15), np.radians(60)</span>
+<span class="ln">print("\nS_60 @ S_15 =\n", limpio(reflexion(beta) @ reflexion(alfa)))</span>
+<span class="ln">print("R_90 =\n", limpio(rotacion(2 * (beta - alfa))))</span>
+<span class="ln"></span>
+<span class="ln"># El determinante: área del triángulo, con signo</span>
+<span class="ln">def area(P):</span>
+<span class="ln">    (xa, xb, xc), (ya, yb, yc) = P</span>
+<span class="ln">    return 0.5 * ((xb - xa) * (yc - ya) - (xc - xa) * (yb - ya))</span>
+<span class="ln"></span>
+<span class="ln">M = np.array([[2, -1], [1, 1]])</span>
+<span class="ln">print("\ndet M =", round(np.linalg.det(M), 3))</span>
+<span class="ln">for nombre, A in [("M", M), ("R90", R90), ("S0", S0), ("H2", H2)]:</span>
+<span class="ln">    print(f"{nombre:&gt;3}: det = {np.linalg.det(A):6.2f}   área = {area(A @ T):6.2f}   (original: {area(T):.2f})")</span>
+<span class="ln"></span>
+<span class="ln"># det(AB) = det(A) det(B)</span>
+<span class="ln">print("\ndet(M R90) =", round(np.linalg.det(M @ R90), 3),</span>
+<span class="ln">      "  det(M) det(R90) =", round(np.linalg.det(M) * np.linalg.det(R90), 3))</span></code></pre><button type="button" class="ver-todo" aria-expanded="false">Ver las 69 líneas</button><button type="button" class="copiar copiar-todo">Copiar</button></div><ol class="steps" start="2" style="counter-reset:st 1"><li><span>Córrelo:</span></li></ol><div class="cmds"><div class="cmd-tabs" role="tablist" aria-label="Sistema operativo"><button type="button" role="tab" data-so="win">Windows</button><button type="button" role="tab" data-so="mac linux">macOS y Linux</button></div><div class="cmd-panel" role="tabpanel" data-so="win"><div class="cmd-l"><code>python transformaciones.py</code><button type="button" class="copiar">Copiar</button></div></div><div class="cmd-panel" role="tabpanel" data-so="mac linux"><div class="cmd-l"><code>python3 transformaciones.py</code><button type="button" class="copiar">Copiar</button></div></div></div><p>En esta máquina, la salida fue:</p><div class="code-copia code-lineas"><pre tabindex="0"><code><span class="ln">R90 @ T (rotar):</span>
+<span class="ln"> [[ 0.  0. -4.]</span>
+<span class="ln"> [ 0.  6.  2.]]</span>
+<span class="ln">S0 @ T (reflejar):</span>
+<span class="ln"> [[ 0.  6.  2.]</span>
+<span class="ln"> [ 0.  0. -4.]]</span>
+<span class="ln">H2 @ T (ampliar):</span>
+<span class="ln"> [[ 0. 12.  4.]</span>
+<span class="ln"> [ 0.  0.  8.]]</span>
+<span class="ln"></span>
+<span class="ln">reflejar y luego rotar:</span>
+<span class="ln"> [[0. 0. 4.]</span>
+<span class="ln"> [0. 6. 2.]]</span>
+<span class="ln">rotar y luego reflejar:</span>
+<span class="ln"> [[ 0.  0. -4.]</span>
+<span class="ln"> [ 0. -6. -2.]]</span>
+<span class="ln">¿Dan lo mismo? False</span>
+<span class="ln">R90 @ S0 =</span>
+<span class="ln"> [[0. 1.]</span>
+<span class="ln"> [1. 0.]] </span>
+<span class="ln">S0 @ R90 =</span>
+<span class="ln"> [[ 0. -1.]</span>
+<span class="ln"> [-1.  0.]]</span>
+<span class="ln"></span>
+<span class="ln">¿H2 conmuta con R90? True</span>
+<span class="ln"></span>
+<span class="ln">S_60 @ S_15 =</span>
+<span class="ln"> [[ 0. -1.]</span>
+<span class="ln"> [ 1.  0.]]</span>
+<span class="ln">R_90 =</span>
+<span class="ln"> [[ 0. -1.]</span>
+<span class="ln"> [ 1.  0.]]</span>
+<span class="ln"></span>
+<span class="ln">det M = 3.0</span>
+<span class="ln">  M: det =   3.00   área =  36.00   (original: 12.00)</span>
+<span class="ln">R90: det =   1.00   área =  12.00   (original: 12.00)</span>
+<span class="ln"> S0: det =  -1.00   área = -12.00   (original: 12.00)</span>
+<span class="ln"> H2: det =   4.00   área =  48.00   (original: 12.00)</span>
+<span class="ln"></span>
+<span class="ln">det(M R90) = 3.0   det(M) det(R90) = 3.0</span></code></pre><button type="button" class="ver-todo" aria-expanded="false">Ver las 40 líneas</button><button type="button" class="copiar copiar-todo">Copiar</button></div><p><b>Qué observar:</b> reflejar y luego rotar no es lo mismo que rotar y luego reflejar: los triángulos finales son distintos y los productos <span class="math">RS=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}</span> y <span class="math">SR=\begin{pmatrix}0&amp;-1\\-1&amp;0\end{pmatrix}</span> también, mientras que la homotecia sí conmuta con la rotación. El producto de las reflexiones en rectas a <span class="math">15^\circ</span> y <span class="math">60^\circ</span> es la rotación de <span class="math">90^\circ</span>, como dice el teorema. Y el «área» de la reflexión sale con signo, <span class="math">-12</span>: es la orientación invertida que se verá en la sección siguiente.</p></div></section>
+<section><h2>El determinante como factor de área y orientación</h2><div class="prose"><p>La rotación y la reflexión no cambian el tamaño de una figura, la homotecia sí, y la cizalla del laboratorio 1 la deforma sin cambiar su área. Hay un único número que lo resume.</p></div><div class="enunciado enunciado-definicion" id="c08-det"><p class="enunciado-t"><b>Definición 8.9</b> <span class="nombre">(determinante)</span></p><p>El <b>determinante</b> (<i>determinant</i>) de la matriz <span class="math">A=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}</span> es <span class="math">\det A=ad-bc</span>.</p></div><div class="prose"><p>Los gestos conocidos dan <span class="math">\det R_\theta=\cos^2\theta+\operatorname{sen}^2\theta=1</span>, <span class="math">\det S_\alpha=-\cos^22\alpha-\operatorname{sen}^22\alpha=-1</span> y <span class="math">\det(kI)=k^2</span>. Lo que significa el número se ve en la imagen del cuadrado unitario, con vértices <span class="math">(0,0)</span>, <span class="math">(1,0)</span>, <span class="math">(0,1)</span> y <span class="math">(1,1)</span>: por linealidad pasa al paralelogramo de lados las columnas <span class="math">\vec u=(a,c)</span> y <span class="math">\vec v=(b,d)</span>.</p></div><div class="enunciado enunciado-teorema" id="c08-det-area"><p class="enunciado-t"><b>Teorema 8.10</b> <span class="nombre">(el determinante como factor de área)</span></p><p>La imagen del cuadrado unitario por <span class="math">A</span> es un paralelogramo de área <span class="math">\lvert\det A\rvert</span>. Más generalmente, <span class="math">A</span> multiplica el área de toda figura por <span class="math">\lvert\det A\rvert</span>. Además, <span class="math">\det A&gt;0</span> si la transformación conserva la orientación (de <span class="math">A\vec e_1</span> a <span class="math">A\vec e_2</span> se gira en el mismo sentido que de <span class="math">\vec e_1</span> a <span class="math">\vec e_2</span>) y <span class="math">\det A&lt;0</span> si la invierte.</p></div><div class="prose"><p>La idea es tomar la base del paralelogramo y su altura con el producto escalar.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c08-det-area">Teorema 8.10</a></summary><p>La base es el lado <span class="math">\vec u=(a,c)</span>, de longitud <span class="math">\lVert\vec u\rVert</span>. Un vector unitario perpendicular a <span class="math">\vec u</span>, a su izquierda, es <span class="math">\vec n=\dfrac{(-c,a)}{\lVert\vec u\rVert}</span>. La altura es el valor absoluto de la proyección de <span class="math">\vec v</span> sobre <span class="math">\vec n</span> (<a class="ref" href="03-vectores-en-el-plano.html#c03-proyeccion">Definición 3.14</a>): <span class="math">\lvert\vec v\cdot\vec n\rvert=\dfrac{\lvert-bc+ad\rvert}{\lVert\vec u\rVert}</span>. El área es base por altura, <span class="math">\lVert\vec u\rVert\cdot\dfrac{\lvert ad-bc\rvert}{\lVert\vec u\rVert}=\lvert\det A\rvert</span>.</p><p>Una figura que se pueda cubrir con cuadraditos de lado <span class="math">\varepsilon</span> (cualquiera con un área bien definida) se aproxima con ellos. Cada uno se transforma, por linealidad, en un paralelogramo semejante al del cuadrado unitario, de área <span class="math">\lvert\det A\rvert\varepsilon^2</span>; sumando, el área total queda multiplicada por <span class="math">\lvert\det A\rvert</span> (el paso al límite, cuando <span class="math">\varepsilon\to0</span>, es de Cálculo).</p><p>Para el signo: <span class="math">\vec v\cdot\vec n=\det A/\lVert\vec u\rVert</span>, así que <span class="math">\det A&gt;0</span> exactamente cuando <span class="math">\vec v</span> queda a la izquierda de <span class="math">\vec u</span>, es decir, cuando de <span class="math">\vec u</span> a <span class="math">\vec v</span> se gira en sentido antihorario. Para la identidad (<span class="math">\vec u=\vec e_1</span>, <span class="math">\vec v=\vec e_2</span>) es así y <span class="math">\det I=1</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><figure class="fig fig-esquema" id="08-diagrama-7"><div class="lienzo"><svg viewBox="0 0 760 360" role="img" aria-label="El determinante es el área del paralelogramo imagen del cuadrado unitario. A la izquierda, el paralelogramo de vértices cero, cero, tres, uno, cuatro, tres y uno, dos, encerrado en un rectángulo de cuatro por tres. Alrededor quedan seis piezas: dos triángulos de base tres y altura uno, dos triángulos de base uno y altura dos, y dos rectángulos de b por c (aquí de uno por uno). A la derecha la cuenta: doce menos tres menos dos menos dos es igual a cinco, que es tres por dos menos uno por uno.">
+<defs><marker id="m08-d7-c-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m08-d7-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-red" text-anchor="start">EL DETERMINANTE ES EL ÁREA DEL PARALELOGRAMO IMAGEN</text>
+<path d="M19 310 L322.8 310" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M50 334.8 L50 99.2" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M50 310 L298 310 L298 124 L50 124z" style="stroke:var(--muted);stroke-width:1.3;stroke-linejoin:round;stroke-dasharray:4 4;fill:none"/>
+<path d="M50 310 L236 310 L236 248z" style="stroke:var(--muted);stroke-width:1;stroke-linejoin:round;fill:var(--muted);fill-opacity:0.16"/>
+<path d="M236 310 L298 310 L298 248 L236 248z" style="stroke:var(--muted);stroke-width:1;stroke-linejoin:round;fill:var(--muted);fill-opacity:0.16"/>
+<path d="M236 248 L298 248 L298 124z" style="stroke:var(--muted);stroke-width:1;stroke-linejoin:round;fill:var(--muted);fill-opacity:0.16"/>
+<path d="M112 186 L298 124 L112 124z" style="stroke:var(--muted);stroke-width:1;stroke-linejoin:round;fill:var(--muted);fill-opacity:0.16"/>
+<path d="M50 186 L112 186 L112 124 L50 124z" style="stroke:var(--muted);stroke-width:1;stroke-linejoin:round;fill:var(--muted);fill-opacity:0.16"/>
+<path d="M50 310 L112 186 L50 186z" style="stroke:var(--muted);stroke-width:1;stroke-linejoin:round;fill:var(--muted);fill-opacity:0.16"/>
+<path d="M50 310 L236 248 L298 124 L112 186z" style="stroke:var(--accent);stroke-width:2.6;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.25"/>
+<path d="M50 310 L236 248" class="ln" style="stroke:var(--c-apl);stroke-width:3.2" marker-end="url(#m08-d7-c-apl)"/>
+<path d="M50 310 L112 186" class="ln" style="stroke:var(--good);stroke-width:3.2" marker-end="url(#m08-d7-good)"/>
+<text x="167.8" y="220.1" class="t t-b" text-anchor="middle" style="fill:var(--accent)">área = 5</text>
+<text x="216" y="330" class="t t-s t-b" text-anchor="start" style="fill:var(--c-apl)">(a, c) = (3, 1)</text>
+<text x="50" y="114" class="t t-s t-b" text-anchor="start" style="fill:var(--good)">(b, d) = (1, 2)</text>
+<text x="167.8" y="297.6" class="t t-s t-m" text-anchor="middle">ac/2</text>
+<text x="273.2" y="283" class="t t-s t-m" text-anchor="middle">bc</text>
+<text x="280.6" y="204.6" class="t t-s t-m" text-anchor="middle">bd/2</text>
+<text x="205" y="142.6" class="t t-s t-m" text-anchor="middle">ac/2</text>
+<text x="81" y="159" class="t t-s t-m" text-anchor="middle">bc</text>
+<text x="63.6" y="229.4" class="t t-s t-m" text-anchor="middle">bd/2</text>
+<text x="410" y="70" class="t t-b" text-anchor="start">Rectángulo que lo encierra, menos las seis piezas:</text>
+<text x="410" y="106" class="t t-mono t-s" text-anchor="start">(a + b)(c + d) = 4 · 3 = 12</text>
+<text x="410" y="130" class="t t-mono t-s" text-anchor="start">− 2 · ac/2 = − ac = − 3</text>
+<text x="410" y="154" class="t t-mono t-s" text-anchor="start">− 2 · bd/2 = − bd = − 2</text>
+<text x="410" y="178" class="t t-mono t-s" text-anchor="start">− 2 · bc = − 2</text>
+<path d="M410 190 L730 190" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<text x="410" y="214" class="t t-mono t-b" text-anchor="start" style="fill:var(--accent)">área = 12 − 3 − 2 − 2 = 5</text>
+<text x="410" y="256" class="t t-s t-b" text-anchor="start">En letras:</text>
+<text x="410" y="278" class="t t-mono t-s" text-anchor="start">(a+b)(c+d) − ac − bd − 2bc = ad − bc</text>
+<text x="410" y="312" class="t t-mono t-s t-b" text-anchor="start">y con los números: 3 · 2 − 1 · 1 = 5</text>
+</svg></div><figcaption><b>El área sin productos escalares.</b> Con columnas <span class="math">(3,1)</span> y <span class="math">(1,2)</span>, el paralelogramo cabe en un rectángulo de <span class="math">4\times3</span>. Al rectángulo se le quitan seis piezas: dos triángulos de <span class="math">ac/2</span>, dos de <span class="math">bd/2</span> y dos rectángulos de <span class="math">b\times c</span>. Queda <span class="math">12-3-2-2=5=3\cdot2-1\cdot1</span>.</figcaption></figure><div class="prose"><p>Dos consecuencias prácticas. Si <span class="math">\det A=0</span>, las columnas son paralelas y todo el plano se aplasta sobre una recta (o un punto): la transformación no se puede deshacer. Si <span class="math">\det A\ne0</span>, tiene inversa, <span class="math">A^{-1}=\dfrac1{\det A}\begin{pmatrix}d&amp;-b\\-c&amp;a\end{pmatrix}</span>, y el determinante avisa de cuánto cambió el área. Con la matriz <span class="math">\begin{pmatrix}2&amp;-1\\1&amp;1\end{pmatrix}</span> del diagrama 3, <span class="math">\det A=2\cdot1-(-1)\cdot1=3</span>, y por eso el triángulo de referencia pasaba de área 12 a 36 en el <a class="ref" href="#c08-ej-t">Ejemplo 8.2</a>.</p></div><figure class="fig fig-comparacion" id="08-diagrama-8"><div class="lienzo"><svg viewBox="0 0 760 340" role="img" aria-label="El signo del determinante dice si la orientación se conserva. A la izquierda, la rotación de noventa grados, de determinante uno: la letra F queda girada pero se lee igual, y el arco que va de T de e uno a T de e dos gira en sentido antihorario, igual que de e uno a e dos. A la derecha, la reflexión en el eje x, de determinante menos uno: la F queda como en un espejo y el arco de T de e uno a T de e dos gira en sentido horario.">
+<defs><marker id="m08-d8-c-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m08-d8-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m08-d8-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-red" text-anchor="start">EL SIGNO DEL DETERMINANTE ES EL SENTIDO DE GIRO</text>
+<path d="M98 190 L302 190" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M200 289 L200 88" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<text x="200" y="52" class="t t-b" text-anchor="middle">Rotación de 90°</text>
+<text x="200" y="72" class="t t-s t-b" text-anchor="middle" style="fill:var(--good)">det = +1: la orientación se conserva</text>
+<path d="M236 166 L248 166 L248 144.1 L263.9 144.1 L263.9 133.9 L248 133.9 L248 118 L272 118 L272 106 L236 106z" style="stroke:var(--muted);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:5 4;fill:none"/>
+<path d="M176 154 L176 142 L154.1 142 L154.1 126.1 L143.9 126.1 L143.9 142 L128 142 L128 118 L116 118 L116 154z" style="stroke:var(--accent);stroke-width:2.4;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.18"/>
+<path d="M200 190 L200 160" class="ln" style="stroke:var(--c-apl);stroke-width:3" marker-end="url(#m08-d8-c-apl)"/>
+<path d="M200 190 L170 190" class="ln" style="stroke:var(--good);stroke-width:3" marker-end="url(#m08-d8-good)"/>
+<path d="M200 174 A16 16 0 0 0 184 190" style="fill:none;stroke:var(--good);stroke-width:2.4" marker-end="url(#m08-d8-good)"/>
+<text x="210" y="158" class="t t-s t-b" text-anchor="start" style="fill:var(--c-apl)">T(e₁)</text>
+<text x="164" y="180" class="t t-s t-b" text-anchor="end" style="fill:var(--good)">T(e₂)</text>
+<path d="M468 190 L672 190" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M570 289 L570 88" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<text x="570" y="52" class="t t-b" text-anchor="middle">Reflexión en el eje x</text>
+<text x="570" y="72" class="t t-s t-b" text-anchor="middle" style="fill:var(--warm)">det = −1: la orientación se invierte</text>
+<path d="M606 166 L618 166 L618 144.1 L633.9 144.1 L633.9 133.9 L618 133.9 L618 118 L642 118 L642 106 L606 106z" style="stroke:var(--muted);stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:5 4;fill:none"/>
+<path d="M606 214 L618 214 L618 235.9 L633.9 235.9 L633.9 246.1 L618 246.1 L618 262 L642 262 L642 274 L606 274z" style="stroke:var(--accent);stroke-width:2.4;stroke-linejoin:round;fill:var(--accent);fill-opacity:0.18"/>
+<path d="M570 190 L600 190" class="ln" style="stroke:var(--c-apl);stroke-width:3" marker-end="url(#m08-d8-c-apl)"/>
+<path d="M570 190 L570 220" class="ln" style="stroke:var(--good);stroke-width:3" marker-end="url(#m08-d8-good)"/>
+<path d="M586 190 A16 16 0 0 1 570 206" style="fill:none;stroke:var(--warm);stroke-width:2.4" marker-end="url(#m08-d8-warm)"/>
+<text x="610" y="180" class="t t-s t-b" text-anchor="start" style="fill:var(--c-apl)">T(e₁)</text>
+<text x="562" y="234" class="t t-s t-b" text-anchor="end" style="fill:var(--good)">T(e₂)</text>
+<text x="200" y="322" class="t t-s" text-anchor="middle">de e₁ a e₂ se giraba en sentido antihorario: aquí también</text>
+<text x="570" y="322" class="t t-s" text-anchor="middle">ahora se gira en sentido horario: salió reflejada</text>
+<path d="M385 90 L385 300" class="ln ln-d" style="stroke:var(--line)"/>
+</svg></div><figcaption><b>El signo es el sentido de giro.</b> Izquierda: la rotación de <span class="math">90^\circ</span> (<span class="math">\det=+1</span>) gira la F pero se lee igual, y de <span class="math">T(\vec e_1)</span> a <span class="math">T(\vec e_2)</span> se sigue girando en sentido antihorario. Derecha: la reflexión en el eje <span class="math">x</span> (<span class="math">\det=-1</span>) la deja como en un espejo y el sentido de giro se invierte.</figcaption></figure><div class="lab" id="08-lab-4"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Predice la orientación: aplica matrices a una letra F, apuesta si sale reflejada y mira el signo del determinante confirmarlo</h3></div><p class="hint">La página propone una matriz de <span class="math">2\times2</span> con entradas enteras (la semilla visible permite que dos personas comparen). Apuesta si la letra F sale reflejada o no, y mira la imagen y la cuenta del determinante. La pista dibuja adónde van <span class="math">\vec e_1</span> y <span class="math">\vec e_2</span>. Lleva el marcador de tus aciertos.</p><style>
+[id="08-lab-4"] .g8d-m{display:inline-grid;grid-template-columns:auto auto;gap:0 14px;padding:0 8px;border-left:2px solid var(--ink);border-right:2px solid var(--ink);border-radius:8px;vertical-align:middle;text-align:right;margin:0 4px;line-height:1.35}
+</style>
+<div class="ctls">
+  <label class="ctl">Semilla <output id="g8d-s-o"></output>
+    <input id="g8d-s" type="range" min="1" max="99" step="1" value="7"></label>
+</div>
+<div class="readout texto" id="g8d-mat" aria-live="polite"></div>
+<div class="btns"><button type="button" id="g8d-si">Sale reflejada</button><button type="button" id="g8d-no">Sale con la misma orientación</button><button type="button" id="g8d-pista" aria-pressed="false">Ver a dónde van e₁ y e₂</button><button type="button" id="g8d-otra">Otra matriz</button></div>
+<canvas id="g8d-cv" role="img" aria-label="Plano con la letra F original en guiones grises. Cuando se responde aparece su imagen por la matriz en azul, con la misma letra, y se ve si quedó reflejada o no. Con la pista se dibujan las imágenes de los vectores e1 y e2."></canvas>
+<p class="hint">Mira la matriz y apuesta antes de ver la imagen: ¿la F sale reflejada, como en un espejo, o solo girada y estirada? Si dudas, la pista dibuja a dónde van los dos vectores de la base.</p>
+<div class="legend"><span><i style="background:var(--muted)"></i>la F original</span><span><i style="background:var(--accent)"></i>su imagen</span><span><i style="background:var(--c-apl)"></i>T(e₁)</span><span><i style="background:var(--good)"></i>T(e₂)</span></div>
+<div class="readout texto" id="g8d-out" aria-live="polite"></div></div><div class="prose"><p>Falta una propiedad que se usó sin decirlo: el determinante del producto es el producto de los determinantes, es decir, componer multiplica los factores de área.</p></div><div class="enunciado enunciado-teorema" id="c08-det-producto"><p class="enunciado-t"><b>Teorema 8.11</b> <span class="nombre">(el determinante del producto)</span></p><p>Para matrices de <span class="math">2\times2</span>, <span class="math">\det(AB)=\det A\cdot\det B</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c08-det-producto">Teorema 8.11</a></summary><p>Sean <span class="math">A=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}</span> y <span class="math">B=\begin{pmatrix}e&amp;f\\g&amp;h\end{pmatrix}</span>. Entonces <span class="math">AB=\begin{pmatrix}ae+bg&amp;af+bh\\ce+dg&amp;cf+dh\end{pmatrix}</span> y</p><div class="math-display">\det(AB)=(ae+bg)(cf+dh)-(af+bh)(ce+dg).</div><p>Al desarrollar, los términos <span class="math">acef</span> y <span class="math">bdgh</span> se cancelan, y quedan <span class="math">aedh+bgcf-afdg-bhce=ad(eh-fg)-bc(eh-fg)=(ad-bc)(eh-fg)</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Geométricamente es natural: si <span class="math">B</span> multiplica las áreas por <span class="math">\lvert\det B\rvert</span> y luego <span class="math">A</span> las multiplica por <span class="math">\lvert\det A\rvert</span>, juntas las multiplican por el producto. El teorema agrega que el signo también se multiplica: dos reflexiones, <span class="math">(-1)(-1)=1</span>, devuelven la orientación, como la rotación que resulta en el <a class="ref" href="#c08-dos-reflexiones">Teorema 8.8</a>.</p></div></section>
+<section><h2>Grupos de transformaciones: la idea que organiza esta parte</h2><div class="prose"><p>Las rotaciones se componen entre sí y dan rotaciones, la identidad es una rotación (de <span class="math">0^\circ</span>) y cada rotación se deshace con otra. Esas tres propiedades aparecen en muchos conjuntos de transformaciones, y tienen nombre.</p></div><div class="enunciado enunciado-definicion" id="c08-grupo"><p class="enunciado-t"><b>Definición 8.12</b> <span class="nombre">(grupo de transformaciones)</span></p><p>Un conjunto <span class="math">G</span> de transformaciones invertibles del plano es un <b>grupo</b> (<i>group</i>) si 1. <b>es cerrado</b>: si <span class="math">T_1,T_2\in G</span>, entonces <span class="math">T_2\circ T_1\in G</span>; 2. <b>tiene identidad</b>: la transformación <span class="math">I</span> que deja cada punto en su sitio está en <span class="math">G</span>; 3. <b>tiene inversas</b>: si <span class="math">T\in G</span>, entonces <span class="math">T^{-1}\in G</span>.</p></div><div class="prose"><p>La asociatividad, <span class="math">(T_3T_2)T_1=T_3(T_2T_1)</span>, no se pide porque la composición de funciones siempre la cumple.</p></div><div class="enunciado enunciado-ejemplo" id="c08-ej-grupos"><p class="enunciado-t"><b>Ejemplo 8.13</b> <span class="nombre">(grupos y no grupos)</span></p><p>Son grupos: las rotaciones alrededor de <span class="math">O</span> (<span class="math">R_\alpha R_\beta=R_{\alpha+\beta}</span>, la identidad es <span class="math">R_0</span> y la inversa de <span class="math">R_\theta</span> es <span class="math">R_{-\theta}</span>); las traslaciones (<span class="math">\tau_{\vec u}\tau_{\vec v}=\tau_{\vec u+\vec v}</span>); las transformaciones lineales invertibles, de <span class="math">\det\ne0</span> (cerrado por el <a class="ref" href="#c08-det-producto">Teorema 8.11</a>); y <span class="math">\{I,S_\alpha\}</span>, de dos elementos. <b>No</b> es grupo el conjunto de las reflexiones: dos reflexiones dan una rotación, que no es una reflexión (falla ser cerrado). Tampoco lo son las matrices de determinante <span class="math">2</span>: el producto de dos de ellas tiene determinante <span class="math">4</span>.</p></div><figure class="fig fig-esquema" id="08-diagrama-9"><div class="lienzo"><svg viewBox="0 0 760 420" role="img" aria-label="Un grupo de transformaciones tiene tres propiedades: cerrado, con identidad y con inversas. Con las rotaciones alrededor del origen: componer R de treinta grados con R de cuarenta y cinco da R de setenta y cinco, que sigue siendo una rotación; la rotación de cero grados es la identidad; la inversa de R theta es R de menos theta. Debajo, a la izquierda, tres conjuntos que sí son grupos: las rotaciones alrededor de O, las traslaciones y las transformaciones lineales invertibles. A la derecha, dos que no: las reflexiones solas, porque dos reflexiones dan una rotación, y las matrices de determinante dos, porque el producto tiene determinante cuatro.">
+<defs></defs>
+<text x="20" y="26" class="t t-xs t-b k-red" text-anchor="start">UN GRUPO DE TRANSFORMACIONES: TRES CONDICIONES</text>
+<rect x="20" y="46" width="230" height="128" rx="10" class="c-red"/>
+<text x="34" y="72" class="t t-b" text-anchor="start" style="fill:var(--c-red)">Cerrado</text>
+<text x="34" y="96" class="t t-s" text-anchor="start">Componer dos del grupo</text>
+<text x="34" y="112" class="t t-s" text-anchor="start">da otra del grupo.</text>
+<text x="34" y="142" class="t t-s t-mono t-b" text-anchor="start">R(30°) después de R(45°)</text>
+<text x="34" y="160" class="t t-s t-mono" text-anchor="start">= R(75°)</text>
+<rect x="265" y="46" width="230" height="128" rx="10" class="c-enl"/>
+<text x="279" y="72" class="t t-b" text-anchor="start" style="fill:var(--c-enl)">Con identidad</text>
+<text x="279" y="96" class="t t-s" text-anchor="start">Existe una que no</text>
+<text x="279" y="112" class="t t-s" text-anchor="start">cambia nada.</text>
+<text x="279" y="142" class="t t-s t-mono t-b" text-anchor="start">R(0°) = I</text>
+<text x="279" y="160" class="t t-s t-mono" text-anchor="start">(la matriz identidad)</text>
+<rect x="510" y="46" width="230" height="128" rx="10" class="c-tra"/>
+<text x="524" y="72" class="t t-b" text-anchor="start" style="fill:var(--c-tra)">Con inversas</text>
+<text x="524" y="96" class="t t-s" text-anchor="start">Cada una se puede</text>
+<text x="524" y="112" class="t t-s" text-anchor="start">deshacer dentro del grupo.</text>
+<text x="524" y="142" class="t t-s t-mono t-b" text-anchor="start">R(θ) y R(−θ):</text>
+<text x="524" y="160" class="t t-s t-mono" text-anchor="start">R(θ) R(−θ) = I</text>
+<rect x="20" y="198" width="360" height="190" rx="10" class="caja" style="stroke:var(--good)"/>
+<text x="36" y="224" class="t t-b" text-anchor="start" style="fill:var(--good)">Sí son grupos</text>
+<text x="36" y="252" class="t t-s" text-anchor="start">Las rotaciones alrededor de O:</text>
+<text x="36" y="270" class="t t-s t-mono t-b" text-anchor="start">R(α) R(β) = R(α+β)</text>
+<text x="36" y="296" class="t t-s" text-anchor="start">Las traslaciones:</text>
+<text x="36" y="314" class="t t-s t-mono t-b" text-anchor="start">τ(u) τ(v) = τ(u+v)</text>
+<text x="36" y="340" class="t t-s" text-anchor="start">Las lineales invertibles (det ≠ 0):</text>
+<text x="36" y="358" class="t t-s t-mono t-b" text-anchor="start">det(AB) = det A · det B ≠ 0</text>
+<text x="36" y="376" class="t" text-anchor="start"></text>
+<rect x="400" y="198" width="340" height="190" rx="10" class="caja" style="stroke:var(--warm)"/>
+<text x="416" y="224" class="t t-b" text-anchor="start" style="fill:var(--warm)">No son grupos</text>
+<text x="416" y="252" class="t t-s" text-anchor="start">Las reflexiones, solas:</text>
+<text x="416" y="270" class="t t-s t-mono t-b" text-anchor="start">S(β) S(α) es una rotación,</text>
+<text x="416" y="286" class="t t-s t-mono t-b" text-anchor="start">no una reflexión.</text>
+<text x="416" y="318" class="t t-s" text-anchor="start">Las matrices con det = 2:</text>
+<text x="416" y="336" class="t t-s t-mono t-b" text-anchor="start">det(AB) = 4, y 4 ≠ 2.</text>
+<text x="416" y="370" class="t t-s t-m" text-anchor="start">Falla ser cerrado.</text>
+</svg></div><figcaption><b>Un grupo, tres condiciones.</b> Arriba, las tres propiedades con el ejemplo de las rotaciones. Abajo, a la izquierda, tres conjuntos que son grupos y, a la derecha, dos que no lo son y por qué.</figcaption></figure><div class="prose"><p>Con esta palabra se puede plantear la pregunta de toda la parte 4. Cada grupo de transformaciones tiene sus <b>invariantes</b> (<i>invariants</i>), las propiedades que ninguna de sus transformaciones cambia. Las rotaciones y reflexiones conservan las distancias y los ángulos; las homotecias, solo los ángulos; la cizalla del laboratorio 1 conserva las áreas y el paralelismo, pero no los ángulos. Cuanto más grande es el grupo, menos propiedades sobreviven. El <a href="09-isometrias.html">capítulo 9</a> estudia el grupo de las que conservan distancias, el <a href="10-geometria-afin.html">capítulo 10</a> el que resulta de juntar las lineales invertibles con las traslaciones y el <a href="11-geometria-proyectiva.html">capítulo 11</a> uno todavía mayor. Esa forma de ordenar las geometrías es la idea de Klein del <a class="ref" href="10-geometria-afin.html#c10-klein">Definición 10.15</a>. La teoría de grupos propiamente dicha está en <a href="https://aaramirez.github.io/mate-algebra/temario.html" target="_blank" rel="noopener">Álgebra abstracta</a>; aquí basta la palabra y sus tres condiciones.</p></div></section>
+<section><h2>Ejercicios</h2><div class="ejercicio" id="c08-ejr-1"><p class="enunciado-t"><b>Ejercicio 8.1</b> <span class="nivel" aria-label="Dificultad 1 de 3">★☆☆</span></p><p>Escribe la matriz de la transformación lineal <span class="math">T(x,y)=(x+2y,\ 3x-y)</span> y calcula <span class="math">T(1,1)</span> y <span class="math">T(2,-1)</span>.</p></div><details class="pista"><summary>Pista</summary><p>Las columnas son <span class="math">T(\vec e_1)=T(1,0)</span> y <span class="math">T(\vec e_2)=T(0,1)</span>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">A=\begin{pmatrix}1&amp;2\\3&amp;-1\end{pmatrix}</span>. <span class="math">T(1,1)=(3,2)</span> y <span class="math">T(2,-1)=(0,7)</span>.</p></details><div class="ejercicio" id="c08-ejr-2"><p class="enunciado-t"><b>Ejercicio 8.2</b> <span class="nivel" aria-label="Dificultad 1 de 3">★☆☆</span></p><p>Escribe <span class="math">R_{60^\circ}</span> y <span class="math">S_{30^\circ}</span> y calcula <span class="math">R_{60^\circ}(2,0)</span> y <span class="math">S_{30^\circ}(\vec e_1)</span>.</p></div><details class="pista"><summary>Pista</summary><p>Con <span class="math">\theta=60^\circ</span>, <span class="math">\cos\theta=\tfrac12</span> y <span class="math">\operatorname{sen}\theta=\tfrac{\sqrt3}2</span>. Para <span class="math">S_{30^\circ}</span> se usa el ángulo doble, <span class="math">60^\circ</span>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">R_{60^\circ}=\begin{pmatrix}\frac12&amp;-\frac{\sqrt3}2\\ \frac{\sqrt3}2&amp;\frac12\end{pmatrix}</span> y <span class="math">S_{30^\circ}=\begin{pmatrix}\frac12&amp;\frac{\sqrt3}2\\ \frac{\sqrt3}2&amp;-\frac12\end{pmatrix}</span>. <span class="math">R_{60^\circ}(2,0)=(1,\sqrt3)</span> y <span class="math">S_{30^\circ}(\vec e_1)=\bigl(\tfrac12,\tfrac{\sqrt3}2\bigr)</span>.</p></details><div class="ejercicio" id="c08-ejr-3"><p class="enunciado-t"><b>Ejercicio 8.3</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Decide cuáles son lineales y, en ese caso, da la matriz: (a) <span class="math">T(x,y)=(x+1,\ y)</span>; (b) <span class="math">T(x,y)=(xy,\ y)</span>; (c) <span class="math">T(x,y)=(x-y,\ 2x)</span>.</p></div><details class="pista"><summary>Pista</summary><p>Una lineal deja el origen fijo y cumple <span class="math">T(2\vec u)=2T(\vec u)</span>.</p></details><details class="solucion"><summary>Solución</summary><p>(a) No: <span class="math">T(0,0)=(1,0)</span> (es una traslación). (b) No: <span class="math">T(2,2)=(4,2)</span> pero <span class="math">2\,T(1,1)=(2,2)</span>. (c) Sí, con <span class="math">\begin{pmatrix}1&amp;-1\\2&amp;0\end{pmatrix}</span>.</p></details><div class="ejercicio" id="c08-ejr-4"><p class="enunciado-t"><b>Ejercicio 8.4</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Con <span class="math">A=\begin{pmatrix}1&amp;2\\0&amp;1\end{pmatrix}</span> y <span class="math">B=\begin{pmatrix}1&amp;0\\3&amp;1\end{pmatrix}</span>, calcula <span class="math">BA</span>, <span class="math">AB</span> y sus determinantes. ¿Conmutan?</p></div><details class="pista"><summary>Pista</summary><p>Cada columna de <span class="math">BA</span> es <span class="math">B</span> por la columna correspondiente de <span class="math">A</span>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">BA=\begin{pmatrix}1&amp;2\\3&amp;7\end{pmatrix}</span> y <span class="math">AB=\begin{pmatrix}7&amp;2\\3&amp;1\end{pmatrix}</span>. Ambos tienen determinante <span class="math">1</span>, igual a <span class="math">\det A\det B=1\cdot1</span>. No conmutan.</p></details><div class="ejercicio" id="c08-ejr-5"><p class="enunciado-t"><b>Ejercicio 8.5</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Se refleja una figura en la recta que forma <span class="math">20^\circ</span> con el eje <span class="math">x</span> y el resultado en la que forma <span class="math">80^\circ</span>. ¿Qué transformación resulta? ¿Y si se invierte el orden?</p></div><details class="pista"><summary>Pista</summary><p>Usa el <a class="ref" href="#c08-dos-reflexiones">Teorema 8.8</a> con <span class="math">\alpha=20^\circ</span> y <span class="math">\beta=80^\circ</span>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">S_{80^\circ}S_{20^\circ}=R_{2(80^\circ-20^\circ)}=R_{120^\circ}</span>, rotación de <span class="math">120^\circ</span> en sentido antihorario alrededor de <span class="math">O</span>. En el otro orden es <span class="math">R_{-120^\circ}</span>.</p></details><div class="ejercicio" id="c08-ejr-6"><p class="enunciado-t"><b>Ejercicio 8.6</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>La matriz <span class="math">M=\begin{pmatrix}3&amp;1\\-1&amp;2\end{pmatrix}</span> se aplica al triángulo de referencia. ¿Cuál es el área de la imagen? ¿Se conserva la orientación?</p></div><details class="pista"><summary>Pista</summary><p>El área del triángulo de referencia es <span class="math">12</span>. Multiplícala por <span class="math">\lvert\det M\rvert</span> y mira el signo.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">\det M=3\cdot2-1\cdot(-1)=7</span>. El área pasa a <span class="math">12\cdot7=84</span>, y como <span class="math">7&gt;0</span> la orientación se conserva.</p></details><div class="ejercicio" id="c08-ejr-7"><p class="enunciado-t"><b>Ejercicio 8.7</b> <span class="nivel" aria-label="Dificultad 3 de 3">★★★</span></p><p>Demuestra que <span class="math">S_\alpha R_\theta S_\alpha=R_{-\theta}</span>.</p></div><details class="pista"><summary>Pista</summary><p>Por el <a class="ref" href="#c08-dos-reflexiones">Teorema 8.8</a>, <span class="math">R_\theta=S_{\alpha+\theta/2}S_\alpha</span>, y <span class="math">S_\alpha S_\alpha=I</span>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">S_\alpha R_\theta S_\alpha=S_\alpha\bigl(S_{\alpha+\theta/2}S_\alpha\bigr)S_\alpha=\bigl(S_\alpha S_{\alpha+\theta/2}\bigr)\bigl(S_\alpha S_\alpha\bigr)=S_\alpha S_{\alpha+\theta/2}=R_{2(\alpha-\alpha-\theta/2)}=R_{-\theta}</span>. En palabras: reflejar, girar y reflejar de vuelta equivale a girar por el otro lado.</p></details><div class="ejercicio" id="c08-ejr-8"><p class="enunciado-t"><b>Ejercicio 8.8</b> <span class="nivel" aria-label="Dificultad 3 de 3">★★★</span></p><p>Demuestra que las matrices de <span class="math">2\times2</span> con determinante <span class="math">1</span> forman un grupo.</p></div><details class="pista"><summary>Pista</summary><p>Comprueba las tres condiciones del <a class="ref" href="#c08-grupo">Definición 8.12</a> con el <a class="ref" href="#c08-det-producto">Teorema 8.11</a> y la fórmula de la inversa.</p></details><details class="solucion"><summary>Solución</summary><p>Cerrado: <span class="math">\det(AB)=1\cdot1=1</span>. Identidad: <span class="math">\det I=1</span>. Inversas: <span class="math">A^{-1}=\tfrac1{\det A}\begin{pmatrix}d&amp;-b\\-c&amp;a\end{pmatrix}=\begin{pmatrix}d&amp;-b\\-c&amp;a\end{pmatrix}</span> tiene determinante <span class="math">da-bc=1</span>. Son las transformaciones lineales que conservan el área y la orientación; contienen todas las rotaciones y la cizalla <span class="math">\begin{pmatrix}1&amp;1\\0&amp;1\end{pmatrix}</span>.</p></details></section>
+<section><h2>Con la IA</h2><div class="prompt"><div class="prompt-title"><span class="tag">Prompt para la IA</span><h3>Revisar mi matriz</h3></div><div class="code-copia"><pre><code>Te paso una transformación del plano descrita con palabras (por ejemplo, «reflejar en la recta $y=2x$ y luego ampliar al triple») y la matriz que obtuve. No me des la respuesta: dime si el orden del producto es el correcto, si usé bien el ángulo doble de la reflexión y qué le pasa al área y a la orientación según el determinante.</code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div></div><div class="prompt"><div class="prompt-title"><span class="tag">Prompt para la IA</span><h3>Gestos que conmutan</h3></div><div class="code-copia"><pre><code>Dame diez parejas de transformaciones del plano (rotaciones, reflexiones, homotecias, cizallas) y yo te digo cuáles conmutan. Corrige mis respuestas multiplicando las matrices en los dos órdenes y explícame por qué las rotaciones del mismo centro siempre conmutan y las reflexiones casi nunca.</code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div></div></section>
+<section><h2>La idea clave</h2><div class="prose"><p>Una transformación lineal del plano queda determinada por lo que hace con los dos vectores de la base: su matriz, cuyas columnas son <span class="math">T(\vec e_1)</span> y <span class="math">T(\vec e_2)</span>. Componer es multiplicar matrices (de derecha a izquierda y sin conmutar), el determinante <span class="math">ad-bc</span> es el factor por el que se multiplican las áreas y su signo dice si se conserva la orientación, y las transformaciones que se pueden componer y deshacer forman un grupo.</p></div></section>
+<section><h2>Pruébate</h2><div class="quiz"><h3>Pruébate</h3><details><summary>¿Qué lugar ocupan en la matriz de una transformación lineal las imágenes de <span class="math">\vec e_1</span> y <span class="math">\vec e_2</span>?</summary><p>Son sus columnas: <span class="math">A=\bigl(T(\vec e_1)\ \ T(\vec e_2)\bigr)</span>.</p></details><details><summary>¿Por qué la traslación no tiene matriz de <span class="math">2\times2</span>?</summary><p>No es lineal: lleva el origen a <span class="math">\vec v\ne\vec0</span>, y una lineal siempre deja fijo el origen.</p></details><details><summary>¿Qué matriz tiene la composición «primero <span class="math">A</span>, luego <span class="math">B</span>»?</summary><p><span class="math">BA</span>, con <span class="math">A</span> a la derecha porque actúa primero.</p></details><details><summary>¿Qué rotación resulta de reflejar en rectas por <span class="math">O</span> a <span class="math">10^\circ</span> y a <span class="math">40^\circ</span>, en ese orden?</summary><p><span class="math">R_{60^\circ}</span>, el doble del ángulo entre las rectas.</p></details><details><summary>Si <span class="math">\det A=-4</span>, ¿qué le pasa al área y a la orientación?</summary><p>El área se multiplica por 4 y la orientación se invierte.</p></details><details><summary>¿Por qué las reflexiones solas no forman un grupo?</summary><p>Dos reflexiones dan una rotación, y una rotación no es una reflexión: no es cerrado.</p></details></div></section>
+<section><h2>Para investigar</h2><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>¿Qué es un cuaternión y por qué los videojuegos y la robótica los usan para guardar rotaciones en el espacio?<small>Pista: busca «quaternions and spatial rotation».</small></li><li>¿Qué es el bloqueo de cardán (<i>gimbal lock</i>) y por qué aparece al describir rotaciones 3D con tres ángulos?<small>Pista: busca «gimbal lock Euler angles».</small></li><li>¿Qué es una cizalla y por qué una letra cursiva «falsa» se obtiene aplicando una cizalla horizontal a la letra normal?<small>Pista: busca «shear transformation italic font».</small></li><li>¿Qué papel juega el determinante de la matriz de derivadas (el jacobiano) en un cambio de variables de una integral?<small>Pista: busca «Jacobian determinant change of variables».</small></li><li>¿Cuántas transformaciones del plano llevan un cuadrado en sí mismo, y qué grupo forman?<small>Pista: busca «dihedral group D4 symmetries of a square».</small></li></ol></div></section>
+<section><h2>Para saber más</h2><div class="vids"><span>Para saber más</span><a class="vid" href="https://en.wikipedia.org/wiki/Linear_map" target="_blank" rel="noopener">Linear map <small>la definición y las propiedades de las transformaciones lineales, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Transformation_matrix" target="_blank" rel="noopener">Transformation matrix <small>las matrices de rotación, reflexión, homotecia y cizalla en el plano y el espacio, en inglés</small></a><a class="vid" href="https://www.3blue1brown.com/lessons/linear-transformations" target="_blank" rel="noopener">Linear transformations and matrices, de 3Blue1Brown <small>la idea de la matriz como lo que pasa con la base, con animaciones, en inglés</small></a><a class="vid" href="https://www.3blue1brown.com/lessons/determinant" target="_blank" rel="noopener">The determinant, de 3Blue1Brown <small>el determinante como factor de área y de orientación, con animaciones, en inglés</small></a><a class="vid" href="https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/matrix" target="_blank" rel="noopener"><code>matrix()</code> en CSS <small>cómo una página web aplica una matriz a un elemento, en inglés</small></a><a class="vid" href="https://numpy.org/doc/stable/reference/routines.linalg.html" target="_blank" rel="noopener">Álgebra lineal con NumPy <small><code>matmul</code>, <code>det</code>, <code>inv</code> y las demás funciones que usa la práctica, en inglés</small></a></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,frame,dot,arrow,label,hexRgb}=window.Lab;
+  const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+  const n2=v=>{const r=Math.round(v*100)/100;return String(Object.is(r,-0)?0:r).replace('.',',').replace('-','−');};
+  const rgba=(v,a)=>{const [r,g,b]=hexRgb(tok(v));return 'rgba('+r+','+g+','+b+','+a+')';};
+  const A={a:2,b:-1,c:1,d:1};
+  const CASA=[[0.8,0.2],[2.4,0.2],[2.4,1.5],[1.6,2.3],[0.8,1.5]];
+  const areaPoli=P=>{let s=0;for(let i=0;i<P.length;i++){const [x1,y1]=P[i],[x2,y2]=P[(i+1)%P.length];s+=x1*y2-x2*y1;}return s/2;};
+  const T=(x,y)=>[A.a*x+A.b*y,A.c*x+A.d*y];
+  const det=()=>A.a*A.d-A.b*A.c;
+  let F=null,quien=null;
+  const trazo=(ctx,F,pts,cerrar)=>{ctx.beginPath();pts.forEach(([x,y],i)=>i?ctx.lineTo(F.X(x),F.Y(y)):ctx.moveTo(F.X(x),F.Y(y)));if(cerrar)ctx.closePath();};
+  const dibujar=canvasWidget($('#g8a-cv'),w=>w<520?1.0:0.85,(ctx,w,h)=>{
+    F=frame(ctx,w,h,{x0:-7,x1:7,equal:true,etiqueta:coma});
+    const N=9;
+    // cuadrícula transformada
+    F.clip();ctx.lineWidth=1;ctx.setLineDash([]);
+    for(let k=-N;k<=N;k++){
+      ctx.strokeStyle=k===0?rgba('--accent',.55):rgba('--accent',.28);
+      trazo(ctx,F,[T(k,-N),T(k,N)],false);ctx.stroke();
+      trazo(ctx,F,[T(-N,k),T(N,k)],false);ctx.stroke();
+    }
+    ctx.restore();
+    // cuadrado unitario: original e imagen
+    ctx.lineWidth=1.5;ctx.strokeStyle=tok('--muted');ctx.setLineDash([6,5]);
+    trazo(ctx,F,[[0,0],[1,0],[1,1],[0,1]],true);ctx.stroke();ctx.setLineDash([]);
+    const cu=[T(0,0),T(1,0),T(1,1),T(0,1)];
+    ctx.fillStyle=rgba('--warm',.2);trazo(ctx,F,cu,true);ctx.fill();
+    ctx.strokeStyle=tok('--accent');ctx.lineWidth=2;trazo(ctx,F,cu,true);ctx.stroke();
+    // casita: original e imagen
+    ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.5;ctx.setLineDash([6,5]);trazo(ctx,F,CASA,true);ctx.stroke();ctx.setLineDash([]);
+    const ci=CASA.map(p=>T(p[0],p[1]));
+    ctx.fillStyle=rgba('--accent',.16);trazo(ctx,F,ci,true);ctx.fill();
+    ctx.strokeStyle=tok('--accent');ctx.lineWidth=2.5;ctx.lineJoin='round';trazo(ctx,F,ci,true);ctx.stroke();
+    // columnas
+    const o=[F.X(0),F.Y(0)];
+    arrow(ctx,o[0],o[1],F.X(A.a),F.Y(A.c),tok('--c-apl'),3);
+    arrow(ctx,o[0],o[1],F.X(A.b),F.Y(A.d),tok('--good'),3);
+    dot(ctx,F.X(A.a),F.Y(A.c),tok('--warm'),7);
+    dot(ctx,F.X(A.b),F.Y(A.d),tok('--warm'),7);
+    label(ctx,'T(e₁)',F.X(A.a)+10,F.Y(A.c)-12,tok('--c-apl'));
+    label(ctx,'T(e₂)',F.X(A.b)+10,F.Y(A.d)-12,tok('--good'));
+    dot(ctx,o[0],o[1],tok('--ink'),3.5);
+  });
+  function leer(){
+    const D=det(),ac=areaPoli(CASA);
+    $('#g8a-a').value=n2(A.a).replace(',','.').replace('−','-');
+    $('#g8a-b').value=n2(A.b).replace(',','.').replace('−','-');
+    $('#g8a-c').value=n2(A.c).replace(',','.').replace('−','-');
+    $('#g8a-d').value=n2(A.d).replace(',','.').replace('−','-');
+    const L=[];
+    L.push('<span class="big">det A = a·d − b·c = ('+n2(A.a)+')·('+n2(A.d)+') − ('+n2(A.b)+')·('+n2(A.c)+') = '+n2(D)+'</span>');
+    L.push('<span>El cuadrado unitario, de área 1, pasa a un paralelogramo de área |det A| = <b>'+n2(Math.abs(D))+'</b>. La casita, que tenía área '+n2(ac)+', ahora tiene '+n2(ac)+' · '+n2(Math.abs(D))+' = <b>'+n2(ac*Math.abs(D))+'</b>.</span>');
+    if(Math.abs(D)<0.005)L.push('<span class="warn">El determinante es 0: las dos columnas quedan sobre una misma recta y todo el plano se aplasta sobre ella. Esta transformación no se puede deshacer.</span>');
+    else if(D>0)L.push('<span class="ok">Determinante positivo: la orientación se conserva. Para ir de T(e₁) a T(e₂) se sigue girando en sentido antihorario, como de e₁ a e₂.</span>');
+    else L.push('<span class="warn">Determinante negativo: la orientación se invierte. Para ir de T(e₁) a T(e₂) se gira en sentido horario, y la casita sale reflejada.</span>');
+    $('#g8a-out').innerHTML=L.join('');
+    dibujar();
+  }
+  const limpiar=v=>Math.max(-3.5,Math.min(3.5,v));
+  ['a','b','c','d'].forEach(k=>$('#g8a-'+k).addEventListener('input',e=>{const v=parseFloat(e.target.value);if(Number.isFinite(v)){A[k]=limpiar(v);leerSinEscribir();}}));
+  function leerSinEscribir(){ // igual que leer, sin reescribir la casilla que se está tecleando
+    const act=document.activeElement;const ids=['a','b','c','d'].map(k=>$('#g8a-'+k));
+    const guard=ids.map(i=>i.value);leer();if(act&&ids.includes(act)){ids.forEach((i,j)=>{if(i===act)i.value=guard[j];});}
+  }
+  $('#g8a-pre').addEventListener('change',()=>{
+    const v=$('#g8a-pre').value;
+    if(v==='r30'){const c=Math.cos(Math.PI/6),s=Math.sin(Math.PI/6);A.a=c;A.b=-s;A.c=s;A.d=c;}
+    else{const p=v.split(',').map(Number);A.a=p[0];A.b=p[1];A.c=p[2];A.d=p[3];}
+    leer();
+  });
+  $('#g8a-reset').addEventListener('click',()=>{A.a=1;A.b=0;A.c=0;A.d=1;$('#g8a-pre').value='1,0,0,1';leer();});
+  $('#g8a-singular').addEventListener('click',()=>{A.a=1;A.b=2;A.c=0.5;A.d=1;leer();});
+  const cv=$('#g8a-cv');cv.style.touchAction='none';
+  const cerca=ev=>{const r=cv.getBoundingClientRect(),px=ev.clientX-r.left,py=ev.clientY-r.top;
+    const c1=Math.hypot(F.X(A.a)-px,F.Y(A.c)-py),c2=Math.hypot(F.X(A.b)-px,F.Y(A.d)-py);
+    if(Math.min(c1,c2)>24)return null;return c1<=c2?1:2;};
+  const mover=ev=>{const r=cv.getBoundingClientRect();const x=Math.round(limpiar(F.IX(ev.clientX-r.left))*10)/10,y=Math.round(limpiar(F.IY(ev.clientY-r.top))*10)/10;
+    if(quien===1){A.a=x;A.c=y;}else{A.b=x;A.d=y;}leer();};
+  cv.addEventListener('pointerdown',ev=>{if(!F)return;quien=cerca(ev);if(quien){cv.setPointerCapture(ev.pointerId);mover(ev);}});
+  cv.addEventListener('pointermove',ev=>{if(quien)mover(ev);});
+  const fin=()=>{quien=null;};
+  cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+  leer();
+})();
+</script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,frame,dot,label,hexRgb}=window.Lab;
+  const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+  const n2=v=>{const r=Math.round(v*100)/100;return String(Object.is(r,-0)?0:r).replace('.',',').replace('-','−');};
+  const rgba=(v,a)=>{const [r,g,b]=hexRgb(tok(v));return 'rgba('+r+','+g+','+b+','+a+')';};
+  const c30=Math.cos(Math.PI/6),s30=Math.sin(Math.PI/6);
+  const TR={
+    r90:{n:'Rotación de 90°',m:[[0,-1],[1,0]]},
+    r30:{n:'Rotación de 30°',m:[[c30,-s30],[s30,c30]]},
+    sx:{n:'Reflexión en el eje x',m:[[1,0],[0,-1]]},
+    sd:{n:'Reflexión en la recta y = x',m:[[0,1],[1,0]]},
+    h15:{n:'Homotecia de razón 1,5',m:[[1.5,0],[0,1.5]]},
+    ci:{n:'Cizalla horizontal',m:[[1,1],[0,1]]},
+    ach:{n:'Achatar a la mitad en y',m:[[1,0],[0,0.5]]}
+  };
+  const orden=['r90','r30','sx','sd','h15','ci','ach'];
+  const llenar=(id,sel)=>{$(id).innerHTML=orden.map(k=>'<option value="'+k+'"'+(k===sel?' selected':'')+'>'+TR[k].n+'</option>').join('');};
+  llenar('#g8c-a','r90');llenar('#g8c-b','sx');
+  const TRI=[[0,0],[6,0],[2,4]];
+  const mul=(P,Q)=>[[P[0][0]*Q[0][0]+P[0][1]*Q[1][0],P[0][0]*Q[0][1]+P[0][1]*Q[1][1]],[P[1][0]*Q[0][0]+P[1][1]*Q[1][0],P[1][0]*Q[0][1]+P[1][1]*Q[1][1]]];
+  const ap=(M,[x,y])=>[M[0][0]*x+M[0][1]*y,M[1][0]*x+M[1][1]*y];
+  const trazo=(ctx,F,pts)=>{ctx.beginPath();pts.forEach(([x,y],i)=>i?ctx.lineTo(F.X(x),F.Y(y)):ctx.moveTo(F.X(x),F.Y(y)));ctx.closePath();};
+  const sel=()=>[TR[$('#g8c-a').value],TR[$('#g8c-b').value]];
+  const dib=(canvas,primera,segunda)=>canvasWidget(canvas,w=>w<520?1.0:0.95,(ctx,w,h)=>{
+    if(!primera())return;
+    const [M1,M2]=[primera(),segunda()];
+    const F=frame(ctx,w,h,{x0:-10,x1:10,equal:true,etiqueta:coma});
+    const T1=TRI.map(p=>ap(M1,p)),T2=T1.map(p=>ap(M2,p));
+    ctx.lineJoin='round';
+    ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.5;ctx.setLineDash([6,5]);trazo(ctx,F,TRI);ctx.stroke();ctx.setLineDash([]);
+    ctx.fillStyle=rgba('--c-apl',.12);trazo(ctx,F,T1);ctx.fill();ctx.strokeStyle=tok('--c-apl');ctx.lineWidth=2;trazo(ctx,F,T1);ctx.stroke();
+    ctx.fillStyle=rgba('--accent',.16);trazo(ctx,F,T2);ctx.fill();ctx.strokeStyle=tok('--accent');ctx.lineWidth=2.5;trazo(ctx,F,T2);ctx.stroke();
+    [[TRI[2],'C',tok('--muted')],[T1[2],'C′',tok('--c-apl')],[T2[2],'C″',tok('--accent')]].forEach(([p,t,c])=>{
+      dot(ctx,F.X(p[0]),F.Y(p[1]),tok('--good'),5);label(ctx,t,F.X(p[0])+8,F.Y(p[1])+(p[1]<0?14:-9),c);});
+    dot(ctx,F.X(0),F.Y(0),tok('--ink'),3.5);
+  });
+  let MA=null,MB=null;
+  const d1=dib($('#g8c-c1'),()=>MA,()=>MB);
+  const d2=dib($('#g8c-c2'),()=>MB,()=>MA);
+  const fm=M=>'<span class="g8c-m"><span>'+n2(M[0][0])+'</span><span>'+n2(M[0][1])+'</span><span>'+n2(M[1][0])+'</span><span>'+n2(M[1][1])+'</span></span>';
+  function leer(){
+    const [a,b]=sel();MA=a.m;MB=b.m;
+    const BA=mul(MB,MA),AB=mul(MA,MB);
+    let dmax=0;for(let i=0;i<2;i++)for(let j=0;j<2;j++)dmax=Math.max(dmax,Math.abs(BA[i][j]-AB[i][j]));
+    const igual=dmax<1e-9;
+    const C=TRI[2],viaPasos=ap(MB,ap(MA,C)),viaProd=ap(BA,C);
+    $('#g8c-t1').textContent='Primero A, después B: la matriz es BA';
+    $('#g8c-t2').textContent='Primero B, después A: la matriz es AB';
+    const L=[];
+    L.push('<span class="big">BA = '+fm(BA)+' &nbsp; &nbsp; AB = '+fm(AB)+'</span>');
+    L.push(igual?'<span class="ok">BA = AB: estas dos transformaciones conmutan, el orden no importa.</span>':'<span class="warn">BA ≠ AB: el orden importa. El vértice C va a ('+n2(ap(BA,C)[0])+'; '+n2(ap(BA,C)[1])+') en un orden y a ('+n2(ap(AB,C)[0])+'; '+n2(ap(AB,C)[1])+') en el otro.</span>');
+    L.push('<span>Comprobación con el vértice C = (2; 4): aplicar A y después B da ('+n2(viaPasos[0])+'; '+n2(viaPasos[1])+'); multiplicar por BA da ('+n2(viaProd[0])+'; '+n2(viaProd[1])+'). Es la misma cuenta.</span>');
+    if($('#g8c-a').value==='h15'||$('#g8c-b').value==='h15')L.push('<span>La homotecia es un múltiplo de la identidad, kI, y conmuta con cualquier matriz.</span>');
+    $('#g8c-out').innerHTML=L.join('');
+    d1();d2();
+  }
+  ['#g8c-a','#g8c-b'].forEach(i=>$(i).addEventListener('change',leer));
+  $('#g8c-intercambiar').addEventListener('click',()=>{const t=$('#g8c-a').value;$('#g8c-a').value=$('#g8c-b').value;$('#g8c-b').value=t;leer();});
+  $('#g8c-si').addEventListener('click',()=>{$('#g8c-a').value='r90';$('#g8c-b').value='r30';leer();});
+  $('#g8c-no').addEventListener('click',()=>{$('#g8c-a').value='r90';$('#g8c-b').value='sx';leer();});
+  leer();
+})();
+</script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,frame,dot,label,hexRgb}=window.Lab;
+  const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+  const n1=v=>{const r=Math.round(v*10)/10;return String(Object.is(r,-0)?0:r).replace('.',',').replace('-','−');};
+  const n2=v=>{const r=Math.round(v*100)/100;return String(Object.is(r,-0)?0:r).replace('.',',').replace('-','−');};
+  const rgba=(v,a)=>{const [r,g,b]=hexRgb(tok(v));return 'rgba('+r+','+g+','+b+','+a+')';};
+  const RAD=Math.PI/180;
+  const TRI=[[0,0],[6,0],[2,4]];
+  let al=15,be=60,rb=false,F=null,quien=null; // rb: true = primero s, luego r
+  const refl=(deg,[x,y])=>{const c=Math.cos(2*deg*RAD),s=Math.sin(2*deg*RAD);return [c*x+s*y,s*x-c*y];};
+  const mat=deg=>{const c=Math.cos(2*deg*RAD),s=Math.sin(2*deg*RAD);return [[c,s],[s,-c]];};
+  const mul=(P,Q)=>[[P[0][0]*Q[0][0]+P[0][1]*Q[1][0],P[0][0]*Q[0][1]+P[0][1]*Q[1][1]],[P[1][0]*Q[0][0]+P[1][1]*Q[1][0],P[1][0]*Q[0][1]+P[1][1]*Q[1][1]]];
+  const rot=deg=>{const c=Math.cos(deg*RAD),s=Math.sin(deg*RAD);return [[c,-s],[s,c]];};
+  const primero=()=>rb?be:al, segundo=()=>rb?al:be;
+  const norm=d=>{d=((d+180)%360+360)%360-180;return d===-180?180:d;};
+  const trazo=(ctx,F,pts)=>{ctx.beginPath();pts.forEach(([x,y],i)=>i?ctx.lineTo(F.X(x),F.Y(y)):ctx.moveTo(F.X(x),F.Y(y)));ctx.closePath();};
+  const arco=(ctx,F,r,a1,a2,color,lw)=>{ctx.beginPath();ctx.arc(F.X(0),F.Y(0),r,-a1*RAD,-a2*RAD,a2>a1);ctx.strokeStyle=color;ctx.lineWidth=lw;ctx.setLineDash([]);ctx.stroke();};
+  const dibujar=canvasWidget($('#g8b-cv'),w=>w<520?1.0:0.8,(ctx,w,h)=>{
+    F=frame(ctx,w,h,{x0:-7,x1:7,equal:true,etiqueta:coma});
+    // rectas r y s
+    [[al,'r'],[be,'s']].forEach(([d,t])=>{
+      F.clip();ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.5;ctx.setLineDash([4,4]);
+      ctx.beginPath();ctx.moveTo(F.X(-12*Math.cos(d*RAD)),F.Y(-12*Math.sin(d*RAD)));ctx.lineTo(F.X(12*Math.cos(d*RAD)),F.Y(12*Math.sin(d*RAD)));ctx.stroke();ctx.restore();ctx.setLineDash([]);
+    });
+    const T0=TRI,T1=TRI.map(p=>refl(primero(),p)),T2=T1.map(p=>refl(segundo(),p));
+    ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.5;ctx.setLineDash([6,5]);trazo(ctx,F,T0);ctx.stroke();ctx.setLineDash([]);
+    ctx.lineJoin='round';
+    ctx.fillStyle=rgba('--c-apl',.12);trazo(ctx,F,T1);ctx.fill();ctx.strokeStyle=tok('--c-apl');ctx.lineWidth=2;trazo(ctx,F,T1);ctx.stroke();
+    ctx.fillStyle=rgba('--accent',.16);trazo(ctx,F,T2);ctx.fill();ctx.strokeStyle=tok('--accent');ctx.lineWidth=2.5;trazo(ctx,F,T2);ctx.stroke();
+    // ángulos en el origen
+    const phi=Math.atan2(4,2)/RAD;
+    const giro=2*((rb?-1:1)*(be-al));
+    arco(ctx,F,Math.max(30,F.X(1.4)-F.X(0)),phi,phi+giro,tok('--accent'),3);
+    arco(ctx,F,F.X(0.8)-F.X(0),Math.min(al,be),Math.max(al,be),tok('--muted'),2);
+    // vértice C y sus imágenes
+    [T0[2],T1[2],T2[2]].forEach(p=>dot(ctx,F.X(p[0]),F.Y(p[1]),tok('--good'),5));
+    label(ctx,'C',F.X(T0[2][0])+8,F.Y(T0[2][1])-8,tok('--muted'));
+    label(ctx,"C'",F.X(T1[2][0])+8,F.Y(T1[2][1])+(T1[2][1]<0?14:-8),tok('--c-apl'));
+    label(ctx,"C''",F.X(T2[2][0])+8,F.Y(T2[2][1])+(T2[2][1]<0?14:-8),tok('--accent'));
+    dot(ctx,F.X(0),F.Y(0),tok('--ink'),3.5);
+    // asas
+    [[al,'r'],[be,'s']].forEach(([d,t])=>{
+      const x=5.6*Math.cos(d*RAD),y=5.6*Math.sin(d*RAD);
+      dot(ctx,F.X(x),F.Y(y),tok('--warm'),7);
+      label(ctx,t,F.X(x)+(Math.cos(d*RAD)>=0?12:-12),F.Y(y)-10,tok('--ink'),Math.cos(d*RAD)>=0?'left':'right');
+    });
+  });
+  function leer(){
+    $('#g8b-a').value=al;$('#g8b-b').value=be;
+    $('#g8b-a-o').textContent=al+'°';$('#g8b-b-o').textContent=be+'°';
+    $('#g8b-orden').textContent=rb?'Orden: primero s, luego r':'Orden: primero r, luego s';
+    const dif=segundo()-primero(),giro=norm(2*dif);
+    const dd=Math.abs(be-al)%180,angRectas=Math.min(dd,180-dd),coinciden=(be%180)===(al%180);
+    const P=mul(mat(segundo()),mat(primero())),R=rot(2*(segundo()-primero()));
+    let e=0;for(let i=0;i<2;i++)for(let j=0;j<2;j++)e=Math.max(e,Math.abs(P[i][j]-R[i][j]));
+        const L=[];
+    L.push('<span class="big">Dos reflexiones, '+(rb?'primero en s (β = '+be+'°) y luego en r (α = '+al+'°)':'primero en r (α = '+al+'°) y luego en s (β = '+be+'°)')+', dan una rotación de '+n1(giro)+'° alrededor de O.</span>');
+    L.push('<span>Ángulo entre las rectas: '+angRectas+'°. El giro es el doble, 2·('+segundo()+'° − '+primero()+'°) = '+n1(norm(2*dif))+'°.</span>');
+    L.push('<span>Matriz del producto: ( '+n2(P[0][0])+' '+n2(P[0][1])+' ; '+n2(P[1][0])+' '+n2(P[1][1])+' ). Matriz de la rotación de '+n1(norm(2*dif))+'°: ( '+n2(R[0][0])+' '+n2(R[0][1])+' ; '+n2(R[1][0])+' '+n2(R[1][1])+' ). Diferencia máxima: '+(e<5e-9?'0':String(e.toExponential(1)).replace('.',','))+'.</span>');
+    if(coinciden)L.push('<span class="ok">Las dos rectas coinciden: reflejar dos veces en la misma recta deja todo donde estaba (giro de 0°).</span>');
+    else if(angRectas===90)L.push('<span class="ok">Rectas perpendiculares: el giro es de media vuelta (180°), y da igual el orden.</span>');
+    else L.push('<span>Cambia el orden: el giro conserva su tamaño y cambia de sentido, porque S_α S_β es la inversa de S_β S_α.</span>');
+    $('#g8b-out').innerHTML=L.join('');
+    dibujar();
+  }
+  $('#g8b-a').addEventListener('input',e=>{al=+e.target.value;leer();});
+  $('#g8b-b').addEventListener('input',e=>{be=+e.target.value;leer();});
+  $('#g8b-orden').addEventListener('click',()=>{rb=!rb;leer();});
+  $('#g8b-90').addEventListener('click',()=>{be=(al+90)%180;leer();});
+  $('#g8b-igual').addEventListener('click',()=>{be=al;leer();});
+  const cv=$('#g8b-cv');cv.style.touchAction='none';
+  const cerca=ev=>{const r=cv.getBoundingClientRect(),px=ev.clientX-r.left,py=ev.clientY-r.top;
+    const d=a=>Math.hypot(F.X(5.6*Math.cos(a*RAD))-px,F.Y(5.6*Math.sin(a*RAD))-py);
+    const da=d(al),db=d(be);if(Math.min(da,db)>24)return null;return da<=db?'r':'s';};
+  const mover=ev=>{const r=cv.getBoundingClientRect();const x=F.IX(ev.clientX-r.left),y=F.IY(ev.clientY-r.top);
+    let g=Math.round(Math.atan2(y,x)/RAD);g=((g%180)+180)%180;if(quien==='r')al=g;else be=g;leer();};
+  cv.addEventListener('pointerdown',ev=>{if(!F)return;quien=cerca(ev);if(quien){cv.setPointerCapture(ev.pointerId);mover(ev);}});
+  cv.addEventListener('pointermove',ev=>{if(quien)mover(ev);});
+  const fin=()=>{quien=null;};
+  cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+  leer();
+})();
+</script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,frame,arrow,label,hexRgb}=window.Lab;
+  const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+  const n2=v=>{const r=Math.round(v*100)/100;return String(Object.is(r,-0)?0:r).replace('.',',').replace('-','−');};
+  const rgba=(v,a)=>{const [r,g,b]=hexRgb(tok(v));return 'rgba('+r+','+g+','+b+','+a+')';};
+  function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+  const F0=[[0,0],[0.6,0],[0.6,1.1],[1.4,1.1],[1.4,1.6],[0.6,1.6],[0.6,2.4],[1.8,2.4],[1.8,3],[0,3]].map(([x,y])=>[x*0.7,y*0.7]);
+  let M=null,respondida=false,acierto=0,total=0,pista=false;
+  const nueva=()=>{
+    const r=mulberry32(+$('#g8d-s').value*7919+13);
+    let a,b,c,d;
+    do{a=Math.round(r()*4)-2;b=Math.round(r()*4)-2;c=Math.round(r()*4)-2;d=Math.round(r()*4)-2;}while(a*d-b*c===0);
+    M=[[a,b],[c,d]];respondida=false;
+  };
+  const ap=([x,y])=>[M[0][0]*x+M[0][1]*y,M[1][0]*x+M[1][1]*y];
+  const trazo=(ctx,Fr,pts)=>{ctx.beginPath();pts.forEach(([x,y],i)=>i?ctx.lineTo(Fr.X(x),Fr.Y(y)):ctx.moveTo(Fr.X(x),Fr.Y(y)));ctx.closePath();};
+  const dibujar=canvasWidget($('#g8d-cv'),w=>w<520?1.0:0.8,(ctx,w,h)=>{
+    if(!M)return;
+    const Fr=frame(ctx,w,h,{x0:-8,x1:8,equal:true,etiqueta:coma});
+    ctx.lineJoin='round';
+    ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.5;ctx.setLineDash([6,5]);trazo(ctx,Fr,F0);ctx.stroke();ctx.setLineDash([]);
+    if(pista||respondida){
+      const o=[Fr.X(0),Fr.Y(0)];
+      arrow(ctx,o[0],o[1],Fr.X(M[0][0]),Fr.Y(M[1][0]),tok('--c-apl'),3);
+      arrow(ctx,o[0],o[1],Fr.X(M[0][1]),Fr.Y(M[1][1]),tok('--good'),3);
+      label(ctx,'T(e₁)',Fr.X(M[0][0])+8,Fr.Y(M[1][0])-10,tok('--c-apl'));
+      label(ctx,'T(e₂)',Fr.X(M[0][1])+8,Fr.Y(M[1][1])-10,tok('--good'));
+    }
+    if(respondida){
+      const I=F0.map(ap);
+      ctx.fillStyle=rgba('--accent',.18);trazo(ctx,Fr,I);ctx.fill();
+      ctx.strokeStyle=tok('--accent');ctx.lineWidth=2.5;trazo(ctx,Fr,I);ctx.stroke();
+    }
+  });
+  const marcador=()=>total?'Llevas '+acierto+' aciertos de '+total+' apuestas.':'Todavía no has apostado.';
+  function leer(){
+    $('#g8d-s-o').textContent=$('#g8d-s').value;
+    $('#g8d-mat').innerHTML='<span class="big">Matriz A = <span class="g8d-m"><span>'+n2(M[0][0])+'</span><span>'+n2(M[0][1])+'</span><span>'+n2(M[1][0])+'</span><span>'+n2(M[1][1])+'</span></span> (semilla '+$('#g8d-s').value+'). ¿La letra F sale reflejada?</span>';
+    $('#g8d-si').disabled=$('#g8d-no').disabled=respondida;
+    if(!respondida)$('#g8d-out').innerHTML='<span>'+marcador()+' Apuesta con uno de los dos botones.</span>';
+    dibujar();
+  }
+  function responder(dijoReflejada){
+    if(respondida)return;
+    respondida=true;
+    const D=M[0][0]*M[1][1]-M[0][1]*M[1][0],real=D<0,ok=dijoReflejada===real;
+    total++;if(ok)acierto++;
+    const L=[];
+    L.push('<span class="'+(ok?'ok':'warn')+'">'+(ok?'Acertaste. ':'No era eso. ')+(real?'La F sale reflejada.':'La F conserva su orientación.')+'</span>');
+    L.push('<span class="big">det A = ('+n2(M[0][0])+')·('+n2(M[1][1])+') − ('+n2(M[0][1])+')·('+n2(M[1][0])+') = '+n2(D)+(real?' < 0':' > 0')+'</span>');
+    L.push('<span>El determinante '+(real?'negativo invierte':'positivo conserva')+' la orientación; además la figura cambia de área por un factor |det A| = '+n2(Math.abs(D))+'.</span>');
+    L.push('<span>'+marcador()+'</span>');
+    $('#g8d-out').innerHTML=L.join('');
+    $('#g8d-si').disabled=$('#g8d-no').disabled=true;
+    dibujar();
+  }
+  $('#g8d-si').addEventListener('click',()=>responder(true));
+  $('#g8d-no').addEventListener('click',()=>responder(false));
+  $('#g8d-pista').addEventListener('click',()=>{pista=!pista;$('#g8d-pista').setAttribute('aria-pressed',pista?'true':'false');dibujar();});
+  $('#g8d-otra').addEventListener('click',()=>{$('#g8d-s').value=(+$('#g8d-s').value%99)+1;nueva();leer();});
+  $('#g8d-s').addEventListener('input',()=>{nueva();leer();});
+  nueva();leer();
+})();
+</script>
+</body>
+</html>

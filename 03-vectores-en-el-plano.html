@@ -1,0 +1,951 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vectores en el plano · Geometría · Geometría</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Geometría del plano y del espacio, de los triángulos y la circunferencia a los vectores, las cónicas y las cuádricas, y de las isometrías a las transformaciones afines y proyectivas, con sus clasificaciones.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous" referrerpolicy="no-referrer">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="vectores-en-el-plano">
+<header class="topbar"><a class="brand" href="index.html"><b>Geometría</b></a><span class="eyebrow">Curso visual e interactivo · Matemática</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 03 DE 11</span><h1>Coordenadas y vectores en el plano</h1><p class="lede">Hasta aquí la geometría se hizo con regla y compás. Con coordenadas, cada punto son dos números, cada recta una ecuación y cada ángulo un cálculo. Los vectores y una sola operación, el producto escalar, dan los ángulos, las proyecciones, las distancias y los teoremas del coseno y de las alturas, que aquí se demuestran con cuentas en lugar de con construcciones.</p><p class="descargas"><a href="03-vectores-en-el-plano.md" download>Descargar en Markdown (.md)</a><a href="curso-completo.md" download>El curso completo (.md)</a></p></header>
+<p class="aviso-curado" role="note">El material de Matemática está en proceso de curado: puede tener errores.</p>
+<section><h2>Coordenadas, distancia entre dos puntos y coordenadas polares</h2><div class="prose"><p>Para decirle a alguien dónde está un punto hay dos maneras: «tres cuadras al este y dos al norte», o «a tres cuadras y media, en esta dirección». La primera usa dos ejes perpendiculares; la segunda, una distancia y un ángulo. Con un origen <span class="math">O</span> y una unidad de longitud, los dos ejes forman un <b>sistema de coordenadas ortogonales</b> (<i>Cartesian coordinate system</i>, por Descartes) y cada punto <span class="math">P</span> queda en correspondencia con un par <span class="math">(x,y)</span>. Los puntos, las gráficas y los ejes se presentan en el <a href="https://aaramirez.github.io/mate-funciones/01-plano-y-graficas.html" target="_blank" rel="noopener">capítulo 1 de Funciones</a>; aquí lo importante es que cada pregunta de geometría se vuelve una cuenta.</p></div><div class="enunciado enunciado-definicion" id="c03-distancia"><p class="enunciado-t"><b>Definición 3.1</b> <span class="nombre">(distancia entre dos puntos)</span></p><p>La distancia entre <span class="math">P_1=(x_1,y_1)</span> y <span class="math">P_2=(x_2,y_2)</span> es</p><div class="math-display">P_1P_2=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}.</div><p>El punto medio del segmento es <span class="math">M=\bigl(\tfrac{x_1+x_2}{2},\tfrac{y_1+y_2}{2}\bigr)</span>.</p></div><div class="prose"><p>La fórmula es el teorema de Pitágoras (<a class="ref" href="01-punto-recta-plano.html#c01-pitagoras">Teorema 1.22</a>) escrito en coordenadas: el segmento es la hipotenusa de un triángulo rectángulo cuyos catetos miden <span class="math">\lvert x_2-x_1\rvert</span> y <span class="math">\lvert y_2-y_1\rvert</span>. Con el triángulo de referencia <span class="math">A=(0,0)</span>, <span class="math">B=(6,0)</span>, <span class="math">C=(2,4)</span> salen sus lados: <span class="math">c=AB=6</span>, <span class="math">b=CA=\sqrt{2^2+4^2}=2\sqrt5</span> y <span class="math">a=BC=\sqrt{4^2+4^2}=4\sqrt2</span>.</p></div><div class="enunciado enunciado-definicion" id="c03-polares"><p class="enunciado-t"><b>Definición 3.2</b> <span class="nombre">(coordenadas polares)</span></p><p>En <b>coordenadas polares</b> (<i>polar coordinates</i>) un punto <span class="math">P\neq O</span> se describe con <span class="math">(r;\theta)</span>: <span class="math">r&gt;0</span> es su distancia al origen y <span class="math">\theta</span> el ángulo, en radianes, que forma el semieje positivo de las <span class="math">x</span> con el segmento <span class="math">OP</span>, medido en sentido contrario a las agujas del reloj. Se pasa de unas a otras con</p><div class="math-display">x=r\cos\theta,\quad y=r\operatorname{sen}\theta,\qquad r=\sqrt{x^2+y^2},\quad \tan\theta=\frac yx.</div></div><figure class="fig fig-esquema" id="03-diagrama-1"><div class="lienzo"><svg viewBox="0 0 600 400" role="img" aria-label="Un punto y sus dos direcciones. A la izquierda, un plano con el origen O, el punto B en 6 coma 0 y el punto C en 2 coma 4. El segmento OC mide raíz de 20 y forma con el eje x un ángulo de 1,107 radianes; el segmento BC mide raíz de 32, la hipotenusa de un triángulo rectángulo de catetos 4 y 4. A la derecha, tres recuadros: las coordenadas cartesianas de C, las distancias OC y BC con el teorema de Pitágoras, y las coordenadas polares de C con las fórmulas para pasar de unas a otras.">
+<defs><marker id="m03-d1-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker><marker id="m03-d1-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m03-d1-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker><marker id="m03-d1-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m03-d1-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-tra">DOS MANERAS DE UBICAR UN PUNTO</text>
+<path d="M52.0 350.0 L320.8 350.0" class="ln" style="stroke-width:1.1;"/>
+<path d="M52.0 350.0 L52.0 123.2" class="ln" style="stroke-width:1.1;"/>
+<path d="M94.0 347.0 L94.0 353.0" class="ln"/>
+<text x="94" y="367" class="t t-s t-mono t-m" text-anchor="middle">1</text>
+<path d="M136.0 347.0 L136.0 353.0" class="ln"/>
+<text x="136" y="367" class="t t-s t-mono t-m" text-anchor="middle">2</text>
+<path d="M178.0 347.0 L178.0 353.0" class="ln"/>
+<text x="178" y="367" class="t t-s t-mono t-m" text-anchor="middle">3</text>
+<path d="M220.0 347.0 L220.0 353.0" class="ln"/>
+<text x="220" y="367" class="t t-s t-mono t-m" text-anchor="middle">4</text>
+<path d="M262.0 347.0 L262.0 353.0" class="ln"/>
+<text x="262" y="367" class="t t-s t-mono t-m" text-anchor="middle">5</text>
+<path d="M304.0 347.0 L304.0 353.0" class="ln"/>
+<text x="304" y="367" class="t t-s t-mono t-m" text-anchor="middle">6</text>
+<path d="M49.0 308.0 L55.0 308.0" class="ln"/>
+<text x="44" y="312" class="t t-s t-mono t-m" text-anchor="end">1</text>
+<path d="M49.0 266.0 L55.0 266.0" class="ln"/>
+<text x="44" y="270" class="t t-s t-mono t-m" text-anchor="end">2</text>
+<path d="M49.0 224.0 L55.0 224.0" class="ln"/>
+<text x="44" y="228" class="t t-s t-mono t-m" text-anchor="end">3</text>
+<path d="M49.0 182.0 L55.0 182.0" class="ln"/>
+<text x="44" y="186" class="t t-s t-mono t-m" text-anchor="end">4</text>
+<path d="M49.0 140.0 L55.0 140.0" class="ln"/>
+<text x="44" y="144" class="t t-s t-mono t-m" text-anchor="end">5</text>
+<text x="324.8" y="354" class="t t-b" text-anchor="start">x</text>
+<text x="60" y="127.2" class="t t-b" text-anchor="start">y</text>
+<path d="M136.0 350.0 L304.0 350.0 L136.0 182.0 Z" style="fill:var(--c-apl);fill-opacity:0.13;stroke:none;"/>
+<path d="M136.0 350.0 L136.0 182.0" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-dasharray:4 4;"/>
+<path d="M136.0 182.0 L52.0 182.0" class="ln" style="stroke:var(--muted);stroke-width:1.3;stroke-dasharray:4 4;"/>
+<path d="M52.0 350.0 L136.0 182.0" class="ln" style="stroke:var(--accent);stroke-width:2.6;" marker-end="url(#m03-d1-accent)"/>
+<path d="M304.0 350.0 L136.0 182.0" class="ln" style="stroke:var(--c-apl);stroke-width:2.6;"/>
+<circle cx="304.0" cy="350.0" r="6" style="fill:var(--warm)"/>
+<circle cx="136.0" cy="182.0" r="6" style="fill:var(--warm)"/>
+<circle cx="52.0" cy="350.0" r="4" style="fill:var(--muted)"/>
+<path d="M86.0 350.0 A34 34 0 0 0 67.2 319.6" class="ln" style="stroke:var(--accent);stroke-width:1.6"/>
+<text x="92" y="332" class="t t-b" style="fill:var(--accent);">θ</text>
+<text x="126" y="270" class="t t-s t-b t-m" text-anchor="end">4</text>
+<text x="220" y="342" class="t t-s t-b t-m" text-anchor="middle">4</text>
+<text x="144" y="174" class="t t-b">C</text>
+<text x="312" y="342" class="t t-b">B</text>
+<text x="38" y="366" class="t t-b">O</text>
+<text x="80" y="254" class="t t-b" style="fill:var(--accent);">r</text>
+<text x="238.6" y="262" class="t t-b" style="fill:var(--c-apl);">BC</text>
+<rect x="330" y="44" width="256" height="74" rx="10" class="caja"/>
+<text x="344" y="66" class="t t-b k-tra">Cartesianas</text>
+<text x="344" y="88" class="t t-mono">C = (2, 4)</text>
+<text x="344" y="108" class="t t-s t-m">dos a la derecha y cuatro arriba</text>
+<rect x="330" y="130" width="256" height="100" rx="10" class="caja"/>
+<text x="344" y="152" class="t t-b k-apl">Distancia: Pitágoras</text>
+<text x="344" y="174" class="t t-mono t-s">OC = √(2² + 4²) = √20 ≈ 4,47</text>
+<text x="344" y="194" class="t t-mono t-s">BC = √((2−6)² + (4−0)²)</text>
+<text x="344" y="214" class="t t-mono t-s">   = √32 = 4√2 ≈ 5,66</text>
+<rect x="330" y="242" width="256" height="130" rx="10" class="caja"/>
+<text x="344" y="264" class="t t-b k-tra">Polares</text>
+<text x="344" y="286" class="t t-mono t-s">C = (r; θ) = (√20; 1,107)</text>
+<text x="344" y="304" class="t t-mono t-s">θ ≈ 1,107 rad ≈ 63,4°</text>
+<text x="344" y="328" class="t t-mono t-s">x = r cos θ,  y = r sen θ</text>
+<text x="344" y="348" class="t t-mono t-s">r = √(x² + y²),  tan θ = y/x</text>
+</svg></div><figcaption><b>Un punto, dos descripciones.</b> El punto <span class="math">C=(2,4)</span> está a <span class="math">2</span> a la derecha y <span class="math">4</span> arriba, o a <span class="math">r=\sqrt{20}\approx4{,}47</span> del origen con <span class="math">\theta\approx1{,}107</span> rad (<span class="math">63{,}4^\circ</span>). El segmento <span class="math">OC</span> y el segmento <span class="math">BC</span> son hipotenusas de triángulos rectángulos, y Pitágoras da sus longitudes.</figcaption></figure><div class="prose"><p>Hay tres cuidados. Primero, <span class="math">\tan\theta=y/x</span> no basta: <span class="math">(-1,1)</span> y <span class="math">(1,-1)</span> dan el mismo cociente, pero el primero tiene <span class="math">\theta=3\pi/4</span> y el segundo <span class="math">-\pi/4</span>; hay que mirar en qué cuadrante cae el punto (las bibliotecas de programación lo hacen con la función <code>atan2(y, x)</code>). Segundo, <span class="math">\theta</span> y <span class="math">\theta+2\pi</span> describen el mismo punto, y por eso hay que elegir un intervalo, como <span class="math">[0,2\pi)</span>. Tercero, el origen no tiene ángulo. En polares, la circunferencia de centro <span class="math">O</span> y radio <span class="math">2</span> es simplemente <span class="math">r=2</span>, y una semirrecta desde <span class="math">O</span> es <span class="math">\theta=</span> constante. La forma polar de los números complejos, <span class="math">z=r(\cos\theta+i\operatorname{sen}\theta)</span>, es esta misma idea y se estudia en <a href="https://aaramirez.github.io/mate-numeros/11-forma-polar.html" target="_blank" rel="noopener">Sistemas numéricos</a>; las cónicas escritas en polares están en el <a href="04-conicas.html">capítulo 4</a>.</p></div><div class="enunciado enunciado-ejemplo" id="c03-ej-radar"><p class="enunciado-t"><b>Ejemplo 3.3</b> <span class="nombre">(un eco de radar)</span></p><p>Un radar marca un objeto a <span class="math">5</span> km con un ángulo de <span class="math">0{,}927</span> rad (<span class="math">53{,}1^\circ</span>) sobre el eje este. En cartesianas, <span class="math">x=5\cos0{,}927=3</span> y <span class="math">y=5\operatorname{sen}0{,}927=4</span>: está a <span class="math">3</span> km al este y <span class="math">4</span> al norte, y se confirma con <span class="math">\sqrt{3^2+4^2}=5</span>. Ojo con los rumbos (<i>bearings</i>) de navegación: se miden desde el norte y en el sentido de las agujas del reloj, no como en matemática.</p></div></section>
+<section><h2>Vectores, base canónica, suma y producto por escalares</h2><div class="prose"><p>Un paso de «tres al este y dos al norte» da lo mismo se empiece donde se empiece: lo que importa es el desplazamiento. Eso es un vector.</p></div><div class="enunciado enunciado-definicion" id="c03-vector"><p class="enunciado-t"><b>Definición 3.4</b> <span class="nombre">(vector)</span></p><p>Un <b>vector</b> (<i>vector</i>) del plano es un par <span class="math">\vec u=(u_1,u_2)</span>, que se dibuja como una flecha. El vector que lleva el punto <span class="math">A</span> al punto <span class="math">B</span> es <span class="math">\overrightarrow{AB}=B-A</span>. Su <b>norma</b> (<i>norm</i>, su longitud) es <span class="math">\lVert\vec u\rVert=\sqrt{u_1^2+u_2^2}</span>, de modo que <span class="math">AB=\lVert\overrightarrow{AB}\rVert</span>. Se suman y se multiplican por un número (un <b>escalar</b>, <i>scalar</i>) componente a componente:</p><div class="math-display">\vec u+\vec v=(u_1+v_1,\,u_2+v_2),\qquad k\,\vec u=(ku_1,\,ku_2).</div></div><div class="prose"><p>Geométricamente, sumar es poner la cola de un vector en la punta del otro (o completar un paralelogramo), y multiplicar por <span class="math">k</span> estira la flecha <span class="math">\lvert k\rvert</span> veces y la invierte si <span class="math">k&lt;0</span>. Valen las reglas de siempre (conmutativa, asociativa, distributiva), porque se heredan de los números. Los vectores <span class="math">\vec e_1=(1,0)</span> y <span class="math">\vec e_2=(0,1)</span> forman la <b>base canónica</b> (<i>standard basis</i>), y todo vector se escribe de una sola manera como <span class="math">\vec u=u_1\vec e_1+u_2\vec e_2</span>. Para obtener un vector de largo 1 en la dirección de <span class="math">\vec u\neq\vec 0</span> basta dividirlo entre su norma: <span class="math">\vec u/\lVert\vec u\rVert</span>.</p></div><figure class="fig fig-comparacion" id="03-diagrama-2"><div class="lienzo"><svg viewBox="0 0 600 330" role="img" aria-label="Suma de vectores y base canónica. A la izquierda, los vectores u igual a 3 coma 1 y v igual a 1 coma 2 dibujados con la cola de uno en la punta del otro: su suma u más v es 4 coma 3, la diagonal de un paralelogramo punteado. A la derecha, el vector w igual a 3 coma 2 escrito como 3 veces el primer vector de la base canónica más 2 veces el segundo: un tramo horizontal de 3 y uno vertical de 2.">
+<defs><marker id="m03-d2-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker><marker id="m03-d2-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m03-d2-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker><marker id="m03-d2-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m03-d2-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-tra">SUMAR VECTORES Y ESCRIBIRLOS EN LA BASE CANÓNICA</text>
+<path d="M40.0 270.0 L315.6 270.0" class="ln" style="stroke-width:1.1;"/>
+<path d="M40.0 270.0 L40.0 51.6" class="ln" style="stroke-width:1.1;"/>
+<path d="M92.0 267.0 L92.0 273.0" class="ln"/>
+<text x="92" y="287" class="t t-s t-mono t-m" text-anchor="middle">1</text>
+<path d="M144.0 267.0 L144.0 273.0" class="ln"/>
+<text x="144" y="287" class="t t-s t-mono t-m" text-anchor="middle">2</text>
+<path d="M196.0 267.0 L196.0 273.0" class="ln"/>
+<text x="196" y="287" class="t t-s t-mono t-m" text-anchor="middle">3</text>
+<path d="M248.0 267.0 L248.0 273.0" class="ln"/>
+<text x="248" y="287" class="t t-s t-mono t-m" text-anchor="middle">4</text>
+<path d="M300.0 267.0 L300.0 273.0" class="ln"/>
+<text x="300" y="287" class="t t-s t-mono t-m" text-anchor="middle">5</text>
+<path d="M37.0 218.0 L43.0 218.0" class="ln"/>
+<text x="32" y="222" class="t t-s t-mono t-m" text-anchor="end">1</text>
+<path d="M37.0 166.0 L43.0 166.0" class="ln"/>
+<text x="32" y="170" class="t t-s t-mono t-m" text-anchor="end">2</text>
+<path d="M37.0 114.0 L43.0 114.0" class="ln"/>
+<text x="32" y="118" class="t t-s t-mono t-m" text-anchor="end">3</text>
+<path d="M37.0 62.0 L43.0 62.0" class="ln"/>
+<text x="32" y="66" class="t t-s t-mono t-m" text-anchor="end">4</text>
+<text x="319.6" y="274" class="t t-b" text-anchor="start">x</text>
+<text x="48" y="55.6" class="t t-b" text-anchor="start">y</text>
+<path d="M196.0 218.0 L248.0 114.0" class="ln" style="stroke:var(--muted);stroke-width:1.4;stroke-dasharray:4 4;"/>
+<path d="M92.0 166.0 L248.0 114.0" class="ln" style="stroke:var(--muted);stroke-width:1.4;stroke-dasharray:4 4;"/>
+<path d="M40.0 270.0 L196.0 218.0" class="ln" style="stroke:var(--accent);stroke-width:2.6;" marker-end="url(#m03-d2-accent)"/>
+<path d="M40.0 270.0 L92.0 166.0" class="ln" style="stroke:var(--c-apl);stroke-width:2.6;" marker-end="url(#m03-d2-apl)"/>
+<path d="M40.0 270.0 L248.0 114.0" class="ln" style="stroke:var(--good);stroke-width:3;" marker-end="url(#m03-d2-good)"/>
+<path d="M196.0 218.0 L248.0 114.0" class="ln" style="stroke:var(--c-apl);stroke-width:1.8;" marker-end="url(#m03-d2-apl)"/>
+<text x="123.2" y="263.6" class="t t-b" text-anchor="middle" style="fill:var(--accent);">u</text>
+<text x="84" y="158" class="t t-b" text-anchor="end" style="fill:var(--c-apl);">v</text>
+<text x="144" y="210.2" class="t t-b" text-anchor="start" style="fill:var(--good);">u + v</text>
+<text x="256" y="118" class="t t-s t-mono" text-anchor="start">(4, 3)</text>
+<path d="M340.0 270.0 L579.2 270.0" class="ln" style="stroke-width:1.1;"/>
+<path d="M340.0 270.0 L340.0 82.8" class="ln" style="stroke-width:1.1;"/>
+<path d="M392.0 267.0 L392.0 273.0" class="ln"/>
+<text x="392" y="287" class="t t-s t-mono t-m" text-anchor="middle">1</text>
+<path d="M444.0 267.0 L444.0 273.0" class="ln"/>
+<text x="444" y="287" class="t t-s t-mono t-m" text-anchor="middle">2</text>
+<path d="M496.0 267.0 L496.0 273.0" class="ln"/>
+<text x="496" y="287" class="t t-s t-mono t-m" text-anchor="middle">3</text>
+<path d="M548.0 267.0 L548.0 273.0" class="ln"/>
+<text x="548" y="287" class="t t-s t-mono t-m" text-anchor="middle">4</text>
+<path d="M337.0 218.0 L343.0 218.0" class="ln"/>
+<text x="332" y="222" class="t t-s t-mono t-m" text-anchor="end">1</text>
+<path d="M337.0 166.0 L343.0 166.0" class="ln"/>
+<text x="332" y="170" class="t t-s t-mono t-m" text-anchor="end">2</text>
+<path d="M337.0 114.0 L343.0 114.0" class="ln"/>
+<text x="332" y="118" class="t t-s t-mono t-m" text-anchor="end">3</text>
+<text x="583.2" y="274" class="t t-b" text-anchor="start">x</text>
+<text x="348" y="86.8" class="t t-b" text-anchor="start">y</text>
+<path d="M340.0 270.0 L392.0 270.0" class="ln" style="stroke:var(--accent);stroke-width:3.2;" marker-end="url(#m03-d2-accent)"/>
+<path d="M340.0 270.0 L340.0 218.0" class="ln" style="stroke:var(--c-apl);stroke-width:3.2;" marker-end="url(#m03-d2-apl)"/>
+<path d="M496.0 270.0 L496.0 166.0" class="ln" style="stroke:var(--muted);stroke-width:1.4;stroke-dasharray:4 4;"/>
+<path d="M340.0 166.0 L496.0 166.0" class="ln" style="stroke:var(--muted);stroke-width:1.4;stroke-dasharray:4 4;"/>
+<path d="M340.0 270.0 L496.0 270.0" class="ln" style="stroke:var(--accent);stroke-width:1.8;stroke-dasharray:2 5;"/>
+<path d="M340.0 270.0 L340.0 166.0" class="ln" style="stroke:var(--c-apl);stroke-width:1.8;stroke-dasharray:2 5;"/>
+<path d="M340.0 270.0 L496.0 166.0" class="ln" style="stroke:var(--good);stroke-width:3;" marker-end="url(#m03-d2-good)"/>
+<text x="366" y="287" class="t t-b" text-anchor="middle" style="fill:var(--accent);">e₁</text>
+<text x="324" y="248" class="t t-b" text-anchor="end" style="fill:var(--c-apl);">e₂</text>
+<text x="418" y="262" class="t t-s t-b" text-anchor="middle" style="fill:var(--accent);">3 e₁</text>
+<text x="504" y="218" class="t t-s t-b" text-anchor="start" style="fill:var(--c-apl);">2 e₂</text>
+<text x="410" y="201.6" class="t t-b" text-anchor="end" style="fill:var(--good);">w</text>
+<text x="340" y="312" class="t t-mono t-s">w = (3, 2) = 3 e₁ + 2 e₂</text>
+<text x="40" y="312" class="t t-mono t-s">u + v = (3 + 1, 1 + 2) = (4, 3)</text>
+</svg></div><figcaption><b>Sumar y descomponer.</b> A la izquierda, <span class="math">\vec u=(3,1)</span> y <span class="math">\vec v=(1,2)</span> con la cola de uno en la punta del otro; la diagonal del paralelogramo es <span class="math">\vec u+\vec v=(4,3)</span>. A la derecha, <span class="math">\vec w=(3,2)</span> como <span class="math">3\vec e_1+2\vec e_2</span>: tres pasos horizontales y dos verticales.</figcaption></figure><div class="prose"><p>En el triángulo de referencia, <span class="math">\overrightarrow{AB}=(6,0)</span>, <span class="math">\overrightarrow{BC}=(-4,4)</span> y <span class="math">\overrightarrow{AC}=(2,4)</span>, y se cumple <span class="math">\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}</span>: ir de <span class="math">A</span> a <span class="math">B</span> y luego a <span class="math">C</span> es lo mismo que ir directo. Con vectores, una mediana se demuestra sin construcciones.</p></div><div class="enunciado enunciado-teorema" id="c03-medianas"><p class="enunciado-t"><b>Teorema 3.5</b> <span class="nombre">(las medianas concurren)</span></p><p>Las tres medianas de un triángulo <span class="math">ABC</span> se cortan en el punto <span class="math">G=\tfrac13(A+B+C)</span>, y <span class="math">G</span> está a dos tercios de cada vértice en el camino hacia el punto medio del lado opuesto.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c03-medianas">Teorema 3.5</a></summary><p>Idea: se busca un punto que esté en las tres a la vez. El punto medio de <span class="math">BC</span> es <span class="math">M_a=\tfrac12(B+C)</span>. El punto de la mediana <span class="math">AM_a</span> a dos tercios de <span class="math">A</span> es</p><div class="math-display">A+\tfrac23\bigl(M_a-A\bigr)=A+\tfrac23\Bigl(\tfrac{B+C}{2}-A\Bigr)=\tfrac13A+\tfrac13B+\tfrac13C.</div><p>El resultado no cambia al intercambiar los papeles de <span class="math">A</span>, <span class="math">B</span> y <span class="math">C</span>, así que el mismo punto está a dos tercios de <span class="math">B</span> en su mediana y de <span class="math">C</span> en la suya. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Para el triángulo de referencia, <span class="math">G=\tfrac13\bigl((0,0)+(6,0)+(2,4)\bigr)=\bigl(\tfrac83,\tfrac43\bigr)</span>. La versión de Euclides está en el <a href="01-punto-recta-plano.html">capítulo 1</a> (<a class="ref" href="01-punto-recta-plano.html#c01-baricentro">Teorema 1.28</a>).</p></div></section>
+<section><h2>La recta: ecuaciones y posiciones relativas</h2><div class="prose"><p>¿Qué determina una recta? Un punto por el que pasa y una dirección. Eso es toda su ecuación.</p></div><div class="enunciado enunciado-definicion" id="c03-recta"><p class="enunciado-t"><b>Definición 3.6</b> <span class="nombre">(ecuaciones de la recta)</span></p><p>La recta que pasa por <span class="math">P=(p_1,p_2)</span> con <b>vector de dirección</b> <span class="math">\vec d=(d_1,d_2)\neq\vec 0</span> es el conjunto de puntos <span class="math">X</span> con</p><div class="math-display">X=P+t\,\vec d,\quad t\in\mathbb R\qquad(\text{ecuación vectorial}),</div><p>es decir, <span class="math">x=p_1+t\,d_1,\ y=p_2+t\,d_2</span> (<b>ecuaciones paramétricas</b>, <i>parametric equations</i>). Eliminando <span class="math">t</span> queda la <b>ecuación cartesiana</b> <span class="math">ax+by+c=0</span>, con <span class="math">a=d_2</span> y <span class="math">b=-d_1</span>. El vector <span class="math">\vec n=(a,b)</span> es un <b>vector normal</b>, perpendicular a la recta. Si <span class="math">d_1\neq0</span>, la <b>pendiente</b> (<i>slope</i>) es <span class="math">m=d_2/d_1=-a/b</span>.</p></div><figure class="fig fig-esquema" id="03-diagrama-3"><div class="lienzo"><svg viewBox="0 0 600 360" role="img" aria-label="Una recta con cuatro datos. Un plano con la recta que pasa por B igual a 6 coma 0 y C igual a 2 coma 4. Un vector de dirección d igual a menos 1 coma 1 parte de B, y un vector normal n igual a 1 coma 1 sale perpendicular a la recta. A la derecha, la misma recta escrita de cuatro modos: ecuación vectorial, ecuaciones paramétricas, ecuación cartesiana x más y menos 6 igual a 0 con pendiente menos 1, y el vector normal.">
+<defs><marker id="m03-d3-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker><marker id="m03-d3-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m03-d3-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker><marker id="m03-d3-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m03-d3-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-tra">LA RECTA BC, ESCRITA DE CUATRO MANERAS</text>
+<path d="M44.0 300.0 L302.4 300.0" class="ln" style="stroke-width:1.1;"/>
+<path d="M44.0 353.2 L44.0 64.4" class="ln" style="stroke-width:1.1;"/>
+<path d="M82.0 297.0 L82.0 303.0" class="ln"/>
+<text x="82" y="317" class="t t-s t-mono t-m" text-anchor="middle">1</text>
+<path d="M120.0 297.0 L120.0 303.0" class="ln"/>
+<text x="120" y="317" class="t t-s t-mono t-m" text-anchor="middle">2</text>
+<path d="M158.0 297.0 L158.0 303.0" class="ln"/>
+<text x="158" y="317" class="t t-s t-mono t-m" text-anchor="middle">3</text>
+<path d="M196.0 297.0 L196.0 303.0" class="ln"/>
+<text x="196" y="317" class="t t-s t-mono t-m" text-anchor="middle">4</text>
+<path d="M234.0 297.0 L234.0 303.0" class="ln"/>
+<text x="234" y="317" class="t t-s t-mono t-m" text-anchor="middle">5</text>
+<path d="M272.0 297.0 L272.0 303.0" class="ln"/>
+<text x="272" y="317" class="t t-s t-mono t-m" text-anchor="middle">6</text>
+<path d="M41.0 262.0 L47.0 262.0" class="ln"/>
+<text x="36" y="266" class="t t-s t-mono t-m" text-anchor="end">1</text>
+<path d="M41.0 224.0 L47.0 224.0" class="ln"/>
+<text x="36" y="228" class="t t-s t-mono t-m" text-anchor="end">2</text>
+<path d="M41.0 186.0 L47.0 186.0" class="ln"/>
+<text x="36" y="190" class="t t-s t-mono t-m" text-anchor="end">3</text>
+<path d="M41.0 148.0 L47.0 148.0" class="ln"/>
+<text x="36" y="152" class="t t-s t-mono t-m" text-anchor="end">4</text>
+<path d="M41.0 110.0 L47.0 110.0" class="ln"/>
+<text x="36" y="114" class="t t-s t-mono t-m" text-anchor="end">5</text>
+<path d="M41.0 72.0 L47.0 72.0" class="ln"/>
+<text x="36" y="76" class="t t-s t-mono t-m" text-anchor="end">6</text>
+<text x="306.4" y="304" class="t t-b" text-anchor="start">x</text>
+<text x="52" y="68.4" class="t t-b" text-anchor="start">y</text>
+<path d="M302.4 330.4 L55.4 83.4" class="ln" style="stroke:var(--accent);stroke-width:2.6"/>
+<path d="M272.0 300.0 L234.0 262.0" class="ln" style="stroke:var(--c-apl);stroke-width:3;" marker-end="url(#m03-d3-apl)"/>
+<path d="M196.0 224.0 L234.0 186.0" class="ln" style="stroke:var(--good);stroke-width:3;" marker-end="url(#m03-d3-good)"/>
+<path d="M202.4 217.6 L196.0 211.3 L189.6 217.6" class="ln" style="stroke-width:1.3"/>
+<circle cx="272.0" cy="300.0" r="6" style="fill:var(--warm)"/>
+<circle cx="120.0" cy="148.0" r="6" style="fill:var(--warm)"/>
+<text x="272" y="338" class="t t-s t-b" text-anchor="middle">B  (t = 0)</text>
+<text x="130" y="138" class="t t-s t-b" text-anchor="start">C  (t = 4)</text>
+<text x="240" y="252" class="t t-b" text-anchor="start" style="fill:var(--c-apl);">d</text>
+<text x="240" y="184" class="t t-b" text-anchor="start" style="fill:var(--good);">n</text>
+<text x="93.6" y="111.6" class="t t-b" text-anchor="start" style="fill:var(--accent);">recta BC</text>
+<rect x="330" y="44" width="256" height="62" rx="10" class="caja"/>
+<text x="344" y="66" class="t t-b k-tra">Vectorial</text>
+<text x="344" y="90" class="t t-mono t-s">(x, y) = (6, 0) + t(−1, 1)</text>
+<rect x="330" y="116" width="256" height="62" rx="10" class="caja"/>
+<text x="344" y="138" class="t t-b k-tra">Paramétricas</text>
+<text x="344" y="162" class="t t-mono t-s">x = 6 − t,   y = t</text>
+<rect x="330" y="188" width="256" height="78" rx="10" class="caja"/>
+<text x="344" y="210" class="t t-b k-tra">Cartesiana</text>
+<text x="344" y="234" class="t t-mono t-s">x + y − 6 = 0</text>
+<text x="344" y="254" class="t t-s t-m">pendiente m = −1</text>
+<rect x="330" y="276" width="256" height="66" rx="10" class="caja"/>
+<text x="344" y="298" class="t t-b k-tra">Normal</text>
+<text x="344" y="322" class="t t-mono t-s">n = (1, 1), perpendicular a d</text>
+</svg></div><figcaption><b>La recta <span class="math">BC</span> del triángulo, de cuatro maneras.</b> Pasa por <span class="math">B=(6,0)</span> con dirección <span class="math">\vec d=(-1,1)</span>: llega a <span class="math">C</span> cuando <span class="math">t=4</span>. Su ecuación cartesiana es <span class="math">x+y-6=0</span>, con pendiente <span class="math">-1</span> y normal <span class="math">\vec n=(1,1)</span>.</figcaption></figure><div class="prose"><p>Para pasar de dos puntos <span class="math">P</span> y <span class="math">Q</span> a la recta basta tomar <span class="math">\vec d=Q-P</span>; entonces <span class="math">t=0</span> da <span class="math">P</span>, <span class="math">t=1</span> da <span class="math">Q</span>, <span class="math">t=\tfrac12</span> da el punto medio, y los <span class="math">t</span> entre <span class="math">0</span> y <span class="math">1</span> recorren solo el segmento <span class="math">\overline{PQ}</span>. Las rectas verticales <span class="math">x=k</span> no tienen pendiente (es el caso <span class="math">b=0</span>) pero sí ecuación cartesiana; por eso esa forma es la más general.</p></div><div class="enunciado enunciado-proposicion" id="c03-paralelas-perp"><p class="enunciado-t"><b>Proposición 3.7</b> <span class="nombre">(paralelas y perpendiculares)</span></p><p>Dos rectas con direcciones <span class="math">\vec d=(d_1,d_2)</span> y <span class="math">\vec e=(e_1,e_2)</span> son paralelas si y solo si <span class="math">d_1e_2-d_2e_1=0</span> (mismas pendientes). Son perpendiculares si y solo si <span class="math">\vec e</span> es un múltiplo de <span class="math">(-d_2,d_1)</span>, lo que, si ninguna es vertical, equivale a <span class="math">m_1m_2=-1</span>.</p></div><div class="prose"><p>Lo primero dice que <span class="math">\vec e</span> es múltiplo de <span class="math">\vec d</span>. Lo segundo sale de que un giro de un cuarto de vuelta lleva el cateto horizontal <span class="math">d_1</span> a vertical y el vertical <span class="math">d_2</span> a horizontal: <span class="math">(d_1,d_2)\mapsto(-d_2,d_1)</span>; las pendientes son <span class="math">d_2/d_1</span> y <span class="math">-d_1/d_2</span>, cuyo producto es <span class="math">-1</span>. En la sección siguiente el producto escalar lo dirá en una línea.</p></div><div class="enunciado enunciado-ejemplo" id="c03-ej-alturas"><p class="enunciado-t"><b>Ejemplo 3.8</b> <span class="nombre">(las alturas del triángulo de referencia)</span></p><p>Altura desde <span class="math">A</span>: perpendicular a <span class="math">BC</span> (pendiente <span class="math">-1</span>), así que tiene pendiente <span class="math">1</span> y pasa por el origen: <span class="math">y=x</span>. Altura desde <span class="math">B</span>: <span class="math">AC</span> tiene pendiente <span class="math">2</span>, la altura tiene pendiente <span class="math">-\tfrac12</span> y pasa por <span class="math">(6,0)</span>: <span class="math">x+2y=6</span>. Altura desde <span class="math">C</span>: <span class="math">AB</span> es horizontal, la altura es vertical: <span class="math">x=2</span>. Con <span class="math">y=x</span> y <span class="math">x+2y=6</span> sale <span class="math">x=y=2</span>, y ese punto <span class="math">H=(2,2)</span> cumple también <span class="math">x=2</span>: las tres alturas pasan por <span class="math">H</span>.</p></div></section>
+<section><h2>El producto escalar, el ángulo entre vectores y el teorema del coseno</h2><div class="prose"><p>Pitágoras sirve para ángulos rectos. Para un ángulo cualquiera hace falta su generalización: el teorema del coseno (<i>law of cosines</i>). Lo demostraremos de dos maneras, la de Euclides y la de coordenadas, y de él saldrá el producto escalar.</p></div><div class="enunciado enunciado-teorema" id="c03-coseno"><p class="enunciado-t"><b>Teorema 3.9</b> <span class="nombre">(teorema del coseno)</span></p><p>En un triángulo <span class="math">ABC</span> con lados <span class="math">a=BC</span>, <span class="math">b=CA</span>, <span class="math">c=AB</span>,</p><div class="math-display">c^2=a^2+b^2-2ab\cos C.</div></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c03-coseno">Teorema 3.9</a></summary><p><b>Camino de Euclides.</b> La altura desde <span class="math">A</span> cae en la recta <span class="math">BC</span>, en un punto <span class="math">D</span> con <span class="math">CD=b\cos C</span> (medido desde <span class="math">C</span> hacia <span class="math">B</span>) y <span class="math">AD=b\operatorname{sen}C</span>; entonces <span class="math">DB=\lvert a-b\cos C\rvert</span>. Por Pitágoras en <span class="math">ABD</span>, y como el cuadrado no distingue el signo,</p><div class="math-display">c^2=b^2\operatorname{sen}^2C+(a-b\cos C)^2=b^2(\operatorname{sen}^2C+\cos^2C)+a^2-2ab\cos C.</div><p>Como <span class="math">\operatorname{sen}^2C+\cos^2C=1</span>, queda el enunciado. Si <span class="math">C</span> es agudo y <span class="math">B</span> también, <span class="math">D</span> cae dentro del lado; si <span class="math">C</span> es obtuso, <span class="math">D</span> queda del otro lado de <span class="math">C</span> y <span class="math">CD</span> cambia de signo (<span class="math">\cos C&lt;0</span>); si <span class="math">B</span> es obtuso, <span class="math">D</span> cae más allá de <span class="math">B</span>. En los tres dibujos el cálculo es el mismo.</p><p><b>Camino de coordenadas.</b> Se pone <span class="math">C</span> en el origen y <span class="math">B</span> en el eje <span class="math">x</span>, de modo que <span class="math">B=(a,0)</span> y <span class="math">A=(b\cos C,\ b\operatorname{sen}C)</span>. Por la fórmula de la distancia, <span class="math">c^2=(b\cos C-a)^2+(b\operatorname{sen}C)^2</span>, que es la misma expresión, y ahora sin ver casos. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><figure class="fig fig-esquema" id="03-diagrama-4"><div class="lienzo"><svg viewBox="0 0 600 340" role="img" aria-label="El teorema del coseno con una altura. Un triángulo con el vértice C a la izquierda, el vértice B a la derecha a distancia a igual a 4 raíz de 2 y el vértice A arriba a distancia b igual a 2 raíz de 5, con ángulo C de 71,6 grados. La altura desde A cae en el punto D sobre el lado CB: CD vale raíz de 2, la altura vale 3 raíz de 2 y DB vale 3 raíz de 2. A la derecha, la cuenta: c al cuadrado es la altura al cuadrado más DB al cuadrado, y al desarrollar queda a al cuadrado más b al cuadrado menos 2ab coseno de C, que da 36.">
+<defs><marker id="m03-d4-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker><marker id="m03-d4-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m03-d4-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker><marker id="m03-d4-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m03-d4-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-tra">TEOREMA DEL COSENO: LA ALTURA Y PITÁGORAS</text>
+<path d="M40.0 270.0 L277.6 270.0 L99.4 91.8 Z" style="fill:var(--accent);fill-opacity:0.1;stroke:var(--accent);stroke-width:2.6;"/>
+<path d="M99.4 91.8 L99.4 270.0" class="ln" style="stroke:var(--muted);stroke-width:1.5;stroke-dasharray:4 4;"/>
+<path d="M90.4 270.0 L90.4 261.0 L99.4 261.0" class="ln" style="stroke-width:1.3"/>
+<circle cx="99.4" cy="91.8" r="5.5" style="fill:var(--warm)"/>
+<circle cx="277.6" cy="270.0" r="5.5" style="fill:var(--warm)"/>
+<circle cx="40.0" cy="270.0" r="5.5" style="fill:var(--warm)"/>
+<text x="32" y="276" class="t t-b" text-anchor="end">C</text>
+<text x="287.6" y="276" class="t t-b">B</text>
+<text x="95.4" y="79.8" class="t t-b" text-anchor="middle">A</text>
+<text x="99.4" y="290" class="t t-b" text-anchor="middle">D</text>
+<text x="69.7" y="290" class="t t-s t-b t-m" text-anchor="middle">√2</text>
+<text x="188.5" y="290" class="t t-s t-b t-m" text-anchor="middle">3√2</text>
+<text x="158.8" y="312" class="t t-b" text-anchor="middle" style="fill:var(--accent);">a = 4√2</text>
+<text x="59.7" y="178.9" class="t t-b" text-anchor="end" style="fill:var(--accent);">b = 2√5</text>
+<text x="200.5" y="176.9" class="t t-b" text-anchor="start" style="fill:var(--accent);">c = 6</text>
+<text x="107.4" y="184.9" class="t t-s t-b t-m" text-anchor="start">h = 3√2</text>
+<path d="M70.0 270.0 A30 30 0 0 0 49.5 241.5" class="ln" style="stroke:var(--warm);stroke-width:1.8"/>
+<rect x="330" y="44" width="256" height="262" rx="10" class="caja"/>
+<text x="344" y="68" class="t t-b k-tra">Dos tramos y Pitágoras</text>
+<text x="344" y="92" class="t t-mono t-s">CD = b cos C</text>
+<text x="344" y="112" class="t t-mono t-s">h = b sen C</text>
+<text x="344" y="132" class="t t-mono t-s">DB = a − b cos C</text>
+<text x="344" y="160" class="t t-mono t-s">c² = h² + DB²</text>
+<text x="344" y="180" class="t t-mono" style="font-size:11px;">   = b² sen² C + a² − 2ab cos C</text>
+<text x="344" y="198" class="t t-mono" style="font-size:11px;">     + b² cos² C</text>
+<text x="344" y="222" class="t t-mono t-b">c² = a² + b² − 2ab cos C</text>
+<text x="344" y="252" class="t t-mono" style="font-size:11px;">Con números: 32 + 20 − 2·4√2·2√5</text>
+<text x="344" y="270" class="t t-mono" style="font-size:11px;">·(1/√10) = 52 − 16 = 36 = 6²</text>
+<text x="344" y="294" class="t t-s t-m">Si C = 90°, cos C = 0: Pitágoras</text>
+</svg></div><figcaption><b>La altura demuestra el teorema.</b> En el triángulo de referencia visto desde <span class="math">C</span>, la altura desde <span class="math">A</span> parte el lado <span class="math">a=4\sqrt2</span> en <span class="math">CD=\sqrt2</span> y <span class="math">DB=3\sqrt2</span>, y mide <span class="math">3\sqrt2</span>. Pitágoras en <span class="math">ABD</span> da <span class="math">c^2=18+18=36</span>, que es <span class="math">a^2+b^2-2ab\cos C=52-16</span>.</figcaption></figure><div class="prose"><p>Si <span class="math">C=90^\circ</span>, <span class="math">\cos C=0</span> y queda Pitágoras: el teorema del coseno es Pitágoras con un término de corrección que depende del ángulo. El laboratorio deja abrir el ángulo y ver cómo la corrección acorta o alarga <span class="math">c^2</span>.</p></div><div class="lab" id="03-lab-3"><div class="lab-title"><span class="tag">Laboratorio</span><h3>El teorema del coseno: abre el ángulo C de 0° a 180° y mira cómo el término −2ab·cos C corrige a Pitágoras, que es el caso de 90°</h3></div><p class="hint">Arrastra el vértice <span class="math">A</span> o mueve los deslizadores de <span class="math">C</span>, <span class="math">a</span> y <span class="math">b</span>. El triángulo gris punteado es el de ángulo recto con los mismos <span class="math">a</span> y <span class="math">b</span>. Debajo, tres barras comparan <span class="math">a^2+b^2</span>, el término <span class="math">-2ab\cos C</span> (verde si resta, naranja si suma) y <span class="math">c^2</span>. La lectura calcula <span class="math">c</span> con la fórmula y lo mide con las coordenadas. Los botones colocan el triángulo de referencia, <span class="math">C=90^\circ</span>, <span class="math">40^\circ</span> y <span class="math">140^\circ</span>.</p><div class="ctls">
+  <label class="ctl">Ángulo C, en grados <output id="g3c-ang-o"></output>
+    <input id="g3c-ang" type="range" min="0" max="180" step="0.1" value="90"></label>
+  <label class="ctl">Lado a = BC <output id="g3c-a-o"></output>
+    <input id="g3c-a" type="range" min="1" max="6" step="any" value="4"></label>
+  <label class="ctl">Lado b = CA <output id="g3c-b-o"></output>
+    <input id="g3c-b" type="range" min="1" max="6" step="any" value="3"></label>
+</div>
+<div class="btns"><button type="button" id="g3c-rec" class="primary">C = 90° (Pitágoras)</button><button type="button" id="g3c-ref">El triángulo de referencia (en C)</button><button type="button" id="g3c-agu">C = 40°</button><button type="button" id="g3c-obt">C = 140°</button></div>
+<canvas id="g3c-c1" role="img" aria-label="Triángulo con el vértice C en el origen, el lado a a lo largo del eje horizontal hasta B y el lado b hasta A, que forma el ángulo C con el eje. En gris punteado, el triángulo con ángulo recto en C y los mismos lados a y b, cuya hipotenusa es la de Pitágoras. A es un punto naranja que se arrastra."></canvas>
+<canvas id="g3c-c2" role="img" aria-label="Tres barras horizontales: la longitud a cuadrado más b cuadrado en azul, el término menos 2 a b coseno de C, verde si acorta y naranja si alarga, y el resultado c cuadrado en azul. Una línea punteada marca a cuadrado más b cuadrado."></canvas>
+<p class="hint">Arrastra el vértice A (punto naranja) o usa los deslizadores. El triángulo gris punteado es el de ángulo recto con los mismos a y b: su hipotenusa vale √(a² + b²). Fíjate en cuándo la barra verde acorta a c² y cuándo la naranja lo alarga.</p>
+<div class="legend"><span><i style="background:var(--accent)"></i>el triángulo ABC</span><span><i style="background:var(--muted)"></i>el triángulo con C = 90°</span><span><i style="background:var(--good)"></i>−2ab cos C &lt; 0: resta</span><span><i style="background:var(--warm)"></i>−2ab cos C &gt; 0: suma</span></div>
+<div class="readout texto" id="g3c-out" aria-live="polite"></div></div><div class="prose"><p>Ahora el producto escalar. Aplica el teorema del coseno al triángulo que forman dos vectores <span class="math">\vec u</span> y <span class="math">\vec v</span> con la cola en el mismo punto: sus lados miden <span class="math">\lVert\vec u\rVert</span>, <span class="math">\lVert\vec v\rVert</span> y <span class="math">\lVert\vec u-\vec v\rVert</span>, y el ángulo entre ellos es <span class="math">\theta</span>.</p></div><div class="enunciado enunciado-definicion" id="c03-escalar"><p class="enunciado-t"><b>Definición 3.10</b> <span class="nombre">(producto escalar)</span></p><p>El <b>producto escalar</b> (<i>dot product</i>) de <span class="math">\vec u=(u_1,u_2)</span> y <span class="math">\vec v=(v_1,v_2)</span> es el número</p><div class="math-display">\vec u\cdot\vec v=u_1v_1+u_2v_2.</div></div><div class="enunciado enunciado-proposicion" id="c03-escalar-coseno"><p class="enunciado-t"><b>Proposición 3.11</b> <span class="nombre">(el producto escalar y el ángulo)</span></p><p>Si <span class="math">\theta</span> es el ángulo entre <span class="math">\vec u</span> y <span class="math">\vec v</span>, entonces <span class="math">\vec u\cdot\vec v=\lVert\vec u\rVert\,\lVert\vec v\rVert\cos\theta</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c03-escalar-coseno">Proposición 3.11</a></summary><p>Por el teorema del coseno, <span class="math">\lVert\vec u-\vec v\rVert^2=\lVert\vec u\rVert^2+\lVert\vec v\rVert^2-2\lVert\vec u\rVert\lVert\vec v\rVert\cos\theta</span>. Por otra parte, en coordenadas,</p><div class="math-display">\lVert\vec u-\vec v\rVert^2=(u_1-v_1)^2+(u_2-v_2)^2=\lVert\vec u\rVert^2+\lVert\vec v\rVert^2-2(u_1v_1+u_2v_2).</div><p>Igualando las dos expresiones y cancelando, <span class="math">u_1v_1+u_2v_2=\lVert\vec u\rVert\lVert\vec v\rVert\cos\theta</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Una misma cantidad se calcula con coordenadas (sin ángulos) o con longitudes y ángulo (sin coordenadas). De ahí salen las propiedades. Es simétrico, lineal en cada factor y <span class="math">\vec u\cdot\vec u=\lVert\vec u\rVert^2</span>. El <b>ángulo entre dos vectores</b> no nulos es <span class="math">\cos\theta=\dfrac{\vec u\cdot\vec v}{\lVert\vec u\rVert\,\lVert\vec v\rVert}</span>. Como <span class="math">\lvert\cos\theta\rvert\le1</span>, se cumple la <b>desigualdad de Cauchy–Schwarz</b> (<i>Cauchy–Schwarz inequality</i>), <span class="math">\lvert\vec u\cdot\vec v\rvert\le\lVert\vec u\rVert\lVert\vec v\rVert</span>. Y dos vectores no nulos son perpendiculares si y solo si <span class="math">\vec u\cdot\vec v=0</span>: en particular <span class="math">(d_1,d_2)\cdot(-d_2,d_1)=0</span>, que es la perpendicularidad de la sección anterior.</p></div><figure class="fig fig-comparacion" id="03-diagrama-5"><div class="lienzo"><svg viewBox="0 0 600 270" role="img" aria-label="El signo del producto escalar. Tres planos con los vectores u igual a 3 coma 1 y otro vector v. Con v igual a 1 coma 2 el ángulo es de 45 grados, agudo, y u por v vale 5, positivo. Con v igual a menos 1 coma 3 el ángulo es recto y u por v vale 0. Con v igual a menos 2 coma 2 el ángulo mide unos 116,6 grados, obtuso, y u por v vale menos 4, negativo.">
+<defs><marker id="m03-d5-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker><marker id="m03-d5-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m03-d5-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker><marker id="m03-d5-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m03-d5-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-tra">EL SIGNO DEL PRODUCTO ESCALAR DICE SI EL ÁNGULO ES AGUDO, RECTO U OBTUSO</text>
+<path d="M25.0 150.0 L185.0 150.0" class="ln" style="stroke-width:1.0;stroke-opacity:0.7;"/>
+<path d="M85.0 162.0 L85.0 55.0" class="ln" style="stroke-width:1.0;stroke-opacity:0.7;"/>
+<path d="M85.0 150.0 L169.0 122.0" class="ln" style="stroke:var(--accent);stroke-width:2.6;" marker-end="url(#m03-d5-accent)"/>
+<path d="M85.0 150.0 L113.0 94.0" class="ln" style="stroke:var(--c-apl);stroke-width:2.6;" marker-end="url(#m03-d5-apl)"/>
+<text x="173" y="138" class="t t-b" text-anchor="start" style="fill:var(--accent);">u</text>
+<text x="121" y="90" class="t t-b" text-anchor="start" style="fill:var(--c-apl);">v</text>
+<path d="M105.9 143.0 A22 22 0 0 0 94.8 130.3" class="ln" style="stroke:var(--warm);stroke-width:1.6"/>
+<text x="91" y="176" class="t t-s t-b" text-anchor="start" style="fill:var(--warm);">45°</text>
+<text x="95" y="206" class="t t-b" text-anchor="middle" style="fill:var(--warm);">agudo</text>
+<text x="95" y="228" class="t t-mono" text-anchor="middle" style="font-size:11px;">u · v = 3·1 + 1·2 = 5</text>
+<text x="95" y="248" class="t t-s t-m" text-anchor="middle">positivo</text>
+<path d="M225.0 150.0 L385.0 150.0" class="ln" style="stroke-width:1.0;stroke-opacity:0.7;"/>
+<path d="M285.0 162.0 L285.0 55.0" class="ln" style="stroke-width:1.0;stroke-opacity:0.7;"/>
+<path d="M285.0 150.0 L369.0 122.0" class="ln" style="stroke:var(--accent);stroke-width:2.6;" marker-end="url(#m03-d5-accent)"/>
+<path d="M285.0 150.0 L257.0 66.0" class="ln" style="stroke:var(--c-apl);stroke-width:2.6;" marker-end="url(#m03-d5-apl)"/>
+<text x="373" y="138" class="t t-b" text-anchor="start" style="fill:var(--accent);">u</text>
+<text x="249" y="62" class="t t-b" text-anchor="end" style="fill:var(--c-apl);">v</text>
+<path d="M305.9 143.0 A22 22 0 0 0 278.0 129.1" class="ln" style="stroke:var(--warm);stroke-width:1.6"/>
+<text x="291" y="176" class="t t-s t-b" text-anchor="start" style="fill:var(--warm);">90°</text>
+<text x="295" y="206" class="t t-b" text-anchor="middle" style="fill:var(--warm);">recto</text>
+<text x="295" y="228" class="t t-mono" text-anchor="middle" style="font-size:11px;">u · v = 3·(−1) + 1·3 = 0</text>
+<text x="295" y="248" class="t t-s t-m" text-anchor="middle">cero</text>
+<path d="M425.0 150.0 L585.0 150.0" class="ln" style="stroke-width:1.0;stroke-opacity:0.7;"/>
+<path d="M485.0 162.0 L485.0 55.0" class="ln" style="stroke-width:1.0;stroke-opacity:0.7;"/>
+<path d="M485.0 150.0 L569.0 122.0" class="ln" style="stroke:var(--accent);stroke-width:2.6;" marker-end="url(#m03-d5-accent)"/>
+<path d="M485.0 150.0 L429.0 94.0" class="ln" style="stroke:var(--c-apl);stroke-width:2.6;" marker-end="url(#m03-d5-apl)"/>
+<text x="573" y="138" class="t t-b" text-anchor="start" style="fill:var(--accent);">u</text>
+<text x="421" y="90" class="t t-b" text-anchor="end" style="fill:var(--c-apl);">v</text>
+<path d="M505.9 143.0 A22 22 0 0 0 469.4 134.4" class="ln" style="stroke:var(--warm);stroke-width:1.6"/>
+<text x="491" y="176" class="t t-s t-b" text-anchor="start" style="fill:var(--warm);">116,6°</text>
+<text x="495" y="206" class="t t-b" text-anchor="middle" style="fill:var(--warm);">obtuso</text>
+<text x="495" y="228" class="t t-mono" text-anchor="middle" style="font-size:11px;">u · v = 3·(−2) + 1·2 = −4</text>
+<text x="495" y="248" class="t t-s t-m" text-anchor="middle">negativo</text>
+</svg></div><figcaption><b>El signo del producto escalar.</b> Con <span class="math">\vec u=(3,1)</span> fijo: con <span class="math">\vec v=(1,2)</span> el ángulo es de <span class="math">45^\circ</span> y <span class="math">\vec u\cdot\vec v=5&gt;0</span>; con <span class="math">\vec v=(-1,3)</span> es recto y vale <span class="math">0</span>; con <span class="math">\vec v=(-2,2)</span> el ángulo es de unos <span class="math">116{,}6^\circ</span> y vale <span class="math">-4&lt;0</span>.</figcaption></figure><div class="enunciado enunciado-ejemplo" id="c03-ej-angulos"><p class="enunciado-t"><b>Ejemplo 3.12</b> <span class="nombre">(los ángulos del triángulo de referencia)</span></p><p>En <span class="math">A</span>: <span class="math">\overrightarrow{AB}\cdot\overrightarrow{AC}=6\cdot2+0\cdot4=12</span>, con normas <span class="math">6</span> y <span class="math">2\sqrt5</span>, así que <span class="math">\cos A=\tfrac{12}{12\sqrt5}=\tfrac1{\sqrt5}</span> y <span class="math">A\approx1{,}107</span> rad (<span class="math">63{,}4^\circ</span>). En <span class="math">B</span>: <span class="math">\overrightarrow{BA}\cdot\overrightarrow{BC}=24</span>, con normas <span class="math">6</span> y <span class="math">4\sqrt2</span>, luego <span class="math">\cos B=\tfrac1{\sqrt2}</span> y <span class="math">B=\tfrac\pi4</span>. En <span class="math">C</span>: <span class="math">\overrightarrow{CA}\cdot\overrightarrow{CB}=8</span>, con normas <span class="math">2\sqrt5</span> y <span class="math">4\sqrt2</span>, luego <span class="math">\cos C=\tfrac1{\sqrt{10}}</span> y <span class="math">C\approx1{,}249</span> rad (<span class="math">71{,}6^\circ</span>). Suman <span class="math">63{,}4+45+71{,}6=180^\circ</span>, como debe ser.</p></div><div class="prose"><p>Con el producto escalar, la concurrencia de las alturas (<a class="ref" href="01-punto-recta-plano.html#c01-ortocentro">Teorema 1.20</a>) se demuestra en tres líneas.</p></div><div class="enunciado enunciado-teorema" id="c03-alturas"><p class="enunciado-t"><b>Teorema 3.13</b> <span class="nombre">(las alturas concurren)</span></p><p>Las tres alturas de un triángulo se cortan en un punto, el <b>ortocentro</b> <span class="math">H</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c03-alturas">Teorema 3.13</a></summary><p>Idea: dos alturas siempre se cortan; hay que ver que la tercera pasa por ese punto. Sea <span class="math">H</span> el corte de las alturas desde <span class="math">A</span> y desde <span class="math">B</span>, y escribamos <span class="math">\vec a=A-H</span>, <span class="math">\vec b=B-H</span>, <span class="math">\vec c=C-H</span>. Que <span class="math">H</span> esté en la altura desde <span class="math">A</span> significa <span class="math">\vec a\cdot(\vec c-\vec b)=0</span>, es decir, <span class="math">\vec a\cdot\vec c=\vec a\cdot\vec b</span>. Que esté en la altura desde <span class="math">B</span> significa <span class="math">\vec b\cdot(\vec c-\vec a)=0</span>, es decir, <span class="math">\vec b\cdot\vec c=\vec a\cdot\vec b</span>. Entonces <span class="math">\vec c\cdot\vec a=\vec c\cdot\vec b</span>, o sea <span class="math">\vec c\cdot(\vec a-\vec b)=0</span>: <span class="math">(H-C)\perp(B-A)</span>, y <span class="math">H</span> está también en la altura desde <span class="math">C</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>En el triángulo de referencia, con <span class="math">H=(2,2)</span>: <span class="math">(H-A)\cdot(C-B)=(2,2)\cdot(-4,4)=0</span>, <span class="math">(H-B)\cdot(C-A)=(-4,2)\cdot(2,4)=0</span> y <span class="math">(H-C)\cdot(B-A)=(0,-2)\cdot(6,0)=0</span>.</p></div><figure class="fig fig-comparacion" id="03-diagrama-6"><div class="lienzo"><svg viewBox="0 0 600 330" role="img" aria-label="El triángulo de referencia con las alturas y las medianas. A la izquierda, las tres alturas de ABC, con A en 0 coma 0, B en 6 coma 0 y C en 2 coma 4: desde A cae sobre BC en 3 coma 3, desde B cae sobre AC en 1,2 coma 2,4 y desde C cae en 2 coma 0. Las tres se cortan en el ortocentro H igual a 2 coma 2. A la derecha, las tres medianas, desde cada vértice al punto medio del lado opuesto: los puntos medios son 4 coma 2, 1 coma 2 y 3 coma 0. Las tres se cortan en el baricentro G igual a 8 tercios coma 4 tercios.">
+<defs><marker id="m03-d6-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker><marker id="m03-d6-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m03-d6-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker><marker id="m03-d6-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m03-d6-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-tra">LAS ALTURAS SE CORTAN EN H Y LAS MEDIANAS EN G</text>
+<path d="M36.0 262.0 L276.0 262.0 L116.0 102.0 Z" style="fill:var(--accent);fill-opacity:0.1;stroke:var(--accent);stroke-width:2.6;"/>
+<path d="M36.0 262.0 L156.0 142.0" class="ln" style="stroke:var(--muted);stroke-width:1.6;stroke-dasharray:5 4;"/>
+<path d="M276.0 262.0 L84.0 166.0" class="ln" style="stroke:var(--muted);stroke-width:1.6;stroke-dasharray:5 4;"/>
+<path d="M116.0 102.0 L116.0 262.0" class="ln" style="stroke:var(--muted);stroke-width:1.6;stroke-dasharray:5 4;"/>
+<circle cx="116.0" cy="182.0" r="6.5" style="fill:var(--good)"/>
+<text x="126" y="180" class="t t-b" text-anchor="start" style="fill:var(--good);">H</text>
+<circle cx="156.0" cy="142.0" r="3.2" style="fill:var(--muted)"/>
+<circle cx="84.0" cy="166.0" r="3.2" style="fill:var(--muted)"/>
+<circle cx="116.0" cy="262.0" r="3.2" style="fill:var(--muted)"/>
+<text x="30" y="280" class="t t-b" text-anchor="end">A</text>
+<text x="284" y="280" class="t t-b" text-anchor="start">B</text>
+<text x="110" y="92" class="t t-b" text-anchor="end">C</text>
+<text x="146" y="306" class="t t-b" text-anchor="middle">Alturas: H = (2, 2)</text>
+<path d="M330.0 262.0 L570.0 262.0 L410.0 102.0 Z" style="fill:var(--accent);fill-opacity:0.1;stroke:var(--accent);stroke-width:2.6;"/>
+<path d="M330.0 262.0 L490.0 182.0" class="ln" style="stroke:var(--muted);stroke-width:1.6;stroke-dasharray:5 4;"/>
+<path d="M570.0 262.0 L370.0 182.0" class="ln" style="stroke:var(--muted);stroke-width:1.6;stroke-dasharray:5 4;"/>
+<path d="M410.0 102.0 L450.0 262.0" class="ln" style="stroke:var(--muted);stroke-width:1.6;stroke-dasharray:5 4;"/>
+<circle cx="436.7" cy="208.7" r="6.5" style="fill:var(--good)"/>
+<text x="446.7" y="222.7" class="t t-b" text-anchor="start" style="fill:var(--good);">G</text>
+<circle cx="490.0" cy="182.0" r="3.6" style="fill:var(--c-apl)"/>
+<circle cx="370.0" cy="182.0" r="3.6" style="fill:var(--c-apl)"/>
+<circle cx="450.0" cy="262.0" r="3.6" style="fill:var(--c-apl)"/>
+<text x="324" y="280" class="t t-b" text-anchor="end">A</text>
+<text x="578" y="280" class="t t-b" text-anchor="start">B</text>
+<text x="404" y="92" class="t t-b" text-anchor="end">C</text>
+<text x="440" y="306" class="t t-b" text-anchor="middle">Medianas: G = (8/3, 4/3)</text>
+</svg></div><figcaption><b>Dos concurrencias, dos cálculos.</b> A la izquierda, las alturas del triángulo de referencia, con sus pies en <span class="math">(3,3)</span>, <span class="math">(1{,}2;\ 2{,}4)</span> y <span class="math">(2,0)</span>, que se cortan en <span class="math">H=(2,2)</span>. A la derecha, las medianas, hacia los puntos medios <span class="math">(4,2)</span>, <span class="math">(1,2)</span> y <span class="math">(3,0)</span>, que se cortan en <span class="math">G=(\tfrac83,\tfrac43)</span>.</figcaption></figure></section>
+<section><h2>Proyección ortogonal y descomposición de un vector</h2><div class="prose"><p>Si la luz del sol cae perpendicular a una recta, la sombra de una barra sobre ella es su proyección. Interesa saber cuánto de un vector <span class="math">\vec u</span> va «en la dirección» de otro <span class="math">\vec v</span> y cuánto va de lado.</p></div><div class="enunciado enunciado-definicion" id="c03-proyeccion"><p class="enunciado-t"><b>Definición 3.14</b> <span class="nombre">(proyección ortogonal)</span></p><p>La <b>proyección ortogonal</b> (<i>orthogonal projection</i>) de <span class="math">\vec u</span> sobre <span class="math">\vec v\neq\vec0</span> es</p><div class="math-display">\operatorname{proy}_{\vec v}\vec u=\frac{\vec u\cdot\vec v}{\vec v\cdot\vec v}\,\vec v.</div><p>El número <span class="math">\dfrac{\vec u\cdot\vec v}{\lVert\vec v\rVert}</span> es la <b>componente escalar</b> (<i>scalar component</i>): la longitud con signo de la sombra.</p></div><div class="enunciado enunciado-proposicion" id="c03-descomposicion"><p class="enunciado-t"><b>Proposición 3.15</b> <span class="nombre">(descomposición en la dirección de otro vector)</span></p><p>Todo vector <span class="math">\vec u</span> se escribe, de una sola manera, como <span class="math">\vec u=\vec p+\vec o</span> con <span class="math">\vec p</span> paralelo a <span class="math">\vec v</span> y <span class="math">\vec o</span> perpendicular a <span class="math">\vec v</span>; además, <span class="math">\vec p=\operatorname{proy}_{\vec v}\vec u</span> y <span class="math">\lVert\vec u\rVert^2=\lVert\vec p\rVert^2+\lVert\vec o\rVert^2</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c03-descomposicion">Proposición 3.15</a></summary><p>Idea: pedir que <span class="math">\vec u-\lambda\vec v</span> sea perpendicular a <span class="math">\vec v</span> y despejar <span class="math">\lambda</span>. Imponer <span class="math">(\vec u-\lambda\vec v)\cdot\vec v=0</span> da <span class="math">\vec u\cdot\vec v=\lambda\,\vec v\cdot\vec v</span>, y hay un solo <span class="math">\lambda=\tfrac{\vec u\cdot\vec v}{\vec v\cdot\vec v}</span>. Con <span class="math">\vec p=\lambda\vec v</span> y <span class="math">\vec o=\vec u-\vec p</span> se tiene la descomposición. Como <span class="math">\vec p\cdot\vec o=0</span>, al desarrollar <span class="math">\lVert\vec p+\vec o\rVert^2</span> el término cruzado desaparece y queda Pitágoras. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Dos consecuencias: <span class="math">\lVert\operatorname{proy}_{\vec v}\vec u\rVert=\lVert\vec u\rVert\lvert\cos\theta\rvert</span>, y la proyección apunta contra <span class="math">\vec v</span> si el ángulo es obtuso. Si <span class="math">\vec v</span> ya tiene norma 1, la proyección es <span class="math">(\vec u\cdot\vec v)\,\vec v</span>.</p></div><div class="enunciado enunciado-ejemplo" id="c03-ej-proy"><p class="enunciado-t"><b>Ejemplo 3.16</b> <span class="nombre">(el pie de la altura desde B)</span></p><p>Se proyecta <span class="math">\vec u=\overrightarrow{AB}=(6,0)</span> sobre <span class="math">\vec v=\overrightarrow{AC}=(2,4)</span>. Como <span class="math">\vec u\cdot\vec v=12</span> y <span class="math">\vec v\cdot\vec v=20</span>, <span class="math">\operatorname{proy}=\tfrac{12}{20}(2,4)=(1{,}2;\ 2{,}4)</span> y la componente ortogonal es <span class="math">\vec o=(6,0)-(1{,}2;\ 2{,}4)=(4{,}8;\ -2{,}4)</span>. Se comprueba <span class="math">\vec o\cdot\vec v=9{,}6-9{,}6=0</span>. El punto <span class="math">(1{,}2;\ 2{,}4)</span> es el pie de la altura desde <span class="math">B</span> sobre <span class="math">AC</span>, y <span class="math">\lVert\vec o\rVert=12/\sqrt5\approx5{,}37</span> es esa altura.</p></div><figure class="fig fig-esquema" id="03-diagrama-7"><div class="lienzo"><svg viewBox="0 0 600 350" role="img" aria-label="Proyección ortogonal y componente ortogonal. Con A en el origen, el vector u igual a AB, que es 6 coma 0, se proyecta sobre v igual a AC, que es 2 coma 4. La proyección es 1,2 coma 2,4, un vector sobre la recta AC, y lo que sobra, u menos la proyección, vale 4,8 coma menos 2,4 y es perpendicular a v. El punto 1,2 coma 2,4 es el pie de la altura desde B. A la derecha, la cuenta: u por v vale 12, la norma de v al cuadrado vale 20 y el factor es 3 quintos.">
+<defs><marker id="m03-d7-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker><marker id="m03-d7-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m03-d7-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker><marker id="m03-d7-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m03-d7-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-tra">PROYECTAR AB SOBRE LA DIRECCIÓN DE AC</text>
+<path d="M44.0 300.0 L304.0 300.0" class="ln" style="stroke-width:1.1;"/>
+<path d="M44.0 348.0 L44.0 92.0" class="ln" style="stroke-width:1.1;"/>
+<path d="M84.0 297.0 L84.0 303.0" class="ln"/>
+<text x="84" y="317" class="t t-s t-mono t-m" text-anchor="middle">1</text>
+<path d="M124.0 297.0 L124.0 303.0" class="ln"/>
+<text x="124" y="317" class="t t-s t-mono t-m" text-anchor="middle">2</text>
+<path d="M164.0 297.0 L164.0 303.0" class="ln"/>
+<text x="164" y="317" class="t t-s t-mono t-m" text-anchor="middle">3</text>
+<path d="M204.0 297.0 L204.0 303.0" class="ln"/>
+<text x="204" y="317" class="t t-s t-mono t-m" text-anchor="middle">4</text>
+<path d="M244.0 297.0 L244.0 303.0" class="ln"/>
+<text x="244" y="317" class="t t-s t-mono t-m" text-anchor="middle">5</text>
+<path d="M284.0 297.0 L284.0 303.0" class="ln"/>
+<text x="284" y="317" class="t t-s t-mono t-m" text-anchor="middle">6</text>
+<path d="M41.0 260.0 L47.0 260.0" class="ln"/>
+<text x="36" y="264" class="t t-s t-mono t-m" text-anchor="end">1</text>
+<path d="M41.0 220.0 L47.0 220.0" class="ln"/>
+<text x="36" y="224" class="t t-s t-mono t-m" text-anchor="end">2</text>
+<path d="M41.0 180.0 L47.0 180.0" class="ln"/>
+<text x="36" y="184" class="t t-s t-mono t-m" text-anchor="end">3</text>
+<path d="M41.0 140.0 L47.0 140.0" class="ln"/>
+<text x="36" y="144" class="t t-s t-mono t-m" text-anchor="end">4</text>
+<text x="308" y="304" class="t t-b" text-anchor="start">x</text>
+<text x="52" y="96" class="t t-b" text-anchor="start">y</text>
+<path d="M28.0 332.0 L140.0 108.0" class="ln" style="stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 4"/>
+<path d="M284.0 300.0 L92.0 204.0" class="ln" style="stroke:var(--muted);stroke-width:1.8;stroke-dasharray:5 4;"/>
+<path d="M44.0 300.0 L284.0 300.0" class="ln" style="stroke:var(--accent);stroke-width:2.6;" marker-end="url(#m03-d7-accent)"/>
+<path d="M44.0 300.0 L124.0 140.0" class="ln" style="stroke:var(--c-apl);stroke-width:2.6;" marker-end="url(#m03-d7-apl)"/>
+<path d="M44.0 300.0 L92.0 204.0" class="ln" style="stroke:var(--good);stroke-width:4.2;" marker-end="url(#m03-d7-good)"/>
+<circle cx="92.0" cy="204.0" r="5" style="fill:var(--good)"/>
+<text x="164" y="334" class="t t-b" text-anchor="middle" style="fill:var(--accent);">u = AB</text>
+<text x="134" y="138" class="t t-b" text-anchor="start" style="fill:var(--c-apl);">v = AC</text>
+<text x="82" y="208" class="t t-b" text-anchor="end" style="fill:var(--good);">proy</text>
+<text x="208" y="256" class="t t-s t-b t-m" text-anchor="start">u − proy</text>
+<path d="M100.0 208.0 L104.1 200.0 L96.0 196.0" class="ln" style="stroke-width:1.3"/>
+<rect x="330" y="44" width="256" height="292" rx="10" class="caja"/>
+<text x="344" y="68" class="t t-b k-tra">La cuenta</text>
+<text x="344" y="92" class="t t-mono" style="font-size:12px;">u · v = 6·2 + 0·4 = 12</text>
+<text x="344" y="112" class="t t-mono" style="font-size:12px;">‖v‖² = 2² + 4² = 20</text>
+<text x="344" y="140" class="t t-mono" style="font-size:12px;">proy = (u·v / ‖v‖²) v</text>
+<text x="344" y="160" class="t t-mono" style="font-size:12px;">     = (12/20)(2, 4)</text>
+<text x="344" y="180" class="t t-mono t-b" style="font-size:12px;">     = (1,2; 2,4)</text>
+<text x="344" y="208" class="t t-mono" style="font-size:12px;">u − proy = (4,8; −2,4)</text>
+<text x="344" y="230" class="t t-mono" style="font-size:12px;">(u − proy) · v = 9,6 − 9,6 = 0</text>
+<text x="344" y="262" class="t t-s t-m">El pie (1,2; 2,4) es el punto de AC</text>
+<text x="344" y="280" class="t t-s t-m">más cercano a B: ahí cae la</text>
+<text x="344" y="298" class="t t-s t-m">altura desde B.</text>
+<text x="344" y="322" class="t t-mono t-b" style="font-size:12px;">‖u − proy‖ = 12/√5 ≈ 5,37</text>
+</svg></div><figcaption><b>Proyección de <span class="math">\overrightarrow{AB}</span> sobre <span class="math">\overrightarrow{AC}</span>.</b> El vector verde es la sombra de <span class="math">\overrightarrow{AB}</span> en la dirección de <span class="math">AC</span>, y el segmento punteado, perpendicular a <span class="math">AC</span>, es lo que sobra. Su punta, <span class="math">(1{,}2;\ 2{,}4)</span>, es el pie de la altura desde <span class="math">B</span>.</figcaption></figure><div class="lab" id="03-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Proyección: arrastra dos vectores y mira la proyección de uno sobre el otro y su componente ortogonal, con el producto escalar al lado</h3></div><p class="hint">Arrastra la punta de <span class="math">\vec u</span> (azul) o la de <span class="math">\vec v</span> (rosa), o usa los deslizadores. El vector verde es la proyección de <span class="math">\vec u</span> sobre <span class="math">\vec v</span> y el segmento gris punteado es la componente ortogonal. La lectura da <span class="math">\vec u\cdot\vec v</span> con las dos fórmulas, el ángulo, la proyección, y comprueba <span class="math">\vec o\cdot\vec v=0</span> y Pitágoras. Los botones colocan casos típicos: perpendiculares, paralelos y obtuso.</p><div class="ctls">
+  <label class="ctl">u₁ <output id="g3a-u1-o"></output>
+    <input id="g3a-u1" type="range" min="-7" max="7" step="0.1" value="6"></label>
+  <label class="ctl">u₂ <output id="g3a-u2-o"></output>
+    <input id="g3a-u2" type="range" min="-5.5" max="5.5" step="0.1" value="0"></label>
+  <label class="ctl">v₁ <output id="g3a-v1-o"></output>
+    <input id="g3a-v1" type="range" min="-7" max="7" step="0.1" value="2"></label>
+  <label class="ctl">v₂ <output id="g3a-v2-o"></output>
+    <input id="g3a-v2" type="range" min="-5.5" max="5.5" step="0.1" value="4"></label>
+</div>
+<div class="btns"><button type="button" id="g3a-tri" class="primary">AB sobre AC (el triángulo)</button><button type="button" id="g3a-perp">Perpendiculares</button><button type="button" id="g3a-par">Paralelos</button><button type="button" id="g3a-opu">Ángulo obtuso</button></div>
+<canvas id="g3a-c" role="img" aria-label="Plano con dos vectores desde el origen: u en azul y v en rosa. La proyección de u sobre la dirección de v es un vector verde sobre la recta de v, y un segmento punteado gris, perpendicular a v, une la punta de la proyección con la punta de u. Las puntas de u y de v son puntos naranja que se arrastran."></canvas>
+<p class="hint">Arrastra la punta de u o la de v (los puntos naranja), o usa los deslizadores. Prueba que u y v formen un ángulo recto: la proyección desaparece. Con un ángulo obtuso, la proyección apunta al lado contrario de v.</p>
+<div class="legend"><span><i style="background:var(--accent)"></i>u</span><span><i style="background:var(--c-apl)"></i>v</span><span><i style="background:var(--good)"></i>proyección de u sobre v</span><span><i style="background:var(--muted)"></i>componente ortogonal u − proy</span></div>
+<div class="readout texto" id="g3a-out" aria-live="polite"></div></div></section>
+<section><h2>Distancia de un punto a una recta y la forma normal</h2><div class="prose"><p>La distancia de un punto a una recta es la del camino más corto, y ese camino es perpendicular a la recta: cualquier otro punto <span class="math">R</span> de la recta forma con el pie <span class="math">F</span> y con <span class="math">P</span> un triángulo rectángulo con hipotenusa <span class="math">PR</span>, mayor que el cateto <span class="math">PF</span>.</p></div><div class="enunciado enunciado-teorema" id="c03-dist-recta"><p class="enunciado-t"><b>Teorema 3.17</b> <span class="nombre">(distancia de un punto a una recta)</span></p><p>La distancia del punto <span class="math">P=(x_0,y_0)</span> a la recta <span class="math">r:\ ax+by+c=0</span> es</p><div class="math-display">d(P,r)=\frac{\lvert ax_0+by_0+c\rvert}{\sqrt{a^2+b^2}}.</div></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c03-dist-recta">Teorema 3.17</a></summary><p>Idea: la distancia es la longitud de la proyección de un segmento <span class="math">QP</span>, con <span class="math">Q</span> en la recta, sobre la normal. Sea <span class="math">Q=(q_1,q_2)</span> un punto de <span class="math">r</span>, de modo que <span class="math">aq_1+bq_2=-c</span>. El vector <span class="math">\vec n=(a,b)</span> es perpendicular a <span class="math">r</span>, y la distancia es la longitud de la proyección de <span class="math">\overrightarrow{QP}</span> sobre <span class="math">\vec n</span>:</p><div class="math-display">d=\frac{\lvert\overrightarrow{QP}\cdot\vec n\rvert}{\lVert\vec n\rVert}=\frac{\lvert a(x_0-q_1)+b(y_0-q_2)\rvert}{\sqrt{a^2+b^2}}=\frac{\lvert ax_0+by_0+c\rvert}{\sqrt{a^2+b^2}}.\ \blacksquare</div><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Si se divide la ecuación entre <span class="math">\sqrt{a^2+b^2}</span>, queda la <b>forma normal</b> (<i>Hesse normal form</i>), donde <span class="math">\vec n</span> tiene norma <span class="math">1</span> y el denominador desaparece: evaluar <span class="math">P</span> en ella da directamente la distancia, y con signo (positivo de un lado de la recta, negativo del otro). Con dos rectas paralelas <span class="math">ax+by+c_1=0</span> y <span class="math">ax+by+c_2=0</span>, la distancia entre ellas es <span class="math">\lvert c_1-c_2\rvert/\sqrt{a^2+b^2}</span>.</p></div><div class="enunciado enunciado-ejemplo" id="c03-ej-dist"><p class="enunciado-t"><b>Ejemplo 3.18</b> <span class="nombre">(dos alturas del triángulo de referencia)</span></p><p>La distancia de <span class="math">A=(0,0)</span> a la recta <span class="math">BC:\ x+y-6=0</span> es <span class="math">\tfrac{\lvert-6\rvert}{\sqrt2}=3\sqrt2\approx4{,}24</span>, con pie en <span class="math">(3,3)</span>. La de <span class="math">B</span> a <span class="math">AC:\ 2x-y=0</span> es <span class="math">\tfrac{\lvert12\rvert}{\sqrt5}\approx5{,}37</span>, como en el ejemplo de la proyección. Con la base y la altura, el área es <span class="math">\tfrac12\cdot AC\cdot\tfrac{12}{\sqrt5}=\tfrac12\cdot2\sqrt5\cdot\tfrac{12}{\sqrt5}=12</span>.</p></div><figure class="fig fig-flujo" id="03-diagrama-8"><div class="lienzo"><svg viewBox="0 0 600 380" role="img" aria-label="Distancia de un punto a una recta. El punto A en el origen y la recta BC de ecuación x más y menos 6 igual a 0. La perpendicular desde A a la recta cae en el pie F igual a 3 coma 3 y mide 3 raíz de 2, unos 4,24, con el vector normal unitario de la recta señalado. A la derecha, los cinco pasos de la forma normal: escribir la ecuación, calcular la norma del vector normal, evaluar el lado izquierdo en el punto, dividir el valor absoluto entre la norma y, si se quiere, hallar el pie.">
+<defs><marker id="m03-d8-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker><marker id="m03-d8-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m03-d8-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker><marker id="m03-d8-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m03-d8-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-tra">DISTANCIA DE A = (0, 0) A LA RECTA BC</text>
+<path d="M44.0 320.0 L288.8 320.0" class="ln" style="stroke-width:1.1;"/>
+<path d="M44.0 370.4 L44.0 82.4" class="ln" style="stroke-width:1.1;"/>
+<path d="M80.0 317.0 L80.0 323.0" class="ln"/>
+<text x="80" y="337" class="t t-s t-mono t-m" text-anchor="middle">1</text>
+<path d="M116.0 317.0 L116.0 323.0" class="ln"/>
+<text x="116" y="337" class="t t-s t-mono t-m" text-anchor="middle">2</text>
+<path d="M152.0 317.0 L152.0 323.0" class="ln"/>
+<text x="152" y="337" class="t t-s t-mono t-m" text-anchor="middle">3</text>
+<path d="M188.0 317.0 L188.0 323.0" class="ln"/>
+<text x="188" y="337" class="t t-s t-mono t-m" text-anchor="middle">4</text>
+<path d="M224.0 317.0 L224.0 323.0" class="ln"/>
+<text x="224" y="337" class="t t-s t-mono t-m" text-anchor="middle">5</text>
+<path d="M260.0 317.0 L260.0 323.0" class="ln"/>
+<text x="260" y="337" class="t t-s t-mono t-m" text-anchor="middle">6</text>
+<path d="M41.0 284.0 L47.0 284.0" class="ln"/>
+<text x="36" y="288" class="t t-s t-mono t-m" text-anchor="end">1</text>
+<path d="M41.0 248.0 L47.0 248.0" class="ln"/>
+<text x="36" y="252" class="t t-s t-mono t-m" text-anchor="end">2</text>
+<path d="M41.0 212.0 L47.0 212.0" class="ln"/>
+<text x="36" y="216" class="t t-s t-mono t-m" text-anchor="end">3</text>
+<path d="M41.0 176.0 L47.0 176.0" class="ln"/>
+<text x="36" y="180" class="t t-s t-mono t-m" text-anchor="end">4</text>
+<path d="M41.0 140.0 L47.0 140.0" class="ln"/>
+<text x="36" y="144" class="t t-s t-mono t-m" text-anchor="end">5</text>
+<path d="M41.0 104.0 L47.0 104.0" class="ln"/>
+<text x="36" y="108" class="t t-s t-mono t-m" text-anchor="end">6</text>
+<text x="292.8" y="324" class="t t-b" text-anchor="start">x</text>
+<text x="52" y="86.4" class="t t-b" text-anchor="start">y</text>
+<path d="M288.8 348.8 L54.8 114.8" class="ln" style="stroke:var(--accent);stroke-width:2.6"/>
+<path d="M44.0 320.0 L152.0 212.0" class="ln" style="stroke:var(--warm);stroke-width:2.4;stroke-dasharray:6 4;"/>
+<path d="M152.0 212.0 L187.6 176.4" class="ln" style="stroke:var(--good);stroke-width:3;" marker-end="url(#m03-d8-good)"/>
+<path d="M144.9 219.1 L137.9 212.0 L144.9 204.9" class="ln" style="stroke-width:1.3"/>
+<circle cx="44.0" cy="320.0" r="6.5" style="fill:var(--warm)"/>
+<circle cx="152.0" cy="212.0" r="5.5" style="fill:var(--good)"/>
+<text x="36" y="338" class="t t-b" text-anchor="end">A</text>
+<text x="132" y="216" class="t t-s t-b" text-anchor="end" style="fill:var(--good);">F = (3, 3)</text>
+<text x="106" y="284" class="t t-b" text-anchor="start" style="fill:var(--warm);">d = 3√2</text>
+<text x="193.6" y="168.4" class="t t-b" text-anchor="start" style="fill:var(--good);">n̂</text>
+<text x="268" y="312" class="t t-b" text-anchor="start">B</text>
+<text x="126" y="168" class="t t-b" text-anchor="start">C</text>
+<circle cx="260.0" cy="320.0" r="4.5" style="fill:var(--muted)"/>
+<circle cx="116.0" cy="176.0" r="4.5" style="fill:var(--muted)"/>
+<rect x="330" y="44" width="256" height="316" rx="10" class="caja"/>
+<text x="344" y="70" class="t t-b k-tra">1  Escribir</text>
+<text x="344" y="92" class="t t-mono" style="font-size:12px;">x + y − 6 = 0,  n = (1, 1)</text>
+<text x="344" y="124" class="t t-b k-tra">2  Norma de n</text>
+<text x="344" y="146" class="t t-mono" style="font-size:12px;">‖n‖ = √(1² + 1²) = √2</text>
+<text x="344" y="178" class="t t-b k-tra">3  Evaluar en A</text>
+<text x="344" y="200" class="t t-mono" style="font-size:12px;">1·0 + 1·0 − 6 = −6</text>
+<text x="344" y="232" class="t t-b k-tra">4  Dividir</text>
+<text x="344" y="254" class="t t-mono" style="font-size:12px;">d = |−6| / √2 = 3√2 ≈ 4,24</text>
+<text x="344" y="286" class="t t-b k-tra">5  El pie (opcional)</text>
+<text x="344" y="308" class="t t-mono" style="font-size:12px;">F = A − (−6/2)(1, 1) = (3, 3)</text>
+<text x="344" y="345" class="t t-s t-m">El −6 dice: A está del lado x + y &lt; 6.</text>
+</svg></div><figcaption><b>Los pasos de la forma normal con <span class="math">A</span> y la recta <span class="math">BC</span>.</b> Escribir la ecuación y su normal, calcular <span class="math">\lVert\vec n\rVert</span>, evaluar en el punto, dividir el valor absoluto entre la norma y, si se quiere, hallar el pie <span class="math">F=P-\tfrac{f}{\lVert\vec n\rVert^2}\vec n</span>. El signo del valor evaluado dice de qué lado de la recta está el punto.</figcaption></figure><div class="lab" id="03-lab-4"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Distancia de un punto a una recta: mueve el punto y la recta, y la calculadora muestra los pasos de la forma normal hasta |ax₀ + by₀ + c|/√(a² + b²)</h3></div><p class="hint">Arrastra el punto naranja o la recta, o cambia <span class="math">a</span>, <span class="math">b</span>, <span class="math">c</span>, <span class="math">x_0</span> e <span class="math">y_0</span> con los deslizadores. El segmento rosa es la perpendicular, que termina en el pie <span class="math">F</span> (verde). Debajo, la calculadora escribe los cinco pasos con tus números: la ecuación y su normal, <span class="math">\lVert\vec n\rVert</span>, el valor de <span class="math">ax_0+by_0+c</span> con su signo, la división y la comprobación con el pie. Los botones cargan los casos del triángulo.</p><div class="ctls">
+  <label class="ctl">a (de ax + by + c = 0) <output id="g3d-a-o"></output>
+    <input id="g3d-a" type="range" min="-5" max="5" step="0.1" value="1"></label>
+  <label class="ctl">b <output id="g3d-b-o"></output>
+    <input id="g3d-b" type="range" min="-5" max="5" step="0.1" value="1"></label>
+  <label class="ctl">c <output id="g3d-c-o"></output>
+    <input id="g3d-c" type="range" min="-12" max="12" step="0.1" value="-6"></label>
+  <label class="ctl">x₀ del punto <output id="g3d-x-o"></output>
+    <input id="g3d-x" type="range" min="-7" max="7" step="0.1" value="0"></label>
+  <label class="ctl">y₀ del punto <output id="g3d-y-o"></output>
+    <input id="g3d-y" type="range" min="-5.5" max="5.5" step="0.1" value="0"></label>
+</div>
+<div class="btns"><button type="button" id="g3d-bc" class="primary">A a la recta BC</button><button type="button" id="g3d-ac">B a la recta AC</button><button type="button" id="g3d-sobre">Punto sobre la recta</button></div>
+<canvas id="g3d-cv" role="img" aria-label="Plano con una recta azul, un punto naranja P y el segmento rosa perpendicular desde P hasta la recta, que termina en el pie F, un punto verde. Una flecha verde corta sale de F en la dirección del vector normal de la recta."></canvas>
+<p class="hint">Arrastra el punto naranja, o arrastra la recta misma para desplazarla en paralelo. Los deslizadores cambian a, b y c. La calculadora de abajo repite, con tus números, los pasos de la forma normal.</p>
+<div class="legend"><span><i style="background:var(--accent)"></i>la recta ax + by + c = 0</span><span><i style="background:var(--warm)"></i>el punto P</span><span><i style="background:var(--c-apl)"></i>la distancia PF</span><span><i style="background:var(--good)"></i>el pie F y la normal unitaria</span></div>
+<div class="readout texto" id="g3d-out" aria-live="polite"></div></div><div class="practica"><div class="practica-title"><span class="tag">En la terminal</span><h3>Cien puntos y una recta: dos fórmulas para la misma distancia</h3></div><p>Vas a calcular con NumPy (la biblioteca de Python para cálculo numérico con arreglos de números) la distancia de cien puntos al azar a la recta <span class="math">3x+4y-12=0</span> de dos maneras, con la forma normal y con la proyección ortogonal, a ver qué pasa si no se normaliza el vector normal, y a dibujarlos con matplotlib. Necesitas Python 3.10 o más reciente. Las prácticas de Python del curso comparten una carpeta, <code>geometria</code>: esta es la primera que la crea; en las siguientes, si ya la tienes, solo entra a ella y activa el entorno.</p><div class="cmds"><div class="cmd-tabs" role="tablist" aria-label="Sistema operativo"><button type="button" role="tab" data-so="win">Windows</button><button type="button" role="tab" data-so="mac linux">macOS y Linux</button></div><div class="cmd-panel" role="tabpanel" data-so="win"><div class="cmd-l"><code>mkdir $HOME\geometria</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>cd $HOME\geometria</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>python -m venv .venv</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>.venv\Scripts\activate</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>pip install numpy sympy matplotlib</code><button type="button" class="copiar">Copiar</button></div></div><div class="cmd-panel" role="tabpanel" data-so="mac linux"><div class="cmd-l"><code>mkdir -p ~/geometria</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>cd ~/geometria</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>python3 -m venv .venv</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>source .venv/bin/activate</code><button type="button" class="copiar">Copiar</button></div><div class="cmd-l"><code>pip install numpy sympy matplotlib</code><button type="button" class="copiar">Copiar</button></div></div></div><ol class="steps"><li><span>Guarda este programa como <code>distancias.py</code> dentro de <code>geometria</code>.</span></li></ol><div class="code-copia code-lineas"><pre tabindex="0"><code><span class="ln">"""Distancia de cien puntos a una recta: forma normal frente a proyección.</span>
+<span class="ln"></span>
+<span class="ln">Uso: python distancias.py</span>
+<span class="ln">"""</span>
+<span class="ln">import numpy as np</span>
+<span class="ln">import matplotlib</span>
+<span class="ln">matplotlib.use("Agg")</span>
+<span class="ln">import matplotlib.pyplot as plt</span>
+<span class="ln">import sympy as sp</span>
+<span class="ln"></span>
+<span class="ln">rng = np.random.default_rng(3)          # semilla fija: sale lo mismo cada vez</span>
+<span class="ln">P = rng.uniform(-8, 8, size=(100, 2))   # cien puntos al azar, una fila por punto</span>
+<span class="ln"></span>
+<span class="ln"># La recta 3x + 4y - 12 = 0: normal n = (3, 4), término independiente c = -12</span>
+<span class="ln">n = np.array([3.0, 4.0])</span>
+<span class="ln">c = -12.0</span>
+<span class="ln">Q = np.array([4.0, 0.0])                # un punto de la recta: 3*4 + 4*0 - 12 = 0</span>
+<span class="ln"></span>
+<span class="ln"># 1. Forma normal: |n . P + c| / ||n||</span>
+<span class="ln">d_normal = np.abs(P @ n + c) / np.linalg.norm(n)</span>
+<span class="ln"></span>
+<span class="ln"># 2. Proyección: longitud de la proyección de (P - Q) sobre la normal UNITARIA</span>
+<span class="ln">u = n / np.linalg.norm(n)</span>
+<span class="ln">d_proy = np.abs((P - Q) @ u)</span>
+<span class="ln"></span>
+<span class="ln">print("maxima diferencia entre las dos:", f"{np.abs(d_normal - d_proy).max():.1e}")</span>
+<span class="ln">print("distancia minima y maxima:      ", d_normal.min().round(3), d_normal.max().round(3))</span>
+<span class="ln"></span>
+<span class="ln"># 3. Si se olvida normalizar la normal, todo sale multiplicado por ||n|| = 5</span>
+<span class="ln">d_mal = np.abs((P - Q) @ n)</span>
+<span class="ln">print("cociente sin normalizar / correcta:", np.unique((d_mal / d_normal).round(6)))</span>
+<span class="ln"></span>
+<span class="ln"># 4. Con signo: el signo de la forma normal dice de qué lado está cada punto</span>
+<span class="ln">firmada = (P @ n + c) / np.linalg.norm(n)</span>
+<span class="ln">print("a un lado:", int((firmada &gt; 0).sum()), " al otro:", int((firmada &lt; 0).sum()))</span>
+<span class="ln"></span>
+<span class="ln"># 5. SymPy: la fórmula general, sin números</span>
+<span class="ln">a, b, c0, x0, y0 = sp.symbols("a b c x0 y0", real=True)</span>
+<span class="ln">t = sp.symbols("t", real=True)</span>
+<span class="ln">pie = (x0 - t * a, y0 - t * b)              # pie de la perpendicular: P - t n</span>
+<span class="ln">t_sol = sp.solve(a * pie[0] + b * pie[1] + c0, t)[0]</span>
+<span class="ln">dist2 = sp.simplify(((x0 - pie[0]) ** 2 + (y0 - pie[1]) ** 2).subs(t, t_sol))</span>
+<span class="ln">print("d^2 =", dist2)</span>
+<span class="ln"></span>
+<span class="ln"># 6. El dibujo</span>
+<span class="ln">fig, ax = plt.subplots(figsize=(6, 6))</span>
+<span class="ln">ax.scatter(P[firmada &gt; 0, 0], P[firmada &gt; 0, 1], s=18, label="n·P + c &gt; 0")</span>
+<span class="ln">ax.scatter(P[firmada &lt; 0, 0], P[firmada &lt; 0, 1], s=18, label="n·P + c &lt; 0")</span>
+<span class="ln">xs = np.array([-8, 8])</span>
+<span class="ln">ax.plot(xs, (12 - 3 * xs) / 4, "k-", label="3x + 4y − 12 = 0")</span>
+<span class="ln">ax.set_aspect("equal")</span>
+<span class="ln">ax.set_xlim(-8, 8)</span>
+<span class="ln">ax.set_ylim(-8, 8)</span>
+<span class="ln">ax.legend()</span>
+<span class="ln">fig.savefig("distancias.png", dpi=100)</span>
+<span class="ln">print("dibujo guardado en distancias.png")</span></code></pre><button type="button" class="ver-todo" aria-expanded="false">Ver las 56 líneas</button><button type="button" class="copiar copiar-todo">Copiar</button></div><ol class="steps" start="2" style="counter-reset:st 1"><li><span>Córrelo:</span></li></ol><div class="cmds"><div class="cmd-tabs" role="tablist" aria-label="Sistema operativo"><button type="button" role="tab" data-so="win">Windows</button><button type="button" role="tab" data-so="mac linux">macOS y Linux</button></div><div class="cmd-panel" role="tabpanel" data-so="win"><div class="cmd-l"><code>python distancias.py</code><button type="button" class="copiar">Copiar</button></div></div><div class="cmd-panel" role="tabpanel" data-so="mac linux"><div class="cmd-l"><code>python3 distancias.py</code><button type="button" class="copiar">Copiar</button></div></div></div><p>En esta máquina, la salida fue:</p><div class="code-copia code-lineas"><pre tabindex="0"><code><span class="ln">maxima diferencia entre las dos: 1.8e-15</span>
+<span class="ln">distancia minima y maxima:       0.161 12.692</span>
+<span class="ln">cociente sin normalizar / correcta: [5.]</span>
+<span class="ln">a un lado: 32  al otro: 68</span>
+<span class="ln">d^2 = (a*x0 + b*y0 + c)**2/(a**2 + b**2)</span>
+<span class="ln">dibujo guardado en distancias.png</span></code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div><ol class="steps" start="3" style="counter-reset:st 2"><li><span>Abre <code>distancias.png</code> con cualquier visor de imágenes.</span></li></ol><p><b>Qué observar:</b> las dos fórmulas dan la misma distancia para los cien puntos; la diferencia, del orden de <span class="math">10^{-15}</span>, es solo error de redondeo. Si la normal no se normaliza, todas las distancias salen exactamente <span class="math">5</span> veces mayores, que es <span class="math">\lVert\vec n\rVert</span>: proyectar sobre un vector mide la sombra en unidades de ese vector, y por eso el denominador <span class="math">\sqrt{a^2+b^2}</span> o la normal de norma 1 son necesarios. SymPy encuentra la fórmula general: <span class="math">d^2=\tfrac{(ax_0+by_0+c)^2}{a^2+b^2}</span>. En el dibujo, el signo de la forma normal separa los puntos en los dos lados de la recta, 32 de un lado y 68 del otro.</p></div></section>
+<section><h2>Semiplanos: regiones definidas por desigualdades lineales</h2><div class="prose"><p>Una recta parte el plano en dos mitades. La ecuación <span class="math">ax+by+c=0</span> dice dónde está la recta; la desigualdad dice de qué lado.</p></div><div class="enunciado enunciado-definicion" id="c03-semiplano"><p class="enunciado-t"><b>Definición 3.19</b> <span class="nombre">(semiplano)</span></p><p>Un <b>semiplano</b> (<i>half-plane</i>) es el conjunto de los puntos que cumplen <span class="math">ax+by+c\ge0</span> (cerrado, con la recta frontera) o <span class="math">ax+by+c&gt;0</span> (abierto), con <span class="math">(a,b)\neq(0,0)</span>.</p></div><div class="enunciado enunciado-proposicion" id="c03-signo"><p class="enunciado-t"><b>Proposición 3.20</b> <span class="nombre">(el signo dice el lado)</span></p><p>El valor <span class="math">f(P)=ax_0+by_0+c</span> tiene el signo de la distancia con signo de <span class="math">P</span> a la recta: <span class="math">f&gt;0</span> en el lado hacia el que apunta <span class="math">\vec n=(a,b)</span>, <span class="math">f&lt;0</span> en el contrario y <span class="math">f=0</span> sobre la recta.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c03-signo">Proposición 3.20</a></summary><p>Sea <span class="math">Q=(q_1,q_2)</span> un punto de la recta, con <span class="math">aq_1+bq_2=-c</span>. Entonces <span class="math">f(P)=a(x_0-q_1)+b(y_0-q_2)=\vec n\cdot\overrightarrow{QP}</span>. Ese producto escalar es <span class="math">\lVert\vec n\rVert</span> por la componente escalar de <span class="math">\overrightarrow{QP}</span> sobre <span class="math">\vec n</span>, que es positiva si <span class="math">P</span> está del lado hacia el que apunta <span class="math">\vec n</span>, negativa del lado contrario y cero si <span class="math">\overrightarrow{QP}</span> es perpendicular a <span class="math">\vec n</span>, es decir, si <span class="math">P</span> está en la recta. En valor absoluto, esa componente es la distancia de <span class="math">P</span> a la recta (el teorema anterior), así que <span class="math">f(P)/\lVert\vec n\rVert</span> es la distancia con signo. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Es la forma normal de la sección anterior: <span class="math">f(P)/\lVert\vec n\rVert</span> es la distancia con signo. En la práctica, para saber qué lado es, se prueba un punto cómodo, casi siempre el origen: en <span class="math">x+y-6\ge0</span> el origen da <span class="math">-6&lt;0</span>, así que el semiplano es el lado que <b>no</b> contiene a <span class="math">O</span>. Un sistema de varias desigualdades pide los puntos que cumplen todas, que es la <b>intersección</b> de los semiplanos. La intersección de semiplanos siempre es <b>convexa</b> (<i>convex</i>: el segmento entre dos puntos de la región queda dentro), y se ve así: si <span class="math">f(P)\ge0</span> y <span class="math">f(Q)\ge0</span>, un punto del segmento es <span class="math">(1-t)P+tQ</span> con <span class="math">0\le t\le1</span>, y como <span class="math">f</span> conserva las combinaciones de ese tipo, <span class="math">f\bigl((1-t)P+tQ\bigr)=(1-t)f(P)+t\,f(Q)\ge0</span>.</p></div><div class="enunciado enunciado-ejemplo" id="c03-ej-triangulo"><p class="enunciado-t"><b>Ejemplo 3.21</b> <span class="nombre">(el triángulo como sistema de desigualdades)</span></p><p>El interior del triángulo de referencia (con sus lados) es la solución de</p><div class="math-display">y\ge0,\qquad 2x-y\ge0,\qquad 6-x-y\ge0.</div><p>La primera deja el lado de <span class="math">AB</span> donde está <span class="math">C</span>; la segunda, el lado de <span class="math">AC</span> donde está <span class="math">B</span>; la tercera, el de <span class="math">BC</span> donde está <span class="math">A</span>. El punto <span class="math">(2,1)</span> da <span class="math">1,\ 3,\ 3</span>: cumple las tres y está dentro. El punto <span class="math">(5,3)</span> da <span class="math">3,\ 7,\ -2</span>: falla la tercera y está fuera. Los vértices de la región son las soluciones de las rectas tomadas de dos en dos.</p></div><figure class="fig fig-esquema" id="03-diagrama-9"><div class="lienzo"><svg viewBox="0 0 600 380" role="img" aria-label="El triángulo ABC como intersección de tres semiplanos. Un plano con las tres rectas: el eje x, la recta y igual a 2x y la recta x más y igual a 6. Flechas cortas sobre cada recta señalan el lado permitido de y mayor o igual que 0, 2x menos y mayor o igual que 0 y 6 menos x menos y mayor o igual que 0, y el triángulo queda sombreado. Un punto de prueba en 2 coma 1 está dentro y cumple las tres; otro en 5 coma 3 está fuera porque x más y vale 8. A la derecha, la tabla con el valor de cada lado izquierdo en los dos puntos.">
+<defs><marker id="m03-d9-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker><marker id="m03-d9-apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--c-apl)"/></marker><marker id="m03-d9-warm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--warm)"/></marker><marker id="m03-d9-good" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--good)"/></marker><marker id="m03-d9-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="20" y="26" class="t t-xs t-b k-tra">UN TRIÁNGULO ES LA INTERSECCIÓN DE TRES SEMIPLANOS</text>
+<path d="M13.6 320.0 L302.4 320.0" class="ln" style="stroke-width:1.1;"/>
+<path d="M44.0 350.4 L44.0 84.4" class="ln" style="stroke-width:1.1;"/>
+<path d="M82.0 317.0 L82.0 323.0" class="ln"/>
+<text x="82" y="337" class="t t-s t-mono t-m" text-anchor="middle">1</text>
+<path d="M120.0 317.0 L120.0 323.0" class="ln"/>
+<text x="120" y="337" class="t t-s t-mono t-m" text-anchor="middle">2</text>
+<path d="M158.0 317.0 L158.0 323.0" class="ln"/>
+<text x="158" y="337" class="t t-s t-mono t-m" text-anchor="middle">3</text>
+<path d="M196.0 317.0 L196.0 323.0" class="ln"/>
+<text x="196" y="337" class="t t-s t-mono t-m" text-anchor="middle">4</text>
+<path d="M234.0 317.0 L234.0 323.0" class="ln"/>
+<text x="234" y="337" class="t t-s t-mono t-m" text-anchor="middle">5</text>
+<path d="M272.0 317.0 L272.0 323.0" class="ln"/>
+<text x="272" y="337" class="t t-s t-mono t-m" text-anchor="middle">6</text>
+<path d="M41.0 282.0 L47.0 282.0" class="ln"/>
+<text x="36" y="286" class="t t-s t-mono t-m" text-anchor="end">1</text>
+<path d="M41.0 244.0 L47.0 244.0" class="ln"/>
+<text x="36" y="248" class="t t-s t-mono t-m" text-anchor="end">2</text>
+<path d="M41.0 206.0 L47.0 206.0" class="ln"/>
+<text x="36" y="210" class="t t-s t-mono t-m" text-anchor="end">3</text>
+<path d="M41.0 168.0 L47.0 168.0" class="ln"/>
+<text x="36" y="172" class="t t-s t-mono t-m" text-anchor="end">4</text>
+<path d="M41.0 130.0 L47.0 130.0" class="ln"/>
+<text x="36" y="134" class="t t-s t-mono t-m" text-anchor="end">5</text>
+<path d="M41.0 92.0 L47.0 92.0" class="ln"/>
+<text x="36" y="96" class="t t-s t-mono t-m" text-anchor="end">6</text>
+<text x="306.4" y="324" class="t t-b" text-anchor="start">x</text>
+<text x="52" y="88.4" class="t t-b" text-anchor="start">y</text>
+<path d="M44.0 320.0 L272.0 320.0 L120.0 168.0 Z" style="fill:var(--accent);fill-opacity:0.22;stroke:var(--accent);stroke-width:2.6;"/>
+<path d="M32.6 342.8 L161.8 84.4" class="ln" style="stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 4;"/>
+<path d="M44.0 92.0 L287.2 335.2" class="ln" style="stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 4;"/>
+<path d="M177.0 320.0 L177.0 285.8" class="ln" style="stroke:var(--good);stroke-width:2.2;" marker-end="url(#m03-d9-good)"/>
+<path d="M70.6 266.8 L104.8 283.9" class="ln" style="stroke:var(--good);stroke-width:2.2;" marker-end="url(#m03-d9-good)"/>
+<path d="M215.0 263.0 L192.2 285.8" class="ln" style="stroke:var(--good);stroke-width:2.2;" marker-end="url(#m03-d9-good)"/>
+<text x="185" y="299.1" class="t t-s t-b" text-anchor="start" style="fill:var(--good);">y ≥ 0</text>
+<text x="64.9" y="301" class="t t-s t-b" text-anchor="start" style="fill:var(--good);">2x − y ≥ 0</text>
+<text x="215" y="244" class="t t-s t-b" text-anchor="start" style="fill:var(--good);">x + y ≤ 6</text>
+<circle cx="120.0" cy="282.0" r="6" style="fill:var(--warm)"/>
+<circle cx="234.0" cy="206.0" r="6" style="fill:var(--warm)"/>
+<text x="130" y="274" class="t t-b" text-anchor="start">P</text>
+<text x="244" y="210" class="t t-b" text-anchor="start">Q</text>
+<text x="36" y="338" class="t t-b" text-anchor="end">A</text>
+<text x="280" y="338" class="t t-b" text-anchor="start">B</text>
+<text x="112" y="158" class="t t-b" text-anchor="end">C</text>
+<rect x="330" y="44" width="256" height="316" rx="10" class="caja"/>
+<text x="344" y="68" class="t t-b k-tra">Valor de cada lado izquierdo</text>
+<text x="344" y="96" class="t t-b">P = (2, 1)</text>
+<text x="344" y="118" class="t t-mono" style="font-size:12px;">y = 1 ≥ 0  ✓</text>
+<text x="344" y="138" class="t t-mono" style="font-size:12px;">2x − y = 3 ≥ 0  ✓</text>
+<text x="344" y="158" class="t t-mono" style="font-size:12px;">6 − x − y = 3 ≥ 0  ✓</text>
+<text x="344" y="180" class="t t-s t-m">P está dentro de las tres</text>
+<text x="344" y="214" class="t t-b">Q = (5, 3)</text>
+<text x="344" y="236" class="t t-mono" style="font-size:12px;">y = 3 ≥ 0  ✓</text>
+<text x="344" y="256" class="t t-mono" style="font-size:12px;">2x − y = 7 ≥ 0  ✓</text>
+<text x="344" y="276" class="t t-mono" style="fill:var(--warm);font-size:12px;">6 − x − y = −2 ≥ 0  ✗</text>
+<text x="344" y="298" class="t t-s t-m">Q falla una: queda fuera</text>
+<text x="344" y="332" class="t t-s t-m">Todas las desigualdades a la vez:</text>
+<text x="344" y="348" class="t t-s t-m">intersección de semiplanos.</text>
+</svg></div><figcaption><b>Tres semiplanos, un triángulo.</b> Las flechas verdes señalan el lado permitido de cada recta: <span class="math">y\ge0</span>, <span class="math">2x-y\ge0</span> y <span class="math">x+y\le6</span>. La región sombreada es el triángulo <span class="math">ABC</span>. A la derecha, la prueba de los puntos <span class="math">P=(2,1)</span> (cumple las tres) y <span class="math">Q=(5,3)</span> (falla una).</figcaption></figure><div class="lab" id="03-lab-2"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Desigualdades lineales: escribe varias y mira la región que definen colorearse</h3></div><p class="hint">Cada fila es una desigualdad <span class="math">ax+by+c\ge0</span> (o <span class="math">\le0</span>): activa la fila, cambia los números y el sentido. Se colorea la región donde se cumplen todas las activas, y una flecha verde por recta señala el lado permitido. La lectura da los vértices y el área si la región es acotada, y avisa si queda vacía o sin límite. Arrastra el punto naranja para probar si cumple cada una. Los botones cargan el triángulo <span class="math">ABC</span>, una banda, un cuadrilátero y un sistema sin solución.</p><style>
+[id="03-lab-2"] .g3b-fila{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0}
+[id="03-lab-2"] .g3b-fila input[type=number],[id="03-lab-2"] .g3b-fila select{width:4.6rem;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px;padding:5px 6px;font-family:var(--f-mono);font-size:.95rem}
+[id="03-lab-2"] .g3b-fila select{width:3.6rem}
+[id="03-lab-2"] .g3b-fila .g3b-n{display:inline-flex;align-items:center;gap:6px;min-width:3.2rem;font-weight:700}
+[id="03-lab-2"] .g3b-fila.g3b-off{opacity:.45}
+</style>
+<div id="g3b-filas" role="group" aria-label="Las cuatro desigualdades"></div>
+<div class="btns"><button type="button" id="g3b-tri" class="primary">El triángulo ABC</button><button type="button" id="g3b-ban">Una banda</button><button type="button" id="g3b-cua">Un cuadrilátero</button><button type="button" id="g3b-vac">Sin solución</button></div>
+<canvas id="g3b-cv" role="img" aria-label="Plano con hasta cuatro rectas punteadas, cada una con una flecha verde que apunta al lado permitido de su desigualdad, y la región donde se cumplen todas las desigualdades coloreada en azul. Un punto naranja de prueba se arrastra."></canvas>
+<p class="hint">Cada fila es una desigualdad a·x + b·y + c ≥ 0 (o ≤ 0). Activa, apaga y cambia los números: la región que cumple todas se colorea. Arrastra el punto naranja para probar si cumple cada desigualdad. Las flechas verdes señalan el lado permitido de cada recta.</p>
+<div class="legend"><span><i style="background:var(--accent)"></i>región que cumple todas</span><span><i style="background:var(--muted)"></i>las rectas frontera</span><span><i style="background:var(--good)"></i>lado permitido</span><span><i style="background:var(--warm)"></i>punto de prueba</span></div>
+<div class="readout texto" id="g3b-out" aria-live="polite"></div></div><div class="ml"><b>En la práctica</b><p><b>Dónde vive todo esto.</b> Los motores de videojuegos y de gráficos por computador calculan la luz con un producto escalar: la intensidad de una superficie depende de <span class="math">\vec n\cdot\vec l</span>, con <span class="math">\vec n</span> la normal y <span class="math">\vec l</span> la dirección de la luz, y el signo de ese producto decide qué caras no se dibujan por estar de espaldas a la cámara. Las colisiones usan la distancia de un punto a un plano y la proyección para saber de qué lado está algo. En el diseño asistido por computador (CAD, <i>computer-aided design</i>) y en la impresión 3D, cada corte y cada cara tienen su recta o plano con una normal. En robótica y visión por computador, los sensores dan distancias y ángulos, o sea coordenadas polares, y se convierten a cartesianas con <span class="math">x=r\cos\theta</span>, <span class="math">y=r\operatorname{sen}\theta</span>. En cartografía y navegación, la distancia entre puntos y la proyección sobre una dirección (por ejemplo, el rumbo) son el cálculo diario.</p></div></section>
+<section><h2>Ejercicios</h2><div class="ejercicio" id="c03-ejr-1"><p class="enunciado-t"><b>Ejercicio 3.1</b> <span class="nivel" aria-label="Dificultad 1 de 3">★☆☆</span></p><p>Calcula la distancia entre <span class="math">P=(-1,3)</span> y <span class="math">Q=(5,-5)</span> y su punto medio.</p></div><details class="pista"><summary>Pista</summary><p>Resta las coordenadas, eleva al cuadrado y suma; el punto medio promedia cada coordenada.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">PQ=\sqrt{6^2+(-8)^2}=\sqrt{100}=10</span> y <span class="math">M=\bigl(\tfrac{-1+5}{2},\tfrac{3-5}{2}\bigr)=(2,-1)</span>.</p></details><div class="ejercicio" id="c03-ejr-2"><p class="enunciado-t"><b>Ejercicio 3.2</b> <span class="nivel" aria-label="Dificultad 1 de 3">★☆☆</span></p><p>Pasa <span class="math">(-3,3)</span> a polares y <span class="math">(4;\ \pi/3)</span> a cartesianas.</p></div><details class="pista"><summary>Pista</summary><p>Para el primero, <span class="math">\tan\theta=-1</span> tiene dos soluciones entre <span class="math">0</span> y <span class="math">2\pi</span>: elige la que corresponde al cuadrante.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">r=\sqrt{18}=3\sqrt2</span>, y <span class="math">(-3,3)</span> está en el segundo cuadrante: <span class="math">\theta=3\pi/4</span>. Luego <span class="math">(3\sqrt2;\ 3\pi/4)</span>. El segundo: <span class="math">x=4\cos\tfrac\pi3=2</span> y <span class="math">y=4\operatorname{sen}\tfrac\pi3=2\sqrt3</span>.</p></details><div class="ejercicio" id="c03-ejr-3"><p class="enunciado-t"><b>Ejercicio 3.3</b> <span class="nivel" aria-label="Dificultad 1 de 3">★☆☆</span></p><p>Halla las ecuaciones vectorial, paramétricas y cartesiana de la recta por <span class="math">P=(1,2)</span> y <span class="math">Q=(4,-1)</span>, y su pendiente.</p></div><details class="pista"><summary>Pista</summary><p>Toma <span class="math">\vec d=Q-P</span> y elimina <span class="math">t</span>, o usa <span class="math">a=d_2</span>, <span class="math">b=-d_1</span> y que pase por <span class="math">P</span>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">\vec d=(3,-3)</span>, o <span class="math">(1,-1)</span>. Vectorial: <span class="math">(x,y)=(1,2)+t(1,-1)</span>. Paramétricas: <span class="math">x=1+t,\ y=2-t</span>. Cartesiana: <span class="math">x+y-3=0</span>. Pendiente <span class="math">-1</span>.</p></details><div class="ejercicio" id="c03-ejr-4"><p class="enunciado-t"><b>Ejercicio 3.4</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Halla el ángulo entre <span class="math">\vec u=(2,1)</span> y <span class="math">\vec v=(-1,3)</span>.</p></div><details class="pista"><summary>Pista</summary><p>Calcula <span class="math">\vec u\cdot\vec v</span> y las dos normas, y despeja <span class="math">\cos\theta</span>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">\vec u\cdot\vec v=-2+3=1</span>, <span class="math">\lVert\vec u\rVert=\sqrt5</span>, <span class="math">\lVert\vec v\rVert=\sqrt{10}</span>. <span class="math">\cos\theta=\tfrac1{\sqrt{50}}\approx0{,}141</span>, de modo que <span class="math">\theta\approx1{,}43</span> rad (<span class="math">81{,}9^\circ</span>): casi recto.</p></details><div class="ejercicio" id="c03-ejr-5"><p class="enunciado-t"><b>Ejercicio 3.5</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Descompón <span class="math">\vec u=(3,4)</span> en un vector paralelo y uno perpendicular a <span class="math">\vec v=(2,-1)</span>.</p></div><details class="pista"><summary>Pista</summary><p>Calcula <span class="math">\tfrac{\vec u\cdot\vec v}{\vec v\cdot\vec v}</span>, multiplica por <span class="math">\vec v</span> y resta de <span class="math">\vec u</span>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">\vec u\cdot\vec v=2</span> y <span class="math">\vec v\cdot\vec v=5</span>, así que <span class="math">\vec p=\tfrac25(2,-1)=(0{,}8;\ -0{,}4)</span> y <span class="math">\vec o=\vec u-\vec p=(2{,}2;\ 4{,}4)</span>. Comprobación: <span class="math">\vec o\cdot\vec v=4{,}4-4{,}4=0</span>.</p></details><div class="ejercicio" id="c03-ejr-6"><p class="enunciado-t"><b>Ejercicio 3.6</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Halla la distancia de <span class="math">P=(3,-2)</span> a la recta <span class="math">5x-12y+4=0</span> y la distancia entre esa recta y la paralela <span class="math">5x-12y-22=0</span>.</p></div><details class="pista"><summary>Pista</summary><p>Usa <span class="math">\sqrt{a^2+b^2}=13</span> en las dos.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">d=\tfrac{\lvert15+24+4\rvert}{13}=\tfrac{43}{13}\approx3{,}31</span>. Entre las paralelas: <span class="math">\tfrac{\lvert4-(-22)\rvert}{13}=\tfrac{26}{13}=2</span>.</p></details><div class="ejercicio" id="c03-ejr-7"><p class="enunciado-t"><b>Ejercicio 3.7</b> <span class="nivel" aria-label="Dificultad 3 de 3">★★★</span></p><p>Demuestra con vectores que un paralelogramo de lados <span class="math">\vec u</span> y <span class="math">\vec v</span> tiene las diagonales perpendiculares si y solo si es un rombo.</p></div><details class="pista"><summary>Pista</summary><p>Las diagonales son <span class="math">\vec u+\vec v</span> y <span class="math">\vec u-\vec v</span>. Calcula su producto escalar.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">(\vec u+\vec v)\cdot(\vec u-\vec v)=\vec u\cdot\vec u-\vec v\cdot\vec v=\lVert\vec u\rVert^2-\lVert\vec v\rVert^2</span>. Es cero si y solo si <span class="math">\lVert\vec u\rVert=\lVert\vec v\rVert</span>, es decir, si los lados son iguales: un rombo.</p></details><div class="ejercicio" id="c03-ejr-8"><p class="enunciado-t"><b>Ejercicio 3.8</b> <span class="nivel" aria-label="Dificultad 3 de 3">★★★</span></p><p>Describe con tres desigualdades el triángulo de vértices <span class="math">(0,0)</span>, <span class="math">(4,0)</span> y <span class="math">(0,3)</span>, y calcula su altura desde el origen sobre la hipotenusa. Comprueba con el área.</p></div><details class="pista"><summary>Pista</summary><p>La hipotenusa pasa por <span class="math">(4,0)</span> y <span class="math">(0,3)</span>: su ecuación es <span class="math">3x+4y-12=0</span>. El origen está del lado donde esa expresión es negativa.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">x\ge0</span>, <span class="math">y\ge0</span>, <span class="math">3x+4y\le12</span>. La altura es la distancia del origen a <span class="math">3x+4y-12=0</span>: <span class="math">\tfrac{12}{5}=2{,}4</span>. Área: <span class="math">\tfrac12\cdot\tfrac{12}{5}\cdot5=6</span>, igual que <span class="math">\tfrac12\cdot4\cdot3=6</span>.</p></details></section>
+<section><h2>Con la IA</h2><div class="prompt"><div class="prompt-title"><span class="tag">Prompt para la IA</span><h3>Revisar mi demostración</h3></div><div class="code-copia"><pre><code>Te paso mi demostración de que las medianas de un triángulo concurren, escrita con vectores. No me la reescribas: dime si algún paso no se justifica, si usé la simetría entre $A$, $B$ y $C$ sin decirlo, y qué tendría que cambiar para que sirviera también en el espacio.</code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div></div><div class="prompt"><div class="prompt-title"><span class="tag">Prompt para la IA</span><h3>Ejercicios de distancia y proyección</h3></div><div class="code-copia"><pre><code>Dame cinco ejercicios de nivel creciente sobre proyección de vectores y distancia de un punto a una recta, sin soluciones. Yo los resuelvo, te paso mis respuestas y me dices dónde fallé, con una pista y sin darme el resultado. Incluye uno donde olvidar normalizar el vector normal dé una respuesta equivocada.</code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div></div></section>
+<section><h2>La idea clave</h2><div class="prose"><p>El producto escalar mide ángulos y proyecciones: casi toda la geometría métrica sale de él. Con coordenadas, una distancia es Pitágoras, una recta es un punto más un múltiplo de una dirección, y <span class="math">\vec u\cdot\vec v=\lVert\vec u\rVert\lVert\vec v\rVert\cos\theta</span> convierte ángulos en cuentas: el teorema del coseno, las alturas, la proyección y la distancia de un punto a una recta son cuatro maneras de usar la misma operación.</p></div></section>
+<section><h2>Pruébate</h2><div class="quiz"><h3>Pruébate</h3><details><summary>¿Cómo se pasa de <span class="math">(x,y)</span> a <span class="math">(r;\theta)</span>, y por qué <span class="math">\tan\theta=y/x</span> no basta?</summary><p><span class="math">r=\sqrt{x^2+y^2}</span>; <span class="math">\theta</span> también depende del cuadrante, porque <span class="math">(1,1)</span> y <span class="math">(-1,-1)</span> tienen el mismo cociente.</p></details><details><summary>¿Qué es la base canónica?</summary><p><span class="math">\vec e_1=(1,0)</span> y <span class="math">\vec e_2=(0,1)</span>: todo vector es <span class="math">u_1\vec e_1+u_2\vec e_2</span>.</p></details><details><summary>¿Qué dice el signo de <span class="math">\vec u\cdot\vec v</span>?</summary><p>Positivo, ángulo agudo; cero, recto; negativo, obtuso.</p></details><details><summary>¿Qué pasa con el teorema del coseno si <span class="math">C=90^\circ</span>?</summary><p><span class="math">\cos C=0</span> y queda <span class="math">c^2=a^2+b^2</span>, Pitágoras.</p></details><details><summary>¿Por qué el vector normal debe tener norma 1 en la forma normal?</summary><p>Proyectar sobre un vector mide en unidades de su norma; dividir entre <span class="math">\sqrt{a^2+b^2}</span> lo lleva a 1.</p></details><details><summary>¿Está el origen en el semiplano <span class="math">x+y-6\ge0</span>?</summary><p>No: da <span class="math">-6&lt;0</span>. El semiplano es el otro lado de la recta.</p></details></div></section>
+<section><h2>Para investigar</h2><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>¿Qué es un producto interno en general y cómo se define el «ángulo» entre dos funciones?<small>Pista: busca «inner product space» y «L2 inner product functions».</small></li><li>¿Cómo se demuestra la desigualdad de Cauchy–Schwarz sin usar ángulos, y por qué vale en cualquier dimensión?<small>Pista: busca «Cauchy-Schwarz inequality proof».</small></li><li>¿Qué son las coordenadas baricéntricas de un punto respecto de un triángulo y cómo se usan para decidir si el punto está dentro?<small>Pista: busca «barycentric coordinates triangle point inside».</small></li><li>¿Cómo se calcula la distancia de un punto a una recta en el espacio (tres dimensiones) sin usar el producto vectorial?<small>Pista: busca «distance from a point to a line in 3D projection».</small></li><li>¿Qué es la programación lineal y por qué su mejor solución está en un vértice de una región de semiplanos?<small>Pista: busca «linear programming feasible region vertex optimum».</small></li></ol></div></section>
+<section><h2>Para saber más</h2><div class="vids"><span>Para saber más</span><a class="vid" href="https://en.wikipedia.org/wiki/Dot_product" target="_blank" rel="noopener">Dot product <small>el producto escalar, sus propiedades y su interpretación geométrica, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Law_of_cosines" target="_blank" rel="noopener">Law of cosines <small>el teorema del coseno con varias demostraciones, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Distance_from_a_point_to_a_line" target="_blank" rel="noopener">Distance from a point to a line <small>la fórmula de este capítulo y otras maneras de obtenerla, en inglés</small></a><a class="vid" href="https://en.wikipedia.org/wiki/Polar_coordinate_system" target="_blank" rel="noopener">Polar coordinate system <small>coordenadas polares, curvas y conversión, en inglés</small></a><a class="vid" href="https://www.3blue1brown.com/lessons/dot-products" target="_blank" rel="noopener">Dot products and duality, de 3Blue1Brown <small>el producto escalar como proyección, con animaciones, en inglés</small></a><a class="vid" href="https://numpy.org/doc/stable/reference/generated/numpy.linalg.norm.html" target="_blank" rel="noopener">numpy.linalg.norm <small>la norma de un vector en NumPy, en inglés</small></a><a class="vid" href="https://www.geogebra.org/calculator" target="_blank" rel="noopener">GeoGebra Calculadora <small>para dibujar vectores, rectas y desigualdades en el navegador</small></a></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,frame,dot,label}=window.Lab;
+  const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+  const dec=(v,d)=>Lab.fmt(v,d).replace('.',',').replace('-','−');
+  const RAD=Math.PI/180;
+  let a=4,b=3,C=90,F=null,arr=false;
+  function sync(){$('#g3c-ang').value=C;$('#g3c-a').value=a;$('#g3c-b').value=b;}
+  const d1=canvasWidget($('#g3c-c1'),w=>w<520?.8:.5,(ctx,w,h)=>{
+    F=frame(ctx,w,h,{x0:-7,x1:7,sx:1,sy:1,equal:true,cy:3,etiqueta:coma});
+    const Cp=[F.X(0),F.Y(0)],B=[F.X(a),F.Y(0)],A=[F.X(b*Math.cos(C*RAD)),F.Y(b*Math.sin(C*RAD))],A0=[F.X(0),F.Y(b)];
+    // referencia: ángulo recto
+    ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.8;ctx.setLineDash([6,5]);ctx.beginPath();ctx.moveTo(Cp[0],Cp[1]);ctx.lineTo(A0[0],A0[1]);ctx.lineTo(B[0],B[1]);ctx.stroke();ctx.setLineDash([]);
+    // triángulo ABC
+    ctx.beginPath();ctx.moveTo(Cp[0],Cp[1]);ctx.lineTo(B[0],B[1]);ctx.lineTo(A[0],A[1]);ctx.closePath();
+    ctx.fillStyle=Lab.hexRgb?'rgba('+Lab.hexRgb(tok('--accent')).join(',')+',.14)':'transparent';ctx.fill();
+    ctx.strokeStyle=tok('--accent');ctx.lineWidth=2.5;ctx.stroke();
+    // arco del ángulo C
+    const r=Math.min(34,F.X(1)-F.X(0))*0.9;
+    ctx.strokeStyle=tok('--warm');ctx.lineWidth=2;ctx.beginPath();ctx.arc(Cp[0],Cp[1],r,-C*RAD,0);ctx.stroke();
+    label(ctx,'C',Cp[0]-14,Cp[1]+14,tok('--ink'),'right');
+    label(ctx,'B',B[0]+8,B[1]+14,tok('--ink'));
+    label(ctx,'A',A[0]+10,A[1]-12,tok('--ink'));
+    label(ctx,'a',(Cp[0]+B[0])/2,Cp[1]+16,tok('--accent'),'center');
+    label(ctx,'b',(Cp[0]+A[0])/2-12,(Cp[1]+A[1])/2,tok('--accent'),'right');
+    label(ctx,'c',(A[0]+B[0])/2+12,(A[1]+B[1])/2-6,tok('--accent'));
+    dot(ctx,A[0],A[1],tok('--warm'),7);dot(ctx,Cp[0],Cp[1],tok('--ink'),3.5);dot(ctx,B[0],B[1],tok('--ink'),3.5);
+  });
+  const d2=canvasWidget($('#g3c-c2'),w=>w<520?.55:.3,(ctx,w,h)=>{
+    const c2=a*a+b*b-2*a*b*Math.cos(C*RAD),s=a*a+b*b,t=-2*a*b*Math.cos(C*RAD);
+    const mx=Math.max(s,c2,s+Math.abs(t))*1.04,pl=12,pw=w-2*pl,fila=h/3,X=v=>pl+v/mx*pw,bh=Math.min(22,fila*.38);
+    const fila_=(i,lab,x0,x1,col)=>{const y=i*fila+fila*.32;
+      ctx.font='600 13px '+tok('--f-body');ctx.fillStyle=tok('--ink');ctx.textAlign='left';ctx.textBaseline='bottom';ctx.fillText(lab,pl,y-3);
+      ctx.fillStyle=col;ctx.fillRect(X(Math.min(x0,x1)),y,Math.abs(X(x1)-X(x0)),bh);};
+    fila_(0,'a² + b² = '+dec(s,2),0,s,tok('--accent'));
+    fila_(1,'−2ab cos C = '+dec(t,2),s,s+t,t<=0?tok('--good'):tok('--warm'));
+    fila_(2,'c² = '+dec(c2,2),0,c2,tok('--accent'));
+    ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.3;ctx.setLineDash([4,4]);ctx.beginPath();ctx.moveTo(X(s),2);ctx.lineTo(X(s),h-2);ctx.stroke();ctx.setLineDash([]);
+  });
+  function leer(){
+    $('#g3c-ang-o').textContent=dec(C,1)+'°';$('#g3c-a-o').textContent=dec(a,2);$('#g3c-b-o').textContent=dec(b,2);
+    const cs=Math.cos(C*RAD),s=a*a+b*b,t=-2*a*b*cs,c2=s+t,c=Math.sqrt(Math.max(c2,0));
+    const Ax=b*cs,Ay=b*Math.sin(C*RAD),medido=Math.hypot(Ax-a,Ay);
+    const L=['<span class="big">c² = a² + b² − 2ab cos C = '+dec(s,2)+' '+(t<0?'−':'+')+' '+dec(Math.abs(t),2)+' = '+dec(c2,2)+'</span>',
+      '<span>Con C = '+dec(C,1)+'°: cos C = '+dec(cs,3)+'. El término −2ab cos C vale <b>'+dec(t,2)+'</b>; Pitágoras (C = 90°) habría dado c² = '+dec(s,2)+'.</span>',
+      '<span>c = '+dec(c,2)+'. Medido directo, con las coordenadas de A y B: AB = '+dec(medido,2)+'.</span>'];
+    if(Math.abs(C-90)<0.05)L.push('<span class="ok">C = 90°: cos C = 0, el término se anula y queda Pitágoras.</span>');
+    else if(C<90)L.push('<span>C es agudo: el término resta y c² queda más corto que a² + b² (la barra verde acorta).</span>');
+    else L.push('<span class="warn">C es obtuso: el término suma y c² supera a a² + b² (la barra naranja alarga).</span>');
+    if(C<0.1)L.push('<span>C = 0°: A cae sobre el lado a y c = |a − b| = '+dec(Math.abs(a-b),2)+'.</span>');
+    if(C>179.9)L.push('<span>C = 180°: el triángulo se aplasta y c = a + b = '+dec(a+b,2)+'.</span>');
+    $('#g3c-out').innerHTML=L.join('');
+    d1();d2();
+  }
+  // cada deslizador cambia solo su variable: así las lecturas del botón de referencia no se redondean al tocar otro
+  $('#g3c-ang').addEventListener('input',()=>{C=+$('#g3c-ang').value;leer();});
+  $('#g3c-a').addEventListener('input',()=>{a=+$('#g3c-a').value;leer();});
+  $('#g3c-b').addEventListener('input',()=>{b=+$('#g3c-b').value;leer();});
+  const poner=(A_,B_,C_)=>{a=A_;b=B_;C=C_;sync();leer();};
+  $('#g3c-rec').addEventListener('click',()=>poner(a,b,90));
+  $('#g3c-ref').addEventListener('click',()=>poner(4*Math.SQRT2,2*Math.sqrt(5),Math.acos(1/Math.sqrt(10))/RAD));
+  $('#g3c-agu').addEventListener('click',()=>poner(a,b,40));
+  $('#g3c-obt').addEventListener('click',()=>poner(a,b,140));
+  const cv=$('#g3c-c1');cv.style.touchAction='none';
+  const mover=ev=>{if(!arr||!F)return;const r=cv.getBoundingClientRect();
+    const x=F.IX(ev.clientX-r.left),y=F.IY(ev.clientY-r.top);
+    b=Math.max(1,Math.min(6,Math.round(Math.hypot(x,y)*100)/100));C=Math.max(0,Math.min(180,Math.round(Math.atan2(Math.max(y,0),x)/RAD*10)/10));sync();leer();};
+  cv.addEventListener('pointerdown',ev=>{if(!F)return;const r=cv.getBoundingClientRect(),px=ev.clientX-r.left,py=ev.clientY-r.top;
+    if(Math.hypot(px-F.X(b*Math.cos(C*RAD)),py-F.Y(b*Math.sin(C*RAD)))<=26){arr=true;cv.setPointerCapture(ev.pointerId);}});
+  cv.addEventListener('pointermove',mover);
+  const fin=()=>{arr=false;};cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+  sync();leer();
+})();
+</script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,frame,arrow,dot,label}=window.Lab;
+  const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+  const dec=(v,d)=>Lab.fmt(v,d).replace('.',',').replace('-','−');
+  const par=(a,b)=>'('+dec(a,1)+'; '+dec(b,1)+')';
+  let u=[6,0],v=[2,4],F=null,arr=0;
+  const ids=['u1','u2','v1','v2'];
+  function leerSliders(){u=[+$('#g3a-u1').value,+$('#g3a-u2').value];v=[+$('#g3a-v1').value,+$('#g3a-v2').value];}
+  function ponerSliders(){$('#g3a-u1').value=u[0];$('#g3a-u2').value=u[1];$('#g3a-v1').value=v[0];$('#g3a-v2').value=v[1];}
+  const dibujar=canvasWidget($('#g3a-c'),w=>w<520?1.0:.75,(ctx,w,h)=>{
+    if(!u)return;
+    F=frame(ctx,w,h,{x0:-8,x1:8,sx:2,sy:2,equal:true,etiqueta:coma});
+    const vv=v[0]*v[0]+v[1]*v[1],uv=u[0]*v[0]+u[1]*v[1];
+    const O=[F.X(0),F.Y(0)];
+    const T=p=>[F.X(p[0]),F.Y(p[1])];
+    if(vv>1e-9){
+      const lam=uv/vv,p=[lam*v[0],lam*v[1]],nv=Math.sqrt(vv);
+      // la recta de v
+      F.clip();ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.2;ctx.setLineDash([4,4]);ctx.beginPath();
+      ctx.moveTo(F.X(-20*v[0]/nv),F.Y(-20*v[1]/nv));ctx.lineTo(F.X(20*v[0]/nv),F.Y(20*v[1]/nv));ctx.stroke();ctx.setLineDash([]);ctx.restore();
+      const P=T(p),U=T(u);
+      const o=[u[0]-p[0],u[1]-p[1]],no=Math.hypot(o[0],o[1]);
+      // componente ortogonal
+      ctx.strokeStyle=tok('--muted');ctx.lineWidth=2;ctx.setLineDash([6,5]);ctx.beginPath();ctx.moveTo(P[0],P[1]);ctx.lineTo(U[0],U[1]);ctx.stroke();ctx.setLineDash([]);
+      // ángulo recto en el pie
+      if(no>0.25&&Math.hypot(p[0],p[1])>0.25){
+        const ev=[v[0]/nv,-v[1]/nv],eo=[o[0]/no,-o[1]/no],s=10,sg=lam>=0?-1:1;
+        ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.3;ctx.beginPath();
+        ctx.moveTo(P[0]+ev[0]*s*sg,P[1]+ev[1]*s*sg);
+        ctx.lineTo(P[0]+(ev[0]*sg+eo[0])*s,P[1]+(ev[1]*sg+eo[1])*s);
+        ctx.lineTo(P[0]+eo[0]*s,P[1]+eo[1]*s);ctx.stroke();
+      }
+      arrow(ctx,O[0],O[1],F.X(v[0]),F.Y(v[1]),tok('--c-apl'),3);
+      if(Math.hypot(p[0],p[1])>0.05)arrow(ctx,O[0],O[1],P[0],P[1],tok('--good'),5);
+      dot(ctx,P[0],P[1],tok('--good'),5);
+    }
+    if(Math.hypot(u[0],u[1])>0.05)arrow(ctx,O[0],O[1],F.X(u[0]),F.Y(u[1]),tok('--accent'),3);
+    dot(ctx,F.X(u[0]),F.Y(u[1]),tok('--warm'),7);
+    dot(ctx,F.X(v[0]),F.Y(v[1]),tok('--warm'),7);
+    label(ctx,'u',F.X(u[0])+10,F.Y(u[1])-12,tok('--accent'));
+    label(ctx,'v',F.X(v[0])+10,F.Y(v[1])-12,tok('--c-apl'));
+    dot(ctx,O[0],O[1],tok('--ink'),3.5);
+  });
+  function leer(){
+    ids.forEach((k,i)=>{$('#g3a-'+k+'-o').textContent=dec(i<2?u[i]:v[i-2],1);});
+    const nu=Math.hypot(u[0],u[1]),nv=Math.hypot(v[0],v[1]),uv=u[0]*v[0]+u[1]*v[1],L=[];
+    L.push('<span class="big">u · v = '+dec(u[0],1)+'·'+dec(v[0],1)+' + '+dec(u[1],1)+'·'+dec(v[1],1)+' = '+dec(uv,2)+'</span>');
+    L.push('<span>u = '+par(u[0],u[1])+', ‖u‖ = '+dec(nu,2)+'. v = '+par(v[0],v[1])+', ‖v‖ = '+dec(nv,2)+'.</span>');
+    if(nv<0.05||nu<0.05){
+      L.push('<span class="warn">Un vector es casi nulo: no tiene dirección y no se puede proyectar sobre él.</span>');
+    }else{
+      const c=Math.max(-1,Math.min(1,uv/(nu*nv))),ang=Math.acos(c)*180/Math.PI,lam=uv/(nv*nv);
+      const p=[lam*v[0],lam*v[1]],o=[u[0]-p[0],u[1]-p[1]],no=Math.hypot(o[0],o[1]),np=Math.hypot(p[0],p[1]);
+      L.push('<span>Ángulo entre u y v: '+dec(ang,1)+'°. Comprobación: ‖u‖‖v‖ cos θ = '+dec(nu*nv*c,2)+'.</span>');
+      L.push('<span>Proyección: (u·v / ‖v‖²) v = '+dec(lam,2)+' · '+par(v[0],v[1])+' = <b>'+par(p[0],p[1])+'</b>. Componente escalar u·v / ‖v‖ = '+dec(uv/nv,2)+'.</span>');
+      L.push('<span>Componente ortogonal u − proy = '+par(o[0],o[1])+'. Su producto escalar con v: '+dec(o[0]*v[0]+o[1]*v[1],2)+' (cero, siempre).</span>');
+      L.push('<span>Pitágoras: ‖proy‖² + ‖u − proy‖² = '+dec(np*np,2)+' + '+dec(no*no,2)+' = '+dec(np*np+no*no,2)+' = ‖u‖² = '+dec(nu*nu,2)+'.</span>');
+      if(Math.abs(c)<0.005)L.push('<span class="ok">u y v son perpendiculares: u · v = 0 y la proyección se reduce a un punto.</span>');
+      else if(uv<0)L.push('<span class="warn">u · v es negativo (ángulo obtuso): la proyección apunta al lado contrario de v.</span>');
+      else if(Math.abs(Math.abs(c)-1)<0.0005)L.push('<span class="ok">u y v son paralelos: la proyección es u entero y no sobra componente ortogonal.</span>');
+    }
+    $('#g3a-out').innerHTML=L.join('');
+    dibujar();
+  }
+  ids.forEach(k=>$('#g3a-'+k).addEventListener('input',()=>{leerSliders();leer();}));
+  const poner=(a,b)=>{u=a;v=b;ponerSliders();leer();};
+  $('#g3a-tri').addEventListener('click',()=>poner([6,0],[2,4]));
+  $('#g3a-perp').addEventListener('click',()=>poner([4,3],[-3,4]));
+  $('#g3a-par').addEventListener('click',()=>poner([-4,-2],[2,1]));
+  $('#g3a-opu').addEventListener('click',()=>poner([3,1],[-2,2]));
+  const cv=$('#g3a-c');cv.style.touchAction='none';
+  const pos=ev=>{const r=cv.getBoundingClientRect();return [ev.clientX-r.left,ev.clientY-r.top];};
+  cv.addEventListener('pointerdown',ev=>{if(!F)return;const [px,py]=pos(ev);
+    const du=Math.hypot(px-F.X(u[0]),py-F.Y(u[1])),dv=Math.hypot(px-F.X(v[0]),py-F.Y(v[1]));
+    if(Math.min(du,dv)<=24){arr=du<=dv?1:2;cv.setPointerCapture(ev.pointerId);}});
+  cv.addEventListener('pointermove',ev=>{if(!arr||!F)return;const [px,py]=pos(ev);
+    const x=Math.max(-7,Math.min(7,Math.round(F.IX(px)*10)/10)),y=Math.max(-5.5,Math.min(5.5,Math.round(F.IY(py)*10)/10));
+    if(arr===1)u=[x,y];else v=[x,y];ponerSliders();leer();});
+  const fin=()=>{arr=0;};cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+  ponerSliders();leer();
+})();
+</script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,frame,arrow,dot,label}=window.Lab;
+  const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+  const dec=(v,d)=>Lab.fmt(v,d).replace('.',',').replace('-','−');
+  const pn=v=>v<0?'('+dec(v,1)+')':dec(v,1);
+  const sg=(v,d)=>(v<0?'−':'+')+' '+dec(Math.abs(v),d);
+  let a=1,b=1,c=-6,P=[0,0],F=null,modo=0,ofs=0;
+  const norma=()=>Math.hypot(a,b);
+  function sync(){$('#g3d-a').value=a;$('#g3d-b').value=b;$('#g3d-c').value=c;$('#g3d-x').value=P[0];$('#g3d-y').value=P[1];}
+  const dib=canvasWidget($('#g3d-cv'),w=>w<520?1.0:.75,(ctx,w,h)=>{
+    F=frame(ctx,w,h,{x0:-8,x1:8,sx:2,sy:2,equal:true,etiqueta:coma});
+    const N=norma();if(N<1e-6)return;
+    const f0=a*P[0]+b*P[1]+c,k=f0/(N*N),Fp=[P[0]-k*a,P[1]-k*b];
+    // la recta
+    const q=[-c*a/(N*N),-c*b/(N*N)],d=[-b/N,a/N];
+    F.clip();ctx.strokeStyle=tok('--accent');ctx.lineWidth=2.5;ctx.setLineDash([]);ctx.beginPath();
+    ctx.moveTo(F.X(q[0]-30*d[0]),F.Y(q[1]-30*d[1]));ctx.lineTo(F.X(q[0]+30*d[0]),F.Y(q[1]+30*d[1]));ctx.stroke();ctx.restore();
+    const Pp=[F.X(P[0]),F.Y(P[1])],Fq=[F.X(Fp[0]),F.Y(Fp[1])],dist=Math.hypot(P[0]-Fp[0],P[1]-Fp[1]);
+    if(dist>0.03){
+      ctx.strokeStyle=tok('--c-apl');ctx.lineWidth=2.8;ctx.setLineDash([]);ctx.beginPath();ctx.moveTo(Pp[0],Pp[1]);ctx.lineTo(Fq[0],Fq[1]);ctx.stroke();
+      if(dist>0.5){const e1=[(Pp[0]-Fq[0])/Math.hypot(Pp[0]-Fq[0],Pp[1]-Fq[1]),(Pp[1]-Fq[1])/Math.hypot(Pp[0]-Fq[0],Pp[1]-Fq[1])],e2=[d[0],-d[1]],s=10;
+        ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.3;ctx.beginPath();ctx.moveTo(Fq[0]+e1[0]*s,Fq[1]+e1[1]*s);ctx.lineTo(Fq[0]+(e1[0]+e2[0])*s,Fq[1]+(e1[1]+e2[1])*s);ctx.lineTo(Fq[0]+e2[0]*s,Fq[1]+e2[1]*s);ctx.stroke();}
+    }
+    // normal unitaria en F
+    arrow(ctx,Fq[0],Fq[1],F.X(Fp[0]+1.3*a/N),F.Y(Fp[1]+1.3*b/N),tok('--good'),3);
+    dot(ctx,Fq[0],Fq[1],tok('--good'),5.5);
+    dot(ctx,Pp[0],Pp[1],tok('--warm'),7);
+    label(ctx,'P',Pp[0]+10,Pp[1]-12,tok('--ink'));
+    label(ctx,'F',Fq[0]+12,Fq[1]+16,tok('--good'));
+    label(ctx,'n̂',F.X(Fp[0]+1.3*a/N)+8,F.Y(Fp[1]+1.3*b/N)-8,tok('--good'));
+  });
+  function leer(){
+    $('#g3d-a-o').textContent=dec(a,1);$('#g3d-b-o').textContent=dec(b,1);$('#g3d-c-o').textContent=dec(c,1);
+    $('#g3d-x-o').textContent=dec(P[0],1);$('#g3d-y-o').textContent=dec(P[1],1);
+    const N=norma(),L=[];
+    if(N<1e-6){$('#g3d-out').innerHTML='<span class="warn">Con a = 0 y b = 0 la ecuación no describe una recta. Cambia a o b.</span>';dib();return;}
+    const f0=a*P[0]+b*P[1]+c,dist=Math.abs(f0)/N,k=f0/(N*N),Fp=[P[0]-k*a,P[1]-k*b],pf=Math.hypot(P[0]-Fp[0],P[1]-Fp[1]);
+    L.push('<span class="big">d = |a·x₀ + b·y₀ + c| / √(a² + b²) = '+dec(Math.abs(f0),2)+' / '+dec(N,2)+' = '+dec(dist,2)+'</span>');
+    L.push('<span><b>1. La recta:</b> '+dec(a,1)+'·x '+sg(b,1)+'·y '+sg(c,1)+' = 0. El vector normal es n = ('+dec(a,1)+'; '+dec(b,1)+').</span>');
+    L.push('<span><b>2. Su norma:</b> ‖n‖ = √('+dec(a,1)+'² + '+dec(b,1)+'²) = √'+dec(a*a+b*b,2)+' = '+dec(N,2)+'. Dividir la ecuación entre ‖n‖ la deja «normalizada»: '+dec(a/N,2)+'·x '+sg(b/N,2)+'·y '+sg(c/N,2)+' = 0.</span>');
+    L.push('<span><b>3. Evaluar en P = ('+dec(P[0],1)+'; '+dec(P[1],1)+'):</b> '+pn(a)+'·'+pn(P[0])+' + '+pn(b)+'·'+pn(P[1])+' + '+pn(c)+' = '+dec(f0,2)+'. El signo dice de qué lado de la recta está P: '+(Math.abs(f0)<0.005?'está sobre la recta.':(f0>0?'del lado hacia donde apunta n (positivo).':'del lado contrario a n (negativo).'))+'</span>');
+    L.push('<span><b>4. Dividir:</b> d = |'+dec(f0,2)+'| / '+dec(N,2)+' = '+dec(dist,2)+'. Con la ecuación normalizada se evalúa directo: '+dec(f0/N,2)+' es la distancia con signo.</span>');
+    L.push('<span><b>5. Comprobación con el pie:</b> F = P − (f/‖n‖²)·n = ('+dec(Fp[0],2)+'; '+dec(Fp[1],2)+'), y ‖PF‖ = '+dec(pf,2)+'. Coincide.</span>');
+    if(Math.abs(f0)<0.005)L.push('<span class="ok">P está sobre la recta: f(P) = 0 y la distancia es 0.</span>');
+    $('#g3d-out').innerHTML=L.join('');
+    dib();
+  }
+  ['a','b','c'].forEach(k=>$('#g3d-'+k).addEventListener('input',()=>{a=+$('#g3d-a').value;b=+$('#g3d-b').value;c=+$('#g3d-c').value;leer();}));
+  ['x','y'].forEach(k=>$('#g3d-'+k).addEventListener('input',()=>{P=[+$('#g3d-x').value,+$('#g3d-y').value];leer();}));
+  const poner=(A_,B_,C_,Px,Py)=>{a=A_;b=B_;c=C_;P=[Px,Py];sync();leer();};
+  $('#g3d-bc').addEventListener('click',()=>poner(1,1,-6,0,0));
+  $('#g3d-ac').addEventListener('click',()=>poner(2,-1,0,6,0));
+  $('#g3d-sobre').addEventListener('click',()=>poner(1,1,-6,4,2));
+  const cv=$('#g3d-cv');cv.style.touchAction='none';
+  const pos=ev=>{const r=cv.getBoundingClientRect();return [ev.clientX-r.left,ev.clientY-r.top];};
+  cv.addEventListener('pointerdown',ev=>{if(!F)return;const [px,py]=pos(ev),N=norma();
+    if(Math.hypot(px-F.X(P[0]),py-F.Y(P[1]))<=24){modo=1;cv.setPointerCapture(ev.pointerId);return;}
+    if(N>1e-6){const x=F.IX(px),y=F.IY(py),dpx=Math.abs(a*x+b*y+c)/N*(F.X(1)-F.X(0));
+      if(dpx<=16){modo=2;ofs=c+a*x+b*y;cv.setPointerCapture(ev.pointerId);}}});
+  cv.addEventListener('pointermove',ev=>{if(!modo||!F)return;const [px,py]=pos(ev),x=F.IX(px),y=F.IY(py);
+    if(modo===1)P=[Math.max(-7,Math.min(7,Math.round(x*10)/10)),Math.max(-5.5,Math.min(5.5,Math.round(y*10)/10))];
+    else c=Math.max(-12,Math.min(12,Math.round((ofs-(a*x+b*y))*10)/10));
+    sync();leer();});
+  const fin=()=>{modo=0;};cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+  sync();leer();
+})();
+</script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,frame,arrow,dot,label,hexRgb}=window.Lab;
+  const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+  const dec=(v,d)=>Lab.fmt(v,d).replace('.',',').replace('-','−');
+  const R=60;
+  // cada desigualdad: {on, a, b, c, s} con s = 1 (≥) o −1 (≤)
+  let ds=[{on:true,a:0,b:1,c:0,s:1},{on:true,a:2,b:-1,c:0,s:1},{on:true,a:1,b:1,c:-6,s:-1},{on:false,a:1,b:0,c:0,s:1}];
+  let T=[2,1],F=null,arr=false;
+  const cont=$('#g3b-filas');
+  ds.forEach((d,i)=>{
+    const f=document.createElement('div');f.className='g3b-fila';f.id='g3b-f'+i;
+    f.innerHTML='<label class="g3b-n"><input type="checkbox" id="g3b-on'+i+'" aria-label="Usar la desigualdad '+(i+1)+'"> '+(i+1)+'</label>'+
+      '<input type="number" step="0.5" id="g3b-a'+i+'" aria-label="a de la desigualdad '+(i+1)+'"> x +'+
+      '<input type="number" step="0.5" id="g3b-b'+i+'" aria-label="b de la desigualdad '+(i+1)+'"> y +'+
+      '<input type="number" step="0.5" id="g3b-c'+i+'" aria-label="c de la desigualdad '+(i+1)+'">'+
+      '<select id="g3b-s'+i+'" aria-label="Sentido de la desigualdad '+(i+1)+'"><option value="1">≥</option><option value="-1">≤</option></select> 0';
+    cont.appendChild(f);
+    ['on','a','b','c','s'].forEach(k=>$('#g3b-'+k+i).addEventListener(k==='on'||k==='s'?'change':'input',()=>{tomar();leer();}));
+  });
+  function mostrar(){ds.forEach((d,i)=>{$('#g3b-on'+i).checked=d.on;$('#g3b-a'+i).value=d.a;$('#g3b-b'+i).value=d.b;$('#g3b-c'+i).value=d.c;$('#g3b-s'+i).value=d.s;$('#g3b-f'+i).classList.toggle('g3b-off',!d.on);});}
+  function tomar(){ds.forEach((d,i)=>{d.on=$('#g3b-on'+i).checked;const v=k=>{const x=$('#g3b-'+k+i).valueAsNumber;return isFinite(x)?x:0;};d.a=v('a');d.b=v('b');d.c=v('c');d.s=+$('#g3b-s'+i).value;$('#g3b-f'+i).classList.toggle('g3b-off',!d.on);});}
+  const val=(d,p)=>d.s*(d.a*p[0]+d.b*p[1]+d.c);
+  const act=()=>ds.map((d,i)=>[d,i]).filter(([d])=>d.on);
+  function recortar(poly,a,b,c){const out=[];for(let i=0;i<poly.length;i++){const p=poly[i],q=poly[(i+1)%poly.length],fp=a*p[0]+b*p[1]+c,fq=a*q[0]+b*q[1]+c;
+    if(fp>=0)out.push(p);if((fp>=0)!==(fq>=0)){const t=fp/(fp-fq);out.push([p[0]+t*(q[0]-p[0]),p[1]+t*(q[1]-p[1])]);}}return out;}
+  function limpiar(P){const o=[];P.forEach(p=>{if(!o.length||Math.hypot(p[0]-o[o.length-1][0],p[1]-o[o.length-1][1])>1e-7)o.push(p);});
+    while(o.length>1&&Math.hypot(o[0][0]-o[o.length-1][0],o[0][1]-o[o.length-1][1])<=1e-7)o.pop();
+    const r=[];for(let i=0;i<o.length;i++){const p=o[(i+o.length-1)%o.length],q=o[i],s=o[(i+1)%o.length];
+      const cr=(q[0]-p[0])*(s[1]-q[1])-(q[1]-p[1])*(s[0]-q[0]);if(Math.abs(cr)>1e-7*(1+Math.hypot(q[0]-p[0],q[1]-p[1])*Math.hypot(s[0]-q[0],s[1]-q[1])))r.push(q);}
+    return r;}
+  function region(){
+    let P=[[-R,-R],[R,-R],[R,R],[-R,R]],vacia=false;
+    act().forEach(([d])=>{if(d.a===0&&d.b===0){if(d.s*d.c<0)vacia=true;return;}P=recortar(P,d.s*d.a,d.s*d.b,d.s*d.c);});
+    if(vacia)return [];
+    P=limpiar(P);
+    let area=0;for(let i=0;i<P.length;i++){const p=P[i],q=P[(i+1)%P.length];area+=p[0]*q[1]-q[0]*p[1];}
+    return Math.abs(area)/2<1e-7?[]:P;
+  }
+  const todas=p=>act().every(([d])=>val(d,p)>=-1e-9);
+  const dib=canvasWidget($('#g3b-cv'),w=>w<520?1.0:.75,(ctx,w,h)=>{
+    if(!F&&!ds)return;
+    F=frame(ctx,w,h,{x0:-8,x1:8,sx:2,sy:2,equal:true,etiqueta:coma});
+    // región por celdas
+    const rgb=hexRgb(tok('--accent')),cel=4;
+    ctx.fillStyle='rgba('+rgb.join(',')+',.32)';
+    if(act().length){
+      for(let px=F.p.l;px<F.p.l+F.pw;px+=cel)for(let py=F.p.t;py<F.p.t+F.ph;py+=cel){
+        if(todas([F.IX(px+cel/2),F.IY(py+cel/2)]))ctx.fillRect(px,py,cel,cel);}
+    }
+    // rectas y flechas
+    act().forEach(([d,i])=>{
+      if(d.a===0&&d.b===0)return;
+      const N=Math.hypot(d.a,d.b),q=[-d.c*d.a/(N*N),-d.c*d.b/(N*N)],dir=[-d.b/N,d.a/N];
+      // recorte de la recta a la ventana (Liang-Barsky)
+      let t0=-1e9,t1=1e9;
+      [[-dir[0],q[0]-F.x0],[dir[0],F.x1-q[0]],[-dir[1],q[1]-F.y0],[dir[1],F.y1-q[1]]].forEach(([pp,qq])=>{
+        if(Math.abs(pp)<1e-12){if(qq<0){t0=1;t1=0;}}else{const r=qq/pp;if(pp<0)t0=Math.max(t0,r);else t1=Math.min(t1,r);}});
+      if(t0>=t1)return;
+      F.clip();ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.5;ctx.setLineDash([4,4]);ctx.beginPath();
+      ctx.moveTo(F.X(q[0]+t0*dir[0]),F.Y(q[1]+t0*dir[1]));ctx.lineTo(F.X(q[0]+t1*dir[0]),F.Y(q[1]+t1*dir[1]));ctx.stroke();ctx.setLineDash([]);ctx.restore();
+      const tm=(t0+t1)/2+([0.12,0,-0.15,0.05][i])*(t1-t0),M=[F.X(q[0]+tm*dir[0]),F.Y(q[1]+tm*dir[1])],nx=d.s*d.a/N,ny=-d.s*d.b/N;
+      arrow(ctx,M[0],M[1],M[0]+nx*34,M[1]+ny*34,tok('--good'),2.6);
+      label(ctx,String(i+1),M[0]+nx*46,M[1]+ny*46,tok('--good'),'center');
+    });
+    // borde de la región
+    const P=region();
+    if(P.length>=3){F.clip();ctx.strokeStyle=tok('--accent');ctx.lineWidth=2.5;ctx.setLineDash([]);ctx.beginPath();P.forEach((p,k)=>k?ctx.lineTo(F.X(p[0]),F.Y(p[1])):ctx.moveTo(F.X(p[0]),F.Y(p[1])));ctx.closePath();ctx.stroke();ctx.restore();
+      P.forEach(p=>{if(Math.abs(p[0])<R-1&&Math.abs(p[1])<R-1)dot(ctx,F.X(p[0]),F.Y(p[1]),tok('--good'),4.5);});}
+    dot(ctx,F.X(T[0]),F.Y(T[1]),tok('--warm'),7);
+    label(ctx,'prueba',F.X(T[0])+12,F.Y(T[1])-12,tok('--ink'));
+  });
+  function leer(){
+    const L=[],P=region(),A=act();
+    if(!A.length){L.push('<span class="big">Sin desigualdades activas: todo el plano.</span>');}
+    else if(P.length<3){L.push('<span class="warn">No hay región: ningún punto cumple todas las desigualdades a la vez (o solo una recta o un punto).</span>');}
+    else{
+      const ac=P.some(p=>Math.abs(p[0])>R-1||Math.abs(p[1])>R-1),fin=P.filter(p=>Math.abs(p[0])<R-1&&Math.abs(p[1])<R-1);
+      const lista=fin.map(p=>'('+dec(p[0],2)+'; '+dec(p[1],2)+')').join(', ');
+      if(!ac){let area=0;for(let i=0;i<P.length;i++){const p=P[i],q=P[(i+1)%P.length];area+=p[0]*q[1]-q[0]*p[1];}area=Math.abs(area)/2;
+        const nom=P.length===3?'un triángulo':P.length===4?'un cuadrilátero':'un polígono de '+P.length+' lados';
+        L.push('<span class="big">La región es '+nom+' con vértices '+lista+'.</span>');
+        L.push('<span>Área = '+dec(area,2)+'. Es una región acotada y convexa: la intersección de semiplanos siempre es convexa.</span>');}
+      else{L.push('<span class="big">La región no está acotada'+(fin.length?'; sus vértices son '+lista+'.':'.')+'</span>');
+        L.push('<span>Se extiende sin límite en alguna dirección. Sigue siendo convexa.</span>');}
+    }
+    const f=A.map(([d,i])=>{const v=val(d,T);return (i+1)+': '+dec(d.a,1)+'·'+dec(T[0],1)+' + '+dec(d.b,1)+'·'+dec(T[1],1)+' + '+dec(d.c,1)+' = '+dec(d.a*T[0]+d.b*T[1]+d.c,2)+' '+(d.s>0?'≥':'≤')+' 0 '+(v>=-1e-9?'<b class="ok">cumple</b>':'<b class="warn">no cumple</b>');});
+    L.push('<span>Punto de prueba ('+dec(T[0],1)+'; '+dec(T[1],1)+'): '+(A.length?(todas(T)?'<b class="ok">cumple todas.</b>':'<b class="warn">falla alguna.</b>'):'')+'</span>');
+    f.forEach(s=>L.push('<span>'+s+'</span>'));
+    $('#g3b-out').innerHTML=L.join('');
+    dib();
+  }
+  const poner=a=>{ds=a.map(x=>({on:x[0],a:x[1],b:x[2],c:x[3],s:x[4]}));mostrar();leer();};
+  $('#g3b-tri').addEventListener('click',()=>{T=[2,1];poner([[1,0,1,0,1],[1,2,-1,0,1],[1,1,1,-6,-1],[0,1,0,0,1]]);});
+  $('#g3b-ban').addEventListener('click',()=>{T=[0,0.5];poner([[1,0,1,1,1],[1,0,1,-2,-1],[0,1,0,0,1],[0,1,0,0,1]]);});
+  $('#g3b-cua').addEventListener('click',()=>{T=[0,0];poner([[1,1,0,3,1],[1,1,0,-3,-1],[1,0,1,2,1],[1,0,1,-2,-1]]);});
+  $('#g3b-vac').addEventListener('click',()=>{T=[0,0];poner([[1,0,1,-2,1],[1,0,1,-1,-1],[0,1,0,0,1],[0,1,0,0,1]]);});
+  const cv=$('#g3b-cv');cv.style.touchAction='none';
+  const pos=ev=>{const r=cv.getBoundingClientRect();return [ev.clientX-r.left,ev.clientY-r.top];};
+  cv.addEventListener('pointerdown',ev=>{if(!F)return;const [px,py]=pos(ev);if(Math.hypot(px-F.X(T[0]),py-F.Y(T[1]))<=26){arr=true;cv.setPointerCapture(ev.pointerId);}});
+  cv.addEventListener('pointermove',ev=>{if(!arr||!F)return;const [px,py]=pos(ev);
+    T=[Math.max(-7.5,Math.min(7.5,Math.round(F.IX(px)*10)/10)),Math.max(-5.5,Math.min(5.5,Math.round(F.IY(py)*10)/10))];leer();});
+  const fin2=()=>{arr=false;};cv.addEventListener('pointerup',fin2);cv.addEventListener('pointercancel',fin2);
+  mostrar();leer();
+})();
+</script>
+</body>
+</html>

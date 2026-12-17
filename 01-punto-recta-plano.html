@@ -1,0 +1,1021 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Punto, recta y plano · Geometría · Geometría</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Geometría del plano y del espacio, de los triángulos y la circunferencia a los vectores, las cónicas y las cuádricas, y de las isometrías a las transformaciones afines y proyectivas, con sus clasificaciones.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous" referrerpolicy="no-referrer">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="punto-recta-plano">
+<header class="topbar"><a class="brand" href="index.html"><b>Geometría</b></a><span class="eyebrow">Curso visual e interactivo · Matemática</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+<header class="page-head"><span class="num">CAPÍTULO 01 DE 11</span><h1>Punto, recta, plano y triángulos</h1><p class="lede">Hace 2.300 años Euclides escribió los Elementos con una idea nueva: partir de unas pocas cosas aceptadas y demostrar todo lo demás con regla y compás. De ahí salen, sin una sola coordenada, que los ángulos de un triángulo suman media vuelta, que las mediatrices se cortan en el centro de una circunferencia, que los cuadrados de los catetos suman el de la hipotenusa y que unas paralelas reparten los segmentos en la misma proporción. Es el capítulo donde aprendes a decir por qué algo es verdad en una figura, y a comprobar que sigue siéndolo al arrastrar cualquier vértice.</p><p class="descargas"><a href="01-punto-recta-plano.md" download>Descargar en Markdown (.md)</a><a href="curso-completo.md" download>El curso completo (.md)</a></p></header>
+<p class="aviso-curado" role="note">El material de Matemática está en proceso de curado: puede tener errores.</p>
+<section><h2>Punto, recta y plano; segmento, semirrecta y ángulo</h2><div class="prose"><p>Una marca de lápiz, un hilo tenso y la cara de una mesa: la geometría trabaja con sus versiones ideales, sin tamaño, sin grosor y sin bordes. Euclides intentó definirlas («punto es lo que no tiene partes»); hoy se aceptan como objetos básicos que se describen por lo que cumplen.</p></div><div class="enunciado enunciado-definicion" id="c01-primitivos"><p class="enunciado-t"><b>Definición 1.1</b> <span class="nombre">(punto, recta y plano)</span></p><p>El <b>punto</b> (<i>point</i>), la <b>recta</b> (<i>line</i>) y el <b>plano</b> (<i>plane</i>) son los objetos básicos. Se aceptan sin demostrar, como <b>axiomas</b> (<i>axioms</i>), estas propiedades:</p><ol class="steps"><li><span>Por dos puntos distintos pasa una y solo una recta: la recta <span class="math">AB</span>.</span></li><li><span>Tres puntos no alineados están en un solo plano, y si dos puntos de una recta están en un plano, toda la recta está en él.</span></li><li><span><b>La regla:</b> los puntos de una recta se pueden numerar con los reales, como las marcas de una regla, y la distancia <span class="math">AB</span> es la diferencia de los números de <span class="math">A</span> y de <span class="math">B</span> (siempre positiva).</span></li><li><span><b>El transportador:</b> cada ángulo tiene una medida entre <span class="math">0^\circ</span> y <span class="math">180^\circ</span>, y se puede copiar un ángulo dado sobre una semirrecta dada, hacia un lado dado. Las medidas se suman: si una semirrecta queda dentro de un ángulo, lo parte en dos que suman el total, y dos ángulos que forman un ángulo llano (par lineal) suman <span class="math">180^\circ</span>.</span></li></ol></div><div class="enunciado enunciado-definicion" id="c01-segmento"><p class="enunciado-t"><b>Definición 1.2</b> <span class="nombre">(segmento, semirrecta y ángulo)</span></p><p>El <b>segmento</b> (<i>segment</i>) <span class="math">\overline{AB}</span> son <span class="math">A</span>, <span class="math">B</span> y todos los puntos de la recta <span class="math">AB</span> entre ellos; su longitud es <span class="math">AB</span>, y su <b>punto medio</b> <span class="math">M</span> cumple <span class="math">AM=MB</span>. La <b>semirrecta</b> (<i>ray</i>) <span class="math">\overrightarrow{AB}</span>, que se lee «la semirrecta de origen <span class="math">A</span> que pasa por <span class="math">B</span>», empieza en <span class="math">A</span> y sigue sin fin por el lado de <span class="math">B</span>. Un <b>ángulo</b> (<i>angle</i>) <span class="math">\angle ABC</span> es el par de semirrectas <span class="math">\overrightarrow{BA}</span> y <span class="math">\overrightarrow{BC}</span> con el mismo origen <span class="math">B</span>, el <b>vértice</b> (<i>vertex</i>); se mide en grados.</p></div><div class="prose"><p>Un ángulo es <b>agudo</b> si mide menos de <span class="math">90^\circ</span>, <b>recto</b> si mide <span class="math">90^\circ</span>, <b>obtuso</b> si mide entre <span class="math">90^\circ</span> y <span class="math">180^\circ</span>, y <b>llano</b> si mide <span class="math">180^\circ</span> (<i>acute, right, obtuse, straight</i>). Dos ángulos son <b>complementarios</b> (<i>complementary</i>) si suman <span class="math">90^\circ</span> y <b>suplementarios</b> (<i>supplementary</i>) si suman <span class="math">180^\circ</span>. Dos rectas que forman un ángulo recto son <b>perpendiculares</b>, <span class="math">r\perp s</span>. Dos ángulos o dos segmentos de la misma medida son <b>iguales</b>: <span class="math">\angle A=\angle B</span>, <span class="math">AB=CD</span>.</p></div><figure class="fig fig-esquema" id="01-diagrama-1"><div class="lienzo"><svg viewBox="0 0 620 360" role="img" aria-label="Los objetos básicos de la geometría. Arriba, cuatro tarjetas: el punto, que no tiene tamaño y se nombra con una mayúscula; la recta, que no tiene extremos y se nombra por dos de sus puntos; la semirrecta, que tiene un origen y sigue sin fin hacia un lado; y el segmento, que tiene dos extremos y una longitud. Abajo, cuatro ángulos con el mismo vértice: agudo, menor que 90 grados; recto, de 90 grados, con un cuadradito; obtuso, entre 90 y 180 grados; y llano, de 180 grados, cuyos lados forman una recta.">
+<defs><marker id="m01-d1-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--accent)"/></marker></defs>
+<text x="16" y="26" class="t t-xs t-b k-red" text-anchor="start">PUNTO, RECTA, SEMIRRECTA, SEGMENTO Y ÁNGULO</text>
+<rect x="15" y="42" width="140" height="128" rx="10" class="caja"/>
+<text x="85" y="64" class="t t-b" text-anchor="middle">Punto</text>
+<circle cx="85" cy="98" r="5.5" class="" style="fill:var(--warm)"/>
+<text x="97" y="90" class="t t-b" text-anchor="start">A</text>
+<text x="85" y="140" class="t t-s t-mono" text-anchor="middle">A</text>
+<text x="85" y="158" class="t t-s t-m" text-anchor="middle">sin tamaño</text>
+<rect x="161" y="42" width="140" height="128" rx="10" class="caja"/>
+<text x="231" y="64" class="t t-b" text-anchor="middle">Recta</text>
+<path d="M173 98 L289 98" class="ln" style="stroke:var(--accent);stroke-width:2.5" marker-start="url(#m01-d1-acc)" marker-end="url(#m01-d1-acc)"/>
+<circle cx="201" cy="98" r="4.5" class="" style="fill:var(--warm)"/>
+<circle cx="261" cy="98" r="4.5" class="" style="fill:var(--warm)"/>
+<text x="201" y="86" class="t t-b" text-anchor="middle">A</text>
+<text x="261" y="86" class="t t-b" text-anchor="middle">B</text>
+<text x="231" y="140" class="t t-s t-mono" text-anchor="middle">recta AB</text>
+<text x="231" y="158" class="t t-s t-m" text-anchor="middle">sin extremos</text>
+<rect x="307" y="42" width="140" height="128" rx="10" class="caja"/>
+<text x="377" y="64" class="t t-b" text-anchor="middle">Semirrecta</text>
+<path d="M335 98 L435 98" class="ln" style="stroke:var(--accent);stroke-width:2.5" marker-end="url(#m01-d1-acc)"/>
+<circle cx="335" cy="98" r="5.5" class="" style="fill:var(--warm)"/>
+<circle cx="392" cy="98" r="4.5" class="" style="fill:var(--warm)"/>
+<text x="335" y="86" class="t t-b" text-anchor="middle">A</text>
+<text x="392" y="86" class="t t-b" text-anchor="middle">B</text>
+<text x="377" y="140" class="t t-s t-mono" text-anchor="middle">semirrecta AB</text>
+<text x="377" y="158" class="t t-s t-m" text-anchor="middle">con un origen</text>
+<rect x="453" y="42" width="140" height="128" rx="10" class="caja"/>
+<text x="523" y="64" class="t t-b" text-anchor="middle">Segmento</text>
+<path d="M481 98 L565 98" class="ln" style="stroke:var(--accent);stroke-width:2.5"/>
+<circle cx="481" cy="98" r="5.5" class="" style="fill:var(--warm)"/>
+<circle cx="565" cy="98" r="5.5" class="" style="fill:var(--warm)"/>
+<text x="481" y="86" class="t t-b" text-anchor="middle">A</text>
+<text x="565" y="86" class="t t-b" text-anchor="middle">B</text>
+<text x="523" y="140" class="t t-s t-mono" text-anchor="middle">segmento AB</text>
+<text x="523" y="158" class="t t-s t-m" text-anchor="middle">longitud AB</text>
+<rect x="15" y="184" width="140" height="160" rx="10" class="caja"/>
+<text x="85" y="206" class="t t-b" text-anchor="middle">Agudo</text>
+<path d="M43 316 L97 316" class="ln" style="stroke:var(--accent);stroke-width:2.5"/>
+<path d="M43 316 L77.7 274.6" class="ln" style="stroke:var(--accent);stroke-width:2.5"/>
+<path d="M43 316 L71 316 A28 28 0 0 0 61 294.6 Z" style="fill:var(--warm);fill-opacity:0.25;stroke:none"/>
+<path d="M71 316 A28 28 0 0 0 61 294.6" style="stroke:var(--warm);stroke-width:2;fill:none"/>
+<circle cx="43" cy="316" r="3.5" class="" style="fill:var(--ink)"/>
+<text x="81.1" y="302.3" class="t t-s t-mono" text-anchor="middle">50°</text>
+<text x="85" y="224" class="t t-s t-mono t-m" text-anchor="middle">&lt; 90°</text>
+<rect x="161" y="184" width="140" height="160" rx="10" class="caja"/>
+<text x="231" y="206" class="t t-b" text-anchor="middle">Recto</text>
+<path d="M201 316 L255 316" class="ln" style="stroke:var(--accent);stroke-width:2.5"/>
+<path d="M201 316 L201 262" class="ln" style="stroke:var(--accent);stroke-width:2.5"/>
+<path d="M201 316 L229 316 A28 28 0 0 0 201 288 Z" style="fill:var(--warm);fill-opacity:0.25;stroke:none"/>
+<path d="M229 316 A28 28 0 0 0 201 288" style="stroke:var(--warm);stroke-width:2;fill:none"/>
+<path d="M215 316 L215 302 L201 302" style="stroke:var(--ink);stroke-width:1.4;fill:none"/>
+<circle cx="201" cy="316" r="3.5" class="" style="fill:var(--ink)"/>
+<text x="231" y="224" class="t t-s t-mono t-m" text-anchor="middle">= 90°</text>
+<rect x="307" y="184" width="140" height="160" rx="10" class="caja"/>
+<text x="377" y="206" class="t t-b" text-anchor="middle">Obtuso</text>
+<path d="M389 316 L443 316" class="ln" style="stroke:var(--accent);stroke-width:2.5"/>
+<path d="M389 316 L354.3 274.6" class="ln" style="stroke:var(--accent);stroke-width:2.5"/>
+<path d="M389 316 L417 316 A28 28 0 0 0 371 294.6 Z" style="fill:var(--warm);fill-opacity:0.25;stroke:none"/>
+<path d="M417 316 A28 28 0 0 0 371 294.6" style="stroke:var(--warm);stroke-width:2;fill:none"/>
+<circle cx="389" cy="316" r="3.5" class="" style="fill:var(--ink)"/>
+<text x="406.7" y="281.9" class="t t-s t-mono" text-anchor="middle">130°</text>
+<text x="377" y="224" class="t t-s t-mono t-m" text-anchor="middle">&gt; 90°</text>
+<rect x="453" y="184" width="140" height="160" rx="10" class="caja"/>
+<text x="523" y="206" class="t t-b" text-anchor="middle">Llano</text>
+<path d="M523 316 L581 316" class="ln" style="stroke:var(--accent);stroke-width:2.5"/>
+<path d="M523 316 L465 316" class="ln" style="stroke:var(--accent);stroke-width:2.5"/>
+<path d="M523 316 L551 316 A28 28 0 0 0 495 316 Z" style="fill:var(--warm);fill-opacity:0.25;stroke:none"/>
+<path d="M551 316 A28 28 0 0 0 495 316" style="stroke:var(--warm);stroke-width:2;fill:none"/>
+<circle cx="523" cy="316" r="3.5" class="" style="fill:var(--ink)"/>
+<text x="523" y="224" class="t t-s t-mono t-m" text-anchor="middle">= 180°</text>
+</svg></div><figcaption><b>Los objetos básicos.</b> Arriba: el punto, la recta (sin extremos), la semirrecta (con origen) y el segmento (con dos extremos), cada uno con su notación. Abajo, los cuatro tipos de ángulo: agudo, recto (con el cuadrito), obtuso y llano.</figcaption></figure><div class="prose"><p>Dos rectas que se cortan forman cuatro ángulos; los que se miran frente a frente son <b>opuestos por el vértice</b> (<i>vertical angles</i>).</p></div><div class="enunciado enunciado-proposicion" id="c01-opuestos"><p class="enunciado-t"><b>Proposición 1.3</b> <span class="nombre">(ángulos opuestos por el vértice)</span></p><p>Dos ángulos opuestos por el vértice son iguales.</p></div><div class="prose"><p>La idea es que cada uno completa, con el mismo vecino, una media vuelta.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c01-opuestos">Proposición 1.3</a></summary><p>Sean <span class="math">\alpha</span> y <span class="math">\beta</span> opuestos, y <span class="math">\gamma</span> un ángulo que tienen al lado. <span class="math">\alpha</span> y <span class="math">\gamma</span> forman un ángulo llano: <span class="math">\alpha+\gamma=180^\circ</span>. Igual <span class="math">\beta+\gamma=180^\circ</span>. Restando, <span class="math">\alpha=\beta</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details></section>
+<section><h2>Los postulados de Euclides y el de las paralelas</h2><div class="prose"><p>Los <i>Elementos</i>, hacia el año 300 antes de nuestra era, empiezan con una lista corta de <b>postulados</b> (<i>postulates</i>): lo que se puede hacer con regla y compás (<i>straightedge and compass</i>). Los trece libros se demuestran a partir de ellos.</p></div><div class="enunciado enunciado-observacion" id="c01-postulados"><p class="enunciado-t"><b>Observación 1.4</b> <span class="nombre">(los cinco postulados de Euclides)</span></p><ol class="steps"><li><span>Se puede trazar un segmento por dos puntos cualesquiera.</span></li><li><span>Un segmento se puede prolongar indefinidamente en línea recta.</span></li><li><span>Se puede trazar una circunferencia con cualquier centro y cualquier radio.</span></li><li><span>Todos los ángulos rectos son iguales.</span></li><li><span>Si una recta corta a otras dos y los ángulos interiores de un mismo lado suman menos de dos rectos, esas dos rectas, prolongadas, se cortan de ese lado.</span></li></ol></div><div class="prose"><p>Los tres primeros son instrucciones de dibujo y parecen evidentes. El quinto es largo y poco evidente, y Euclides lo evita hasta donde puede: no lo usa en sus primeras 28 proposiciones. Durante más de dos mil años se intentó demostrarlo con los otros cuatro, sin éxito. Hoy se usa una forma equivalente, más corta.</p></div><div class="enunciado enunciado-observacion" id="c01-paralelas"><p class="enunciado-t"><b>Observación 1.5</b> <span class="nombre">(postulado de las paralelas)</span></p><p>Dos rectas son <b>paralelas</b> (<i>parallel</i>), <span class="math">r\parallel s</span>, si están en un mismo plano y no se cortan. <b>Postulado de las paralelas</b> (de John Playfair, 1795): por un punto <span class="math">P</span> fuera de una recta <span class="math">r</span> pasa <b>una sola</b> paralela a <span class="math">r</span>.</p></div><div class="prose"><p>Que pase <i>alguna</i> se puede demostrar sin el quinto; lo que se acepta es que pasa <i>solo una</i>. En el siglo XIX se vio que no hay forma de demostrarlo: Lobachevski, Bolyai y Gauss construyeron una geometría donde por <span class="math">P</span> pasan infinitas paralelas (la <b>hiperbólica</b>), y Riemann otra donde no pasa ninguna, como en una esfera, donde las rectas son los círculos máximos (la <b>elíptica</b>). Este capítulo es la geometría de Euclides, la del plano de una hoja.</p></div><figure class="fig fig-comparacion" id="01-diagrama-2"><div class="lienzo"><svg viewBox="0 0 620 330" role="img" aria-label="Tres mundos con la misma pregunta: por un punto P fuera de una recta r, cuántas rectas no cortan a r. En el plano de Euclides pasa una sola. En el disco hiperbólico, donde las rectas son arcos de circunferencia perpendiculares al borde, pasan infinitas: se dibujan tres sin cortar a r. En la esfera, donde las rectas son círculos máximos, no pasa ninguna: los círculos que pasan por P cortan todos a r en dos puntos.">
+<defs><clipPath id="m01-d2-clip"><circle cx="315" cy="192" r="78"/></clipPath></defs>
+<text x="16" y="26" class="t t-xs t-b k-red" text-anchor="start">POR UN PUNTO FUERA DE UNA RECTA, ¿CUÁNTAS PARALELAS?</text>
+<rect x="15" y="42" width="190" height="272" rx="10" class="c-tra"/>
+<text x="110" y="66" class="t t-b" text-anchor="middle">Plano de Euclides</text>
+<text x="110" y="300" class="t t-b t-mono" text-anchor="middle">una sola paralela</text>
+<rect x="220" y="42" width="190" height="272" rx="10" class="c-enl"/>
+<text x="315" y="66" class="t t-b" text-anchor="middle">Disco hiperbólico</text>
+<text x="315" y="300" class="t t-b t-mono" text-anchor="middle">infinitas paralelas</text>
+<rect x="425" y="42" width="190" height="272" rx="10" class="c-fis"/>
+<text x="520" y="66" class="t t-b" text-anchor="middle">Esfera</text>
+<text x="520" y="300" class="t t-b t-mono" text-anchor="middle">ninguna paralela</text>
+<path d="M29 242 L191 242" class="ln" style="stroke:var(--ink);stroke-width:2.5"/>
+<text x="185" y="262" class="t t-b" text-anchor="end">r</text>
+<path d="M29 147 L191 147" class="ln" style="stroke:var(--accent);stroke-width:2.5"/>
+<path d="M55 242.3 L165 51.7" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M138.5 253.3 L81.5 40.7" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M194.3 217.7 L25.7 76.3" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<circle cx="110" cy="147" r="5.5" class="" style="fill:var(--warm)"/>
+<text x="120" y="137" class="t t-b" text-anchor="start">P</text>
+<text x="185" y="137" class="t t-b" text-anchor="end" style="fill:var(--accent)">s</text>
+<circle cx="315" cy="192" r="78" class="" style="fill:var(--card);stroke:var(--muted);stroke-width:1.5"/>
+<circle cx="315" cy="376.6" r="167.3" clip-path="url(#m01-d2-clip)" style="fill:none;stroke:var(--ink);stroke-width:2.5"/>
+<circle cx="178" cy="82.8" r="156.9" clip-path="url(#m01-d2-clip)" style="fill:none;stroke:var(--accent);stroke-width:2.2"/>
+<circle cx="452" cy="82.8" r="156.9" clip-path="url(#m01-d2-clip)" style="fill:none;stroke:var(--accent);stroke-width:2.2"/>
+<circle cx="271.8" cy="82.8" r="87.9" clip-path="url(#m01-d2-clip)" style="fill:none;stroke:var(--accent);stroke-width:2.2"/>
+<circle cx="358.2" cy="82.8" r="87.9" clip-path="url(#m01-d2-clip)" style="fill:none;stroke:var(--accent);stroke-width:2.2"/>
+<circle cx="315" cy="159.2" r="5.5" class="" style="fill:var(--warm)"/>
+<text x="324" y="150.2" class="t t-b" text-anchor="start">P</text>
+<text x="335" y="252" class="t t-b" text-anchor="start">r</text>
+<circle cx="520" cy="192" r="78" class="" style="fill:var(--card);stroke:var(--muted);stroke-width:1.5"/>
+<path d="M598 192 L597.9 190.3 L597.6 188.6 L597 186.8 L596.3 185.1 L595.3 183.5 L594.2 181.8 L592.8 180.2 L591.3 178.6 L589.5 177 L587.5 175.5 L585.4 174 L583.1 172.6 L580.6 171.3 L578 169.9 L575.2 168.7 L572.2 167.5 L569.1 166.4 L565.8 165.3 L562.5 164.4 L559 163.5 L555.4 162.6 L551.7 161.9 L548 161.2 L544.1 160.6 L540.2 160.2 L536.2 159.8 L532.2 159.4 L528.2 159.2 L524.1 159.1 L520 159 L515.9 159.1 L511.8 159.2 L507.8 159.4 L503.8 159.8 L499.8 160.2 L495.9 160.6 L492 161.2 L488.3 161.9 L484.6 162.6 L481 163.5 L477.5 164.4 L474.2 165.3 L470.9 166.4 L467.8 167.5 L464.8 168.7 L462 169.9 L459.4 171.3 L456.9 172.6 L454.6 174 L452.5 175.5 L450.5 177 L448.7 178.6 L447.2 180.2 L445.8 181.8 L444.7 183.5 L443.7 185.1 L443 186.8 L442.4 188.6 L442.1 190.3 L442 192" style="fill:none;stroke:var(--ink);stroke-width:1;stroke-dasharray:3 3;opacity:.7"/>
+<path d="M442 192 L442.1 193.7 L442.4 195.4 L443 197.2 L443.7 198.9 L444.7 200.5 L445.8 202.2 L447.2 203.8 L448.7 205.4 L450.5 207 L452.5 208.5 L454.6 210 L456.9 211.4 L459.4 212.7 L462 214.1 L464.8 215.3 L467.8 216.5 L470.9 217.6 L474.2 218.7 L477.5 219.6 L481 220.5 L484.6 221.4 L488.3 222.1 L492 222.8 L495.9 223.4 L499.8 223.8 L503.8 224.2 L507.8 224.6 L511.8 224.8 L515.9 224.9 L520 225 L524.1 224.9 L528.2 224.8 L532.2 224.6 L536.2 224.2 L540.2 223.8 L544.1 223.4 L548 222.8 L551.7 222.1 L555.4 221.4 L559 220.5 L562.5 219.6 L565.8 218.7 L569.1 217.6 L572.2 216.5 L575.2 215.3 L578 214.1 L580.6 212.7 L583.1 211.4 L585.4 210 L587.5 208.5 L589.5 207 L591.3 205.4 L592.8 203.8 L594.2 202.2 L595.3 200.5 L596.3 198.9 L597 197.2 L597.6 195.4 L597.9 193.7 L598 192" style="fill:none;stroke:var(--ink);stroke-width:2.5"/>
+<path d="M550.7 171 L549.4 167.2 L548.1 163.4 L546.6 159.8 L545.1 156.2 L543.5 152.7 L541.8 149.4 L540.1 146.1 L538.3 143 L536.5 140 L534.6 137.1 L532.7 134.5 L530.7 131.9 L528.8 129.5 L526.8 127.3 L524.8 125.3 L522.7 123.5 L520.7 121.8 L518.6 120.4 L516.6 119.1 L514.6 118 L512.6 117.2 L510.6 116.5 L508.6 116.1 L506.7 115.8 L504.8 115.8 L502.9 115.9" style="fill:none;stroke:var(--accent);stroke-width:2.2"/>
+<path d="M502.9 115.9 L501.1 116.3 L499.3 116.9 L497.6 117.7 L496 118.7 L494.4 119.9 L492.9 121.3 L491.5 122.9 L490.1 124.7 L488.9 126.7 L487.7 128.8 L486.6 131.1 L485.6 133.6 L484.7 136.3 L483.8 139 L483.1 142 L482.5 145.1 L482 148.3 L481.6 151.6 L481.3 155 L481.1 158.6 L481 162.2 L481 165.9 L481.1 169.7 L481.4 173.6 L481.7 177.5 L482.2 181.4 L482.7 185.4 L483.4 189.4 L484.1 193.3 L484.9 197.3 L485.9 201.3 L486.9 205.3 L488.1 209.2 L489.3 213 L490.6 216.8 L491.9 220.6 L493.4 224.2 L494.9 227.8 L496.5 231.3 L498.2 234.6 L499.9 237.9 L501.7 241 L503.5 244 L505.4 246.9 L507.3 249.5 L509.3 252.1 L511.2 254.5 L513.2 256.7 L515.2 258.7 L517.3 260.5 L519.3 262.2 L521.4 263.6 L523.4 264.9 L525.4 266 L527.4 266.8 L529.4 267.5 L531.4 267.9 L533.3 268.2 L535.2 268.2 L537.1 268.1" style="fill:none;stroke:var(--accent);stroke-width:1;stroke-dasharray:3 3;opacity:.7"/>
+<path d="M537.1 268.1 L538.9 267.7 L540.7 267.1 L542.4 266.3 L544 265.3 L545.6 264.1 L547.1 262.7 L548.5 261.1 L549.9 259.3 L551.1 257.3 L552.3 255.2 L553.4 252.9 L554.4 250.4 L555.3 247.7 L556.2 245 L556.9 242 L557.5 238.9 L558 235.7 L558.4 232.4 L558.7 229 L558.9 225.4 L559 221.8 L559 218.1 L558.9 214.3 L558.6 210.4 L558.3 206.5 L557.8 202.6 L557.3 198.6 L556.6 194.6 L555.9 190.7 L555.1 186.7 L554.1 182.7 L553.1 178.7 L551.9 174.8 L550.7 171" style="fill:none;stroke:var(--accent);stroke-width:2.2"/>
+<circle cx="559" cy="220.5" r="4" class="" style="fill:var(--good)"/>
+<path d="M550.7 171 L552.9 168.1 L554.9 165.3 L556.9 162.5 L558.7 159.9 L560.4 157.3 L562.1 154.8 L563.6 152.5 L565 150.2 L566.3 148.1 L567.4 146 L568.4 144.1 L569.3 142.3 L570 140.7 L570.6 139.2 L571.1 137.9 L571.5 136.7 L571.6 135.6 L571.7 134.7 L571.6 134 L571.4 133.4" style="fill:none;stroke:var(--accent);stroke-width:2.2"/>
+<path d="M571.4 133.4 L571 133 L570.5 132.7 L569.8 132.6 L569 132.7 L568.1 132.9 L567 133.3 L565.9 133.9 L564.5 134.6 L563.1 135.4 L561.6 136.5 L559.9 137.6 L558.1 139 L556.2 140.4 L554.3 142.1 L552.2 143.8 L550 145.7 L547.8 147.7 L545.5 149.8 L543.1 152.1 L540.6 154.4 L538.1 156.9 L535.6 159.4 L533 162.1 L530.3 164.8 L527.7 167.6 L525 170.5 L522.3 173.4 L519.6 176.4 L516.9 179.4 L514.2 182.4 L511.5 185.5 L508.8 188.6 L506.2 191.7 L503.6 194.8 L501.1 197.9 L498.6 201 L496.1 204.1 L493.8 207.1 L491.5 210.1 L489.3 213 L487.1 215.9 L485.1 218.7 L483.1 221.5 L481.3 224.1 L479.6 226.7 L477.9 229.2 L476.4 231.5 L475 233.8 L473.7 235.9 L472.6 238 L471.6 239.9 L470.7 241.7 L470 243.3 L469.4 244.8 L468.9 246.1 L468.5 247.3 L468.4 248.4 L468.3 249.3 L468.4 250 L468.6 250.6" style="fill:none;stroke:var(--accent);stroke-width:1;stroke-dasharray:3 3;opacity:.7"/>
+<path d="M468.6 250.6 L469 251 L469.5 251.3 L470.2 251.4 L471 251.3 L471.9 251.1 L473 250.7 L474.1 250.1 L475.5 249.4 L476.9 248.6 L478.4 247.5 L480.1 246.4 L481.9 245 L483.8 243.6 L485.7 241.9 L487.8 240.2 L490 238.3 L492.2 236.3 L494.5 234.2 L496.9 231.9 L499.4 229.6 L501.9 227.1 L504.4 224.6 L507 221.9 L509.7 219.2 L512.3 216.4 L515 213.5 L517.7 210.6 L520.4 207.6 L523.1 204.6 L525.8 201.6 L528.5 198.5 L531.2 195.4 L533.8 192.3 L536.4 189.2 L538.9 186.1 L541.4 183 L543.9 179.9 L546.2 176.9 L548.5 173.9 L550.7 171" style="fill:none;stroke:var(--accent);stroke-width:2.2"/>
+<circle cx="504.7" cy="224.3" r="4" class="" style="fill:var(--good)"/>
+<path d="M550.7 171 L554.3 172.5 L557.8 174.1 L561.2 175.7 L564.4 177.4 L567.6 179.1 L570.6 180.8 L573.5 182.6 L576.2 184.4 L578.8 186.2 L581.2 188.1 L583.4 189.9 L585.5 191.8 L587.4 193.6 L589.1 195.5 L590.6 197.3 L591.9 199.1 L593 200.9 L594 202.7 L594.7 204.5 L595.2 206.2 L595.5 207.9 L595.6 209.5 L595.5 211.1 L595.2 212.6" style="fill:none;stroke:var(--accent);stroke-width:2.2"/>
+<path d="M595.2 212.6 L594.7 214.1 L594 215.5 L593.1 216.9 L591.9 218.2 L590.6 219.4 L589.1 220.5 L587.4 221.6 L585.5 222.6 L583.4 223.5 L581.2 224.3 L578.8 225 L576.2 225.6 L573.5 226.2 L570.6 226.6 L567.6 227 L564.5 227.2 L561.2 227.4 L557.8 227.4 L554.4 227.4 L550.8 227.3 L547.1 227 L543.4 226.7 L539.6 226.3 L535.8 225.8 L531.9 225.2 L527.9 224.5 L524 223.7 L520 222.8 L516.1 221.9 L512.1 220.8 L508.2 219.7 L504.3 218.5 L500.5 217.2 L496.7 215.9 L492.9 214.5 L489.3 213 L485.7 211.5 L482.2 209.9 L478.8 208.3 L475.6 206.6 L472.4 204.9 L469.4 203.2 L466.5 201.4 L463.8 199.6 L461.2 197.8 L458.8 195.9 L456.6 194.1 L454.5 192.2 L452.6 190.4 L450.9 188.5 L449.4 186.7 L448.1 184.9 L447 183.1 L446 181.3 L445.3 179.5 L444.8 177.8 L444.5 176.1 L444.4 174.5 L444.5 172.9 L444.8 171.4" style="fill:none;stroke:var(--accent);stroke-width:1;stroke-dasharray:3 3;opacity:.7"/>
+<path d="M444.8 171.4 L445.3 169.9 L446 168.5 L446.9 167.1 L448.1 165.8 L449.4 164.6 L450.9 163.5 L452.6 162.4 L454.5 161.4 L456.6 160.5 L458.8 159.7 L461.2 159 L463.8 158.4 L466.5 157.8 L469.4 157.4 L472.4 157 L475.5 156.8 L478.8 156.6 L482.2 156.6 L485.6 156.6 L489.2 156.7 L492.9 157 L496.6 157.3 L500.4 157.7 L504.2 158.2 L508.1 158.8 L512.1 159.5 L516 160.3 L520 161.2 L523.9 162.1 L527.9 163.2 L531.8 164.3 L535.7 165.5 L539.5 166.8 L543.3 168.1 L547.1 169.5 L550.7 171" style="fill:none;stroke:var(--accent);stroke-width:2.2"/>
+<circle cx="593.9" cy="202.6" r="4" class="" style="fill:var(--good)"/>
+<circle cx="550.7" cy="171" r="5.5" class="" style="fill:var(--warm)"/>
+<text x="559.7" y="163" class="t t-b" text-anchor="start">P</text>
+<text x="471.6" y="238.8" class="t t-b" text-anchor="middle">r</text>
+</svg></div><figcaption><b>Una paralela, infinitas o ninguna.</b> La misma pregunta en tres mundos: por <span class="math">P</span>, fuera de la recta <span class="math">r</span>, ¿cuántas rectas no cortan a <span class="math">r</span>? En el plano de Euclides, una. En el disco hiperbólico (sus «rectas» son arcos perpendiculares al borde), infinitas: se dibujan tres. En la esfera (sus «rectas» son círculos máximos), ninguna: todas cortan a <span class="math">r</span> en dos puntos.</figcaption></figure><div class="prose"><p>Hay un hueco más discreto: Euclides prueba el criterio LAL <i>superponiendo</i> los triángulos, pero sus postulados no dicen que mover una figura la conserve. Hilbert lo arregló en 1899 con más axiomas. Aquí LAL (sección 4) se acepta como axioma y de él se deducen los demás.</p></div></section>
+<section><h2>Rectas paralelas cortadas por una transversal y la suma de los ángulos de un triángulo</h2><div class="prose"><p>Una <b>transversal</b> (<i>transversal</i>) es una recta que corta a otras dos. Forma ocho ángulos, y sus parejas tienen nombre: los <b>correspondientes</b> (<i>corresponding</i>) están en la misma posición en cada corte, los <b>alternos internos</b> (<i>alternate interior</i>) quedan entre las rectas y a lados opuestos de la transversal, los <b>alternos externos</b> (<i>alternate exterior</i>) quedan fuera de ellas y a lados opuestos, y los <b>conjugados internos</b> (<i>co-interior</i>) están entre las rectas y del mismo lado.</p></div><figure class="fig fig-esquema" id="01-diagrama-3"><div class="lienzo"><svg viewBox="0 0 620 360" role="img" aria-label="Dos rectas paralelas r y s cortadas por una transversal t, que forman ocho ángulos numerados del 1 al 8. En el corte con r los ángulos 1 (arriba a la izquierda), 2 (arriba a la derecha), 3 (abajo a la derecha) y 4 (abajo a la izquierda); en el corte con s los mismos lugares son 5, 6, 7 y 8. Los ángulos 2, 4, 6 y 8 miden 60 grados y los 1, 3, 5 y 7 miden 120 grados. A la derecha, cuatro parejas: correspondientes, uno igual a cinco; alternos internos, tres igual a cinco; alternos externos, uno igual a siete; y conjugados internos, tres más seis suman 180 grados.">
+<defs></defs>
+<text x="16" y="26" class="t t-xs t-b k-red" text-anchor="start">UNA TRANSVERSAL FORMA OCHO ÁNGULOS</text>
+<path d="M30 120 L330 120" class="ln" style="stroke:var(--ink);stroke-width:2"/>
+<text x="338" y="125" class="t t-b" text-anchor="start">r</text>
+<path d="M238 114 L246 120" class="ln" style="stroke:var(--muted);stroke-width:1.6"/>
+<path d="M238 126 L246 120" class="ln" style="stroke:var(--muted);stroke-width:1.6"/>
+<path d="M247 114 L255 120" class="ln" style="stroke:var(--muted);stroke-width:1.6"/>
+<path d="M247 126 L255 120" class="ln" style="stroke:var(--muted);stroke-width:1.6"/>
+<path d="M30 258 L330 258" class="ln" style="stroke:var(--ink);stroke-width:2"/>
+<text x="338" y="263" class="t t-b" text-anchor="start">s</text>
+<path d="M238 252 L246 258" class="ln" style="stroke:var(--muted);stroke-width:1.6"/>
+<path d="M238 264 L246 258" class="ln" style="stroke:var(--muted);stroke-width:1.6"/>
+<path d="M247 252 L255 258" class="ln" style="stroke:var(--muted);stroke-width:1.6"/>
+<path d="M247 264 L255 258" class="ln" style="stroke:var(--muted);stroke-width:1.6"/>
+<path d="M79 311.7 L229 52.5" class="ln" style="stroke:var(--warm);stroke-width:2.5"/>
+<text x="237" y="56.5" class="t t-b" text-anchor="start" style="fill:var(--warm)">t</text>
+<path d="M190 120 L205 94 A30 30 0 0 0 160 120 Z" style="fill:var(--c-apl);fill-opacity:0.22;stroke:none"/>
+<path d="M205 94 A30 30 0 0 0 160 120" style="stroke:var(--c-apl);stroke-width:2.5;fill:none"/>
+<text x="167" y="85.2" class="t t-b" text-anchor="middle" style="fill:var(--c-apl)">1</text>
+<path d="M190 120 L220 120 A30 30 0 0 0 205 94 Z" style="fill:var(--accent);fill-opacity:0.22;stroke:none"/>
+<path d="M220 120 A30 30 0 0 0 205 94" style="stroke:var(--accent);stroke-width:2.5;fill:none"/>
+<text x="229.8" y="102" class="t t-b" text-anchor="middle" style="fill:var(--accent)">2</text>
+<path d="M190 120 L175 146 A30 30 0 0 0 220 120 Z" style="fill:var(--c-apl);fill-opacity:0.22;stroke:none"/>
+<path d="M175 146 A30 30 0 0 0 220 120" style="stroke:var(--c-apl);stroke-width:2.5;fill:none"/>
+<text x="213" y="164.8" class="t t-b" text-anchor="middle" style="fill:var(--c-apl)">3</text>
+<path d="M190 120 L160 120 A30 30 0 0 0 175 146 Z" style="fill:var(--accent);fill-opacity:0.22;stroke:none"/>
+<path d="M160 120 A30 30 0 0 0 175 146" style="stroke:var(--accent);stroke-width:2.5;fill:none"/>
+<text x="150.2" y="148" class="t t-b" text-anchor="middle" style="fill:var(--accent)">4</text>
+<circle cx="190" cy="120" r="3.5" class="" style="fill:var(--ink)"/>
+<path d="M110 258 L125 232 A30 30 0 0 0 80 258 Z" style="fill:var(--c-apl);fill-opacity:0.22;stroke:none"/>
+<path d="M125 232 A30 30 0 0 0 80 258" style="stroke:var(--c-apl);stroke-width:2.5;fill:none"/>
+<text x="87" y="223.2" class="t t-b" text-anchor="middle" style="fill:var(--c-apl)">5</text>
+<path d="M110 258 L140 258 A30 30 0 0 0 125 232 Z" style="fill:var(--accent);fill-opacity:0.22;stroke:none"/>
+<path d="M140 258 A30 30 0 0 0 125 232" style="stroke:var(--accent);stroke-width:2.5;fill:none"/>
+<text x="149.8" y="240" class="t t-b" text-anchor="middle" style="fill:var(--accent)">6</text>
+<path d="M110 258 L95 284 A30 30 0 0 0 140 258 Z" style="fill:var(--c-apl);fill-opacity:0.22;stroke:none"/>
+<path d="M95 284 A30 30 0 0 0 140 258" style="stroke:var(--c-apl);stroke-width:2.5;fill:none"/>
+<text x="133" y="302.8" class="t t-b" text-anchor="middle" style="fill:var(--c-apl)">7</text>
+<path d="M110 258 L80 258 A30 30 0 0 0 95 284 Z" style="fill:var(--accent);fill-opacity:0.22;stroke:none"/>
+<path d="M80 258 A30 30 0 0 0 95 284" style="stroke:var(--accent);stroke-width:2.5;fill:none"/>
+<text x="70.2" y="286" class="t t-b" text-anchor="middle" style="fill:var(--accent)">8</text>
+<circle cx="110" cy="258" r="3.5" class="" style="fill:var(--ink)"/>
+<text x="60" y="346" class="t t-s" text-anchor="start" style="fill:var(--accent)">azul = 60°</text>
+<text x="170" y="346" class="t t-s" text-anchor="start" style="fill:var(--c-apl)">rosa = 120°</text>
+<rect x="372" y="48" width="236" height="66" rx="10" class="c-tra"/>
+<text x="490" y="74" class="t t-b" text-anchor="middle">Correspondientes</text>
+<text x="490" y="98" class="t t-s t-mono" text-anchor="middle">1 = 5 · 2 = 6 · 3 = 7 · 4 = 8</text>
+<rect x="372" y="124" width="236" height="66" rx="10" class="c-red"/>
+<text x="490" y="150" class="t t-b" text-anchor="middle">Alternos internos</text>
+<text x="490" y="174" class="t t-s t-mono" text-anchor="middle">3 = 5 · 4 = 6</text>
+<rect x="372" y="200" width="236" height="66" rx="10" class="c-enl"/>
+<text x="490" y="226" class="t t-b" text-anchor="middle">Alternos externos</text>
+<text x="490" y="250" class="t t-s t-mono" text-anchor="middle">1 = 7 · 2 = 8</text>
+<rect x="372" y="276" width="236" height="66" rx="10" class="c-fis"/>
+<text x="490" y="302" class="t t-b" text-anchor="middle">Conjugados internos</text>
+<text x="490" y="326" class="t t-s t-mono" text-anchor="middle">3 + 6 = 180° · 4 + 5 = 180°</text>
+</svg></div><figcaption><b>Los ocho ángulos de una transversal.</b> Dos paralelas <span class="math">r</span> y <span class="math">s</span> cortadas por <span class="math">t</span>. Los ángulos de <span class="math">60^\circ</span> llevan arco azul y los de <span class="math">120^\circ</span>, arco rosa. A la derecha, las cuatro parejas con sus números: correspondientes (<span class="math">1=5</span>), alternos internos (<span class="math">3=5</span>), alternos externos (<span class="math">1=7</span>) y conjugados internos (<span class="math">3+6=180^\circ</span>).</figcaption></figure><div class="prose"><p>Un <b>triángulo</b> (<i>triangle</i>) <span class="math">\triangle ABC</span> son tres puntos no alineados con los tres segmentos que los unen; sus lados son <span class="math">a=BC</span>, <span class="math">b=CA</span> y <span class="math">c=AB</span>, cada uno opuesto al vértice de su letra. Un <b>ángulo exterior</b> es el que forma un lado con la prolongación de otro.</p></div><div class="enunciado enunciado-lema" id="c01-exterior"><p class="enunciado-t"><b>Lema 1.6</b> <span class="nombre">(ángulo exterior)</span></p><p>Un ángulo exterior de un triángulo es mayor que cada uno de los dos interiores que no están a su lado.</p></div><div class="prose"><p>La idea es duplicar una mediana para construir un triángulo igual que lleve uno de esos ángulos junto al exterior (aquí se usa LAL).</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c01-exterior">Lema 1.6</a></summary><p>Sea <span class="math">\triangle ABC</span>, con <span class="math">D</span> en la prolongación de <span class="math">BC</span> más allá de <span class="math">C</span>. Sea <span class="math">M</span> el punto medio de <span class="math">AC</span> y <span class="math">E</span> el punto de la semirrecta <span class="math">\overrightarrow{BM}</span> con <span class="math">ME=BM</span>. Los triángulos <span class="math">AMB</span> y <span class="math">CME</span> tienen <span class="math">AM=CM</span>, <span class="math">BM=EM</span> y los ángulos en <span class="math">M</span> iguales por opuestos por el vértice; por LAL, <span class="math">\angle BAM=\angle ECM</span>. Pero <span class="math">E</span> queda dentro de <span class="math">\angle ACD</span>: del mismo lado de <span class="math">AC</span> que <span class="math">D</span> (ambos opuestos a <span class="math">B</span>) y del mismo lado de <span class="math">BC</span> que <span class="math">A</span> (la semirrecta <span class="math">BM</span> solo toca <span class="math">BC</span> en <span class="math">B</span>). Así <span class="math">\angle ACD&gt;\angle ECM=\angle BAC</span>. Para <span class="math">\angle ABC</span> se repite con el punto medio de <span class="math">BC</span>: el exterior en <span class="math">C</span> formado con la prolongación de <span class="math">AC</span> resulta mayor que <span class="math">\angle ABC</span>, y es igual a <span class="math">\angle ACD</span> por opuesto por el vértice. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="enunciado enunciado-teorema" id="c01-alternos"><p class="enunciado-t"><b>Teorema 1.7</b> <span class="nombre">(paralelas y alternos internos)</span></p><p>Dos rectas cortadas por una transversal son paralelas si y solo si los ángulos alternos internos son iguales.</p></div><div class="prose"><p>La idea: si los alternos son iguales y las rectas se cortaran, el lema se contradiría; y para el recíproco, el postulado de las paralelas obliga a que la recta que copia el ángulo sea la paralela.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c01-alternos">Teorema 1.7</a></summary><p>(<span class="math">\Leftarrow</span>) Sean iguales los alternos internos que <span class="math">t</span> forma con <span class="math">r</span> y <span class="math">s</span> en <span class="math">A</span> y en <span class="math">B</span>, y supongamos que <span class="math">r</span> y <span class="math">s</span> se cortan en <span class="math">P</span>. En el triángulo <span class="math">ABP</span>, el alterno de uno de los vértices es un ángulo exterior, igual al ángulo interior del otro vértice, que no está a su lado. Eso contradice <a class="ref" href="#c01-exterior">Lema 1.6</a>. Luego <span class="math">r\parallel s</span>.</p><p>(<span class="math">\Rightarrow</span>) Sea <span class="math">r\parallel s</span>. Por el axioma del transportador, se traza por <span class="math">A</span> una recta <span class="math">r'</span> que forma con <span class="math">t</span> el alterno interno igual al que <span class="math">s</span> forma en <span class="math">B</span>. Por lo ya demostrado, <span class="math">r'\parallel s</span>. Pero por <span class="math">A</span> pasa una sola paralela a <span class="math">s</span> (<a class="ref" href="#c01-paralelas">Observación 1.5</a>): <span class="math">r'=r</span>, y los alternos de <span class="math">r</span> y <span class="math">s</span> son iguales. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Por la regla de los opuestos por el vértice salen los demás pares: con paralelas, los correspondientes son iguales, los alternos externos son iguales y los conjugados internos son suplementarios. Y de aquí, lo más conocido de los triángulos.</p></div><div class="enunciado enunciado-teorema" id="c01-suma"><p class="enunciado-t"><b>Teorema 1.8</b> <span class="nombre">(suma de los ángulos de un triángulo)</span></p><p>Los ángulos interiores de un triángulo suman <span class="math">180^\circ</span>. Cada ángulo exterior es la suma de los dos interiores que no están a su lado.</p></div><div class="prose"><p>La idea de Euclides es trazar por un vértice la paralela al lado opuesto, y así juntar los tres ángulos del triángulo en un ángulo llano.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c01-suma">Teorema 1.8</a></summary><p>Sea <span class="math">\triangle ABC</span> con ángulos <span class="math">\alpha</span>, <span class="math">\beta</span> y <span class="math">\gamma</span>. Por <span class="math">C</span> se traza <span class="math">\ell\parallel AB</span>, que existe y es única. Los ángulos que <span class="math">\ell</span> forma con <span class="math">CA</span> y con <span class="math">CB</span>, a cada lado, son alternos internos de los de <span class="math">A</span> y de <span class="math">B</span>, así que valen <span class="math">\alpha</span> y <span class="math">\beta</span>. En <span class="math">C</span> quedan juntos <span class="math">\alpha</span>, <span class="math">\gamma</span> y <span class="math">\beta</span>, y forman un ángulo llano: <span class="math">\alpha+\gamma+\beta=180^\circ</span>. El exterior en <span class="math">C</span> es suplementario de <span class="math">\gamma</span>, así que vale <span class="math">180^\circ-\gamma=\alpha+\beta</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><figure class="fig fig-esquema" id="01-diagrama-4"><div class="lienzo"><svg viewBox="0 0 620 360" role="img" aria-label="Demostración de que los ángulos de un triángulo suman 180 grados. El triángulo ABC tiene ángulos alfa en A, beta en B y gamma en C. Por C se traza la recta ele paralela al lado AB. A la izquierda de C, entre la recta ele y el lado CA, queda un ángulo igual a alfa por ser alterno interno; a la derecha de C, entre el lado CB y la recta ele, queda un ángulo igual a beta. Junto con gamma, los tres ángulos en C llenan la recta: alfa más beta más gamma suman 180 grados. A la derecha se resumen los tres pasos.">
+<defs><marker id="m01-d4-mut" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="16" y="26" class="t t-xs t-b k-red" text-anchor="start">LA SUMA DE LOS ÁNGULOS, A LA MANERA DE EUCLIDES</text>
+<path d="M40 300 L316 300 L132 116 Z" class="" style="fill:var(--c-red-s);stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round"/>
+<path d="M14 116 L330 116" class="ln" style="stroke:var(--muted);stroke-width:1.6;stroke-dasharray:5 4" marker-start="url(#m01-d4-mut)" marker-end="url(#m01-d4-mut)"/>
+<text x="322" y="106" class="t t-s t-mono t-m" text-anchor="end">ℓ ∥ AB</text>
+<path d="M40 300 L74 300 A34 34 0 0 0 55.2 269.6 Z" style="fill:var(--accent);fill-opacity:0.3;stroke:none"/>
+<path d="M74 300 A34 34 0 0 0 55.2 269.6" style="stroke:var(--accent);stroke-width:2.5;fill:none"/>
+<path d="M316 300 L292 276 A34 34 0 0 0 282 300 Z" style="fill:var(--c-apl);fill-opacity:0.3;stroke:none"/>
+<path d="M292 276 A34 34 0 0 0 282 300" style="stroke:var(--c-apl);stroke-width:2.5;fill:none"/>
+<path d="M132 116 L92 116 A40 40 0 0 0 114.1 151.8 Z" style="fill:var(--accent);fill-opacity:0.3;stroke:none"/>
+<path d="M92 116 A40 40 0 0 0 114.1 151.8" style="stroke:var(--accent);stroke-width:2.5;fill:none"/>
+<path d="M132 116 L114.1 151.8 A40 40 0 0 0 160.3 144.3 Z" style="fill:var(--good);fill-opacity:0.3;stroke:none"/>
+<path d="M114.1 151.8 A40 40 0 0 0 160.3 144.3" style="stroke:var(--good);stroke-width:2.5;fill:none"/>
+<path d="M132 116 L160.3 144.3 A40 40 0 0 0 172 116 Z" style="fill:var(--c-apl);fill-opacity:0.3;stroke:none"/>
+<path d="M160.3 144.3 A40 40 0 0 0 172 116" style="stroke:var(--c-apl);stroke-width:2.5;fill:none"/>
+<circle cx="40" cy="300" r="5" class="" style="fill:var(--warm)"/>
+<circle cx="316" cy="300" r="5" class="" style="fill:var(--warm)"/>
+<circle cx="132" cy="116" r="5" class="" style="fill:var(--warm)"/>
+<text x="32" y="318" class="t t-b" text-anchor="middle">A</text>
+<text x="324" y="318" class="t t-b" text-anchor="middle">B</text>
+<text x="140" y="88" class="t t-b" text-anchor="start">C</text>
+<text x="89.3" y="274.5" class="t t-b" text-anchor="middle" style="fill:var(--accent)">α</text>
+<text x="264.3" y="283.6" class="t t-b" text-anchor="middle" style="fill:var(--c-apl)">β</text>
+<text x="79.3" y="153.6" class="t t-b" text-anchor="middle" style="fill:var(--accent)">α</text>
+<text x="141.9" y="182.2" class="t t-b" text-anchor="middle" style="fill:var(--good)">γ</text>
+<text x="189.3" y="144.7" class="t t-b" text-anchor="middle" style="fill:var(--c-apl)">β</text>
+<text x="60" y="340" class="t t-b t-mono" text-anchor="start">α + γ + β = 180°</text>
+<rect x="344" y="48" width="264" height="88" rx="10" class="c-tra"/>
+<text x="356" y="72" class="t t-b" text-anchor="start">1 · La paralela</text>
+<text x="356" y="94" class="t t-s" text-anchor="start">Por C se traza ℓ ∥ AB (existe y</text>
+<text x="356" y="111" class="t t-s" text-anchor="start">es única).</text>
+<rect x="344" y="146" width="264" height="88" rx="10" class="c-red"/>
+<text x="356" y="170" class="t t-b" text-anchor="start">2 · Los alternos</text>
+<text x="356" y="192" class="t t-s" text-anchor="start">ℓ forma con CA un ángulo α y</text>
+<text x="356" y="209" class="t t-s" text-anchor="start">con CB un ángulo β: alternos</text>
+<text x="356" y="226" class="t t-s" text-anchor="start">internos.</text>
+<rect x="344" y="244" width="264" height="88" rx="10" class="c-enl"/>
+<text x="356" y="268" class="t t-b" text-anchor="start">3 · El llano</text>
+<text x="356" y="290" class="t t-s" text-anchor="start">En C, α + γ + β llenan la recta</text>
+<text x="356" y="307" class="t t-s" text-anchor="start">ℓ: 180°.</text>
+</svg></div><figcaption><b>La suma de los ángulos, a la manera de Euclides.</b> El triángulo <span class="math">ABC</span> con la paralela <span class="math">\ell</span> a <span class="math">AB</span> por <span class="math">C</span>. Los ángulos <span class="math">\alpha</span> (azul) y <span class="math">\beta</span> (rosa) se copian en <span class="math">C</span> como alternos internos, junto a <span class="math">\gamma</span> (verde), y los tres llenan la recta <span class="math">\ell</span>. A la derecha, los tres pasos de la demostración.</figcaption></figure><div class="lab" id="01-lab-3"><div class="lab-title"><span class="tag">Laboratorio</span><h3>La suma de los ángulos: arrastra los vértices de un triángulo y mira la paralela por un vértice que junta los tres ángulos en un ángulo llano</h3></div><p class="hint">Arrastra <span class="math">A</span>, <span class="math">B</span> o <span class="math">C</span>. Con el deslizador giras <span class="math">\alpha</span> y <span class="math">\beta</span> media vuelta, cada uno alrededor del punto medio del lado que va de su vértice a <span class="math">C</span>, hasta que quedan junto a <span class="math">\gamma</span> sobre la paralela. La lectura muestra los tres ángulos y su suma, que no cambia aunque el triángulo sí.</p><div class="ctls">
+  <label class="ctl">Girar α y β hasta C <output id="g1c-t-o"></output>
+    <input id="g1c-t" type="range" min="0" max="1" step="0.01" value="0"></label>
+</div>
+<div class="btns"><button type="button" id="g1c-play" class="primary">Juntar los ángulos</button><button type="button" id="g1c-back">Volver</button><button type="button" id="g1c-ref">Triángulo de referencia</button><button type="button" id="g1c-obt">Triángulo obtuso</button></div>
+<label class="g1c-chk"><input type="checkbox" id="g1c-l" checked> Mostrar la paralela ℓ a AB por C</label>
+<canvas id="g1c-cv" role="img" aria-label="Triángulo ABC con tres ángulos marcados con sectores de colores: alfa en A, beta en B y gamma en C. Por C pasa una recta paralela al lado AB. Con el deslizador, los sectores de alfa y beta giran media vuelta alrededor de los puntos medios de los lados y quedan en C, a los lados de gamma, sobre la paralela, donde los tres juntos forman un ángulo llano."></canvas>
+<p class="hint">Arrastra los puntos naranja A, B y C. Mueve el deslizador (o pulsa el botón) para llevar α y β junto a γ: siempre llenan la recta ℓ.</p>
+<div class="legend"><span><i style="background:var(--c-tra)"></i>α</span><span><i style="background:var(--c-fis)"></i>β</span><span><i style="background:var(--good)"></i>γ</span><span><i style="background:var(--warm)"></i>vértices (se arrastran)</span></div>
+<div class="readout texto" id="g1c-out" aria-live="polite"></div>
+<style>
+[id="01-lab-3"] .g1c-chk{display:flex;gap:8px;align-items:center;font:600 .82rem var(--f-display);color:var(--muted)}
+</style></div><div class="prose"><p>Un triángulo tiene a lo sumo un ángulo recto u obtuso. Un polígono convexo de <span class="math">n</span> lados se corta en <span class="math">n-2</span> triángulos con diagonales desde un vértice, y por eso sus ángulos interiores suman <span class="math">(n-2)\cdot180^\circ</span>: <span class="math">360^\circ</span> en un cuadrilátero, <span class="math">540^\circ</span> en un pentágono.</p><p>Todo esto descansa en el postulado de las paralelas: en una esfera, un triángulo con un vértice en el polo norte y dos en el ecuador, a un cuarto de vuelta uno del otro, tiene tres ángulos rectos y suma <span class="math">270^\circ</span>.</p></div></section>
+<section><h2>Congruencia de triángulos: los criterios LAL, ALA y LLL</h2><div class="prose"><p>Dos triángulos son <b>congruentes</b> (<i>congruent</i>) si se pueden superponer sin deformarlos.</p></div><div class="enunciado enunciado-definicion" id="c01-congruencia"><p class="enunciado-t"><b>Definición 1.9</b> <span class="nombre">(congruencia)</span></p><p>Los triángulos <span class="math">\triangle ABC</span> y <span class="math">\triangle A'B'C'</span> son <b>congruentes</b>, <span class="math">\triangle ABC\cong\triangle A'B'C'</span>, si <span class="math">AB=A'B'</span>, <span class="math">BC=B'C'</span>, <span class="math">CA=C'A'</span>, <span class="math">\angle A=\angle A'</span>, <span class="math">\angle B=\angle B'</span> y <span class="math">\angle C=\angle C'</span>. El orden de las letras dice qué vértice corresponde a cuál.</p></div><div class="prose"><p>Seis igualdades son demasiadas para comprobarlas siempre. Los criterios dicen que bastan tres: LAL (lado, ángulo, lado; <i>SAS</i>), ALA (ángulo, lado, ángulo; <i>ASA</i>) y LLL (tres lados; <i>SSS</i>). El primero se acepta como axioma.</p></div><div class="enunciado enunciado-observacion" id="c01-lal"><p class="enunciado-t"><b>Observación 1.10</b> <span class="nombre">(criterio LAL, lado-ángulo-lado (axioma))</span></p><p>Si dos triángulos tienen iguales dos lados y el ángulo comprendido entre ellos, son congruentes.</p></div><div class="prose"><p>Los demás se demuestran. El primer escalón es el triángulo <b>isósceles</b> (<i>isosceles</i>, al menos dos lados iguales); los otros son el <b>equilátero</b> (<i>equilateral</i>, tres iguales) y el <b>escaleno</b> (<i>scalene</i>, tres distintos).</p></div><div class="enunciado enunciado-teorema" id="c01-isosceles"><p class="enunciado-t"><b>Teorema 1.11</b> <span class="nombre">(triángulo isósceles)</span></p><p>En un triángulo con <span class="math">AB=AC</span>, los ángulos de la base son iguales: <span class="math">\angle B=\angle C</span>. Recíprocamente, si <span class="math">\angle B=\angle C</span>, entonces <span class="math">AB=AC</span>.</p></div><div class="prose"><p>La idea de Papo (siglo IV) es comparar el triángulo con el mismo triángulo leído al revés.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c01-isosceles">Teorema 1.11</a></summary><p>Los triángulos <span class="math">\triangle ABC</span> y <span class="math">\triangle ACB</span> (el mismo, con <span class="math">B</span> y <span class="math">C</span> intercambiados) tienen <span class="math">AB=AC</span>, <span class="math">AC=AB</span> y el mismo ángulo <span class="math">A</span> entre esos lados. Por LAL son congruentes, y <span class="math">\angle B=\angle C</span>. El recíproco sale del criterio ALA de abajo con el mismo par: <span class="math">\angle B=\angle C</span>, <span class="math">BC=CB</span> y <span class="math">\angle C=\angle B</span> dan <span class="math">AB=AC</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="enunciado enunciado-teorema" id="c01-ala"><p class="enunciado-t"><b>Teorema 1.12</b> <span class="nombre">(criterio ALA, ángulo-lado-ángulo)</span></p><p>Si dos triángulos tienen iguales un lado y los dos ángulos que se apoyan en él, son congruentes.</p></div><div class="prose"><p>La idea es por reducción al absurdo (<i>proof by contradiction</i>, <a href="https://aaramirez.github.io/mate-logica-y-conjuntos/03-metodos-de-demostracion.html" target="_blank" rel="noopener">Lógica y conjuntos</a>).</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c01-ala">Teorema 1.12</a></summary><p>Sean <span class="math">AB=A'B'</span>, <span class="math">\angle A=\angle A'</span> y <span class="math">\angle B=\angle B'</span>. Si fuera <span class="math">AC\neq A'C'</span>, digamos <span class="math">AC&gt;A'C'</span>, se marca <span class="math">D</span> en <span class="math">AC</span> con <span class="math">AD=A'C'</span>. Los triángulos <span class="math">ABD</span> y <span class="math">A'B'C'</span> cumplen LAL, así que <span class="math">\angle ABD=\angle B'=\angle ABC</span>. Pero <span class="math">\angle ABD</span> es solo una parte de <span class="math">\angle ABC</span>: contradicción. Entonces <span class="math">AC=A'C'</span> y los triángulos son congruentes por LAL. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="enunciado enunciado-teorema" id="c01-lll"><p class="enunciado-t"><b>Teorema 1.13</b> <span class="nombre">(criterio LLL, lado-lado-lado)</span></p><p>Si dos triángulos tienen sus tres lados iguales, son congruentes.</p></div><div class="prose"><p>La idea es pegar los dos triángulos por un lado común y mirar los dos isósceles que se forman.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c01-lll">Teorema 1.13</a></summary><p>Se lleva <span class="math">\triangle A'B'C'</span> hasta que <span class="math">A'B'</span> coincida con <span class="math">AB</span> y <span class="math">C'</span> quede del otro lado de <span class="math">AB</span> que <span class="math">C</span>. Se une <span class="math">C</span> con <span class="math">C'</span>. Como <span class="math">AC=AC'</span> y <span class="math">BC=BC'</span>, los triángulos <span class="math">ACC'</span> y <span class="math">BCC'</span> son isósceles, y por <a class="ref" href="#c01-isosceles">Teorema 1.11</a> <span class="math">\angle ACC'=\angle AC'C</span> y <span class="math">\angle BCC'=\angle BC'C</span>. Sumando (o restando, si <span class="math">CC'</span> no cruza <span class="math">AB</span>), <span class="math">\angle ACB=\angle AC'B</span>. Con <span class="math">CA=C'A</span> y <span class="math">CB=C'B</span>, LAL da <span class="math">\triangle ABC\cong\triangle ABC'</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Hay un cuarto, <b>LAA</b> (<i>AAS</i>): con dos ángulos iguales el tercero también (suman <span class="math">180^\circ</span>), y se vuelve a ALA. Entre rectángulos basta la hipotenusa y un cateto (con Pitágoras, sección 6, el otro cateto sale igual y se vuelve a LLL). En cambio no sirven <b>AAA</b> (se agranda el triángulo y los ángulos siguen) ni <b>LLA</b> (<i>SSA</i>), dos lados y un ángulo que no está entre ellos: a veces caben dos triángulos distintos.</p></div><figure class="fig fig-comparacion" id="01-diagrama-5"><div class="lienzo"><svg viewBox="0 0 620 420" role="img" aria-label="Cinco tarjetas sobre criterios de congruencia de triángulos. LAL, dos lados y el ángulo entre ellos: sirve. ALA, un lado y los dos ángulos de sus extremos: sirve. LLL, tres lados: sirve. LLA, dos lados y un ángulo que no está entre ellos: no sirve, porque caben dos triángulos distintos con el mismo lado AC, el mismo ángulo en A y el mismo lado opuesto. AAA, tres ángulos: no sirve, porque hay triángulos de cualquier tamaño con los mismos ángulos.">
+<defs></defs>
+<text x="16" y="26" class="t t-xs t-b k-red" text-anchor="start">TRES CRITERIOS QUE SÍ Y DOS QUE NO</text>
+<rect x="15" y="42" width="190" height="178" rx="10" class="c-enl"/>
+<text x="27" y="66" class="t t-b" text-anchor="start">LAL</text>
+<text x="193" y="66" class="t t-b" text-anchor="end" style="fill:var(--c-enl)">sirve</text>
+<text x="110" y="208" class="t t-s t-m" text-anchor="middle">lado, ángulo, lado</text>
+<path d="M45 172 L165 172 L81 98 Z" class="" style="stroke:var(--accent);stroke-width:2.5;fill:var(--c-red-s);stroke-linejoin:round"/>
+<path d="M105 167 L105 177" style="stroke:var(--ink);stroke-width:2;fill:none"/>
+<path d="M57.5 134.8 L66.5 139.2" style="stroke:var(--ink);stroke-width:2;fill:none"/>
+<path d="M59.5 130.8 L68.5 135.2" style="stroke:var(--ink);stroke-width:2;fill:none"/>
+<path d="M67 172 A22 22 0 0 0 54.6 152.2" style="stroke:var(--warm);stroke-width:2.5;fill:none"/>
+<rect x="216" y="42" width="190" height="178" rx="10" class="c-enl"/>
+<text x="228" y="66" class="t t-b" text-anchor="start">ALA</text>
+<text x="394" y="66" class="t t-b" text-anchor="end" style="fill:var(--c-enl)">sirve</text>
+<text x="311" y="208" class="t t-s t-m" text-anchor="middle">ángulo, lado, ángulo</text>
+<path d="M246 172 L366 172 L282 98 Z" class="" style="stroke:var(--accent);stroke-width:2.5;fill:var(--c-red-s);stroke-linejoin:round"/>
+<path d="M306 167 L306 177" style="stroke:var(--ink);stroke-width:2;fill:none"/>
+<path d="M268 172 A22 22 0 0 0 255.6 152.2" style="stroke:var(--warm);stroke-width:2.5;fill:none"/>
+<path d="M349.5 157.5 A22 22 0 0 0 344 172" style="stroke:var(--c-apl);stroke-width:2.5;fill:none"/>
+<path d="M344.2 152.8 A29 29 0 0 0 337 172" style="stroke:var(--c-apl);stroke-width:2.5;fill:none"/>
+<rect x="417" y="42" width="190" height="178" rx="10" class="c-enl"/>
+<text x="429" y="66" class="t t-b" text-anchor="start">LLL</text>
+<text x="595" y="66" class="t t-b" text-anchor="end" style="fill:var(--c-enl)">sirve</text>
+<text x="512" y="208" class="t t-s t-m" text-anchor="middle">lado, lado, lado</text>
+<path d="M447 172 L567 172 L483 98 Z" class="" style="stroke:var(--accent);stroke-width:2.5;fill:var(--c-red-s);stroke-linejoin:round"/>
+<path d="M507 167 L507 177" style="stroke:var(--ink);stroke-width:2;fill:none"/>
+<path d="M459.5 134.8 L468.5 139.2" style="stroke:var(--ink);stroke-width:2;fill:none"/>
+<path d="M461.5 130.8 L470.5 135.2" style="stroke:var(--ink);stroke-width:2;fill:none"/>
+<path d="M525.1 141.7 L531.7 134.2" style="stroke:var(--ink);stroke-width:2;fill:none"/>
+<path d="M521.7 138.8 L528.3 131.2" style="stroke:var(--ink);stroke-width:2;fill:none"/>
+<path d="M518.3 135.8 L524.9 128.3" style="stroke:var(--ink);stroke-width:2;fill:none"/>
+<rect x="15" y="231" width="190" height="178" rx="10" class="c-fis"/>
+<text x="27" y="255" class="t t-b" text-anchor="start">LLA</text>
+<text x="193" y="255" class="t t-b" text-anchor="end" style="fill:var(--warm)">no sirve</text>
+<text x="110" y="397" class="t t-s t-m" text-anchor="middle">dos lados y un ángulo fuera</text>
+<path d="M45 361 L172.2 361 L124.7 294.2 Z" class="" style="stroke:var(--c-apl);stroke-width:2;fill:none;stroke-dasharray:5 4;stroke-linejoin:round"/>
+<path d="M45 361 L77.2 361 L124.7 294.2 Z" class="" style="stroke:var(--accent);stroke-width:2.5;fill:var(--c-red-s);stroke-linejoin:round"/>
+<path d="M81.6 323.7 L88 331.4" style="stroke:var(--ink);stroke-width:2;fill:none"/>
+<path d="M106.3 328.6 L98.2 322.8" style="stroke:var(--ink);stroke-width:2;fill:none"/>
+<path d="M103.7 332.3 L95.5 326.5" style="stroke:var(--ink);stroke-width:2;fill:none"/>
+<path d="M151.2 322.8 L143 328.6" style="stroke:var(--ink);stroke-width:2;fill:none"/>
+<path d="M153.8 326.5 L145.6 332.3" style="stroke:var(--ink);stroke-width:2;fill:none"/>
+<path d="M67 361 A22 22 0 0 0 61.9 346.9" style="stroke:var(--warm);stroke-width:2.5;fill:none"/>
+<circle cx="77.2" cy="361" r="3.5" class="" style="fill:var(--accent)"/>
+<circle cx="172.2" cy="361" r="3.5" class="" style="fill:var(--c-apl)"/>
+<text x="77.2" y="377" class="t t-s t-b" text-anchor="middle">B</text>
+<text x="172.2" y="377" class="t t-s t-b" text-anchor="middle">B'</text>
+<text x="45" y="377" class="t t-s t-b" text-anchor="middle">A</text>
+<text x="132.7" y="288.2" class="t t-s t-b" text-anchor="start">C</text>
+<rect x="216" y="231" width="190" height="178" rx="10" class="c-fis"/>
+<text x="228" y="255" class="t t-b" text-anchor="start">AAA</text>
+<text x="394" y="255" class="t t-b" text-anchor="end" style="fill:var(--warm)">no sirve</text>
+<text x="311" y="397" class="t t-s t-m" text-anchor="middle">tres ángulos</text>
+<path d="M246 361 L366 361 L282 287 Z" class="" style="stroke:var(--accent);stroke-width:2.5;fill:none;stroke-linejoin:round"/>
+<path d="M246 361 L300 361 L262.2 327.7 Z" class="" style="stroke:var(--c-apl);stroke-width:2.5;fill:var(--c-apl-s);stroke-linejoin:round"/>
+<path d="M262 361 A16 16 0 0 0 253 346.6" style="stroke:var(--warm);stroke-width:2.5;fill:none"/>
+<path d="M348 345.1 A24 24 0 0 0 342 361" style="stroke:var(--c-apl);stroke-width:2.5;fill:none"/>
+<rect x="417" y="231" width="190" height="178" rx="10" class="caja"/>
+<text x="429" y="255" class="t t-b" text-anchor="start">En resumen</text>
+<text x="429" y="283" class="t t-s" text-anchor="start">Tres datos bastan,</text>
+<text x="429" y="301" class="t t-s" text-anchor="start">pero no cualquiera:</text>
+<text x="429" y="319" class="t t-s" text-anchor="start">los lados o los ángulos</text>
+<text x="429" y="337" class="t t-s" text-anchor="start">deben «cerrar» el</text>
+<text x="429" y="355" class="t t-s" text-anchor="start">triángulo en un solo</text>
+<text x="429" y="373" class="t t-s" text-anchor="start">lugar.</text>
+</svg></div><figcaption><b>Tres criterios que sí y dos que no.</b> Cada tarjeta marca con trazos iguales los lados dados y con arcos iguales los ángulos. LAL, ALA y LLL fijan un solo triángulo (salvo su reflejo). AAA deja triángulos de cualquier tamaño y LLA deja dos triángulos distintos con el mismo lado <span class="math">AC</span>, el mismo ángulo en <span class="math">A</span> y el mismo lado opuesto.</figcaption></figure><div class="lab" id="01-lab-4"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Criterios de congruencia: da dos lados y un ángulo no comprendido y mira los dos triángulos distintos que caben; cambia a LAL, ALA o LLL y mira que queda uno solo</h3></div><p class="hint">Elige el criterio y mueve los datos con los deslizadores. Con LLA, el triángulo azul y el rosa comparten los datos pero no son congruentes; con LAL, ALA o LLL aparece uno solo (el punteado es su imagen en el espejo, que es congruente). La lectura da lo que falta y cuántos triángulos distintos caben.</p><div class="opciones">
+  <label>Datos que se dan
+    <select id="g1d-m">
+      <option value="LLA" selected>LLA: dos lados y un ángulo que no está entre ellos</option>
+      <option value="LAL">LAL: dos lados y el ángulo entre ellos</option>
+      <option value="ALA">ALA: dos ángulos y el lado entre ellos</option>
+      <option value="LLL">LLL: los tres lados</option>
+    </select></label>
+</div>
+<div class="ctls">
+  <label class="ctl"><span id="g1d-n1"></span> <output id="g1d-o1"></output><input id="g1d-s1" type="range" min="1" max="6" step="0.1" value="4"></label>
+  <label class="ctl"><span id="g1d-n2"></span> <output id="g1d-o2"></output><input id="g1d-s2" type="range" min="1" max="6" step="0.1" value="3"></label>
+  <label class="ctl"><span id="g1d-n3"></span> <output id="g1d-o3"></output><input id="g1d-s3" type="range" min="1" max="6" step="0.1" value="40"></label>
+</div>
+<div class="btns"><button type="button" id="g1d-dos" class="primary">Poner un caso con dos triángulos</button></div>
+<canvas id="g1d-cv" role="img" aria-label="Plano con el vértice A en el origen y el lado AB sobre el eje horizontal. Se dibujan todos los triángulos que cumplen los datos elegidos: con dos lados y un ángulo que no está entre ellos pueden caber dos triángulos distintos, uno azul y otro rosa, que comparten el lado AC; con LAL, ALA o LLL cabe uno solo, y su imagen en el espejo, punteada, es congruente con él."></canvas>
+<p class="hint">Elige el criterio y mueve los datos. En LLA, busca valores en que el lado opuesto al ángulo sea menor que el otro lado dado y mayor que la altura: caben dos triángulos.</p>
+<div class="legend"><span><i style="background:var(--accent)"></i>un triángulo que cumple los datos</span><span><i style="background:var(--c-apl)"></i>otro triángulo distinto que también los cumple</span><span><i style="background:var(--muted)"></i>imagen en el espejo (congruente)</span></div>
+<div class="readout texto" id="g1d-out" aria-live="polite"></div></div><div class="prose"><p>La congruencia también sirve para construir: con tres lados dados se traza uno, y desde sus extremos se hacen dos arcos con los otros radios; donde se cortan está el tercer vértice, y por LLL no hay otro, salvo su reflejo. Si no se cortan, un lado supera la suma de los otros dos y no hay triángulo (la <b>desigualdad triangular</b>, <i>triangle inequality</i>).</p><p>Un <b>paralelogramo</b> (<i>parallelogram</i>) es un cuadrilátero con los lados opuestos paralelos.</p></div><div class="enunciado enunciado-lema" id="c01-paralelogramo"><p class="enunciado-t"><b>Lema 1.14</b> <span class="nombre">(lados del paralelogramo)</span></p><p>En un paralelogramo <span class="math">ABCD</span>, los lados opuestos son iguales: <span class="math">AB=CD</span> y <span class="math">BC=DA</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c01-paralelogramo">Lema 1.14</a></summary><p>Con la diagonal <span class="math">AC</span> como transversal, <span class="math">\angle BAC=\angle DCA</span> y <span class="math">\angle BCA=\angle DAC</span> (alternos internos), y <span class="math">AC</span> es común. Por ALA, <span class="math">\triangle ABC\cong\triangle CDA</span>, y <span class="math">AB=CD</span>, <span class="math">BC=DA</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details></section>
+<section><h2>Mediatriz, bisectriz, mediana y altura, y sus puntos de concurrencia</h2><div class="enunciado enunciado-definicion" id="c01-rectas-notables"><p class="enunciado-t"><b>Definición 1.15</b> <span class="nombre">(rectas notables de un triángulo)</span></p><p>La <b>mediatriz</b> (<i>perpendicular bisector</i>) de un segmento es la recta perpendicular que pasa por su punto medio. La <b>bisectriz</b> (<i>angle bisector</i>) de un ángulo es la semirrecta que lo parte en dos ángulos iguales. En un triángulo, la <b>mediana</b> (<i>median</i>) de un vértice es el segmento que va al punto medio del lado opuesto, y la <b>altura</b> (<i>altitude</i>) es el segmento perpendicular desde el vértice a la recta del lado opuesto.</p></div><div class="prose"><p>Las dos primeras se describen mejor como <b>lugares geométricos</b> (<i>loci</i>): conjuntos de puntos que cumplen una condición (<a href="02-circunferencia.html">capítulo 2</a>).</p></div><div class="enunciado enunciado-teorema" id="c01-mediatriz"><p class="enunciado-t"><b>Teorema 1.16</b> <span class="nombre">(mediatriz como lugar geométrico)</span></p><p>La mediatriz de <span class="math">\overline{AB}</span> es el conjunto de los puntos equidistantes de <span class="math">A</span> y de <span class="math">B</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c01-mediatriz">Teorema 1.16</a></summary><p>Sea <span class="math">M</span> el punto medio de <span class="math">AB</span> y <span class="math">P\neq M</span> en la mediatriz. Los triángulos <span class="math">PMA</span> y <span class="math">PMB</span> tienen <span class="math">MA=MB</span>, <span class="math">PM</span> común y los ángulos en <span class="math">M</span> rectos: por LAL son congruentes y <span class="math">PA=PB</span>. Recíprocamente, si <span class="math">PA=PB</span> y <span class="math">P</span> no está en <span class="math">AB</span>, esos triángulos tienen sus tres lados iguales y son congruentes por LLL; los ángulos en <span class="math">M</span> son iguales y suman <span class="math">180^\circ</span>, así que son rectos y <span class="math">P</span> está en la mediatriz. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="enunciado enunciado-teorema" id="c01-bisectriz"><p class="enunciado-t"><b>Teorema 1.17</b> <span class="nombre">(bisectriz como lugar geométrico)</span></p><p>Un punto del interior de un ángulo está en su bisectriz si y solo si está a igual distancia de sus dos lados.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c01-bisectriz">Teorema 1.17</a></summary><p>La distancia de un punto a una recta es la del segmento perpendicular. Sea <span class="math">P</span> en la bisectriz del ángulo de vértice <span class="math">O</span>, y <span class="math">X</span>, <span class="math">Y</span> los pies de las perpendiculares a los lados. Los triángulos rectángulos <span class="math">OXP</span> y <span class="math">OYP</span> tienen la hipotenusa <span class="math">OP</span> común y los ángulos en <span class="math">O</span> iguales, así que son congruentes por LAA y <span class="math">PX=PY</span>. Recíprocamente, si <span class="math">P</span> está en el interior y <span class="math">PX=PY</span>, tienen la hipotenusa y un cateto iguales, son congruentes y los ángulos en <span class="math">O</span> son iguales: <span class="math">OP</span> es la bisectriz. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><figure class="fig fig-flujo" id="01-diagrama-6"><div class="lienzo"><svg viewBox="0 0 620 420" role="img" aria-label="Dos construcciones con regla y compás, cada una en cuatro pasos. Arriba, la mediatriz de un segmento AB: primero el segmento; segundo, dos arcos de igual radio, mayor que la mitad de AB, con centros en A y en B; tercero, los dos puntos P y Q donde los arcos se cortan; cuarto, la recta PQ, que corta a AB en su punto medio M y es perpendicular a él. Abajo, la bisectriz de un ángulo con vértice O: primero el ángulo; segundo, un arco con centro en O que corta los lados en X y en Y; tercero, dos arcos de igual radio con centros en X y en Y que se cortan en Z; cuarto, la semirrecta OZ, que parte el ángulo en dos ángulos iguales.">
+<defs></defs>
+<text x="16" y="26" class="t t-xs t-b k-red" text-anchor="start">MEDIATRIZ Y BISECTRIZ CON REGLA Y COMPÁS</text>
+<rect x="15" y="42" width="140" height="176" rx="10" class="c-tra"/>
+<text x="85" y="64" class="t t-s t-b" text-anchor="middle">1 · El segmento</text>
+<path d="M37 148 L133 148" class="ln" style="stroke:var(--ink);stroke-width:2.2;fill:none"/>
+<circle cx="37" cy="148" r="4.5" class="" style="fill:var(--warm)"/>
+<circle cx="133" cy="148" r="4.5" class="" style="fill:var(--warm)"/>
+<text x="37" y="166" class="t t-b" text-anchor="middle">A</text>
+<text x="133" y="166" class="t t-b" text-anchor="middle">B</text>
+<rect x="165" y="42" width="140" height="176" rx="10" class="c-tra"/>
+<text x="235" y="64" class="t t-s t-b" text-anchor="middle">2 · Dos arcos</text>
+<path d="M187 148 L283 148" class="ln" style="stroke:var(--ink);stroke-width:2.2;fill:none"/>
+<circle cx="187" cy="148" r="4.5" class="" style="fill:var(--warm)"/>
+<circle cx="283" cy="148" r="4.5" class="" style="fill:var(--warm)"/>
+<text x="187" y="166" class="t t-b" text-anchor="middle">A</text>
+<text x="283" y="166" class="t t-b" text-anchor="middle">B</text>
+<path d="M218.7 219.3 A78 78 0 0 0 218.7 76.7" style="stroke:var(--accent);stroke-width:2.2;fill:none"/>
+<path d="M251.3 76.7 A78 78 0 0 0 251.3 219.3" style="stroke:var(--accent);stroke-width:2.2;fill:none"/>
+<rect x="315" y="42" width="140" height="176" rx="10" class="c-tra"/>
+<text x="385" y="64" class="t t-s t-b" text-anchor="middle">3 · Se cortan en P y Q</text>
+<path d="M337 148 L433 148" class="ln" style="stroke:var(--ink);stroke-width:2.2;fill:none"/>
+<circle cx="337" cy="148" r="4.5" class="" style="fill:var(--warm)"/>
+<circle cx="433" cy="148" r="4.5" class="" style="fill:var(--warm)"/>
+<text x="337" y="166" class="t t-b" text-anchor="middle">A</text>
+<text x="433" y="166" class="t t-b" text-anchor="middle">B</text>
+<path d="M368.7 219.3 A78 78 0 0 0 368.7 76.7" style="stroke:var(--accent);stroke-width:2.2;fill:none"/>
+<path d="M401.3 76.7 A78 78 0 0 0 401.3 219.3" style="stroke:var(--accent);stroke-width:2.2;fill:none"/>
+<circle cx="385" cy="86.5" r="4.5" class="" style="fill:var(--good)"/>
+<circle cx="385" cy="209.5" r="4.5" class="" style="fill:var(--good)"/>
+<text x="394" y="90.5" class="t t-s t-b" text-anchor="start">P</text>
+<text x="394" y="213.5" class="t t-s t-b" text-anchor="start">Q</text>
+<rect x="465" y="42" width="140" height="176" rx="10" class="c-tra"/>
+<text x="535" y="64" class="t t-s t-b" text-anchor="middle">4 · La recta PQ</text>
+<path d="M487 148 L583 148" class="ln" style="stroke:var(--ink);stroke-width:2.2;fill:none"/>
+<circle cx="487" cy="148" r="4.5" class="" style="fill:var(--warm)"/>
+<circle cx="583" cy="148" r="4.5" class="" style="fill:var(--warm)"/>
+<text x="487" y="166" class="t t-b" text-anchor="middle">A</text>
+<text x="583" y="166" class="t t-b" text-anchor="middle">B</text>
+<path d="M518.7 219.3 A78 78 0 0 0 518.7 76.7" style="stroke:var(--accent);stroke-width:2.2;fill:none"/>
+<path d="M551.3 76.7 A78 78 0 0 0 551.3 219.3" style="stroke:var(--accent);stroke-width:2.2;fill:none"/>
+<circle cx="535" cy="86.5" r="4.5" class="" style="fill:var(--good)"/>
+<circle cx="535" cy="209.5" r="4.5" class="" style="fill:var(--good)"/>
+<text x="544" y="90.5" class="t t-s t-b" text-anchor="start">P</text>
+<text x="544" y="213.5" class="t t-s t-b" text-anchor="start">Q</text>
+<path d="M535 78.5 L535 217.5" class="ln" style="stroke:var(--warm);stroke-width:2.5"/>
+<circle cx="535" cy="148" r="4.5" class="" style="fill:var(--good)"/>
+<text x="544" y="141" class="t t-s t-b" text-anchor="start">M</text>
+<path d="M544 148 L544 139 L535 139" style="stroke:var(--ink);stroke-width:1.4;fill:none"/>
+<rect x="15" y="230" width="140" height="176" rx="10" class="c-enl"/>
+<text x="85" y="252" class="t t-s t-b" text-anchor="middle">1 · El ángulo</text>
+<path d="M39 370 L139 370" class="ln" style="stroke:var(--ink);stroke-width:2.2;fill:none"/>
+<path d="M39 370 L73.2 276" class="ln" style="stroke:var(--ink);stroke-width:2.2;fill:none"/>
+<circle cx="39" cy="370" r="4.5" class="" style="fill:var(--warm)"/>
+<text x="31" y="386" class="t t-b" text-anchor="middle">O</text>
+<rect x="165" y="230" width="140" height="176" rx="10" class="c-enl"/>
+<text x="235" y="252" class="t t-s t-b" text-anchor="middle">2 · Un arco desde O</text>
+<path d="M189 370 L289 370" class="ln" style="stroke:var(--ink);stroke-width:2.2;fill:none"/>
+<path d="M189 370 L223.2 276" class="ln" style="stroke:var(--ink);stroke-width:2.2;fill:none"/>
+<circle cx="189" cy="370" r="4.5" class="" style="fill:var(--warm)"/>
+<text x="181" y="386" class="t t-b" text-anchor="middle">O</text>
+<path d="M240.7 375.4 A52 52 0 0 0 201.6 319.5" style="stroke:var(--accent);stroke-width:2.2;fill:none"/>
+<circle cx="241" cy="370" r="4.5" class="" style="fill:var(--good)"/>
+<circle cx="206.8" cy="321.1" r="4.5" class="" style="fill:var(--good)"/>
+<text x="245" y="386" class="t t-s t-b" text-anchor="middle">X</text>
+<text x="196.8" y="317.1" class="t t-s t-b" text-anchor="end">Y</text>
+<rect x="315" y="230" width="140" height="176" rx="10" class="c-enl"/>
+<text x="385" y="252" class="t t-s t-b" text-anchor="middle">3 · Arcos desde X e Y</text>
+<path d="M339 370 L439 370" class="ln" style="stroke:var(--ink);stroke-width:2.2;fill:none"/>
+<path d="M339 370 L373.2 276" class="ln" style="stroke:var(--ink);stroke-width:2.2;fill:none"/>
+<circle cx="339" cy="370" r="4.5" class="" style="fill:var(--warm)"/>
+<text x="331" y="386" class="t t-b" text-anchor="middle">O</text>
+<path d="M390.7 375.4 A52 52 0 0 0 351.6 319.5" style="stroke:var(--accent);stroke-width:2.2;fill:none"/>
+<circle cx="391" cy="370" r="4.5" class="" style="fill:var(--good)"/>
+<circle cx="356.8" cy="321.1" r="4.5" class="" style="fill:var(--good)"/>
+<text x="395" y="386" class="t t-s t-b" text-anchor="middle">X</text>
+<text x="346.8" y="317.1" class="t t-s t-b" text-anchor="end">Y</text>
+<path d="M425.8 331.4 A52 52 0 0 0 389.2 318" style="stroke:var(--accent);stroke-width:2.2;fill:none"/>
+<path d="M405 340.6 A52 52 0 0 0 405 301.7" style="stroke:var(--accent);stroke-width:2.2;fill:none"/>
+<circle cx="408.8" cy="321.1" r="4.5" class="" style="fill:var(--good)"/>
+<text x="416.8" y="317.1" class="t t-s t-b" text-anchor="start">Z</text>
+<rect x="465" y="230" width="140" height="176" rx="10" class="c-enl"/>
+<text x="535" y="252" class="t t-s t-b" text-anchor="middle">4 · La semirrecta OZ</text>
+<path d="M489 370 L589 370" class="ln" style="stroke:var(--ink);stroke-width:2.2;fill:none"/>
+<path d="M489 370 L523.2 276" class="ln" style="stroke:var(--ink);stroke-width:2.2;fill:none"/>
+<circle cx="489" cy="370" r="4.5" class="" style="fill:var(--warm)"/>
+<text x="481" y="386" class="t t-b" text-anchor="middle">O</text>
+<path d="M540.7 375.4 A52 52 0 0 0 501.6 319.5" style="stroke:var(--accent);stroke-width:2.2;fill:none"/>
+<circle cx="541" cy="370" r="4.5" class="" style="fill:var(--good)"/>
+<circle cx="506.8" cy="321.1" r="4.5" class="" style="fill:var(--good)"/>
+<text x="545" y="386" class="t t-s t-b" text-anchor="middle">X</text>
+<text x="496.8" y="317.1" class="t t-s t-b" text-anchor="end">Y</text>
+<path d="M575.8 331.4 A52 52 0 0 0 539.2 318" style="stroke:var(--accent);stroke-width:2.2;fill:none"/>
+<path d="M555 340.6 A52 52 0 0 0 555 301.7" style="stroke:var(--accent);stroke-width:2.2;fill:none"/>
+<circle cx="558.8" cy="321.1" r="4.5" class="" style="fill:var(--good)"/>
+<text x="566.8" y="317.1" class="t t-s t-b" text-anchor="start">Z</text>
+<path d="M489 370 L585.7 302.3" class="ln" style="stroke:var(--warm);stroke-width:2.5"/>
+<path d="M519 370 A30 30 0 0 0 513.6 352.8" style="stroke:var(--c-apl);stroke-width:2.2;fill:none"/>
+<path d="M518.5 349.4 A36 36 0 0 0 501.3 336.2" style="stroke:var(--c-apl);stroke-width:2.2;fill:none"/>
+<text x="548.1" y="355.4" class="t t-s t-b" text-anchor="middle" style="fill:var(--c-apl)">α</text>
+<text x="529.2" y="321.6" class="t t-s t-b" text-anchor="middle" style="fill:var(--c-apl)">α</text>
+</svg></div><figcaption><b>Mediatriz y bisectriz con regla y compás.</b> Arriba, la mediatriz de <span class="math">AB</span>: (1) el segmento, (2) dos arcos del mismo radio, mayor que la mitad de <span class="math">AB</span>, desde <span class="math">A</span> y desde <span class="math">B</span>, (3) los dos puntos <span class="math">P</span> y <span class="math">Q</span> donde se cortan, (4) la recta <span class="math">PQ</span>, que pasa por el punto medio <span class="math">M</span>. Abajo, la bisectriz del ángulo en <span class="math">O</span>: (1) el ángulo, (2) un arco desde <span class="math">O</span> que corta los lados en <span class="math">X</span> e <span class="math">Y</span>, (3) arcos iguales desde <span class="math">X</span> e <span class="math">Y</span> que se cortan en <span class="math">Z</span>, (4) la semirrecta <span class="math">OZ</span>. Solo se usan los postulados 1 a 3.</figcaption></figure><div class="prose"><p>Con esos dos lugares, las concurrencias salen casi solas. Tres rectas son <b>concurrentes</b> (<i>concurrent</i>) si pasan por un mismo punto.</p></div><div class="enunciado enunciado-teorema" id="c01-circuncentro"><p class="enunciado-t"><b>Teorema 1.18</b> <span class="nombre">(circuncentro)</span></p><p>Las tres mediatrices de un triángulo son concurrentes. El punto <span class="math">O</span> donde se cortan, el <b>circuncentro</b> (<i>circumcenter</i>), equidista de los tres vértices y es el centro de la circunferencia que pasa por ellos, la <b>circunscrita</b> (<i>circumcircle</i>), de radio <span class="math">R</span>.</p></div><div class="prose"><p>La idea: dos mediatrices ya se cortan, y ese punto, equidistante de los tres vértices, tiene que estar también en la tercera.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c01-circuncentro">Teorema 1.18</a></summary><p>Las mediatrices de <span class="math">AB</span> y de <span class="math">BC</span> no son paralelas (si lo fueran, <span class="math">AB</span> y <span class="math">BC</span>, perpendiculares a ellas, serían paralelas y los tres puntos estarían alineados), así que se cortan en un punto <span class="math">O</span>. Por <a class="ref" href="#c01-mediatriz">Teorema 1.16</a>, <span class="math">OA=OB</span> y <span class="math">OB=OC</span>. Entonces <span class="math">OA=OC</span>, y <span class="math">O</span> está en la mediatriz de <span class="math">AC</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="enunciado enunciado-teorema" id="c01-incentro"><p class="enunciado-t"><b>Teorema 1.19</b> <span class="nombre">(incentro)</span></p><p>Las tres bisectrices de un triángulo son concurrentes. El punto <span class="math">I</span> donde se cortan, el <b>incentro</b> (<i>incenter</i>), es el centro de la circunferencia tangente a los tres lados, la <b>inscrita</b> (<i>incircle</i>), de radio <span class="math">r</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c01-incentro">Teorema 1.19</a></summary><p>Las bisectrices de <span class="math">A</span> y de <span class="math">B</span> se cortan en un punto <span class="math">I</span> dentro del triángulo. Por <a class="ref" href="#c01-bisectriz">Teorema 1.17</a>, <span class="math">I</span> equidista de <span class="math">AB</span> y <span class="math">AC</span>, y de <span class="math">AB</span> y <span class="math">BC</span>. Entonces equidista de <span class="math">AC</span> y <span class="math">BC</span>, y por el mismo teorema está en la bisectriz de <span class="math">C</span>. Las tres distancias valen <span class="math">r</span>, y la circunferencia de centro <span class="math">I</span> y radio <span class="math">r</span> toca cada lado en el pie de la perpendicular. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="enunciado enunciado-teorema" id="c01-ortocentro"><p class="enunciado-t"><b>Teorema 1.20</b> <span class="nombre">(ortocentro)</span></p><p>Las tres alturas de un triángulo, o sus prolongaciones, son concurrentes. El punto <span class="math">H</span> donde se cortan es el <b>ortocentro</b> (<i>orthocenter</i>).</p></div><div class="prose"><p>La idea es un truco: las alturas de un triángulo son las mediatrices de otro más grande.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c01-ortocentro">Teorema 1.20</a></summary><p>Por cada vértice de <span class="math">\triangle ABC</span> se traza la paralela al lado opuesto. Sea <span class="math">A'</span> el corte de las paralelas por <span class="math">B</span> y por <span class="math">C</span>, <span class="math">B'</span> el de las paralelas por <span class="math">A</span> y por <span class="math">C</span>, y <span class="math">C'</span> el de las paralelas por <span class="math">A</span> y por <span class="math">B</span>. Los cuadriláteros <span class="math">ABCB'</span> y <span class="math">ACBC'</span> son paralelogramos, y por <a class="ref" href="#c01-paralelogramo">Lema 1.14</a> <span class="math">AB'=BC=AC'</span>. Así, <span class="math">A</span> es el punto medio de <span class="math">B'C'</span>, y lo mismo pasa con <span class="math">B</span> y con <span class="math">C</span> en los otros lados del triángulo <span class="math">A'B'C'</span>. La altura de <span class="math">A</span> es perpendicular a <span class="math">BC</span>, y como <span class="math">B'C'\parallel BC</span>, es perpendicular a <span class="math">B'C'</span> por su punto medio: es su mediatriz. Las tres alturas son las mediatrices de <span class="math">\triangle A'B'C'</span>, y se cortan en un punto por <a class="ref" href="#c01-circuncentro">Teorema 1.18</a>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Las medianas también se cortan en un punto, el <b>baricentro</b> (<i>centroid</i>) <span class="math">G</span>, el centro de gravedad de una lámina triangular; se demuestra en la sección 7, porque necesita proporciones. Las concurrencias de alturas y de medianas se demuestran de forma más limpia con vectores en el <a href="03-vectores-en-el-plano.html">capítulo 3</a>, donde además se ve por qué <span class="math">O</span>, <span class="math">G</span> y <span class="math">H</span> siempre están alineados.</p></div><div class="lab" id="01-lab-1"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Puntos notables: arrastra los vértices de un triángulo y mira el circuncentro, el incentro, el baricentro y el ortocentro, con la recta de Euler</h3></div><p class="hint">Arrastra <span class="math">A</span>, <span class="math">B</span> o <span class="math">C</span> y marca qué construcciones ver. El botón «Triángulo de referencia» pone <span class="math">A=(0,0)</span>, <span class="math">B=(6,0)</span>, <span class="math">C=(2,4)</span>. Lleva <span class="math">C</span> hasta formar un ángulo recto y mira el circuncentro en la hipotenusa, o hasta uno obtuso y míralo salir del triángulo. La lectura da las distancias de <span class="math">O</span> a los vértices, el radio de la inscrita y el cociente <span class="math">OH/OG</span>.</p><div class="opciones">
+  <label class="g1a-chk"><input type="checkbox" id="g1a-o" checked> Circuncentro O (mediatrices y circunscrita)</label>
+  <label class="g1a-chk"><input type="checkbox" id="g1a-i"> Incentro I (bisectrices e inscrita)</label>
+  <label class="g1a-chk"><input type="checkbox" id="g1a-g"> Baricentro G (medianas)</label>
+  <label class="g1a-chk"><input type="checkbox" id="g1a-h"> Ortocentro H (alturas)</label>
+  <label class="g1a-chk"><input type="checkbox" id="g1a-e"> Recta de Euler</label>
+</div>
+<div class="ctls">
+  <label class="ctl">Vértice C, posición x <output id="g1a-cx-o"></output>
+    <input id="g1a-cx" type="range" min="-3" max="9" step="0.1" value="2"></label>
+  <label class="ctl">Vértice C, posición y <output id="g1a-cy-o"></output>
+    <input id="g1a-cy" type="range" min="0.5" max="7" step="0.1" value="4"></label>
+</div>
+<div class="btns"><button type="button" id="g1a-ref" class="primary">Triángulo de referencia</button><button type="button" id="g1a-rec">Ángulo recto en C</button><button type="button" id="g1a-obt">Ángulo obtuso en C</button><button type="button" id="g1a-equi">Casi equilátero</button></div>
+<canvas id="g1a-cv" role="img" aria-label="Plano con un triángulo ABC cuyos tres vértices se arrastran. Se dibujan, según las casillas marcadas, las mediatrices con el circuncentro y la circunferencia circunscrita, las bisectrices con el incentro y la circunferencia inscrita, las medianas con el baricentro, las alturas con el ortocentro y la recta de Euler que pasa por el circuncentro, el baricentro y el ortocentro."></canvas>
+<p class="hint">Arrastra los puntos naranja A, B y C, o mueve C con los deslizadores. Marca las construcciones que quieras ver: los cuatro puntos notables se mueven con el triángulo.</p>
+<div class="legend"><span><i style="background:var(--warm)"></i>vértices (se arrastran)</span><span><i style="background:var(--good)"></i>puntos notables</span><span><i style="background:var(--accent)"></i>el triángulo</span><span><i style="background:var(--c-apl)"></i>circunferencias y recta de Euler</span></div>
+<div class="readout texto" id="g1a-out" aria-live="polite"></div>
+<style>
+[id="01-lab-1"] .opciones label.g1a-chk{display:flex;flex-direction:row;gap:8px;align-items:center;font:600 .82rem var(--f-display);color:var(--muted)}
+</style></div><figure class="fig fig-mapa" id="01-diagrama-7"><div class="lienzo"><svg viewBox="0 0 620 360" role="img" aria-label="El triángulo de referencia con vértices A en (0, 0), B en (6, 0) y C en (2, 4) y sus cuatro puntos notables. El circuncentro O en (3, 1), centro de la circunferencia circunscrita de radio raíz de 10; el baricentro G en (8 tercios, 4 tercios), donde se cortan las medianas; el ortocentro H en (2, 2), donde se cortan las alturas; y el incentro I, centro de la circunferencia inscrita, de radio cerca de 1,49. O, G y H están sobre la recta de Euler, con la distancia OH igual a tres veces OG. A la derecha, una tarjeta por punto.">
+<defs></defs>
+<text x="16" y="26" class="t t-xs t-b k-red" text-anchor="start">LOS PUNTOS NOTABLES DEL TRIÁNGULO DE REFERENCIA</text>
+<circle cx="184" cy="188" r="139.1" class="" style="fill:none;stroke:var(--muted);stroke-width:1.5;stroke-dasharray:5 4"/>
+<circle cx="157.9" cy="166.5" r="65.5" class="" style="fill:var(--c-apl-s);fill-opacity:.55;stroke:var(--c-apl);stroke-width:1.6"/>
+<path d="M52 232 L316 232 L140 56 Z" class="" style="fill:var(--c-red-s);fill-opacity:.4;stroke:var(--accent);stroke-width:2.5;stroke-linejoin:round"/>
+<path d="M52 232 L228 144" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M316 232 L96 144" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M140 56 L184 232" class="ln" style="stroke:var(--muted);stroke-width:1.2"/>
+<path d="M140 56 L140 232" class="ln" style="stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 3"/>
+<path d="M52 232 L184 100" class="ln" style="stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 3"/>
+<path d="M316 232 L104.8 126.4" class="ln" style="stroke:var(--muted);stroke-width:1.2;stroke-dasharray:4 3"/>
+<path d="M203.8 207.8 L120.2 124.2" class="ln" style="stroke:var(--warm);stroke-width:2.5"/>
+<circle cx="184" cy="188" r="5.5" class="" style="fill:var(--good)"/>
+<text x="198" y="204" class="t t-b" text-anchor="middle" style="fill:var(--good)">O</text>
+<circle cx="169.3" cy="173.3" r="5.5" class="" style="fill:var(--good)"/>
+<text x="184.3" y="165.3" class="t t-b" text-anchor="middle" style="fill:var(--good)">G</text>
+<circle cx="140" cy="144" r="5.5" class="" style="fill:var(--good)"/>
+<text x="127" y="136" class="t t-b" text-anchor="middle" style="fill:var(--good)">H</text>
+<circle cx="157.9" cy="166.5" r="5.5" class="" style="fill:var(--c-apl)"/>
+<text x="143.9" y="184.5" class="t t-b" text-anchor="middle" style="fill:var(--c-apl)">I</text>
+<text x="42" y="248" class="t t-b" text-anchor="middle">A</text>
+<text x="326" y="248" class="t t-b" text-anchor="middle">B</text>
+<text x="140" y="44" class="t t-b" text-anchor="middle">C</text>
+<rect x="372" y="46" width="236" height="54" rx="10" class="caja"/>
+<circle cx="388" cy="73" r="6" class="" style="fill:var(--good)"/>
+<text x="402" y="69" class="t t-b" text-anchor="start">O · circuncentro</text>
+<text x="402" y="88" class="t t-s t-mono t-m" text-anchor="start">mediatrices · R = √10</text>
+<rect x="372" y="108" width="236" height="54" rx="10" class="caja"/>
+<circle cx="388" cy="135" r="6" class="" style="fill:var(--good)"/>
+<text x="402" y="131" class="t t-b" text-anchor="start">G · baricentro</text>
+<text x="402" y="150" class="t t-s t-mono t-m" text-anchor="start">medianas · 2 : 1</text>
+<rect x="372" y="170" width="236" height="54" rx="10" class="caja"/>
+<circle cx="388" cy="197" r="6" class="" style="fill:var(--good)"/>
+<text x="402" y="193" class="t t-b" text-anchor="start">H · ortocentro</text>
+<text x="402" y="212" class="t t-s t-mono t-m" text-anchor="start">alturas · H = (2, 2)</text>
+<rect x="372" y="232" width="236" height="54" rx="10" class="caja"/>
+<circle cx="388" cy="259" r="6" class="" style="fill:var(--c-apl)"/>
+<text x="402" y="255" class="t t-b" text-anchor="start">I · incentro</text>
+<text x="402" y="274" class="t t-s t-mono t-m" text-anchor="start">bisectrices · r ≈ 1,49</text>
+<rect x="372" y="294" width="236" height="54" rx="10" class="caja"/>
+<circle cx="388" cy="321" r="6" class="" style="fill:var(--warm)"/>
+<text x="402" y="317" class="t t-b" text-anchor="start">Recta de Euler</text>
+<text x="402" y="336" class="t t-s t-mono t-m" text-anchor="start">O, G, H alineados · OH = 3·OG</text>
+</svg></div><figcaption><b>Los cuatro puntos notables del triángulo de referencia.</b> El circuncentro <span class="math">O</span> (centro de la circunscrita, punteada), el baricentro <span class="math">G</span> (cruce de las medianas), el ortocentro <span class="math">H</span> (cruce de las alturas) y el incentro <span class="math">I</span> (centro de la inscrita). <span class="math">O</span>, <span class="math">G</span> y <span class="math">H</span> están sobre la recta de Euler, con <span class="math">OH=3\,OG</span>; <span class="math">I</span>, en general, no. A la derecha, qué lleva cada uno.</figcaption></figure><div class="prose"><p>El ejemplo siguiente lo verifica con coordenadas.</p></div><div class="enunciado enunciado-ejemplo" id="c01-ej-referencia"><p class="enunciado-t"><b>Ejemplo 1.21</b> <span class="nombre">(el triángulo de referencia)</span></p><p>Sea <span class="math">A=(0,0)</span>, <span class="math">B=(6,0)</span>, <span class="math">C=(2,4)</span>. Los lados miden <span class="math">c=6</span>, <span class="math">b=2\sqrt5</span> y <span class="math">a=4\sqrt2</span>. La mediatriz de <span class="math">AB</span> es <span class="math">x=3</span>. La de <span class="math">AC</span> cumple <span class="math">x^2+y^2=(x-2)^2+(y-4)^2</span>, es decir <span class="math">x+2y=5</span>. Se cortan en <span class="math">O=(3,1)</span>, que también está en la de <span class="math">BC</span>, <span class="math">y=x-2</span>. Las distancias son <span class="math">OA=OB=OC=\sqrt{10}</span>: la circunscrita tiene radio <span class="math">R=\sqrt{10}</span>. Además <span class="math">G=(8/3,\,4/3)</span> y <span class="math">H=(2,2)</span>: <span class="math">\overrightarrow{OG}=(-\tfrac13,\tfrac13)</span> y <span class="math">\overrightarrow{OH}=(-1,1)=3\,\overrightarrow{OG}</span>, así que <span class="math">O</span>, <span class="math">G</span> y <span class="math">H</span> están alineados, en la <b>recta de Euler</b> (<i>Euler line</i>, 1765). Como <span class="math">a^2+b^2=52&gt;36=c^2</span>, el ángulo en <span class="math">C</span> es agudo y <span class="math">O</span> queda dentro.</p></div><div class="practica"><div class="practica-title"><span class="tag">En el navegador</span><h3>Mediatrices en GeoGebra</h3></div><p>Entra a GeoGebra Clásico (https://www.geogebra.org/classic, gratuito y sin registro). En la barra de entrada escribe, una línea a la vez, <code>A = (0, 0)</code>, <code>B = (6, 0)</code>, <code>C = (2, 4)</code> y <code>t = Polygon(A, B, C)</code>. Después <code>m1 = PerpendicularBisector(A, B)</code>, <code>m2 = PerpendicularBisector(B, C)</code>, <code>m3 = PerpendicularBisector(C, A)</code>, <code>O = Intersect(m1, m2)</code> y <code>k = Circle(O, A)</code>. Fija <span class="math">C</span> escribiendo <code>C = (3, 3)</code>, luego <code>C = (3, 1)</code>, y vuelve a <code>C = (2, 4)</code>.</p><p><b>Qué observar:</b> las tres mediatrices pasan siempre por el mismo punto <span class="math">O</span>, y la circunferencia pasa por los tres vértices. En <span class="math">C=(2,4)</span>, <span class="math">O=(3,1)</span> está dentro del triángulo. En <span class="math">C=(3,3)</span> el ángulo en <span class="math">C</span> es recto y <span class="math">O=(3,0)</span> cae exactamente en el punto medio de la hipotenusa. En <span class="math">C=(3,1)</span> el ángulo es obtuso y <span class="math">O=(3,-4)</span> queda fuera, del lado opuesto a <span class="math">C</span>.</p></div><div class="ml"><b>En la práctica</b><p><b>Del triángulo a las mallas.</b> Toda superficie que se dibuja en una pantalla es una malla de triángulos: tres puntos siempre están en un plano, y el triángulo es rígido (sus tres lados fijan su forma, por LLL), cosa que un cuadrilátero no cumple. Lo aprovechan los videojuegos, el CAD (<i>computer-aided design</i>, diseño asistido por computador) y las impresoras 3D, cuyo archivo STL es una lista de triángulos. La <b>triangulación de Delaunay</b>, que evita triángulos muy afilados, se define con circunferencias circunscritas vacías: el circuncentro de esta sección. En topografía, la triangulación mide un solo lado y con ángulos calcula todos los demás, como pide ALA.</p></div></section>
+<section><h2>El teorema de Pitágoras con varias demostraciones</h2><div class="prose"><p>Un triángulo es <b>rectángulo</b> (<i>right triangle</i>) si tiene un ángulo recto. Los lados que lo forman son los <b>catetos</b> (<i>legs</i>) y el opuesto, la <b>hipotenusa</b> (<i>hypotenuse</i>), el más largo.</p></div><div class="enunciado enunciado-teorema" id="c01-pitagoras"><p class="enunciado-t"><b>Teorema 1.22</b> <span class="nombre">(Pitágoras)</span></p><p>En un triángulo rectángulo de catetos <span class="math">a</span> y <span class="math">b</span> e hipotenusa <span class="math">c</span>, <span class="math">a^2+b^2=c^2</span>.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c01-pitagoras">Teorema 1.22</a></summary><p><b>Por áreas.</b> Se acomodan cuatro copias del triángulo dentro de un cuadrado de lado <span class="math">a+b</span>, cada una con su ángulo recto en una esquina, de modo que las hipotenusas forman un cuadrilátero interior. Sus cuatro lados miden <span class="math">c</span>, y sus ángulos son rectos: en cada vértice se juntan, sobre una recta, los dos agudos del triángulo, que suman <span class="math">90^\circ</span> por <a class="ref" href="#c01-suma">Teorema 1.8</a>, y queda un recto. Es un cuadrado de lado <span class="math">c</span>. El área del grande se calcula de dos maneras: <span class="math">(a+b)^2</span>, y los cuatro triángulos más el cuadrado, <span class="math">4\cdot\tfrac12ab+c^2</span>. Igualando, <span class="math">a^2+2ab+b^2=2ab+c^2</span>, y cancelando <span class="math">2ab</span>: <span class="math">a^2+b^2=c^2</span>. <span class="math">\blacksquare</span></p><p><b>Por semejanza.</b> Sea <span class="math">\triangle ABC</span> recto en <span class="math">C</span>, con <span class="math">a=BC</span> y <span class="math">b=CA</span>, y <span class="math">H</span> el pie de la altura desde <span class="math">C</span>, que parte la hipotenusa en <span class="math">m=AH</span> y <span class="math">n=HB</span>, con <span class="math">m+n=c</span>. Los triángulos <span class="math">ACH</span> y <span class="math">ABC</span> tienen el ángulo <span class="math">A</span> en común y un recto cada uno: son semejantes (criterio AA, sección 7), y comparando lados correspondientes, <span class="math">\dfrac bc=\dfrac mb</span>, o sea <span class="math">b^2=c\,m</span>. Con <span class="math">CBH</span> y <span class="math">ABC</span>, <span class="math">\dfrac ac=\dfrac na</span>, o sea <span class="math">a^2=c\,n</span>. Sumando, <span class="math">a^2+b^2=c(m+n)=c^2</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><figure class="fig fig-comparacion" id="01-diagrama-8"><div class="lienzo"><svg viewBox="0 0 620 380" role="img" aria-label="Dos demostraciones del teorema de Pitágoras. A la izquierda, por áreas: un cuadrado de lado a más b, con a igual a 3 y b igual a 4, que contiene cuatro triángulos rectángulos iguales en las esquinas y un cuadrado inclinado de lado c en el centro. El área del cuadrado grande es a más b al cuadrado, y también cuatro veces un medio de a por b más c al cuadrado; de ahí a al cuadrado más b al cuadrado es igual a c al cuadrado. A la derecha, por semejanza: un triángulo rectángulo con la altura sobre la hipotenusa, que lo parte en dos triángulos semejantes al grande; de ellos salen a al cuadrado igual a c por n y b al cuadrado igual a c por m.">
+<defs></defs>
+<text x="16" y="26" class="t t-xs t-b k-red" text-anchor="start">DOS DEMOSTRACIONES DEL TEOREMA DE PITÁGORAS</text>
+<rect x="15" y="42" width="290" height="326" rx="10" class="caja"/>
+<rect x="315" y="42" width="290" height="326" rx="10" class="caja"/>
+<text x="160" y="66" class="t t-b" text-anchor="middle">Por áreas</text>
+<text x="460" y="66" class="t t-b" text-anchor="middle">Por semejanza</text>
+<path d="M55 300 L265 300 L265 90 L55 90 Z" class="" style="fill:none;stroke:var(--ink);stroke-width:2"/>
+<path d="M175 300 L265 300 L265 180 Z" class="" style="fill:var(--c-red-s);stroke:var(--accent);stroke-width:2;stroke-linejoin:round"/>
+<path d="M265 180 L265 90 L145 90 Z" class="" style="fill:var(--c-red-s);stroke:var(--accent);stroke-width:2;stroke-linejoin:round"/>
+<path d="M145 90 L55 90 L55 210 Z" class="" style="fill:var(--c-red-s);stroke:var(--accent);stroke-width:2;stroke-linejoin:round"/>
+<path d="M55 210 L55 300 L175 300 Z" class="" style="fill:var(--c-red-s);stroke:var(--accent);stroke-width:2;stroke-linejoin:round"/>
+<path d="M175 300 L265 180 L145 90 L55 210 Z" class="" style="fill:var(--c-fis-s);stroke:var(--c-fis);stroke-width:2.2;stroke-linejoin:round"/>
+<text x="160" y="200" class="t t-b" text-anchor="middle" style="fill:var(--c-fis)">c²</text>
+<text x="220" y="316" class="t t-s t-b" text-anchor="middle">a</text>
+<text x="115" y="316" class="t t-s t-b" text-anchor="middle">b</text>
+<text x="275" y="240" class="t t-s t-b" text-anchor="start">b</text>
+<text x="275" y="135" class="t t-s t-b" text-anchor="start">a</text>
+<text x="205" y="83" class="t t-s t-b" text-anchor="middle">b</text>
+<text x="100" y="83" class="t t-s t-b" text-anchor="middle">a</text>
+<text x="45" y="255" class="t t-s t-b" text-anchor="end">a</text>
+<text x="45" y="150" class="t t-s t-b" text-anchor="end">b</text>
+<text x="160" y="330" class="t t-mono t-s" text-anchor="middle">(a + b)² = 4 · ½ab + c²</text>
+<text x="160" y="352" class="t t-mono t-b" text-anchor="middle">⟹  a² + b² = c²</text>
+<path d="M340 270 L433.6 270 L433.6 145.2 Z" class="" style="fill:var(--c-apl-s);stroke:var(--c-apl);stroke-width:2.2;stroke-linejoin:round"/>
+<path d="M433.6 270 L600 270 L433.6 145.2 Z" class="" style="fill:var(--c-enl-s);stroke:var(--c-enl);stroke-width:2.2;stroke-linejoin:round"/>
+<path d="M340 270 L600 270 L433.6 145.2 Z" class="" style="fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linejoin:round"/>
+<path d="M433.6 261 L442.6 261 L442.6 270" style="stroke:var(--ink);stroke-width:1.4;fill:none"/>
+<path d="M427 154 L435.8 160.6 L442.4 151.8" style="stroke:var(--ink);stroke-width:1.4;fill:none"/>
+<circle cx="340" cy="270" r="4" class="" style="fill:var(--warm)"/>
+<circle cx="600" cy="270" r="4" class="" style="fill:var(--warm)"/>
+<circle cx="433.6" cy="145.2" r="4" class="" style="fill:var(--warm)"/>
+<circle cx="433.6" cy="270" r="4" class="" style="fill:var(--good)"/>
+<text x="330" y="274" class="t t-b" text-anchor="end">A</text>
+<text x="610" y="274" class="t t-b" text-anchor="start">B</text>
+<text x="433.6" y="133.2" class="t t-b" text-anchor="middle">C</text>
+<text x="442.6" y="286" class="t t-b" text-anchor="middle">H</text>
+<text x="374.8" y="205.6" class="t t-b" text-anchor="end">b</text>
+<text x="528.8" y="205.6" class="t t-b" text-anchor="start">a</text>
+<text x="386.8" y="288" class="t t-b" text-anchor="middle">m</text>
+<text x="516.8" y="288" class="t t-b" text-anchor="middle">n</text>
+<text x="441.6" y="207.6" class="t t-s t-b t-m" text-anchor="start">h</text>
+<text x="460" y="324" class="t t-mono t-s" text-anchor="middle">b² = c·m   y   a² = c·n</text>
+<text x="460" y="346" class="t t-mono t-b" text-anchor="middle">⟹  a² + b² = c·(m+n) = c²</text>
+</svg></div><figcaption><b>Dos demostraciones de Pitágoras.</b> A la izquierda, por áreas: un cuadrado de lado <span class="math">a+b</span> con cuatro triángulos iguales y un cuadrado inclinado de lado <span class="math">c</span> en el centro; su área se escribe de dos maneras. A la derecha, por semejanza: la altura sobre la hipotenusa forma dos triángulos semejantes al grande, de donde <span class="math">a^2=c\,n</span> y <span class="math">b^2=c\,m</span>.</figcaption></figure><div class="prose"><p>La tercera, que no es de áreas sino de piezas, es una <b>disección</b> (<i>dissection</i>): se corta una figura en piezas y con las mismas piezas se arma otra, que por eso tiene la misma área. La de Perigal (1873) corta el cuadrado del cateto mayor con dos rectas por su centro, una paralela y otra perpendicular a la hipotenusa. Las cuatro piezas, sin girarlas, y el cuadrado del cateto menor rellenan justo el cuadrado de la hipotenusa.</p></div><div class="lab" id="01-lab-2"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Pitágoras por disección: corta los cuadrados de los catetos y recoloca las piezas en el de la hipotenusa</h3></div><p class="hint">Arrastra el vértice del ángulo recto por la semicircunferencia, o usa el deslizador, para cambiar el triángulo. Con el control de recolocar, las cuatro piezas del cuadrado del cateto mayor y el cuadrado del menor se trasladan, sin girar, al cuadrado de la hipotenusa y lo llenan sin huecos ni encimes. La lectura da <span class="math">a^2</span>, <span class="math">b^2</span> y <span class="math">c^2</span>.</p><div class="ctls">
+  <label class="ctl">Posición del vértice recto C en la semicircunferencia <output id="g1b-f-o"></output>
+    <input id="g1b-f" type="range" min="15" max="165" step="0.5" value="73.74"></label>
+  <label class="ctl">Recolocar las piezas <output id="g1b-t-o"></output>
+    <input id="g1b-t" type="range" min="0" max="1" step="0.01" value="0"></label>
+</div>
+<div class="btns"><button type="button" id="g1b-play" class="primary">Recolocar</button><button type="button" id="g1b-back">Volver</button><button type="button" id="g1b-345">Triángulo 3, 4, 5</button><button type="button" id="g1b-iso">Isósceles</button></div>
+<canvas id="g1b-cv" role="img" aria-label="Un triángulo rectángulo con la hipotenusa horizontal, un cuadrado sobre cada cateto y otro cuadrado debajo, sobre la hipotenusa. El cuadrado del cateto mayor está cortado en cuatro piezas de colores por dos rectas que pasan por su centro, una paralela y otra perpendicular a la hipotenusa. Al recolocar, las cuatro piezas y el cuadrado del cateto menor se trasladan sin girar y llenan el cuadrado de la hipotenusa."></canvas>
+<p class="hint">Arrastra el naranja (el vértice del ángulo recto) por la semicircunferencia, o usa el primer deslizador. Después mueve «Recolocar» o pulsa el botón: las piezas viajan sin girar.</p>
+<div class="legend"><span><i style="background:var(--warm)"></i>vértice del ángulo recto (se arrastra)</span><span><i style="background:var(--accent)"></i>cuadrado del cateto menor</span><span><i style="background:var(--c-tra)"></i><i style="background:var(--c-fis)"></i><i style="background:var(--c-enl)"></i><i style="background:var(--c-apl)"></i>las cuatro piezas del cuadrado del cateto mayor</span></div>
+<div class="readout texto" id="g1b-out" aria-live="polite"></div></div><div class="prose"><p>El recíproco también vale, y es como los albañiles comprueban una esquina: una cuerda con nudos a <span class="math">3</span>, <span class="math">4</span> y <span class="math">5</span> unidades hace un ángulo recto.</p></div><div class="enunciado enunciado-proposicion" id="c01-pitagoras-reciproco"><p class="enunciado-t"><b>Proposición 1.23</b> <span class="nombre">(recíproco de Pitágoras)</span></p><p>Si en un triángulo de lados <span class="math">a</span>, <span class="math">b</span> y <span class="math">c</span> se cumple <span class="math">a^2+b^2=c^2</span>, el ángulo opuesto a <span class="math">c</span> es recto.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c01-pitagoras-reciproco">Proposición 1.23</a></summary><p>Se construye un triángulo rectángulo con catetos <span class="math">a</span> y <span class="math">b</span>. Por el teorema su hipotenusa mide <span class="math">\sqrt{a^2+b^2}=c</span>. Los dos triángulos tienen tres lados iguales: son congruentes por LLL y el ángulo opuesto a <span class="math">c</span> es recto. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Con catetos <span class="math">1</span> y <span class="math">1</span>, la hipotenusa es <span class="math">\sqrt2</span>: la diagonal del cuadrado no se mide con ninguna fracción del lado (<a href="https://aaramirez.github.io/mate-numeros/05-irracionales.html" target="_blank" rel="noopener">irracionales</a>). En el capítulo 3, con coordenadas, Pitágoras es la definición de distancia.</p></div></section>
+<section><h2>Semejanza y el teorema de Tales</h2><div class="prose"><p>Un mapa y la ciudad que representa tienen la misma forma pero no el mismo tamaño: son <b>semejantes</b>.</p></div><div class="enunciado enunciado-definicion" id="c01-semejanza"><p class="enunciado-t"><b>Definición 1.24</b> <span class="nombre">(semejanza)</span></p><p>Dos triángulos son <b>semejantes</b> (<i>similar</i>), <span class="math">\triangle ABC\sim\triangle A'B'C'</span>, si tienen iguales sus tres ángulos y proporcionales sus tres lados: <span class="math">\dfrac{A'B'}{AB}=\dfrac{B'C'}{BC}=\dfrac{C'A'}{CA}=k</span>, la <b>razón de semejanza</b> (<i>similarity ratio</i>). Con <span class="math">k=1</span>, son congruentes.</p></div><div class="prose"><p>Tales de Mileto (hacia el 600 a. C.) usó, según la tradición, esta herramienta para medir la altura de una pirámide con su sombra.</p></div><div class="enunciado enunciado-teorema" id="c01-tales"><p class="enunciado-t"><b>Teorema 1.25</b> <span class="nombre">(Tales)</span></p><p>En un triángulo <span class="math">OAB</span>, una recta paralela a <span class="math">AB</span> que corta a los otros lados en <span class="math">D</span> y <span class="math">E</span> cumple <span class="math">\dfrac{OD}{OA}=\dfrac{OE}{OB}</span>. Como consecuencia, si varias paralelas cortan a dos rectas, los segmentos que determinan en una son proporcionales a los de la otra: <span class="math">\dfrac{AB}{BC}=\dfrac{A'B'}{B'C'}</span>.</p></div><div class="prose"><p>La idea es comparar áreas de triángulos con la misma altura o con la misma base (el área se toma como noción básica: la de un triángulo es base por altura entre dos).</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c01-tales">Teorema 1.25</a></summary><p><span class="math">ADE</span> y <span class="math">BDE</span> tienen la misma base <span class="math">DE</span> y la misma altura (la distancia entre las paralelas): igual área. <span class="math">ODE</span> y <span class="math">ADE</span> comparten la altura desde <span class="math">E</span>, así que <span class="math">\dfrac{OD}{DA}=\dfrac{[ODE]}{[ADE]}</span>; de forma análoga, <span class="math">\dfrac{OE}{EB}=\dfrac{[ODE]}{[BDE]}</span>. Los denominadores son iguales: <span class="math">\dfrac{OD}{DA}=\dfrac{OE}{EB}</span>, y sumando <span class="math">1</span> a cada lado, <span class="math">\dfrac{OD}{OA}=\dfrac{OE}{OB}</span>.</p><p>Para varias paralelas que cortan a dos rectas que se cruzan en <span class="math">O</span>, lo anterior da <span class="math">OA'=k\,OA</span>, <span class="math">OB'=k\,OB</span> y <span class="math">OC'=k\,OC</span> con el mismo <span class="math">k</span>. Restando, <span class="math">A'B'=k\,AB</span> y <span class="math">B'C'=k\,BC</span>, y los cocientes coinciden. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><figure class="fig fig-esquema" id="01-diagrama-9"><div class="lienzo"><svg viewBox="0 0 620 340" role="img" aria-label="El teorema de Tales con números. Dos rectas que salen del punto O, cortadas por tres paralelas. Sobre la primera recta, los puntos A, B y C cumplen que AB mide 2 y BC mide 3. Sobre la segunda, los puntos A prima, B prima y C prima cumplen que A prima B prima mide 3 y B prima C prima mide 4,5. El cociente AB sobre BC es dos tercios, igual que A prima B prima sobre B prima C prima, y la razón entre segmentos correspondientes es tres medios en todos.">
+<defs><marker id="m01-d9-mut" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--muted)"/></marker></defs>
+<text x="16" y="26" class="t t-xs t-b k-red" text-anchor="start">TALES: LAS PARALELAS REPARTEN LOS SEGMENTOS EN LA MISMA PROPORCIÓN</text>
+<path d="M40 290 L309.4 252.1" class="ln" style="stroke:var(--ink);stroke-width:2.2"/>
+<path d="M40 290 L386 73.8" class="ln" style="stroke:var(--ink);stroke-width:2.2"/>
+<path d="M107.3 280.5 L174.7 271.1" class="ln" style="stroke:var(--accent);stroke-width:5"/>
+<path d="M174.7 271.1 L275.7 256.9" class="ln" style="stroke:var(--c-apl);stroke-width:5"/>
+<path d="M126.5 235.9 L213 181.9" class="ln" style="stroke:var(--accent);stroke-width:5"/>
+<path d="M213 181.9 L342.8 100.8" class="ln" style="stroke:var(--c-apl);stroke-width:5"/>
+<path d="M103.9 288.6 L130 227.9" class="ln" style="stroke:var(--muted);stroke-width:1.6;stroke-dasharray:5 4"/>
+<circle cx="107.3" cy="280.5" r="5" class="" style="fill:var(--warm)"/>
+<circle cx="126.5" cy="235.9" r="5" class="" style="fill:var(--warm)"/>
+<path d="M167.8 287.1 L219.9 165.8" class="ln" style="stroke:var(--muted);stroke-width:1.6;stroke-dasharray:5 4"/>
+<circle cx="174.7" cy="271.1" r="5" class="" style="fill:var(--warm)"/>
+<circle cx="213" cy="181.9" r="5" class="" style="fill:var(--warm)"/>
+<path d="M263.6 285 L354.8 72.7" class="ln" style="stroke:var(--muted);stroke-width:1.6;stroke-dasharray:5 4"/>
+<circle cx="275.7" cy="256.9" r="5" class="" style="fill:var(--warm)"/>
+<circle cx="342.8" cy="100.8" r="5" class="" style="fill:var(--warm)"/>
+<circle cx="40" cy="290" r="4" class="" style="fill:var(--ink)"/>
+<text x="28" y="294" class="t t-b" text-anchor="end">O</text>
+<text x="107.6" y="301.4" class="t t-b" text-anchor="middle">A</text>
+<text x="174.9" y="291.9" class="t t-b" text-anchor="middle">B</text>
+<text x="275.9" y="277.7" class="t t-b" text-anchor="middle">C</text>
+<text x="112" y="226.4" class="t t-b" text-anchor="middle">A'</text>
+<text x="198.5" y="172.3" class="t t-b" text-anchor="middle">B'</text>
+<text x="328.3" y="91.3" class="t t-b" text-anchor="middle">C'</text>
+<text x="146.6" y="319.4" class="t t-s t-b" text-anchor="middle" style="fill:var(--accent)">AB = 2</text>
+<text x="230.7" y="307.6" class="t t-s t-b" text-anchor="middle" style="fill:var(--c-apl)">BC = 3</text>
+<text x="150.7" y="182.4" class="t t-s t-b" text-anchor="middle" style="fill:var(--accent)">A'B' = 3</text>
+<text x="257.4" y="115.7" class="t t-s t-b" text-anchor="middle" style="fill:var(--c-apl)">B'C' = 4,5</text>
+<rect x="402" y="46" width="206" height="270" rx="10" class="caja"/>
+<text x="505" y="72" class="t t-b" text-anchor="middle">Las dos razones</text>
+<text x="505" y="104" class="t t-mono t-s" text-anchor="middle" style="fill:var(--accent)">AB / BC  =  2 / 3</text>
+<text x="505" y="128" class="t t-mono t-s" text-anchor="middle">A'B' / B'C'  =  3 / 4,5  =  2 / 3</text>
+<text x="505" y="166" class="t t-b" text-anchor="middle">Y entre rectas</text>
+<text x="505" y="196" class="t t-mono t-s" text-anchor="middle">A'B' / AB  =  3 / 2</text>
+<text x="505" y="220" class="t t-mono t-s" text-anchor="middle">B'C' / BC  =  4,5 / 3  =  3 / 2</text>
+<text x="505" y="254" class="t t-s t-m" text-anchor="middle">Si se corre una paralela,</text>
+<text x="505" y="272" class="t t-s t-m" text-anchor="middle">los cuatro cocientes</text>
+<text x="505" y="290" class="t t-s t-m" text-anchor="middle">cambian juntos.</text>
+</svg></div><figcaption><b>Tales, con números.</b> Dos rectas que salen de <span class="math">O</span>, cortadas por tres paralelas. Sobre la primera, <span class="math">AB=2</span> y <span class="math">BC=3</span>; sobre la segunda, <span class="math">A'B'=3</span> y <span class="math">B'C'=4{,}5</span>. El cociente es <span class="math">\tfrac23</span> en las dos, y la razón entre segmentos correspondientes, <span class="math">\tfrac32</span>, es la misma en todos.</figcaption></figure><div class="lab" id="01-lab-5"><div class="lab-title"><span class="tag">Laboratorio</span><h3>Tales: mueve las paralelas que cortan dos rectas y mira las razones entre los segmentos mantenerse iguales</h3></div><p class="hint">Arrastra los tres puntos sobre la primera recta (o usa los deslizadores) para mover las paralelas, e inclina las paralelas o abre las rectas con los otros dos deslizadores. Las razones <span class="math">AB/BC</span> y <span class="math">A'B'/B'C'</span> cambian de valor, pero siempre son iguales entre sí, igual que <span class="math">A'B'/AB</span> y <span class="math">B'C'/BC</span>.</p><div class="ctls">
+  <label class="ctl">Punto A sobre la primera recta <output id="g1e-o1"></output><input id="g1e-s1" type="range" min="0.8" max="8" step="0.1" value="2"></label>
+  <label class="ctl">Punto B <output id="g1e-o2"></output><input id="g1e-s2" type="range" min="0.8" max="8" step="0.1" value="4"></label>
+  <label class="ctl">Punto C <output id="g1e-o3"></output><input id="g1e-s3" type="range" min="0.8" max="8" step="0.1" value="7"></label>
+  <label class="ctl">Inclinación de las paralelas <output id="g1e-o4"></output><input id="g1e-s4" type="range" min="100" max="170" step="1" value="125"></label>
+  <label class="ctl">Ángulo entre las dos rectas <output id="g1e-o5"></output><input id="g1e-s5" type="range" min="20" max="60" step="1" value="30"></label>
+</div>
+<div class="btns"><button type="button" id="g1e-ref" class="primary">Poner AB = 2 y BC = 3</button><button type="button" id="g1e-iguales">Puntos a distancias iguales</button></div>
+<canvas id="g1e-cv" role="img" aria-label="Dos rectas que salen del punto O, cortadas por tres rectas paralelas. Los puntos A, B y C están sobre la primera recta y los puntos A prima, B prima y C prima sobre la segunda. Los segmentos AB y A prima B prima están en azul, y BC y B prima C prima en rosa. Las razones entre ellos se muestran abajo y siempre coinciden."></canvas>
+<p class="hint">Arrastra A, B o C a lo largo de la primera recta: las paralelas se mueven con ellos. También puedes inclinar las paralelas y abrir las rectas con los deslizadores.</p>
+<div class="legend"><span><i style="background:var(--warm)"></i>A, B y C (se arrastran)</span><span><i style="background:var(--good)"></i>A', B' y C' (se calculan)</span><span><i style="background:var(--accent)"></i>AB y A'B'</span><span><i style="background:var(--c-apl)"></i>BC y B'C'</span></div>
+<div class="readout texto" id="g1e-out" aria-live="polite"></div></div><div class="prose"><p>Quedan dos pendientes: el criterio AA, usado en Pitágoras, y las medianas.</p></div><div class="enunciado enunciado-teorema" id="c01-aa"><p class="enunciado-t"><b>Teorema 1.26</b> <span class="nombre">(criterio AA de semejanza)</span></p><p>Si dos triángulos tienen dos ángulos iguales, son semejantes.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c01-aa">Teorema 1.26</a></summary><p>Por <a class="ref" href="#c01-suma">Teorema 1.8</a> el tercer ángulo también es igual. Sean <span class="math">\angle A=\angle A'</span> y <span class="math">\angle B=\angle B'</span> y, intercambiando los triángulos si hace falta, <span class="math">A'B'\le AB</span>. Se marca <span class="math">D</span> en <span class="math">AB</span> con <span class="math">AD=A'B'</span>, y la paralela a <span class="math">BC</span> por <span class="math">D</span> corta a <span class="math">AC</span> en <span class="math">E</span>. Los ángulos <span class="math">\angle ADE</span> y <span class="math">\angle B</span> son correspondientes, iguales, y <span class="math">\angle B=\angle B'</span>: por ALA, <span class="math">\triangle ADE\cong\triangle A'B'C'</span>. Tales da <span class="math">\dfrac{AD}{AB}=\dfrac{AE}{AC}</span>. La paralela a <span class="math">AB</span> por <span class="math">E</span> corta a <span class="math">BC</span> en <span class="math">F</span>, y Tales en <span class="math">\triangle CAB</span> da <span class="math">\dfrac{CE}{CA}=\dfrac{CF}{CB}</span>, o sea <span class="math">\dfrac{AE}{AC}=\dfrac{BF}{BC}</span>, con <span class="math">BF=DE</span> por <a class="ref" href="#c01-paralelogramo">Lema 1.14</a> (<span class="math">DEFB</span> es un paralelogramo). Los tres cocientes son iguales: <span class="math">\dfrac{A'B'}{AB}=\dfrac{A'C'}{AC}=\dfrac{B'C'}{BC}</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="enunciado enunciado-corolario" id="c01-base-media"><p class="enunciado-t"><b>Corolario 1.27</b> <span class="nombre">(base media)</span></p><p>El segmento que une los puntos medios de dos lados de un triángulo (la <b>base media</b>, <i>midsegment</i>) es paralelo al tercero y mide la mitad.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c01-base-media">Corolario 1.27</a></summary><p>Sean <span class="math">D</span> y <span class="math">E</span> los puntos medios de <span class="math">OA</span> y <span class="math">OB</span>. La paralela a <span class="math">AB</span> por <span class="math">D</span> corta a <span class="math">OB</span> en <span class="math">E'</span> con <span class="math">\dfrac{OE'}{OB}=\dfrac{OD}{OA}=\dfrac12</span> por Tales: <span class="math">E'=E</span> y <span class="math">DE\parallel AB</span>. Los triángulos <span class="math">ODE</span> y <span class="math">OAB</span> tienen el ángulo <span class="math">O</span> común y los de <span class="math">D</span> y <span class="math">A</span> iguales: son semejantes por <a class="ref" href="#c01-aa">Teorema 1.26</a>, con razón <span class="math">\tfrac12</span>, y <span class="math">DE=\tfrac12AB</span>. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="enunciado enunciado-teorema" id="c01-baricentro"><p class="enunciado-t"><b>Teorema 1.28</b> <span class="nombre">(baricentro)</span></p><p>Las tres medianas de un triángulo son concurrentes. El punto <span class="math">G</span> donde se cortan, el <b>baricentro</b>, divide a cada mediana en la proporción <span class="math">2:1</span>, contando desde el vértice.</p></div><details class="demostracion"><summary>Demostración · <a class="ref" href="#c01-baricentro">Teorema 1.28</a></summary><p>Sean <span class="math">M</span> y <span class="math">N</span> los puntos medios de <span class="math">BC</span> y <span class="math">CA</span>, y <span class="math">G</span> el corte de las medianas <span class="math">AM</span> y <span class="math">BN</span>. Sean <span class="math">P</span> y <span class="math">Q</span> los puntos medios de <span class="math">AG</span> y <span class="math">BG</span>. En <span class="math">\triangle ABG</span>, <span class="math">PQ\parallel AB</span> y <span class="math">PQ=\tfrac12AB</span>; en <span class="math">\triangle ABC</span>, <span class="math">MN\parallel AB</span> y <span class="math">MN=\tfrac12AB</span>. Como <span class="math">PQ\parallel MN</span>, los triángulos <span class="math">GPQ</span> y <span class="math">GMN</span> tienen <span class="math">PQ=MN</span> y los ángulos alternos iguales en <span class="math">P</span> y <span class="math">M</span> y en <span class="math">Q</span> y <span class="math">N</span>: son congruentes por ALA, y <span class="math">PG=GM</span>. Así <span class="math">AP=PG=GM</span>, y <span class="math">AG=2\,GM</span>. Repitiendo el argumento con <span class="math">AM</span> y la mediana de <span class="math">C</span>, esta corta a <span class="math">AM</span> en un punto que también está a dos tercios de <span class="math">A</span>, que es <span class="math">G</span>: las tres pasan por él. <span class="math">\blacksquare</span></p><p class="qed" aria-hidden="true">∎</p></details><div class="prose"><p>Como ninguna demostración usó medidas, valen para cualquier triángulo: por eso, en el laboratorio, las mediatrices se siguen cortando en un punto al arrastrar los vértices. En el capítulo 10 se verá que la razón de Tales sobrevive a cualquier transformación afín.</p></div></section>
+<section><h2>Ejercicios</h2><div class="ejercicio" id="c01-ejr-1"><p class="enunciado-t"><b>Ejercicio 1.1</b> <span class="nivel" aria-label="Dificultad 1 de 3">★☆☆</span></p><p>Los ángulos de un triángulo miden <span class="math">x</span>, <span class="math">2x</span> y <span class="math">3x</span>. Halla el triángulo. ¿Cuánto mide cada ángulo interior de un dodecágono regular?</p></div><details class="pista"><summary>Pista</summary><p>Usa <a class="ref" href="#c01-suma">Teorema 1.8</a> y la suma <span class="math">(n-2)\cdot180^\circ</span>.</p></details><details class="solucion"><summary>Solución</summary><p><span class="math">6x=180^\circ</span>, <span class="math">x=30^\circ</span>: ángulos de <span class="math">30^\circ</span>, <span class="math">60^\circ</span> y <span class="math">90^\circ</span>. En el dodecágono, <span class="math">10\cdot180^\circ/12=150^\circ</span>.</p></details><div class="ejercicio" id="c01-ejr-2"><p class="enunciado-t"><b>Ejercicio 1.2</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Con <span class="math">A=(0,0)</span>, <span class="math">B=(6,0)</span>, <span class="math">C=(2,4)</span>, comprueba que el ortocentro es <span class="math">H=(2,2)</span> y que está en la recta de Euler.</p></div><details class="pista"><summary>Pista</summary><p>La altura desde <span class="math">C</span> es perpendicular a <span class="math">AB</span>. <span class="math">BC</span> tiene dirección <span class="math">(-1,1)</span>; la altura desde <span class="math">A</span> es perpendicular a ella.</p></details><details class="solucion"><summary>Solución</summary><p>La altura desde <span class="math">C</span> es <span class="math">x=2</span>. La de <span class="math">A</span> tiene dirección <span class="math">(1,1)</span>: <span class="math">y=x</span>. Se cortan en <span class="math">H=(2,2)</span>. Con <span class="math">O=(3,1)</span> y <span class="math">G=(8/3,4/3)</span>, los tres cumplen <span class="math">x+y=4</span>: están en una recta.</p></details><div class="ejercicio" id="c01-ejr-3"><p class="enunciado-t"><b>Ejercicio 1.3</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Demuestra que las diagonales de un rombo son perpendiculares y se cortan en su punto medio.</p></div><details class="pista"><summary>Pista</summary><p>Un rombo tiene los cuatro lados iguales. Mira cada vértice respecto de los extremos de una diagonal.</p></details><details class="solucion"><summary>Solución</summary><p>En el rombo <span class="math">ABCD</span>, <span class="math">AB=AD</span> y <span class="math">CB=CD</span>: <span class="math">A</span> y <span class="math">C</span> equidistan de <span class="math">B</span> y de <span class="math">D</span> y, por <a class="ref" href="#c01-mediatriz">Teorema 1.16</a>, están en la mediatriz de <span class="math">BD</span>. La recta <span class="math">AC</span> es esa mediatriz: perpendicular a <span class="math">BD</span> por su punto medio. Igual con la otra diagonal.</p></details><div class="ejercicio" id="c01-ejr-4"><p class="enunciado-t"><b>Ejercicio 1.4</b> <span class="nivel" aria-label="Dificultad 2 de 3">★★☆</span></p><p>Divide con regla y compás un segmento <span class="math">AB</span> en tres partes iguales y justifícalo.</p></div><details class="pista"><summary>Pista</summary><p>Traza por <span class="math">A</span> otra semirrecta y marca sobre ella tres segmentos iguales.</p></details><details class="solucion"><summary>Solución</summary><p>Sobre una semirrecta por <span class="math">A</span> se marcan <span class="math">P_1</span>, <span class="math">P_2</span>, <span class="math">P_3</span> con <span class="math">AP_1=P_1P_2=P_2P_3</span>. Se une <span class="math">P_3</span> con <span class="math">B</span> y por <span class="math">P_1</span> y <span class="math">P_2</span> se trazan las paralelas a <span class="math">P_3B</span> (copiando el ángulo). Cortan a <span class="math">AB</span> en <span class="math">D</span> y <span class="math">E</span>. Por Tales, <span class="math">AD:DE:EB=1:1:1</span>.</p></details><div class="ejercicio" id="c01-ejr-5"><p class="enunciado-t"><b>Ejercicio 1.5</b> <span class="nivel" aria-label="Dificultad 3 de 3">★★★</span></p><p>Demuestra que en un triángulo rectángulo el circuncentro es el punto medio de la hipotenusa.</p></div><details class="pista"><summary>Pista</summary><p>Sea el triángulo recto en <span class="math">C</span> y <span class="math">M</span> el punto medio de <span class="math">AB</span>. Mira el punto medio de <span class="math">AC</span> y usa <a class="ref" href="#c01-base-media">Corolario 1.27</a>.</p></details><details class="solucion"><summary>Solución</summary><p>Sea <span class="math">D</span> el punto medio de <span class="math">AC</span>. Por la base media, <span class="math">MD\parallel BC</span>; como <span class="math">BC\perp AC</span>, <span class="math">MD\perp AC</span> por su punto medio: <span class="math">MD</span> es la mediatriz de <span class="math">AC</span>. <span class="math">M</span> está en ella y en la mediatriz de <span class="math">AB</span> (porque <span class="math">MA=MB</span>): es el circuncentro.</p></details><div class="ejercicio" id="c01-ejr-6"><p class="enunciado-t"><b>Ejercicio 1.6</b> <span class="nivel" aria-label="Dificultad 3 de 3">★★★</span></p><p>Demuestra que los puntos medios de los lados de cualquier cuadrilátero forman un paralelogramo (Varignon).</p></div><details class="pista"><summary>Pista</summary><p>Traza una diagonal y usa la base media en los dos triángulos que forma.</p></details><details class="solucion"><summary>Solución</summary><p>Sean <span class="math">P</span>, <span class="math">Q</span>, <span class="math">R</span>, <span class="math">S</span> los puntos medios de <span class="math">AB</span>, <span class="math">BC</span>, <span class="math">CD</span>, <span class="math">DA</span>. En <span class="math">\triangle ABC</span>, <span class="math">PQ\parallel AC</span> y <span class="math">PQ=\tfrac12AC</span>. En <span class="math">\triangle ADC</span>, <span class="math">SR\parallel AC</span> y <span class="math">SR=\tfrac12AC</span>. Entonces <span class="math">PQ\parallel SR</span> y <span class="math">PQ=SR</span>: es un paralelogramo.</p></details></section>
+<section><h2>Con la IA</h2><div class="prompt"><div class="prompt-title"><span class="tag">Prompt para la IA</span><h3>Revisar mi demostración</h3></div><div class="code-copia"><pre><code>Voy a pegarte una demostración geométrica mía. No la corrijas de entrada: dime si cada paso se sigue de un axioma o de un teorema ya demostrado, y señala el primer paso donde dependo de algo que la figura sugiere pero que no justifiqué. Después dame otro ejercicio parecido.</code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div></div><div class="prompt"><div class="prompt-title"><span class="tag">Prompt para la IA</span><h3>Otra demostración de Pitágoras</h3></div><div class="code-copia"><pre><code>Explícame una demostración del teorema de Pitágoras distinta de las del capítulo (la del trapecio de Garfield, por ejemplo), diciendo qué resultado se usa en cada paso. Luego pregúntame qué pasaría con ella en un triángulo que no es rectángulo.</code></pre><button type="button" class="copiar copiar-todo">Copiar</button></div></div></section>
+<section><h2>La idea clave</h2><div class="prose"><p>Una propiedad geométrica es la que sigue valiendo cuando se arrastra cualquier vértice. Por eso se demuestra desde pocas cosas aceptadas, con una figura cualquiera: el postulado de las paralelas da la suma de <span class="math">180^\circ</span>, el axioma LAL da los criterios de congruencia y, con ellos, los centros <span class="math">O</span> e <span class="math">I</span>; de las áreas sale Pitágoras, y de Tales, la semejanza y el baricentro.</p></div></section>
+<section><h2>Pruébate</h2><div class="quiz"><h3>Pruébate</h3><details><summary>¿Por qué dos ángulos opuestos por el vértice son iguales?</summary><p>Cada uno es suplementario del mismo vecino: <span class="math">\alpha+\gamma=180^\circ=\beta+\gamma</span>.</p></details><details><summary>¿Por qué LLA no es un criterio de congruencia?</summary><p>Con dos lados y un ángulo que no está entre ellos puede haber dos triángulos distintos.</p></details><details><summary>¿Dónde está el circuncentro de un triángulo obtusángulo?</summary><p>Fuera del triángulo, del lado opuesto al ángulo obtuso; en el rectángulo cae en el punto medio de la hipotenusa.</p></details><details><summary>Unas paralelas cortan a una recta en segmentos de <span class="math">2</span> y <span class="math">3</span>. ¿En qué razón dividen a otra recta que las cruza?</summary><p>En la misma, <span class="math">2:3</span> (Tales).</p></details><details><summary>¿Es rectángulo un triángulo de lados <span class="math">5</span>, <span class="math">12</span> y <span class="math">13</span>?</summary><p>Sí: <span class="math">25+144=169</span> y vale el recíproco de Pitágoras.</p></details></div></section>
+<section><h2>Para investigar</h2><div class="investiga"><h3>Para investigar</h3><p class="hint">Estas preguntas no se responden en el capítulo: búscalas por tu cuenta.</p><ol><li>¿Cómo se ve la suma de los ángulos de un triángulo sobre la superficie de la Tierra, y qué relación tiene su exceso con el área?<small>Pista: busca «exceso esférico» y «geometría elíptica».</small></li><li>¿Qué polígonos regulares se pueden construir con regla y compás, y por qué no se puede trisecar un ángulo cualquiera?<small>Pista: busca «polígonos constructibles Gauss Wantzel».</small></li><li>¿Qué son las ternas pitagóricas y cómo se generan todas?<small>Pista: busca «ternas pitagóricas primitivas» y «tablilla Plimpton 322».</small></li><li>¿Cómo midió Eratóstenes la circunferencia de la Tierra con una sombra y un ángulo?<small>Pista: busca «Eratóstenes Siena Alejandría sombra».</small></li></ol></div></section>
+<section><h2>Para saber más</h2><div class="vids"><span>Para saber más</span><a class="vid" href="https://www.geogebra.org/geometry" target="_blank" rel="noopener">GeoGebra Geometría <small>el tablero gratuito para construir con regla y compás y arrastrar los puntos, en el navegador</small></a><a class="vid" href="https://mathcs.clarku.edu/~djoyce/elements/elements.html" target="_blank" rel="noopener">Los Elementos de Euclides (D. Joyce) <small>el texto completo, con una figura que se mueve en cada proposición, en inglés</small></a><a class="vid" href="https://es.wikipedia.org/wiki/Teorema_de_Pit%C3%A1goras" target="_blank" rel="noopener">Teorema de Pitágoras (Wikipedia) <small>la historia y muchas demostraciones</small></a><a class="vid" href="https://es.wikipedia.org/wiki/Recta_de_Euler" target="_blank" rel="noopener">Recta de Euler (Wikipedia) <small>la recta de <span class="math">O</span>, <span class="math">G</span> y <span class="math">H</span> con su demostración</small></a><a class="vid" href="https://www.cut-the-knot.org/pythagoras/index.shtml" target="_blank" rel="noopener">Pitágoras (Cut the Knot) <small>más de cien demostraciones con applets, en inglés</small></a></div></section>
+<label class="got"><input type="checkbox" id="got"> Lo tengo claro</label>
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,frame,dot,label}=window.Lab;
+  const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+  const dec=(v,d)=>Lab.fmt(v,d).replace('.',',').replace('-','−');
+  const P={A:[0,0],B:[6,0],C:[2,4]};
+  let t=0,F=null,arr=null;
+  const X0=-3,X1=9;
+  const ang=(v,p)=>Math.atan2(p[1]-v[1],p[0]-v[0]);
+  const norm=a=>{while(a>Math.PI)a-=2*Math.PI;while(a<=-Math.PI)a+=2*Math.PI;return a;};
+  function sector(ctx,v,a0,delta,rad,color,tt,pivot){
+    // sector con vértice v, desde el ángulo a0, barriendo delta; girado media vuelta*tt alrededor de pivot
+    let vx=v[0],vy=v[1],a=a0;
+    if(tt>0){const th=Math.PI*tt,dx=vx-pivot[0],dy=vy-pivot[1];vx=pivot[0]+dx*Math.cos(th)-dy*Math.sin(th);vy=pivot[1]+dx*Math.sin(th)+dy*Math.cos(th);a=a0+th;}
+    const px=F.X(vx),py=F.Y(vy),r=rad*(F.X(1)-F.X(0));
+    ctx.beginPath();ctx.moveTo(px,py);ctx.arc(px,py,r,-a,-(a+delta),delta>0);ctx.closePath();
+    ctx.fillStyle='rgba('+Lab.hexRgb(color).join(',')+',.45)';ctx.fill();ctx.strokeStyle=color;ctx.lineWidth=2;ctx.stroke();
+    const m=a+delta/2;return [vx+rad*1.5*Math.cos(m),vy+rad*1.5*Math.sin(m)];
+  }
+  const dibujar=canvasWidget($('#g1c-cv'),w=>w<520?0.95:0.68,(ctx,w,h)=>{
+    if(!F&&!P.A)return;
+    F=frame(ctx,w,h,{x0:X0,x1:X1,sx:1,sy:1,equal:true,cy:2.5,etiqueta:coma});
+    const {A,B,C}=P,acc=tok('--accent'),muted=tok('--muted');
+    const area=(B[0]-A[0])*(C[1]-A[1])-(C[0]-A[0])*(B[1]-A[1]);
+    if($('#g1c-l').checked){
+      const dx=B[0]-A[0],dy=B[1]-A[1],L=Math.hypot(dx,dy)||1,u=[dx/L*30,dy/L*30];
+      F.clip();ctx.strokeStyle=muted;ctx.lineWidth=1.5;ctx.setLineDash([4,4]);ctx.beginPath();ctx.moveTo(F.X(C[0]-u[0]),F.Y(C[1]-u[1]));ctx.lineTo(F.X(C[0]+u[0]),F.Y(C[1]+u[1]));ctx.stroke();ctx.setLineDash([]);ctx.restore();
+    }
+    ctx.lineJoin='round';ctx.beginPath();ctx.moveTo(F.X(A[0]),F.Y(A[1]));ctx.lineTo(F.X(B[0]),F.Y(B[1]));ctx.lineTo(F.X(C[0]),F.Y(C[1]));ctx.closePath();
+    ctx.fillStyle='rgba('+Lab.hexRgb(acc).join(',')+',.08)';ctx.fill();ctx.strokeStyle=acc;ctx.lineWidth=2.5;ctx.stroke();
+    if(Math.abs(area)>1e-3){
+      const rad=0.85;
+      const dA=norm(ang(A,C)-ang(A,B)),dB=norm(ang(B,C)-ang(B,A)),dC=norm(ang(C,B)-ang(C,A));
+      const la=sector(ctx,A,ang(A,B),dA,rad,tok('--c-tra'),t,mid2(A,C));
+      const lb=sector(ctx,B,ang(B,A),dB,rad,tok('--c-fis'),t,mid2(B,C));
+      const lc=sector(ctx,C,ang(C,A),dC,rad,tok('--good'),0,C);
+      label(ctx,'α',F.X(la[0]),F.Y(la[1]),tok('--c-tra'),'center');label(ctx,'β',F.X(lb[0]),F.Y(lb[1]),tok('--c-fis'),'center');label(ctx,'γ',F.X(lc[0]),F.Y(lc[1]),tok('--good'),'center');
+    }
+    [['A',A],['B',B],['C',C]].forEach(([n,q])=>{const x=F.X(q[0]),y=F.Y(q[1]);dot(ctx,x,y,tok('--warm'),7);label(ctx,n,x+(n==='B'?14:n==='A'?-14:0),y+(n==='C'?-16:16),tok('--ink'),'center');});
+  });
+  function mid2(p,q){return [(p[0]+q[0])/2,(p[1]+q[1])/2];}
+  function ints(){
+    const {A,B,C}=P,d=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1]);
+    const a=d(B,C),b=d(C,A),c=d(A,B);
+    const f=(x,y,z)=>Math.acos(Math.max(-1,Math.min(1,(y*y+z*z-x*x)/(2*y*z))))*180/Math.PI;
+    return [f(a,b,c),f(b,a,c),f(c,a,b)];
+  }
+  function leer(){
+    $('#g1c-t-o').textContent=dec(t*100,0)+' %';
+    const area=(P.B[0]-P.A[0])*(P.C[1]-P.A[1])-(P.C[0]-P.A[0])*(P.B[1]-P.A[1]);
+    if(Math.abs(area)<1e-3){$('#g1c-out').innerHTML='<span class="warn">Los tres puntos están alineados: no hay triángulo.</span>';dibujar();return;}
+    const [a,b,c]=ints();
+    const L=['<span class="big">α + β + γ = '+dec(a,1)+'° + '+dec(b,1)+'° + '+dec(c,1)+'° = '+dec(a+b+c,1)+'°</span>'];
+    if(t>0.995)L.push('<span class="ok">En C, α, γ y β están juntos sobre ℓ y forman un ángulo llano: '+dec(a+b+c,1)+'°. Es la demostración de Euclides.</span>');
+    else L.push('<span>Lleva α y β hasta C: giran media vuelta (los alternos internos de la paralela). Ahora van al '+dec(t*100,0)+' %.</span>');
+    $('#g1c-out').innerHTML=L.join('');dibujar();
+  }
+  const setT=v=>{t=Math.max(0,Math.min(1,v));$('#g1c-t').value=t;leer();};
+  $('#g1c-t').addEventListener('input',()=>{parar();t=+$('#g1c-t').value;leer();});
+  $('#g1c-l').addEventListener('change',leer);
+  let raf=0,ult=0,dir=1;
+  function paso(ts){if(!ult)ult=ts;const dt=Math.min(.05,(ts-ult)/1000);ult=ts;const v=t+dir*dt/2;
+    if(v>=1||v<=0){setT(v>=1?1:0);parar();return;}setT(v);raf=requestAnimationFrame(paso);}
+  function parar(){if(raf){cancelAnimationFrame(raf);raf=0;ult=0;}}
+  $('#g1c-play').addEventListener('click',()=>{parar();dir=1;if(t>=1)t=0;raf=requestAnimationFrame(paso);});
+  $('#g1c-back').addEventListener('click',()=>{parar();dir=-1;raf=requestAnimationFrame(paso);});
+  $('#g1c-ref').addEventListener('click',()=>{P.A=[0,0];P.B=[6,0];P.C=[2,4];leer();});
+  $('#g1c-obt').addEventListener('click',()=>{P.A=[0,0];P.B=[6,0];P.C=[-1.5,2.5];leer();});
+  const cv=$('#g1c-cv');cv.style.touchAction='none';
+  cv.addEventListener('pointerdown',ev=>{if(!F)return;const r=cv.getBoundingClientRect(),px=ev.clientX-r.left,py=ev.clientY-r.top;let best=null,bd=24;
+    ['A','B','C'].forEach(n=>{const d=Math.hypot(F.X(P[n][0])-px,F.Y(P[n][1])-py);if(d<bd){bd=d;best=n;}});
+    if(best){arr=best;cv.setPointerCapture(ev.pointerId);}});
+  cv.addEventListener('pointermove',ev=>{if(!arr||!F)return;const r=cv.getBoundingClientRect();
+    P[arr]=[Math.max(X0+.2,Math.min(X1-.2,F.IX(ev.clientX-r.left))),Math.max(F.y0+.2,Math.min(F.y1-.2,F.IY(ev.clientY-r.top)))];leer();});
+  const fin=()=>{arr=null;};cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+  leer();
+})();
+</script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,frame,dot,label}=window.Lab;
+  const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+  const dec=(v,d)=>Lab.fmt(v,d).replace('.',',').replace('-','−');
+  const D=Math.PI/180;
+  const CFG={
+    LLA:[['Lado AC (b)',1,5.5,0.1,4,''],['Lado BC (a), opuesto al ángulo',1,5.5,0.1,3,''],['Ángulo en A',15,150,1,40,'°']],
+    LAL:[['Lado AB (c)',1,7,0.1,5,''],['Lado AC (b)',1,5.5,0.1,4,''],['Ángulo en A, entre los dos',15,160,1,50,'°']],
+    ALA:[['Lado AB (c)',1,7,0.1,5,''],['Ángulo en A',10,160,1,55,'°'],['Ángulo en B',10,160,1,60,'°']],
+    LLL:[['Lado AB (c)',1,7,0.1,5,''],['Lado AC (b)',1,7,0.1,4,''],['Lado BC (a)',1,7,0.1,3.5,'']]
+  };
+  let sol=[],F=null;
+  const val=i=>+$('#g1d-s'+i).value;
+  function modo(){return $('#g1d-m').value;}
+  function conf(){
+    const c=CFG[modo()];
+    for(let i=1;i<=3;i++){const s=$('#g1d-s'+i),k=c[i-1];$('#g1d-n'+i).textContent=k[0];s.min=k[1];s.max=k[2];s.step=k[3];s.value=Math.max(k[1],Math.min(k[2],k[4]));}
+    leer();
+  }
+  function calcular(){
+    const m=modo(),v=[val(1),val(2),val(3)],S=[];
+    // cada solución: C, B (A está en el origen)
+    if(m==='LLA'){const b=v[0],a=v[1],A=v[2]*D,C=[b*Math.cos(A),b*Math.sin(A)],h=C[1];
+      if(a>=h-1e-9){const dx=Math.sqrt(Math.max(0,a*a-h*h));
+        [C[0]-dx,C[0]+dx].forEach((bx,i)=>{if(bx>1e-6&&(i===0||dx>1e-6))S.push({B:[bx,0],C});});}}
+    else if(m==='LAL'){const c=v[0],b=v[1],A=v[2]*D;S.push({B:[c,0],C:[b*Math.cos(A),b*Math.sin(A)]});}
+    else if(m==='ALA'){const c=v[0],A=v[1]*D,B=v[2]*D;if(A+B<Math.PI-1e-6){const b=c*Math.sin(B)/Math.sin(A+B);S.push({B:[c,0],C:[b*Math.cos(A),b*Math.sin(A)]});}}
+    else{const c=v[0],b=v[1],a=v[2],x=(b*b+c*c-a*a)/(2*c),y2=b*b-x*x;if(y2>1e-9)S.push({B:[c,0],C:[x,Math.sqrt(y2)]});}
+    return S;
+  }
+  const dibujar=canvasWidget($('#g1d-cv'),w=>w<520?0.95:0.72,(ctx,w,h)=>{
+    if(!sol)return;
+    F=frame(ctx,w,h,{x0:-2,x1:10,sx:1,sy:1,equal:true,cy:1.3,etiqueta:coma});
+    const acc=tok('--accent'),apl=tok('--c-apl'),muted=tok('--muted');
+    const tri=(S,color,dash,mirror,fill)=>{const k=mirror?-1:1;ctx.lineJoin='round';ctx.beginPath();ctx.moveTo(F.X(0),F.Y(0));ctx.lineTo(F.X(S.B[0]),F.Y(k*S.B[1]));ctx.lineTo(F.X(S.C[0]),F.Y(k*S.C[1]));ctx.closePath();
+      if(fill){ctx.fillStyle='rgba('+Lab.hexRgb(color).join(',')+',.12)';ctx.fill();}ctx.strokeStyle=color;ctx.lineWidth=2.5;ctx.setLineDash(dash||[]);ctx.stroke();ctx.setLineDash([]);};
+    const un=modo()!=='LLA';
+    if(sol.length===2)tri(sol[1],apl,[],false,true);
+    if(sol.length>=1){
+      if(un||sol.length===1){tri(sol[0],muted,[6,5],true,false);}
+      tri(sol[0],acc,[],false,true);
+    }
+    sol.forEach((S,i)=>{const col=i?apl:acc;
+      dot(ctx,F.X(S.B[0]),F.Y(S.B[1]),col,5);label(ctx,i&&sol.length>1?"B'":'B',F.X(S.B[0])+(i?10:12),F.Y(S.B[1])+16,tok('--ink'),'center');});
+    if(sol.length){dot(ctx,F.X(0),F.Y(0),tok('--ink'),4.5);label(ctx,'A',F.X(0)-12,F.Y(0)+16,tok('--ink'),'center');
+      dot(ctx,F.X(sol[0].C[0]),F.Y(sol[0].C[1]),tok('--good'),5.5);label(ctx,'C',F.X(sol[0].C[0])+4,F.Y(sol[0].C[1])-16,tok('--ink'),'center');}
+  });
+  function leer(){
+    const c=CFG[modo()];
+    for(let i=1;i<=3;i++){const x=val(i);$('#g1d-o'+i).textContent=coma(x)+c[i-1][5];}
+    sol=calcular();
+    const L=[],ang=(S)=>{const A=Math.atan2(S.C[1],S.C[0])/D,cl=Math.hypot(S.C[0]-S.B[0],S.C[1]-S.B[1]),B=Math.atan2(S.C[1],S.B[0]-S.C[0])/D;return [A,B,180-A-B,cl];};
+    if(!sol.length){
+      L.push('<span class="warn">No cabe ningún triángulo con esos datos.</span>');
+      L.push('<span>'+({LLA:(val(3)>=90?'Con ángulo recto u obtuso, el lado opuesto debe ser mayor que AC.':'El lado opuesto al ángulo es menor que la altura desde C: no alcanza a tocar la base.'),LAL:'',ALA:'Los dos ángulos suman 180° o más: las semirrectas no se cortan.',LLL:'Un lado es mayor o igual que la suma de los otros dos: falla la desigualdad triangular.'})[modo()]+'</span>');
+    } else {
+      sol.forEach((S,i)=>{const [A,B,C,a]=ang(S),b=Math.hypot(S.C[0],S.C[1]);
+        L.push('<span class="'+(i?'':'big')+'">'+(sol.length>1?'Triángulo '+(i+1)+': ':'Triángulo: ')+'AB = '+dec(S.B[0],2)+', AC = '+dec(b,2)+', BC = '+dec(a,2)+' · ángulos A = '+dec(A,1)+'°, B = '+dec(B,1)+'°, C = '+dec(C,1)+'°</span>');});
+      if(sol.length===2)L.push('<span class="warn">Caben 2 triángulos distintos con los mismos datos: LLA no es un criterio de congruencia. Los ángulos en B suman '+dec(ang(sol[0])[1]+ang(sol[1])[1],1)+'° (son suplementarios).</span>');
+      else L.push('<span class="ok">Cabe 1 solo triángulo (el punteado es su reflejo, congruente). '+({LLA:'Con el lado opuesto mayor o igual que AC, o justo la altura, LLA también da uno.',LAL:'LAL fija el triángulo.',ALA:'ALA fija el triángulo.',LLL:'LLL fija el triángulo.'})[modo()]+'</span>');
+    }
+    $('#g1d-out').innerHTML=L.join('');dibujar();
+  }
+  $('#g1d-m').addEventListener('change',conf);
+  for(let i=1;i<=3;i++)$('#g1d-s'+i).addEventListener('input',leer);
+  $('#g1d-dos').addEventListener('click',()=>{$('#g1d-m').value='LLA';conf();$('#g1d-s1').value=4.5;$('#g1d-s2').value=3.2;$('#g1d-s3').value=40;leer();});
+  conf();
+})();
+</script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,frame,dot,label}=window.Lab;
+  const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+  const dec=(v,d)=>Lab.fmt(v,d).replace('.',',').replace('-','−');
+  const P={A:[0,0],B:[6,0],C:[2,4]};
+  let F=null,arr=null;
+  const X0=-3,X1=9;
+  const sub=(a,b)=>[a[0]-b[0],a[1]-b[1]],dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+  function calc(){
+    const A=P.A,B=P.B,C=P.C;
+    const a=dist(B,C),b=dist(C,A),c=dist(A,B);
+    const d=2*(A[0]*(B[1]-C[1])+B[0]*(C[1]-A[1])+C[0]*(A[1]-B[1]));
+    const area2=Math.abs((B[0]-A[0])*(C[1]-A[1])-(C[0]-A[0])*(B[1]-A[1]));
+    if(area2<1e-3)return null;
+    const sa=A[0]*A[0]+A[1]*A[1],sb=B[0]*B[0]+B[1]*B[1],sc=C[0]*C[0]+C[1]*C[1];
+    const O=[(sa*(B[1]-C[1])+sb*(C[1]-A[1])+sc*(A[1]-B[1]))/d,(sa*(C[0]-B[0])+sb*(A[0]-C[0])+sc*(B[0]-A[0]))/d];
+    const G=[(A[0]+B[0]+C[0])/3,(A[1]+B[1]+C[1])/3];
+    const H=[A[0]+B[0]+C[0]-2*O[0],A[1]+B[1]+C[1]-2*O[1]];
+    const p=a+b+c,I=[(a*A[0]+b*B[0]+c*C[0])/p,(a*A[1]+b*B[1]+c*C[1])/p];
+    return {a,b,c,O,G,H,I,R:dist(O,A),r:area2/p,area:area2/2};
+  }
+  function recta(ctx,Fr,p,q,color,lw,dash){ // recta infinita por p y q
+    const dx=q[0]-p[0],dy=q[1]-p[1],L=Math.hypot(dx,dy);if(L<1e-9)return;
+    const t=60/L;Fr.clip();ctx.strokeStyle=color;ctx.lineWidth=lw;ctx.setLineDash(dash||[]);
+    ctx.beginPath();ctx.moveTo(Fr.X(p[0]-dx*t),Fr.Y(p[1]-dy*t));ctx.lineTo(Fr.X(p[0]+dx*t),Fr.Y(p[1]+dy*t));ctx.stroke();ctx.restore();ctx.setLineDash([]);
+  }
+  function segm(ctx,Fr,p,q,color,lw,dash){ctx.strokeStyle=color;ctx.lineWidth=lw;ctx.setLineDash(dash||[]);ctx.beginPath();ctx.moveTo(Fr.X(p[0]),Fr.Y(p[1]));ctx.lineTo(Fr.X(q[0]),Fr.Y(q[1]));ctx.stroke();ctx.setLineDash([]);}
+  const mid=(p,q)=>[(p[0]+q[0])/2,(p[1]+q[1])/2];
+  const perp=v=>[-v[1],v[0]];
+  const dibujar=canvasWidget($('#g1a-cv'),w=>w<520?0.95:0.68,(ctx,w,h)=>{
+    if(!P.A)return;
+    F=frame(ctx,w,h,{x0:X0,x1:X1,sx:1,sy:1,equal:true,cy:2.2,etiqueta:coma});
+    const k=calc(),muted=tok('--muted'),acc=tok('--accent'),good=tok('--good'),apl=tok('--c-apl');
+    const {A,B,C}=P;
+    if(k){
+      if($('#g1a-o').checked){
+        [[A,B],[B,C],[C,A]].forEach(([p,q])=>{const m=mid(p,q),v=perp(sub(q,p));recta(ctx,F,m,[m[0]+v[0],m[1]+v[1]],muted,1.5,[4,4]);});
+        F.clip();ctx.beginPath();ctx.arc(F.X(k.O[0]),F.Y(k.O[1]),k.R*(F.X(1)-F.X(0)),0,Math.PI*2);ctx.strokeStyle=apl;ctx.lineWidth=1.8;ctx.setLineDash([6,5]);ctx.stroke();ctx.setLineDash([]);ctx.restore();
+      }
+      if($('#g1a-i').checked){
+        [[A,B,C],[B,C,A],[C,A,B]].forEach(([v,p,q])=>segm(ctx,F,v,k.I,muted,1.5,[4,4]));
+        F.clip();ctx.beginPath();ctx.arc(F.X(k.I[0]),F.Y(k.I[1]),k.r*(F.X(1)-F.X(0)),0,Math.PI*2);ctx.strokeStyle=apl;ctx.lineWidth=1.8;ctx.stroke();ctx.restore();
+      }
+      if($('#g1a-g').checked){segm(ctx,F,A,mid(B,C),muted,1.5,[4,4]);segm(ctx,F,B,mid(A,C),muted,1.5,[4,4]);segm(ctx,F,C,mid(A,B),muted,1.5,[4,4]);}
+      if($('#g1a-h').checked){
+        [[A,B,C],[B,C,A],[C,A,B]].forEach(([v,p,q])=>{const u=sub(q,p);recta(ctx,F,v,[v[0]-u[1],v[1]+u[0]],muted,1.5,[4,4]);});
+      }
+      if($('#g1a-e').checked&&dist(k.O,k.H)>1e-3)recta(ctx,F,k.O,k.H,apl,2.5);
+    }
+    ctx.lineJoin='round';ctx.beginPath();ctx.moveTo(F.X(A[0]),F.Y(A[1]));ctx.lineTo(F.X(B[0]),F.Y(B[1]));ctx.lineTo(F.X(C[0]),F.Y(C[1]));ctx.closePath();
+    ctx.fillStyle='rgba('+Lab.hexRgb(acc).join(',')+',.10)';ctx.fill();ctx.strokeStyle=acc;ctx.lineWidth=2.5;ctx.stroke();
+    if(k){
+      const pts=[];
+      if($('#g1a-o').checked)pts.push(['O',k.O]);if($('#g1a-i').checked)pts.push(['I',k.I]);
+      if($('#g1a-g').checked)pts.push(['G',k.G]);if($('#g1a-h').checked)pts.push(['H',k.H]);
+      pts.forEach(([n,q])=>{const x=F.X(q[0]),y=F.Y(q[1]);if(x<F.p.l||x>w||y<F.p.t||y>h-F.p.b)return;dot(ctx,x,y,good,5.5);label(ctx,n,x+9,y-10,good,'left');});
+    }
+    [['A',A,-14,16],['B',B,14,16],['C',C,0,-16]].forEach(([n,q,dx,dy])=>{const x=F.X(q[0]),y=F.Y(q[1]);dot(ctx,x,y,tok('--warm'),7);label(ctx,n,x+dx,y+dy,tok('--ink'),'center');});
+  });
+  function leer(){
+    $('#g1a-cx-o').textContent=coma(Math.round(P.C[0]*10)/10);$('#g1a-cy-o').textContent=coma(Math.round(P.C[1]*10)/10);
+    const k=calc(),L=[];
+    if(!k){$('#g1a-out').innerHTML='<span class="warn">Los tres vértices están alineados: no hay triángulo, y las mediatrices son paralelas (no hay circuncentro).</span>';dibujar();return;}
+    const ang=(a,b,c)=>Math.acos(Math.max(-1,Math.min(1,(b*b+c*c-a*a)/(2*b*c))))*180/Math.PI;
+    const aA=ang(k.a,k.b,k.c),aB=ang(k.b,k.a,k.c),aC=ang(k.c,k.a,k.b),mx=Math.max(aA,aB,aC);
+    const tipo=Math.abs(mx-90)<0.3?'rectángulo':mx>90?'obtusángulo':'acutángulo';
+    L.push('<span class="big">Triángulo '+tipo+' · ángulos '+dec(aA,1)+'°, '+dec(aB,1)+'°, '+dec(aC,1)+'° (suman '+dec(aA+aB+aC,1)+'°)</span>');
+    L.push('<span>Lados a = '+dec(k.a,2)+', b = '+dec(k.b,2)+', c = '+dec(k.c,2)+' · área '+dec(k.area,2)+'</span>');
+    L.push('<span>Circuncentro O = ('+dec(k.O[0],2)+'; '+dec(k.O[1],2)+') · OA = '+dec(dist(k.O,P.A),2)+', OB = '+dec(dist(k.O,P.B),2)+', OC = '+dec(dist(k.O,P.C),2)+' (todas iguales a R)</span>');
+    L.push('<span>Incentro I = ('+dec(k.I[0],2)+'; '+dec(k.I[1],2)+') · radio de la inscrita r = '+dec(k.r,2)+'</span>');
+    L.push('<span>Baricentro G = ('+dec(k.G[0],2)+'; '+dec(k.G[1],2)+') · Ortocentro H = ('+dec(k.H[0],2)+'; '+dec(k.H[1],2)+')</span>');
+    const og=dist(k.O,k.G),oh=dist(k.O,k.H);
+    if(og>1e-6)L.push('<span class="ok">Recta de Euler: OH = '+dec(oh,2)+' y OG = '+dec(og,2)+', así que OH/OG = '+dec(oh/og,2)+' (siempre 3).</span>');
+    else L.push('<span class="ok">O, G y H coinciden: el triángulo es equilátero.</span>');
+    if(tipo==='rectángulo')L.push('<span class="ok">El ángulo es recto: el circuncentro está en el punto medio de la hipotenusa.</span>');
+    else if(tipo==='obtusángulo')L.push('<span class="warn">El ángulo es obtuso: el circuncentro y el ortocentro quedan fuera del triángulo.</span>');
+    $('#g1a-out').innerHTML=L.join('');
+    dibujar();
+  }
+  function poner(n,x,y){P[n]=[Math.max(X0+0.2,Math.min(X1-0.2,x)),Math.max(-0.2+0,y)];}
+  const cv=$('#g1a-cv');cv.style.touchAction='none';
+  cv.addEventListener('pointerdown',ev=>{if(!F)return;const r=cv.getBoundingClientRect(),px=ev.clientX-r.left,py=ev.clientY-r.top;let best=null,bd=24;
+    ['A','B','C'].forEach(n=>{const d=Math.hypot(F.X(P[n][0])-px,F.Y(P[n][1])-py);if(d<bd){bd=d;best=n;}});
+    if(best){arr=best;cv.setPointerCapture(ev.pointerId);}});
+  cv.addEventListener('pointermove',ev=>{if(!arr||!F)return;const r=cv.getBoundingClientRect();
+    P[arr]=[Math.max(X0+.2,Math.min(X1-.2,F.IX(ev.clientX-r.left))),Math.max(F.y0+.2,Math.min(F.y1-.2,F.IY(ev.clientY-r.top)))];
+    if(arr==='C'){$('#g1a-cx').value=P.C[0];$('#g1a-cy').value=Math.max(.5,Math.min(7,P.C[1]));}
+    leer();});
+  const fin=()=>{arr=null;};cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+  const setC=(x,y)=>{P.C=[x,y];$('#g1a-cx').value=x;$('#g1a-cy').value=y;leer();};
+  $('#g1a-cx').addEventListener('input',()=>{P.C[0]=+$('#g1a-cx').value;leer();});
+  $('#g1a-cy').addEventListener('input',()=>{P.C[1]=+$('#g1a-cy').value;leer();});
+  ['o','i','g','h','e'].forEach(i=>$('#g1a-'+i).addEventListener('change',leer));
+  $('#g1a-ref').addEventListener('click',()=>{P.A=[0,0];P.B=[6,0];['o','i','g','h','e'].forEach(i=>$('#g1a-'+i).checked=true);setC(2,4);});
+  $('#g1a-rec').addEventListener('click',()=>{P.A=[0,0];P.B=[6,0];setC(3,3);});
+  $('#g1a-obt').addEventListener('click',()=>{P.A=[0,0];P.B=[6,0];setC(3,1);});
+  $('#g1a-equi').addEventListener('click',()=>{P.A=[0,0];P.B=[6,0];setC(3,5.2);});
+  leer();
+})();
+</script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,frame,dot,label}=window.Lab;
+  const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+  const dec=(v,d)=>Lab.fmt(v,d).replace('.',',').replace('-','−');
+  const D=Math.PI/180,c=5;
+  let phi=73.74,t=0,F=null,arr=false;
+  const A=[-2.5,0],B=[2.5,0];
+  const Cp=()=>[2.5*Math.cos(phi*D),2.5*Math.sin(phi*D)];
+  const dist=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1]);
+  function cuadrado(p,q,r){ // cuadrado sobre pq, hacia el lado opuesto a r
+    const dx=q[0]-p[0],dy=q[1]-p[1];let nx=-dy,ny=dx;
+    if(nx*(r[0]-p[0])+ny*(r[1]-p[1])>0){nx=-nx;ny=-ny;}
+    return [p,q,[q[0]+nx,q[1]+ny],[p[0]+nx,p[1]+ny]];
+  }
+  function recorta(poly,su,sv,M){ // parte del polígono con su*(x-Mx)>=0 y sv*(y-My)>=0
+    const medio=(P,f)=>{const out=[];for(let i=0;i<P.length;i++){const a=P[i],b=P[(i+1)%P.length],fa=f(a),fb=f(b);
+      if(fa>=0)out.push(a);if((fa>=0)!==(fb>=0)){const s=fa/(fa-fb);out.push([a[0]+s*(b[0]-a[0]),a[1]+s*(b[1]-a[1])]);}}return out;};
+    return medio(medio(poly,p=>su*(p[0]-M[0])),p=>sv*(p[1]-M[1]));
+  }
+  function escena(){
+    const C=Cp(),a=dist(C,B),b=dist(C,A);
+    const Qs=b>=a?cuadrado(C,A,B):cuadrado(C,B,A),Ps=b>=a?cuadrado(C,B,A):cuadrado(C,A,B);
+    const ctr=S=>[(S[0][0]+S[2][0])/2,(S[0][1]+S[2][1])/2];
+    const M=ctr(Qs),Pc=ctr(Ps),N=[0,-2.5];
+    const piezas=[[1,1,'--c-tra'],[-1,1,'--c-fis'],[-1,-1,'--c-enl'],[1,-1,'--c-apl']].map(([su,sv,col])=>({poly:recorta(Qs,su,sv,M),
+      d:[N[0]-su*c/2-M[0],N[1]-sv*c/2-M[1]],col}));
+    return {C,a,b,Qs,Ps,M,Pc,N,piezas,dP:[N[0]-Pc[0],N[1]-Pc[1]]};
+  }
+  const trazo=(ctx,pts,dx,dy)=>{ctx.beginPath();pts.forEach((p,i)=>{const x=F.X(p[0]+dx),y=F.Y(p[1]+dy);i?ctx.lineTo(x,y):ctx.moveTo(x,y);});ctx.closePath();};
+  const dibujar=canvasWidget($('#g1b-cv'),w=>w<520?1.0:0.74,(ctx,w,h)=>{
+    F=frame(ctx,w,h,{x0:-8.6,x1:8.6,sx:1,sy:1,equal:true,cy:0.4,etiqueta:coma});
+    const e=escena(),muted=tok('--muted'),acc=tok('--accent');
+    const rgba=(v,al)=>'rgba('+Lab.hexRgb(tok(v)).join(',')+','+al+')';
+    ctx.lineJoin='round';
+    // cuadrado de la hipotenusa (destino)
+    trazo(ctx,[A,B,[2.5,-5],[-2.5,-5]],0,0);ctx.fillStyle=rgba('--muted',.07);ctx.fill();ctx.strokeStyle=muted;ctx.lineWidth=1.5;ctx.setLineDash([6,5]);ctx.stroke();ctx.setLineDash([]);
+    label(ctx,'c²',F.X(2.5)-14,F.Y(-5)-14,muted,'right');
+    // cuadrado del cateto menor
+    trazo(ctx,e.Ps,e.dP[0]*t,e.dP[1]*t);ctx.fillStyle=rgba('--accent',.35);ctx.fill();ctx.strokeStyle=acc;ctx.lineWidth=2;ctx.stroke();
+    // piezas
+    e.piezas.forEach(p=>{trazo(ctx,p.poly,p.d[0]*t,p.d[1]*t);ctx.fillStyle=rgba(p.col,.55);ctx.fill();ctx.strokeStyle=tok(p.col);ctx.lineWidth=2;ctx.stroke();});
+    // triángulo
+    trazo(ctx,[A,B,e.C],0,0);ctx.fillStyle=rgba('--ink',.06);ctx.fill();ctx.strokeStyle=tok('--ink');ctx.lineWidth=2.5;ctx.stroke();
+    dot(ctx,F.X(A[0]),F.Y(A[1]),tok('--ink'),4);dot(ctx,F.X(B[0]),F.Y(B[1]),tok('--ink'),4);
+    label(ctx,'A',F.X(A[0])-12,F.Y(A[1])+14,tok('--ink'),'center');label(ctx,'B',F.X(B[0])+12,F.Y(B[1])+14,tok('--ink'),'center');
+    dot(ctx,F.X(e.C[0]),F.Y(e.C[1]),tok('--warm'),7);
+  });
+  function leer(){
+    $('#g1b-f-o').textContent=dec(phi,1)+'°';$('#g1b-t-o').textContent=dec(t*100,0)+' %';
+    const C=Cp(),a=dist(C,B),b=dist(C,A);
+    $('#g1b-out').innerHTML=['<span class="big">a² + b² = c²: '+dec(a*a,2)+' + '+dec(b*b,2)+' = '+dec(a*a+b*b,2)+'</span>',
+      '<span>Catetos a = '+dec(a,2)+' y b = '+dec(b,2)+' · hipotenusa c = 5. El cuadrado del cateto mayor ('+dec(Math.max(a,b)**2,2)+') se corta por su centro en cuatro piezas iguales.</span>',
+      t>0.995?'<span class="ok">Las cuatro piezas y el cuadrado del cateto menor ('+dec(Math.min(a,b)**2,2)+') llenan el cuadrado de la hipotenusa (25) sin huecos ni encimes.</span>':'<span>Recolocado: '+dec(t*100,0)+' %. Llévalo hasta el 100 %.</span>'].join('');
+    dibujar();
+  }
+  const setPhi=v=>{phi=Math.max(15,Math.min(165,v));$('#g1b-f').value=phi;leer();};
+  const setT=v=>{t=Math.max(0,Math.min(1,v));$('#g1b-t').value=t;leer();};
+  $('#g1b-f').addEventListener('input',()=>{phi=+$('#g1b-f').value;leer();});
+  $('#g1b-t').addEventListener('input',()=>{parar();t=+$('#g1b-t').value;leer();});
+  let raf=0,ult=0,dir=1;
+  function paso(ts){if(!ult)ult=ts;const dt=Math.min(.05,(ts-ult)/1000);ult=ts;const v=t+dir*dt/2.5;
+    if(v>=1||v<=0){setT(v>=1?1:0);parar();return;}setT(v);raf=requestAnimationFrame(paso);}
+  function parar(){if(raf){cancelAnimationFrame(raf);raf=0;ult=0;}}
+  $('#g1b-play').addEventListener('click',()=>{parar();dir=1;if(t>=1)t=0;raf=requestAnimationFrame(paso);});
+  $('#g1b-back').addEventListener('click',()=>{parar();dir=-1;raf=requestAnimationFrame(paso);});
+  $('#g1b-345').addEventListener('click',()=>setPhi(Math.atan2(2.4,0.7)/D));
+  $('#g1b-iso').addEventListener('click',()=>setPhi(90));
+  const cv=$('#g1b-cv');cv.style.touchAction='none';
+  const mover=ev=>{if(!arr||!F)return;const r=cv.getBoundingClientRect();
+    const x=F.IX(ev.clientX-r.left),y=F.IY(ev.clientY-r.top);setPhi(Math.atan2(y,x)/D);};
+  cv.addEventListener('pointerdown',ev=>{if(!F)return;const r=cv.getBoundingClientRect(),C=Cp();
+    if(Math.hypot(F.X(C[0])-(ev.clientX-r.left),F.Y(C[1])-(ev.clientY-r.top))<28){arr=true;cv.setPointerCapture(ev.pointerId);}});
+  cv.addEventListener('pointermove',mover);
+  cv.addEventListener('pointerup',()=>{arr=false;});cv.addEventListener('pointercancel',()=>{arr=false;});
+  leer();
+})();
+</script>
+<script>
+(function(){
+  const {$,tok,canvasWidget,frame,dot,label}=window.Lab;
+  const coma=n=>Lab.short(n).replace('.',',').replace('-','−');
+  const dec=(v,d)=>Lab.fmt(v,d).replace('.',',').replace('-','−');
+  const D=Math.PI/180,T1=5;
+  let s=[2,4,7],phi=125,th=30,F=null,arr=-1;
+  const d1=[Math.cos(T1*D),Math.sin(T1*D)];
+  const d2=()=>[Math.cos((T1+th)*D),Math.sin((T1+th)*D)];
+  function mus(){const e=[Math.cos(phi*D),Math.sin(phi*D)],u=d2(),cr=(p,q)=>p[0]*q[1]-p[1]*q[0];
+    return s.map(v=>{const P=[v*d1[0],v*d1[1]];return cr(P,e)/cr(u,e);});}
+  const dibujar=canvasWidget($('#g1e-cv'),w=>w<520?0.95:0.75,(ctx,w,h)=>{
+    F=frame(ctx,w,h,{x0:-1.5,x1:15,sx:1,sy:1,equal:true,cy:5,etiqueta:coma});
+    const m=mus(),u=d2(),e=[Math.cos(phi*D),Math.sin(phi*D)],muted=tok('--muted'),acc=tok('--accent'),apl=tok('--c-apl'),good=tok('--good');
+    const L=(p,q,col,lw,dash)=>{ctx.strokeStyle=col;ctx.lineWidth=lw;ctx.setLineDash(dash||[]);ctx.beginPath();ctx.moveTo(F.X(p[0]),F.Y(p[1]));ctx.lineTo(F.X(q[0]),F.Y(q[1]));ctx.stroke();ctx.setLineDash([]);};
+    F.clip();
+    L([0,0],[d1[0]*30,d1[1]*30],tok('--ink'),2);L([0,0],[u[0]*30,u[1]*30],tok('--ink'),2);
+    s.forEach((v,i)=>{const P=[v*d1[0],v*d1[1]];L([P[0]-e[0]*30,P[1]-e[1]*30],[P[0]+e[0]*30,P[1]+e[1]*30],muted,1.5,[4,4]);});
+    ctx.lineCap='round';
+    L([s[0]*d1[0],s[0]*d1[1]],[s[1]*d1[0],s[1]*d1[1]],acc,5);L([s[1]*d1[0],s[1]*d1[1]],[s[2]*d1[0],s[2]*d1[1]],apl,5);
+    L([m[0]*u[0],m[0]*u[1]],[m[1]*u[0],m[1]*u[1]],acc,5);L([m[1]*u[0],m[1]*u[1]],[m[2]*u[0],m[2]*u[1]],apl,5);
+    ctx.lineCap='butt';ctx.restore();
+    dot(ctx,F.X(0),F.Y(0),tok('--ink'),4.5);label(ctx,'O',F.X(0)-12,F.Y(0)+14,tok('--ink'),'center');
+    ['A','B','C'].forEach((n,i)=>{const x=F.X(s[i]*d1[0]),y=F.Y(s[i]*d1[1]);dot(ctx,x,y,tok('--warm'),7);label(ctx,n,x+6,y+18,tok('--ink'),'center');});
+    ["A'","B'","C'"].forEach((n,i)=>{const x=F.X(m[i]*u[0]),y=F.Y(m[i]*u[1]);if(x>w||y<0)return;dot(ctx,x,y,good,5.5);label(ctx,n,x-14,y-8,tok('--ink'),'center');});
+  });
+  function leer(){
+    for(let i=0;i<3;i++)$('#g1e-o'+(i+1)).textContent=coma(s[i]);
+    $('#g1e-o4').textContent=phi+'°';$('#g1e-o5').textContent=th+'°';
+    const m=mus(),AB=s[1]-s[0],BC=s[2]-s[1],ab=m[1]-m[0],bc=m[2]-m[1];
+    $('#g1e-out').innerHTML=['<span class="big">AB/BC = '+dec(AB/BC,3)+' · A\'B\'/B\'C\' = '+dec(ab/bc,3)+'</span>',
+      '<span>AB = '+dec(AB,2)+', BC = '+dec(BC,2)+' · A\'B\' = '+dec(ab,2)+', B\'C\' = '+dec(bc,2)+'</span>',
+      '<span class="ok">A\'B\'/AB = '+dec(ab/AB,3)+' y B\'C\'/BC = '+dec(bc/BC,3)+': la misma razón en todos los segmentos. Cambia las paralelas y las razones cambian juntas, pero siguen siendo iguales.</span>'].join('');
+    dibujar();
+  }
+  function fijar(i){ // mantiene el orden y una separación mínima
+    for(let k=1;k<3;k++)if(s[k]<s[k-1]+0.3)s[k]=s[k-1]+0.3;
+    for(let k=1;k>=0;k--)if(s[k]>s[k+1]-0.3)s[k]=s[k+1]-0.3;
+    s=s.map(v=>Math.round(Math.max(0.8,Math.min(8,v))*10)/10);for(let k=0;k<3;k++)$('#g1e-s'+(k+1)).value=s[k];
+  }
+  for(let i=0;i<3;i++)$('#g1e-s'+(i+1)).addEventListener('input',()=>{s[i]=+$('#g1e-s'+(i+1)).value;fijar(i);leer();});
+  $('#g1e-s4').addEventListener('input',()=>{phi=+$('#g1e-s4').value;leer();});
+  $('#g1e-s5').addEventListener('input',()=>{th=+$('#g1e-s5').value;leer();});
+  $('#g1e-ref').addEventListener('click',()=>{s=[2,4,7];fijar();leer();});
+  $('#g1e-iguales').addEventListener('click',()=>{s=[2,4.5,7];fijar();leer();});
+  const cv=$('#g1e-cv');cv.style.touchAction='none';
+  cv.addEventListener('pointerdown',ev=>{if(!F)return;const r=cv.getBoundingClientRect(),px=ev.clientX-r.left,py=ev.clientY-r.top;let bd=26;arr=-1;
+    s.forEach((v,i)=>{const d=Math.hypot(F.X(v*d1[0])-px,F.Y(v*d1[1])-py);if(d<bd){bd=d;arr=i;}});
+    if(arr>=0)cv.setPointerCapture(ev.pointerId);});
+  cv.addEventListener('pointermove',ev=>{if(arr<0||!F)return;const r=cv.getBoundingClientRect();
+    const x=F.IX(ev.clientX-r.left),y=F.IY(ev.clientY-r.top);s[arr]=x*d1[0]+y*d1[1];fijar(arr);leer();});
+  const fin=()=>{arr=-1;};cv.addEventListener('pointerup',fin);cv.addEventListener('pointercancel',fin);
+  leer();
+})();
+</script>
+</body>
+</html>
