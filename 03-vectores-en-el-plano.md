@@ -65,7 +65,7 @@ $$
 A+\tfrac23\bigl(M_a-A\bigr)=A+\tfrac23\Bigl(\tfrac{B+C}{2}-A\Bigr)=\tfrac13A+\tfrac13B+\tfrac13C.
 $$
 
-El resultado no cambia al intercambiar los papeles de $A$, $B$ y $C$, así que el mismo punto está a dos tercios de $B$ en su mediana y de $C$ en la suya. $\blacksquare$
+El resultado no cambia al intercambiar los papeles de $A$, $B$ y $C$, así que el mismo punto está a dos tercios de $B$ en su mediana y de $C$ en la suya.
 
 ∎
 
@@ -111,7 +111,7 @@ $$
 
 Como $\operatorname{sen}^2C+\cos^2C=1$, queda el enunciado. Si $C$ es agudo y $B$ también, $D$ cae dentro del lado; si $C$ es obtuso, $D$ queda del otro lado de $C$ y $CD$ cambia de signo ($\cos C<0$); si $B$ es obtuso, $D$ cae más allá de $B$. En los tres dibujos el cálculo es el mismo.
 
-**Camino de coordenadas.** Se pone $C$ en el origen y $B$ en el eje $x$, de modo que $B=(a,0)$ y $A=(b\cos C,\ b\operatorname{sen}C)$. Por la fórmula de la distancia, $c^2=(b\cos C-a)^2+(b\operatorname{sen}C)^2$, que es la misma expresión, y ahora sin ver casos. $\blacksquare$
+**Camino de coordenadas.** Se pone $C$ en el origen y $B$ en el eje $x$, de modo que $B=(a,0)$ y $A=(b\cos C,\ b\operatorname{sen}C)$. Por la fórmula de la distancia, $c^2=(b\cos C-a)^2+(b\operatorname{sen}C)^2$, que es la misma expresión, y ahora sin ver casos.
 
 ∎
 
@@ -143,7 +143,7 @@ $$
 \lVert\vec u-\vec v\rVert^2=(u_1-v_1)^2+(u_2-v_2)^2=\lVert\vec u\rVert^2+\lVert\vec v\rVert^2-2(u_1v_1+u_2v_2).
 $$
 
-Igualando las dos expresiones y cancelando, $u_1v_1+u_2v_2=\lVert\vec u\rVert\lVert\vec v\rVert\cos\theta$. $\blacksquare$
+Igualando las dos expresiones y cancelando, $u_1v_1+u_2v_2=\lVert\vec u\rVert\lVert\vec v\rVert\cos\theta$.
 
 ∎
 
@@ -157,7 +157,7 @@ Con el producto escalar, la concurrencia de las alturas ([Teorema 1.20](https://
 
 **Teorema 3.13** (las alturas concurren). Las tres alturas de un triángulo se cortan en un punto, el **ortocentro** $H$.
 
-**Demostración · [Teorema 3.13](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-alturas).** Idea: dos alturas siempre se cortan; hay que ver que la tercera pasa por ese punto. Sea $H$ el corte de las alturas desde $A$ y desde $B$, y escribamos $\vec a=A-H$, $\vec b=B-H$, $\vec c=C-H$. Que $H$ esté en la altura desde $A$ significa $\vec a\cdot(\vec c-\vec b)=0$, es decir, $\vec a\cdot\vec c=\vec a\cdot\vec b$. Que esté en la altura desde $B$ significa $\vec b\cdot(\vec c-\vec a)=0$, es decir, $\vec b\cdot\vec c=\vec a\cdot\vec b$. Entonces $\vec c\cdot\vec a=\vec c\cdot\vec b$, o sea $\vec c\cdot(\vec a-\vec b)=0$: $(H-C)\perp(B-A)$, y $H$ está también en la altura desde $C$. $\blacksquare$
+**Demostración · [Teorema 3.13](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-alturas).** Idea: dos alturas siempre se cortan; hay que ver que la tercera pasa por ese punto. Sea $H$ el corte de las alturas desde $A$ y desde $B$, y escribamos $\vec a=A-H$, $\vec b=B-H$, $\vec c=C-H$. Que $H$ esté en la altura desde $A$ significa $\vec a\cdot(\vec c-\vec b)=0$, es decir, $\vec a\cdot\vec c=\vec a\cdot\vec b$. Que esté en la altura desde $B$ significa $\vec b\cdot(\vec c-\vec a)=0$, es decir, $\vec b\cdot\vec c=\vec a\cdot\vec b$. Entonces $\vec c\cdot\vec a=\vec c\cdot\vec b$, o sea $\vec c\cdot(\vec a-\vec b)=0$: $(H-C)\perp(B-A)$, y $H$ está también en la altura desde $C$.
 
 ∎
 
@@ -179,7 +179,7 @@ El número $\dfrac{\vec u\cdot\vec v}{\lVert\vec v\rVert}$ es la **componente es
 
 **Proposición 3.15** (descomposición en la dirección de otro vector). Todo vector $\vec u$ se escribe, de una sola manera, como $\vec u=\vec p+\vec o$ con $\vec p$ paralelo a $\vec v$ y $\vec o$ perpendicular a $\vec v$; además, $\vec p=\operatorname{proy}_{\vec v}\vec u$ y $\lVert\vec u\rVert^2=\lVert\vec p\rVert^2+\lVert\vec o\rVert^2$.
 
-**Demostración · [Proposición 3.15](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-descomposicion).** Idea: pedir que $\vec u-\lambda\vec v$ sea perpendicular a $\vec v$ y despejar $\lambda$. Imponer $(\vec u-\lambda\vec v)\cdot\vec v=0$ da $\vec u\cdot\vec v=\lambda\,\vec v\cdot\vec v$, y hay un solo $\lambda=\tfrac{\vec u\cdot\vec v}{\vec v\cdot\vec v}$. Con $\vec p=\lambda\vec v$ y $\vec o=\vec u-\vec p$ se tiene la descomposición. Como $\vec p\cdot\vec o=0$, al desarrollar $\lVert\vec p+\vec o\rVert^2$ el término cruzado desaparece y queda Pitágoras. $\blacksquare$
+**Demostración · [Proposición 3.15](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-descomposicion).** Idea: pedir que $\vec u-\lambda\vec v$ sea perpendicular a $\vec v$ y despejar $\lambda$. Imponer $(\vec u-\lambda\vec v)\cdot\vec v=0$ da $\vec u\cdot\vec v=\lambda\,\vec v\cdot\vec v$, y hay un solo $\lambda=\tfrac{\vec u\cdot\vec v}{\vec v\cdot\vec v}$. Con $\vec p=\lambda\vec v$ y $\vec o=\vec u-\vec p$ se tiene la descomposición. Como $\vec p\cdot\vec o=0$, al desarrollar $\lVert\vec p+\vec o\rVert^2$ el término cruzado desaparece y queda Pitágoras.
 
 ∎
 
@@ -210,7 +210,7 @@ $$
 **Demostración · [Teorema 3.17](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-dist-recta).** Idea: la distancia es la longitud de la proyección de un segmento $QP$, con $Q$ en la recta, sobre la normal. Sea $Q=(q_1,q_2)$ un punto de $r$, de modo que $aq_1+bq_2=-c$. El vector $\vec n=(a,b)$ es perpendicular a $r$, y la distancia es la longitud de la proyección de $\overrightarrow{QP}$ sobre $\vec n$:
 
 $$
-d=\frac{\lvert\overrightarrow{QP}\cdot\vec n\rvert}{\lVert\vec n\rVert}=\frac{\lvert a(x_0-q_1)+b(y_0-q_2)\rvert}{\sqrt{a^2+b^2}}=\frac{\lvert ax_0+by_0+c\rvert}{\sqrt{a^2+b^2}}.\ \blacksquare
+d=\frac{\lvert\overrightarrow{QP}\cdot\vec n\rvert}{\lVert\vec n\rVert}=\frac{\lvert a(x_0-q_1)+b(y_0-q_2)\rvert}{\sqrt{a^2+b^2}}=\frac{\lvert ax_0+by_0+c\rvert}{\sqrt{a^2+b^2}}.
 $$
 
 ∎
@@ -343,7 +343,7 @@ Una recta parte el plano en dos mitades. La ecuación $ax+by+c=0$ dice dónde es
 
 **Proposición 3.20** (el signo dice el lado). El valor $f(P)=ax_0+by_0+c$ tiene el signo de la distancia con signo de $P$ a la recta: $f>0$ en el lado hacia el que apunta $\vec n=(a,b)$, $f<0$ en el contrario y $f=0$ sobre la recta.
 
-**Demostración · [Proposición 3.20](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-signo).** Sea $Q=(q_1,q_2)$ un punto de la recta, con $aq_1+bq_2=-c$. Entonces $f(P)=a(x_0-q_1)+b(y_0-q_2)=\vec n\cdot\overrightarrow{QP}$. Ese producto escalar es $\lVert\vec n\rVert$ por la componente escalar de $\overrightarrow{QP}$ sobre $\vec n$, que es positiva si $P$ está del lado hacia el que apunta $\vec n$, negativa del lado contrario y cero si $\overrightarrow{QP}$ es perpendicular a $\vec n$, es decir, si $P$ está en la recta. En valor absoluto, esa componente es la distancia de $P$ a la recta (el teorema anterior), así que $f(P)/\lVert\vec n\rVert$ es la distancia con signo. $\blacksquare$
+**Demostración · [Proposición 3.20](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-signo).** Sea $Q=(q_1,q_2)$ un punto de la recta, con $aq_1+bq_2=-c$. Entonces $f(P)=a(x_0-q_1)+b(y_0-q_2)=\vec n\cdot\overrightarrow{QP}$. Ese producto escalar es $\lVert\vec n\rVert$ por la componente escalar de $\overrightarrow{QP}$ sobre $\vec n$, que es positiva si $P$ está del lado hacia el que apunta $\vec n$, negativa del lado contrario y cero si $\overrightarrow{QP}$ es perpendicular a $\vec n$, es decir, si $P$ está en la recta. En valor absoluto, esa componente es la distancia de $P$ a la recta (el teorema anterior), así que $f(P)/\lVert\vec n\rVert$ es la distancia con signo.
 
 ∎
 

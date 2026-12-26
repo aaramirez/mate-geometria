@@ -43,7 +43,7 @@ Con la circunferencia ya hay un vocabulario. Un **radio** (*radius*) une el cent
 
 **Teorema 2.4** (el radio perpendicular a una cuerda). La mediatriz de una cuerda pasa por el centro. En consecuencia, el radio perpendicular a una cuerda la parte por la mitad, y el diámetro es la cuerda más larga: $AB\le 2r$.
 
-**Demostración · [Teorema 2.4](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-cuerda).** Si $A$ y $B$ están en la circunferencia, $OA=OB=r$, así que $O$ equidista de $A$ y de $B$ y por [Teorema 1.16](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-mediatriz) está en la mediatriz de $\overline{AB}$. Esa recta es perpendicular a la cuerda por su punto medio, que es lo que dice el resto. Por la desigualdad triangular, $AB\le AO+OB=2r$, con igualdad cuando $O$ está en $\overline{AB}$. $\blacksquare$
+**Demostración · [Teorema 2.4](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-cuerda).** Si $A$ y $B$ están en la circunferencia, $OA=OB=r$, así que $O$ equidista de $A$ y de $B$ y por [Teorema 1.16](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-mediatriz) está en la mediatriz de $\overline{AB}$. Esa recta es perpendicular a la cuerda por su punto medio, que es lo que dice el resto. Por la desigualdad triangular, $AB\le AO+OB=2r$, con igualdad cuando $O$ está en $\overline{AB}$.
 
 ∎
 
@@ -53,7 +53,7 @@ Este teorema es el que dice dónde buscar el centro: en las mediatrices de las c
 
 La idea: el centro tiene que estar en dos mediatrices a la vez, y dos rectas no paralelas se cortan en un único punto.
 
-**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tres-puntos).** Si una circunferencia pasa por $A$, $B$ y $C$, su centro $O$ está en la mediatriz de $\overline{AB}$ y en la de $\overline{BC}$ (teorema anterior). Si $A$, $B$ y $C$ no están alineados, esas mediatrices no son paralelas y se cortan en un solo punto, el circuncentro de [Teorema 1.18](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-circuncentro): el centro está determinado, y el radio es $OA$. Existe, porque ese punto equidista de los tres. Si están alineados, las mediatrices de $\overline{AB}$ y $\overline{BC}$ son perpendiculares a la misma recta, luego paralelas, y no hay centro. $\blacksquare$
+**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tres-puntos).** Si una circunferencia pasa por $A$, $B$ y $C$, su centro $O$ está en la mediatriz de $\overline{AB}$ y en la de $\overline{BC}$ (teorema anterior). Si $A$, $B$ y $C$ no están alineados, esas mediatrices no son paralelas y se cortan en un solo punto, el circuncentro de [Teorema 1.18](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-circuncentro): el centro está determinado, y el radio es $OA$. Existe, porque ese punto equidista de los tres. Si están alineados, las mediatrices de $\overline{AB}$ y $\overline{BC}$ son perpendiculares a la misma recta, luego paralelas, y no hay centro.
 
 ∎
 
@@ -83,7 +83,7 @@ La idea: se resuelve primero cuando un lado pasa por el centro, con un triángul
 
 **Caso 1, $O$ dentro del ángulo.** Se traza el diámetro $PD$. Queda $\angle APB=\angle APD+\angle DPB$, y cada sumando cae en el caso 2: $\angle APD=\tfrac12\angle AOD$ y $\angle DPB=\tfrac12\angle DOB$. Al sumar, $\angle APB=\tfrac12\angle AOB$.
 
-**Caso 3, $O$ fuera del ángulo.** Con el mismo diámetro $PD$ el ángulo $\angle APB$ es ahora la diferencia $\angle APD-\angle BPD$, y las dos medidas están en el caso 2. Se resta en lugar de sumar y sale igual. $\blacksquare$
+**Caso 3, $O$ fuera del ángulo.** Con el mismo diámetro $PD$ el ángulo $\angle APB$ es ahora la diferencia $\angle APD-\angle BPD$, y las dos medidas están en el caso 2. Se resta en lugar de sumar y sale igual.
 
 ∎
 
@@ -93,13 +93,13 @@ Dos consecuencias se usan a cada paso.
 
 **Corolario 2.8** (mismo arco, mismo ángulo). Todos los ángulos inscritos que abarcan el mismo arco son iguales. Si el vértice cruza al otro arco, el ángulo pasa a valer $180^\circ$ menos el anterior.
 
-**Demostración · [Corolario 2.8](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-mismo-arco).** Cada uno mide la mitad del mismo arco. Si $P$ pasa al arco opuesto, el nuevo ángulo abarca el arco complementario, de $360^\circ-m$, y mide $180^\circ-\tfrac m2$. $\blacksquare$
+**Demostración · [Corolario 2.8](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-mismo-arco).** Cada uno mide la mitad del mismo arco. Si $P$ pasa al arco opuesto, el nuevo ángulo abarca el arco complementario, de $360^\circ-m$, y mide $180^\circ-\tfrac m2$.
 
 ∎
 
 **Corolario 2.9** (Tales: el ángulo en una semicircunferencia). Un ángulo inscrito que abarca una semicircunferencia es recto. Recíprocamente, si $\angle APB=90^\circ$, entonces $AB$ es un diámetro.
 
-**Demostración · [Corolario 2.9](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-semicirculo).** Si $AB$ es un diámetro, abarca un arco de $180^\circ$ y el inscrito mide $90^\circ$. Recíprocamente, un inscrito de $90^\circ$ abarca un arco de $180^\circ$, y una cuerda que subtiende media vuelta pasa por el centro. $\blacksquare$
+**Demostración · [Corolario 2.9](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-semicirculo).** Si $AB$ es un diámetro, abarca un arco de $180^\circ$ y el inscrito mide $90^\circ$. Recíprocamente, un inscrito de $90^\circ$ abarca un arco de $180^\circ$, y una cuerda que subtiende media vuelta pasa por el centro.
 
 ∎
 
@@ -131,7 +131,7 @@ $$
 x_0x+y_0y=r^2.\tag{2.2}
 $$
 
-Los puntos de esa recta son $Q=(x_0-s\,y_0,\ y_0+s\,x_0)$ con $s$ real (se suma a $T$ un múltiplo del vector $(-y_0,x_0)$, perpendicular a $(x_0,y_0)$). Sustituir en la circunferencia da $\lvert Q\rvert^2=r^2+s^2r^2$, que vale $r^2$ solo si $s=0$: la única solución es $Q=T$. $\blacksquare$
+Los puntos de esa recta son $Q=(x_0-s\,y_0,\ y_0+s\,x_0)$ con $s$ real (se suma a $T$ un múltiplo del vector $(-y_0,x_0)$, perpendicular a $(x_0,y_0)$). Sustituir en la circunferencia da $\lvert Q\rvert^2=r^2+s^2r^2$, que vale $r^2$ solo si $s=0$: la única solución es $Q=T$.
 
 ∎
 
@@ -141,7 +141,7 @@ De la perpendicularidad salen las dos tangentes desde un punto exterior.
 
 **Proposición 2.14** (las dos tangentes desde un punto). Desde un punto $P$ exterior salen exactamente dos tangentes, con puntos de tangencia $T_1$ y $T_2$. Cumplen $PT_1=PT_2=\sqrt{OP^2-r^2}$ y la recta $OP$ biseca el ángulo $\angle T_1PT_2$.
 
-**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tangentes-iguales).** Un punto $T$ de la circunferencia da una tangente por $P$ si y solo si $\angle OTP=90^\circ$ ([Teorema 2.12](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tg-perp)), es decir, si $T$ está en la circunferencia de diámetro $OP$ ([Corolario 2.9](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-semicirculo)). Esa circunferencia corta a la dada en dos puntos, $T_1$ y $T_2$ (porque $OP>r$). Los triángulos rectángulos $OT_1P$ y $OT_2P$ tienen $OT_1=OT_2=r$ y la hipotenusa $OP$ común. Por Pitágoras $PT_1^2=PT_2^2=OP^2-r^2$, y por LLL son congruentes, de donde $\angle T_1PO=\angle T_2PO$. $\blacksquare$
+**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tangentes-iguales).** Un punto $T$ de la circunferencia da una tangente por $P$ si y solo si $\angle OTP=90^\circ$ ([Teorema 2.12](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tg-perp)), es decir, si $T$ está en la circunferencia de diámetro $OP$ ([Corolario 2.9](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-semicirculo)). Esa circunferencia corta a la dada en dos puntos, $T_1$ y $T_2$ (porque $OP>r$). Los triángulos rectángulos $OT_1P$ y $OT_2P$ tienen $OT_1=OT_2=r$ y la hipotenusa $OP$ común. Por Pitágoras $PT_1^2=PT_2^2=OP^2-r^2$, y por LLL son congruentes, de donde $\angle T_1PO=\angle T_2PO$.
 
 ∎
 
@@ -149,7 +149,7 @@ De la perpendicularidad salen las dos tangentes desde un punto exterior.
 
 **Proposición 2.15** (ángulo entre tangente y cuerda). El ángulo entre una tangente en $A$ y una cuerda $AB$ es igual al ángulo inscrito que abarca el arco $AB$ de ese lado.
 
-**Demostración · [Proposición 2.15](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tangente-cuerda).** Sea $AD$ el diámetro por $A$. La tangente en $A$ es perpendicular a $AD$ ([Teorema 2.12](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tg-perp)), así que el ángulo entre tangente y cuerda es $90^\circ-\angle BAD$. En el triángulo $ABD$, $\angle ABD=90^\circ$ ([Corolario 2.9](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-semicirculo)), por lo que $\angle ADB=90^\circ-\angle BAD$. Y $\angle ADB$ es un inscrito que abarca el arco $AB$. $\blacksquare$
+**Demostración · [Proposición 2.15](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tangente-cuerda).** Sea $AD$ el diámetro por $A$. La tangente en $A$ es perpendicular a $AD$ ([Teorema 2.12](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tg-perp)), así que el ángulo entre tangente y cuerda es $90^\circ-\angle BAD$. En el triángulo $ABD$, $\angle ABD=90^\circ$ ([Corolario 2.9](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-semicirculo)), por lo que $\angle ADB=90^\circ-\angle BAD$. Y $\angle ADB$ es un inscrito que abarca el arco $AB$.
 
 ∎
 
@@ -181,7 +181,7 @@ $$
 \angle ADC>\angle DFC>\angle AEC,
 $$
 
-cada desigualdad por ser un ángulo exterior de un triángulo ([Lema 1.6](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-exterior)): $\angle ADC$ lo es de $DFC$ y $\angle DFC$ lo es de $AEF$. Entonces $\angle ADC>\angle AEC$, y contradice la igualdad. Si $D$ está afuera, $E$ queda dentro del triángulo $ADC$ y el mismo argumento con los papeles cambiados da $\angle AEC>\angle ADC$, otra contradicción. Por tanto $D$ está en $\omega$. $\blacksquare$
+cada desigualdad por ser un ángulo exterior de un triángulo ([Lema 1.6](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-exterior)): $\angle ADC$ lo es de $DFC$ y $\angle DFC$ lo es de $AEF$. Entonces $\angle ADC>\angle AEC$, y contradice la igualdad. Si $D$ está afuera, $E$ queda dentro del triángulo $ADC$ y el mismo argumento con los papeles cambiados da $\angle AEC>\angle ADC$, otra contradicción. Por tanto $D$ está en $\omega$.
 
 ∎
 
@@ -217,7 +217,7 @@ La idea: dos secantes forman dos triángulos con dos ángulos iguales, y la prop
 
 **$P$ adentro.** Las cuerdas $AB$ y $CD$ se cortan en $P$. Los ángulos $\angle APC=\angle DPB$ son opuestos por el vértice ([Proposición 1.3](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-opuestos)) y $\angle CAB=\angle CDB$ abarcan el mismo arco $CB$ ([Corolario 2.8](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-mismo-arco)). Los triángulos $PAC$ y $PDB$ son semejantes y $PA/PD=PC/PB$, de donde $PA\cdot PB=PC\cdot PD$.
 
-**El valor.** Como el producto no depende de la recta, se calcula con la que pasa por $O$. Con $OP=d$, los cortes están a distancias $d-r$ y $d+r$ de $P$ si $P$ está afuera, y $r-d$ y $r+d$ si está adentro: el producto es $d^2-r^2$ o $r^2-d^2$. $\blacksquare$
+**El valor.** Como el producto no depende de la recta, se calcula con la que pasa por $O$. Con $OP=d$, los cortes están a distancias $d-r$ y $d+r$ de $P$ si $P$ está afuera, y $r-d$ y $r+d$ si está adentro: el producto es $d^2-r^2$ o $r^2-d^2$.
 
 ∎
 

@@ -33,7 +33,7 @@ La idea: restarle a $T$ su efecto en el origen la deja fijando el origen, y ento
 
 **Demostración · [Teorema 9.2](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-forma).** Sea $S(\vec x)=T(\vec x)-T(\vec 0)$: es una isometría con $S(\vec 0)=\vec 0$. Primero, $\lVert S(\vec x)\rVert=\lVert S(\vec x)-S(\vec 0)\rVert=\lVert\vec x\rVert$. Después, el producto escalar ([Definición 3.10](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-escalar)) se recupera de las longitudes: $\vec u\cdot\vec v=\tfrac12\bigl(\lVert\vec u\rVert^2+\lVert\vec v\rVert^2-\lVert\vec u-\vec v\rVert^2\bigr)$, así que $S(\vec u)\cdot S(\vec v)=\vec u\cdot\vec v$. En particular $\vec e_1'=S(\vec e_1)$ y $\vec e_2'=S(\vec e_2)$ tienen longitud 1 y son perpendiculares.
 
-Sea $\vec x=x_1\vec e_1+x_2\vec e_2$ y $\vec w=S(\vec x)-x_1\vec e_1'-x_2\vec e_2'$. Al desarrollar $\lVert\vec w\rVert^2$ con el producto escalar conservado, queda $\lVert\vec x\rVert^2-2x_1(\vec x\cdot\vec e_1)-2x_2(\vec x\cdot\vec e_2)+x_1^2+x_2^2=0$. Luego $S(\vec x)=x_1\vec e_1'+x_2\vec e_2'$: $S$ es lineal y su matriz $A$ tiene por columnas $\vec e_1',\vec e_2'$, que son perpendiculares y de longitud 1; el elemento $(i,j)$ de $A^{\mathsf T}A$ es $\vec e_i'\cdot\vec e_j'$, y por eso $A^{\mathsf T}A=I$. El recíproco es el mismo cálculo al revés: $\lVert A\vec u-A\vec v\rVert^2=(\vec u-\vec v)^{\mathsf T}A^{\mathsf T}A(\vec u-\vec v)=\lVert\vec u-\vec v\rVert^2$. $\blacksquare$
+Sea $\vec x=x_1\vec e_1+x_2\vec e_2$ y $\vec w=S(\vec x)-x_1\vec e_1'-x_2\vec e_2'$. Al desarrollar $\lVert\vec w\rVert^2$ con el producto escalar conservado, queda $\lVert\vec x\rVert^2-2x_1(\vec x\cdot\vec e_1)-2x_2(\vec x\cdot\vec e_2)+x_1^2+x_2^2=0$. Luego $S(\vec x)=x_1\vec e_1'+x_2\vec e_2'$: $S$ es lineal y su matriz $A$ tiene por columnas $\vec e_1',\vec e_2'$, que son perpendiculares y de longitud 1; el elemento $(i,j)$ de $A^{\mathsf T}A$ es $\vec e_i'\cdot\vec e_j'$, y por eso $A^{\mathsf T}A=I$. El recíproco es el mismo cálculo al revés: $\lVert A\vec u-A\vec v\rVert^2=(\vec u-\vec v)^{\mathsf T}A^{\mathsf T}A(\vec u-\vec v)=\lVert\vec u-\vec v\rVert^2$.
 
 ∎
 
@@ -55,7 +55,7 @@ En dos dimensiones, el grupo ya es conocido.
 
 **Teorema 9.5** (las ortogonales de 2×2). Las matrices de $O(2)$ son exactamente las rotaciones $R_\theta$ (determinante 1) y las reflexiones $S_\alpha$ (determinante $-1$) del [capítulo 8](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html).
 
-**Demostración · [Teorema 9.5](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-O2).** La primera columna de $A$ tiene longitud 1, así que es $(\cos\theta,\operatorname{sen}\theta)$ para algún $\theta$. La segunda es perpendicular a ella y también de longitud 1, de modo que solo puede ser $\pm(-\operatorname{sen}\theta,\cos\theta)$. Con el signo $+$ sale $R_\theta$. Con el signo $-$ sale $\begin{pmatrix}\cos\theta&\operatorname{sen}\theta\\ \operatorname{sen}\theta&-\cos\theta\end{pmatrix}$, que es $S_\alpha$ con $\alpha=\theta/2$. $\blacksquare$
+**Demostración · [Teorema 9.5](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-O2).** La primera columna de $A$ tiene longitud 1, así que es $(\cos\theta,\operatorname{sen}\theta)$ para algún $\theta$. La segunda es perpendicular a ella y también de longitud 1, de modo que solo puede ser $\pm(-\operatorname{sen}\theta,\cos\theta)$. Con el signo $+$ sale $R_\theta$. Con el signo $-$ sale $\begin{pmatrix}\cos\theta&\operatorname{sen}\theta\\ \operatorname{sen}\theta&-\cos\theta\end{pmatrix}$, que es $S_\alpha$ con $\alpha=\theta/2$.
 
 ∎
 
@@ -73,7 +73,7 @@ El segundo ingrediente dice que tres puntos no alineados bastan para identificar
 
 **Lema 9.6** (tres distancias fijan un punto). Si $A$, $B$ y $C$ no están alineados y los puntos $X$ y $Y$ cumplen $XA=YA$, $XB=YB$ y $XC=YC$, entonces $X=Y$.
 
-**Demostración · [Lema 9.6](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-tres-puntos).** Si fuera $X\ne Y$, la igualdad $XA=YA$ dice que $A$ está en la mediatriz de $XY$, que es una recta. Lo mismo vale para $B$ y para $C$: los tres estarían en esa recta, contra la hipótesis. $\blacksquare$
+**Demostración · [Lema 9.6](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-tres-puntos).** Si fuera $X\ne Y$, la igualdad $XA=YA$ dice que $A$ está en la mediatriz de $XY$, que es una recta. Lo mismo vale para $B$ y para $C$: los tres estarían en esa recta, contra la hipótesis.
 
 ∎
 
@@ -83,7 +83,7 @@ La idea es ir fijando los puntos de uno en uno: primero $A$, luego $B$ sin desha
 
 **Demostración · [Teorema 9.7](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-tres-reflexiones).** *A la manera de Euclides.* **Paso 1.** Si $A\ne A'$, se refleja en la mediatriz $m_1$ de $AA'$: lleva $A$ a $A'$, y el triángulo pasa a $A'B_1C_1$, que sigue siendo congruente con $ABC$. **Paso 2.** Como las reflexiones conservan distancias, $A'B_1=AB=A'B'$. Si $B_1\ne B'$, el punto $A'$ equidista de $B_1$ y de $B'$, es decir, está en la mediatriz $m_2$ de $B_1B'$. Reflejar en $m_2$ deja fijo $A'$ y lleva $B_1$ a $B'$; el triángulo queda $A'B'C_2$. **Paso 3.** Ahora $A'C_2=AC=A'C'$ y $B'C_2=BC=B'C'$: tanto $A'$ como $B'$ equidistan de $C_2$ y de $C'$. Si $C_2\ne C'$, los dos están en la mediatriz de $C_2C'$, y como $A'\ne B'$ esa mediatriz es la recta $A'B'$. Reflejar en ella deja fijos $A'$ y $B'$ y lleva $C_2$ a $C'$. Cada paso se omite si el punto ya estaba en su sitio, así que bastan tres reflexiones como mucho.
 
-*La unicidad.* Sea $S$ la composición obtenida y $T$ cualquier isometría con $T(A)=A'$, $T(B)=B'$, $T(C)=C'$. Para un punto $P$ cualquiera, $T(P)A'=T(P)T(A)=PA=S(P)S(A)=S(P)A'$, y lo mismo con $B'$ y $C'$. Como $A'$, $B'$ y $C'$ no están alineados (los lados de un triángulo congruente con $ABC$ cumplen la desigualdad estricta), el [Lema 9.6](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-tres-puntos) da $T(P)=S(P)$. Si $T$ es una isometría cualquiera, se aplica esto con $A'=T(A)$, $B'=T(B)$ y $C'=T(C)$. $\blacksquare$
+*La unicidad.* Sea $S$ la composición obtenida y $T$ cualquier isometría con $T(A)=A'$, $T(B)=B'$, $T(C)=C'$. Para un punto $P$ cualquiera, $T(P)A'=T(P)T(A)=PA=S(P)S(A)=S(P)A'$, y lo mismo con $B'$ y $C'$. Como $A'$, $B'$ y $C'$ no están alineados (los lados de un triángulo congruente con $ABC$ cumplen la desigualdad estricta), el [Lema 9.6](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-tres-puntos) da $T(P)=S(P)$. Si $T$ es una isometría cualquiera, se aplica esto con $A'=T(A)$, $B'=T(B)$ y $C'=T(C)$.
 
 ∎
 
@@ -130,7 +130,7 @@ $$
 S_\alpha(\vec x-\vec c)+\vec c=S_\alpha\vec x+2\vec c=S_\alpha\vec x+\beta_\perp\vec n,
 $$
 
-y entonces $T(\vec x)=\bigl[S_\alpha(\vec x-\vec c)+\vec c\bigr]+\beta_\parallel\vec u$: la reflexión en la recta $\ell$ que pasa por $\vec c$ con dirección $\vec u$, seguida de la traslación de vector $\beta_\parallel\vec u$ a lo largo de $\ell$. Si $\beta_\parallel=0$ es una reflexión, que fija los puntos de $\ell$; si no, es una reflexión con deslizamiento, y no tiene puntos fijos (un punto fijo tendría que estar en $\ell$, y allí se desliza). Los tipos son distintos entre sí porque el determinante y los puntos fijos los separan. $\blacksquare$
+y entonces $T(\vec x)=\bigl[S_\alpha(\vec x-\vec c)+\vec c\bigr]+\beta_\parallel\vec u$: la reflexión en la recta $\ell$ que pasa por $\vec c$ con dirección $\vec u$, seguida de la traslación de vector $\beta_\parallel\vec u$ a lo largo de $\ell$. Si $\beta_\parallel=0$ es una reflexión, que fija los puntos de $\ell$; si no, es una reflexión con deslizamiento, y no tiene puntos fijos (un punto fijo tendría que estar en $\ell$, y allí se desliza). Los tipos son distintos entre sí porque el determinante y los puntos fijos los separan.
 
 ∎
 
@@ -167,7 +167,7 @@ La idea: el polinomio característico tiene grado 3, y que $A$ conserve longitud
 - Si hay un par complejo, $\lambda\bar\lambda=\lvert\lambda\rvert^2=1$, y el producto de las tres raíces, $r\cdot1=1$, da $r=1$.
 - Si las tres son reales, cada una vale $\pm1$ y su producto es 1: son $1,1,1$ o $1,-1,-1$.
 
-En todos los casos 1 es valor propio: $\det(A-I)=0$ y existe $\vec u\ne\vec0$ real con $(A-I)\vec u=\vec0$. $\blacksquare$
+En todos los casos 1 es valor propio: $\det(A-I)=0$ y existe $\vec u\ne\vec0$ real con $(A-I)\vec u=\vec0$.
 
 ∎
 
@@ -181,7 +181,7 @@ $$
 
 donde la traza $\operatorname{tr}A$ es la suma de los elementos de la diagonal.
 
-**Demostración · [Teorema 9.13](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-eje-angulo).** Si $\vec w\perp\vec u$, entonces $A\vec w\cdot\vec u=A\vec w\cdot A\vec u=\vec w\cdot\vec u=0$: $A$ lleva el plano perpendicular a $\vec u$ en sí mismo. Se toma una base ortonormal $\vec u,\vec v,\vec w$ con la orientación usual. En ella $A$ tiene la forma $\begin{pmatrix}1&0\\0&B\end{pmatrix}$, con $B$ de $2\times2$ ortogonal y $\det B=\det A=1$; por el [Teorema 9.5](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-O2), $B=R_\theta$. La traza no cambia al cambiar de base ortonormal (si $Q$ tiene esas columnas, $\operatorname{tr}(Q^{\mathsf T}AQ)=\operatorname{tr}(AQQ^{\mathsf T})=\operatorname{tr}A$), así que $\operatorname{tr}A=1+\cos\theta+\cos\theta$. $\blacksquare$
+**Demostración · [Teorema 9.13](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-eje-angulo).** Si $\vec w\perp\vec u$, entonces $A\vec w\cdot\vec u=A\vec w\cdot A\vec u=\vec w\cdot\vec u=0$: $A$ lleva el plano perpendicular a $\vec u$ en sí mismo. Se toma una base ortonormal $\vec u,\vec v,\vec w$ con la orientación usual. En ella $A$ tiene la forma $\begin{pmatrix}1&0\\0&B\end{pmatrix}$, con $B$ de $2\times2$ ortogonal y $\det B=\det A=1$; por el [Teorema 9.5](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-O2), $B=R_\theta$. La traza no cambia al cambiar de base ortonormal (si $Q$ tiene esas columnas, $\operatorname{tr}(Q^{\mathsf T}AQ)=\operatorname{tr}(AQQ^{\mathsf T})=\operatorname{tr}A$), así que $\operatorname{tr}A=1+\cos\theta+\cos\theta$.
 
 ∎
 
@@ -373,7 +373,7 @@ Cuando la figura se repite en **dos** direcciones independientes, es un **mosaic
 
 **Proposición 9.17** (restricción cristalográfica). En un mosaico, el ángulo de un giro de simetría solo puede ser $60^\circ$, $90^\circ$, $120^\circ$ o $180^\circ$ (más la identidad). No hay mosaicos con giros de $72^\circ$.
 
-**Demostración · [Proposición 9.17](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-restriccion).** Las traslaciones del mosaico forman una red de puntos. La parte lineal de un giro de simetría lleva la red en sí misma (el centro del giro no tiene por qué estar en la red), así que su matriz en la base formada por dos vectores de la red es de **números enteros** y su traza es un entero. Pero la traza no depende de la base y vale $2\cos\theta$, igual que en el teorema de Euler. Entonces $2\cos\theta\in\{-2,-1,0,1,2\}$, y $\theta$ vale $180^\circ$, $120^\circ$, $90^\circ$, $60^\circ$ o $0^\circ$. $\blacksquare$
+**Demostración · [Proposición 9.17](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-restriccion).** Las traslaciones del mosaico forman una red de puntos. La parte lineal de un giro de simetría lleva la red en sí misma (el centro del giro no tiene por qué estar en la red), así que su matriz en la base formada por dos vectores de la red es de **números enteros** y su traza es un entero. Pero la traza no depende de la base y vale $2\cos\theta$, igual que en el teorema de Euler. Entonces $2\cos\theta\in\{-2,-1,0,1,2\}$, y $\theta$ vale $180^\circ$, $120^\circ$, $90^\circ$, $60^\circ$ o $0^\circ$.
 
 ∎
 

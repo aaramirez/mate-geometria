@@ -51,7 +51,7 @@ $$
 PF_1+PF_2=PQ_1+PQ_2=Q_1Q_2.
 $$
 
-La longitud $Q_1Q_2$ es la distancia entre dos circunferencias paralelas medida sobre una generatriz: la misma para todas, por la simetría del cono. $\blacksquare$
+La longitud $Q_1Q_2$ es la distancia entre dos circunferencias paralelas medida sobre una generatriz: la misma para todas, por la simetría del cono.
 
 ∎
 
@@ -73,7 +73,7 @@ $$
 \frac{PF}{\operatorname{dist}(P,d)}=\frac{\cos\beta}{\cos\alpha}.
 $$
 
-**Demostración · [Proposición 4.3](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-dandelin-directriz).** Sea $Q$ el punto de $C$ en la generatriz por $P$. Por tangentes, $PF=PQ$. La generatriz forma el ángulo $\alpha$ con el eje, que es perpendicular al plano de $C$, así que $P$ dista de ese plano $PQ\cos\alpha$. Por otra parte, el plano $\Pi$ y el de $C$ forman un ángulo de $90^\circ-\beta$, y $P$ está en $\Pi$ a distancia $\operatorname{dist}(P,d)$ de la recta de corte: su distancia al plano de $C$ es $\operatorname{dist}(P,d)\cos\beta$. Igualando, $PF\cos\alpha=\operatorname{dist}(P,d)\cos\beta$. $\blacksquare$
+**Demostración · [Proposición 4.3](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-dandelin-directriz).** Sea $Q$ el punto de $C$ en la generatriz por $P$. Por tangentes, $PF=PQ$. La generatriz forma el ángulo $\alpha$ con el eje, que es perpendicular al plano de $C$, así que $P$ dista de ese plano $PQ\cos\alpha$. Por otra parte, el plano $\Pi$ y el de $C$ forman un ángulo de $90^\circ-\beta$, y $P$ está en $\Pi$ a distancia $\operatorname{dist}(P,d)$ de la recta de corte: su distancia al plano de $C$ es $\operatorname{dist}(P,d)\cos\beta$. Igualando, $PF\cos\alpha=\operatorname{dist}(P,d)\cos\beta$.
 
 ∎
 
@@ -109,7 +109,7 @@ La idea: pasar una raíz al otro lado y elevar al cuadrado dos veces.
 
 (2) Es el mismo cálculo con el signo de $2a$ cambiado: queda $(c^2-a^2)x^2-a^2y^2=a^2(c^2-a^2)$, y ahora $c>a$.
 
-(3) $PF=\operatorname{dist}(P,d)$ da $(x-p)^2+y^2=(x+p)^2$, y de ahí $y^2=4px$. $\blacksquare$
+(3) $PF=\operatorname{dist}(P,d)$ da $(x-p)^2+y^2=(x+p)^2$, y de ahí $y^2=4px$.
 
 ∎
 
@@ -166,7 +166,7 @@ Dos caminos. El de coordenadas: una recta por $P_0$ corta a la curva en $P_0$ y 
 
 **Demostración · [Proposición 4.10](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-tangente-parabola).** *Con coordenadas*, para $y_0\neq0$ (en el vértice la tangente es $x=0$, y la fórmula también lo da). La recta $y-y_0=m(x-x_0)$ corta la curva donde, con $x=y^2/4p$, $y-y_0=\tfrac m{4p}(y-y_0)(y+y_0)$. O bien $y=y_0$, o bien $y=\tfrac{4p}m-y_0$. Los dos puntos coinciden si $\tfrac{4p}m=2y_0$, o sea $m=\tfrac{2p}{y_0}$. Entonces $y_0y-y_0^2=2px-2px_0$ y, como $y_0^2=4px_0$, queda $y_0y=2p(x+x_0)$. Esta recta es la mediatriz de $F$ y $D$: pasa por el punto medio $(0,y_0/2)$ (se cumple $y_0^2/2=2px_0$) y su normal $(-2p,y_0)$ tiene la dirección de $FD$.
 
-*Con Euclides.* Como $P_0F=P_0D$, el triángulo $FP_0D$ es isósceles y la bisectriz de $P_0$ es la mediatriz $m$ de $FD$. Si $Q\neq P_0$ está en $m$, entonces $QF=QD>\operatorname{dist}(Q,d)$, pues $QD$ es una oblicua a la directriz; luego $Q$ no es de la parábola. La recta $m$ toca la curva solo en $P_0$. $\blacksquare$
+*Con Euclides.* Como $P_0F=P_0D$, el triángulo $FP_0D$ es isósceles y la bisectriz de $P_0$ es la mediatriz $m$ de $FD$. Si $Q\neq P_0$ está en $m$, entonces $QF=QD>\operatorname{dist}(Q,d)$, pues $QD$ es una oblicua a la directriz; luego $Q$ no es de la parábola. La recta $m$ toca la curva solo en $P_0$.
 
 ∎
 
@@ -180,7 +180,7 @@ Dos caminos. El de coordenadas: una recta por $P_0$ corta a la curva en $P_0$ y 
 
 **Proposición 4.11** (asíntotas de la hipérbola). La distancia vertical entre la rama $y=\tfrac ba\sqrt{x^2-a^2}$ y la recta $y=\tfrac ba x$ tiende a $0$ cuando $x$ crece. Las rectas $y=\pm\tfrac bax$ son las **asíntotas** (*asymptotes*).
 
-**Demostración · [Proposición 4.11](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-asintotas).** $\tfrac bax-\tfrac ba\sqrt{x^2-a^2}=\tfrac ba\cdot\dfrac{a^2}{x+\sqrt{x^2-a^2}}$, multiplicando y dividiendo por el conjugado. El denominador crece sin límite, así que la diferencia tiende a $0$. $\blacksquare$
+**Demostración · [Proposición 4.11](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-asintotas).** $\tfrac bax-\tfrac ba\sqrt{x^2-a^2}=\tfrac ba\cdot\dfrac{a^2}{x+\sqrt{x^2-a^2}}$, multiplicando y dividiendo por el conjugado. El denominador crece sin límite, así que la diferencia tiende a $0$.
 
 ∎
 
@@ -206,7 +206,7 @@ La parábola ya está probada: la tangente biseca $\angle FPD$ y $PD$ es paralel
 
 **Demostración · [Teorema 4.12](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-reflexion).** *Elipse.* La recta $t:\ \tfrac{x_0x}{a^2}+\tfrac{y_0y}{b^2}=1$ pasa por $P_0=(x_0,y_0)$ y toca a la elipse solo allí: con los vectores $\vec u=(x/a,\,y/b)$ y $\vec u_0=(x_0/a,\,y_0/b)$, un punto $(x,y)$ de $t$ cumple $\vec u\cdot\vec u_0=1$, y si además está en la elipse, $\lVert\vec u\rVert=1$, lo que obliga $\vec u=\vec u_0$. Cualquier otro punto $Q$ de $t$ tiene $\lVert\vec u\rVert>1$ y queda fuera de la elipse: $QF_1+QF_2>2a$ (la suma es convexa y vale $2c<2a$ en el centro, así que sobre cada semirrecta desde el centro pasa por $2a$ en la elipse y sigue creciendo). Sea $F_1'$ el reflejo de $F_1$ en $t$. Para $Q\in t$, $QF_1=QF_1'$, y como $F_1'$ y $F_2$ quedan a lados opuestos de $t$, la suma $QF_1'+QF_2$ es mínima cuando $Q$ está en el segmento $F_1'F_2$. El mínimo de $QF_1+QF_2$ sobre $t$ se alcanza en $P_0$ (allí vale $2a$ y en los demás puntos, más). Luego $F_1'$, $P_0$ y $F_2$ están alineados: el ángulo de $P_0F_2$ con $t$ es opuesto por el vértice al de $P_0F_1'$, que por el reflejo es el de $P_0F_1$.
 
-*Hipérbola.* La tangente $\tfrac{x_0x}{a^2}-\tfrac{y_0y}{b^2}=1$ deja a $F_1$ y $F_2$ a lados opuestos; ahora $F_1'$ queda del mismo lado que $F_2$, y $|QF_1'-QF_2|\le F_1'F_2$, con igualdad cuando $Q$ está en la recta $F_1'F_2$, fuera del segmento. Como $P_0$ está en $t$ y en la recta $F_1'F_2$, fuera del segmento, $F_1'F_2=|P_0F_1-P_0F_2|=2a$; y $t$ corta esa recta solo en $P_0$, así que en los demás puntos de $t$ la desigualdad es estricta y la diferencia es menor que $2a$. Luego $P_0$ es el máximo y se concluye igual. $\blacksquare$
+*Hipérbola.* La tangente $\tfrac{x_0x}{a^2}-\tfrac{y_0y}{b^2}=1$ deja a $F_1$ y $F_2$ a lados opuestos; ahora $F_1'$ queda del mismo lado que $F_2$, y $|QF_1'-QF_2|\le F_1'F_2$, con igualdad cuando $Q$ está en la recta $F_1'F_2$, fuera del segmento. Como $P_0$ está en $t$ y en la recta $F_1'F_2$, fuera del segmento, $F_1'F_2=|P_0F_1-P_0F_2|=2a$; y $t$ corta esa recta solo en $P_0$, así que en los demás puntos de $t$ la desigualdad es estricta y la diferencia es menor que $2a$. Luego $P_0$ es el máximo y se concluye igual.
 
 ∎
 
@@ -234,7 +234,7 @@ $$
 
 Para la elipse y la hipérbola de ecuaciones canónicas, $\bigl(a\tfrac{1-s^2}{1+s^2},\ b\tfrac{2s}{1+s^2}\bigr)$ y $\bigl(a\tfrac{1+s^2}{1-s^2},\ b\tfrac{2s}{1-s^2}\bigr)$ las recorren.
 
-**Demostración · [Proposición 4.13](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-param-racional).** Con $y=s(x+1)$ en $x^2+y^2=1$: $(x+1)\bigl[(x-1)+s^2(x+1)\bigr]=0$. La raíz $x=-1$ es $A$; la otra, $x=\tfrac{1-s^2}{1+s^2}$, da $y=s(x+1)=\tfrac{2s}{1+s^2}$. Para la hipérbola, $\tfrac{(1+s^2)^2-4s^2}{(1-s^2)^2}=1$. $\blacksquare$
+**Demostración · [Proposición 4.13](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-param-racional).** Con $y=s(x+1)$ en $x^2+y^2=1$: $(x+1)\bigl[(x-1)+s^2(x+1)\bigr]=0$. La raíz $x=-1$ es $A$; la otra, $x=\tfrac{1-s^2}{1+s^2}$, da $y=s(x+1)=\tfrac{2s}{1+s^2}$. Para la hipérbola, $\tfrac{(1+s^2)^2-4s^2}{(1-s^2)^2}=1$.
 
 ∎
 
@@ -250,7 +250,7 @@ $$
 r=\frac{e\,d}{1+e\cos\theta}.\tag{4.3}
 $$
 
-**Demostración · [Teorema 4.14](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-polar).** $PF=e\operatorname{dist}(P,d)$ se escribe $r=e\,(d-r\cos\theta)$, de donde $r(1+e\cos\theta)=ed$. $\blacksquare$
+**Demostración · [Teorema 4.14](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-polar).** $PF=e\operatorname{dist}(P,d)$ se escribe $r=e\,(d-r\cos\theta)$, de donde $r(1+e\cos\theta)=ed$.
 
 ∎
 

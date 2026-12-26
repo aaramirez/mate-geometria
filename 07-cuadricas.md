@@ -41,7 +41,7 @@ La idea: cualquier otro punto del plano forma con el centro un triángulo rectá
 
 **Demostración · [Proposición 7.3](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-tangente).** *Con la geometría de Euclides.* Sea $X\neq P_0$ un punto del plano. El triángulo $\triangle CP_0X$ tiene ángulo recto en $P_0$, así que por Pitágoras $CX^2=CP_0^2+P_0X^2=r^2+P_0X^2>r^2$. Entonces $X$ queda fuera de la esfera y el único punto en común es $P_0$.
 
-*Con vectores.* El plano que pasa por $P_0$ con vector normal $\vec n=P_0-C$ tiene la ecuación $\vec n\cdot(X-P_0)=0$. Como $X-C=(X-P_0)+(P_0-C)$, para $X$ en el plano se tiene $(P_0-C)\cdot(X-C)=\vec n\cdot(X-P_0)+\lVert\vec n\rVert^2=r^2$. Con $C=(x_0,y_0,z_0)$ y $P_0=(p,q,s)$ es $(p-x_0)(x-x_0)+(q-y_0)(y-y_0)+(s-z_0)(z-z_0)=r^2$: la ecuación de la esfera con un factor de cada cuadrado sustituido por las coordenadas de $P_0$. $\blacksquare$
+*Con vectores.* El plano que pasa por $P_0$ con vector normal $\vec n=P_0-C$ tiene la ecuación $\vec n\cdot(X-P_0)=0$. Como $X-C=(X-P_0)+(P_0-C)$, para $X$ en el plano se tiene $(P_0-C)\cdot(X-C)=\vec n\cdot(X-P_0)+\lVert\vec n\rVert^2=r^2$. Con $C=(x_0,y_0,z_0)$ y $P_0=(p,q,s)$ es $(p-x_0)(x-x_0)+(q-y_0)(y-y_0)+(s-z_0)(z-z_0)=r^2$: la ecuación de la esfera con un factor de cada cuadrado sustituido por las coordenadas de $P_0$.
 
 ∎
 
@@ -51,7 +51,7 @@ Si el plano no es tangente, o corta o no toca. Todo depende de la distancia $d$ 
 
 **Proposición 7.4** (planos secantes). Un plano a distancia $d$ del centro de una esfera de radio $r$ la corta en una circunferencia de radio $\rho=\sqrt{r^2-d^2}$ y de centro el pie de la perpendicular desde $C$, si $d<r$; la toca en un punto si $d=r$; y no la toca si $d>r$.
 
-**Demostración · [Proposición 7.4](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-secante).** Sea $F$ el pie de la perpendicular desde $C$ al plano, de modo que $CF=d$. Para $X$ en el plano, el triángulo $\triangle CFX$ es rectángulo en $F$ y $CX^2=d^2+FX^2$. El punto $X$ está en la esfera si y solo si $CX^2=r^2$, o sea si $FX^2=r^2-d^2$. Eso es una circunferencia de centro $F$ y radio $\sqrt{r^2-d^2}$ en el plano si $r^2>d^2$, el punto $F$ si $r^2=d^2$, y nada si $r^2<d^2$. $\blacksquare$
+**Demostración · [Proposición 7.4](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-secante).** Sea $F$ el pie de la perpendicular desde $C$ al plano, de modo que $CF=d$. Para $X$ en el plano, el triángulo $\triangle CFX$ es rectángulo en $F$ y $CX^2=d^2+FX^2$. El punto $X$ está en la esfera si y solo si $CX^2=r^2$, o sea si $FX^2=r^2-d^2$. Eso es una circunferencia de centro $F$ y radio $\sqrt{r^2-d^2}$ en el plano si $r^2>d^2$, el punto $F$ si $r^2=d^2$, y nada si $r^2<d^2$.
 
 ∎
 
@@ -84,7 +84,7 @@ Cuando la superficie es la gráfica de $z=f(x,y)$, la traza con $z=k$, vista des
 
 **Proposición 7.8** (las trazas son cónicas). Al cortar una cuádrica canónica con un plano paralelo a un plano coordenado sale una cónica, posiblemente degenerada (un punto, dos rectas o el conjunto vacío).
 
-**Demostración · [Proposición 7.8](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-trazas).** Se sustituye $z=k$ (o $x=k$, o $y=k$) en la ecuación canónica. Queda una ecuación de segundo grado en las otras dos variables, sin término cruzado, que es una cónica en su forma reducida ([Teorema 4.6](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-canonicas)): una elipse, una hipérbola o una parábola, o un caso degenerado cuando el lado derecho se anula o tiene el signo contrario. Por ejemplo, en el hiperboloide de una hoja, $z=k$ da $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1+\frac{k^2}{c^2}$, una elipse de semiejes $a\sqrt{1+k^2/c^2}$ y $b\sqrt{1+k^2/c^2}$; y $y=0$ da $\frac{x^2}{a^2}-\frac{z^2}{c^2}=1$, una hipérbola. $\blacksquare$
+**Demostración · [Proposición 7.8](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-trazas).** Se sustituye $z=k$ (o $x=k$, o $y=k$) en la ecuación canónica. Queda una ecuación de segundo grado en las otras dos variables, sin término cruzado, que es una cónica en su forma reducida ([Teorema 4.6](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-canonicas)): una elipse, una hipérbola o una parábola, o un caso degenerado cuando el lado derecho se anula o tiene el signo contrario. Por ejemplo, en el hiperboloide de una hoja, $z=k$ da $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1+\frac{k^2}{c^2}$, una elipse de semiejes $a\sqrt{1+k^2/c^2}$ y $b\sqrt{1+k^2/c^2}$; y $y=0$ da $\frac{x^2}{a^2}-\frac{z^2}{c^2}=1$, una hipérbola.
 
 ∎
 
@@ -120,7 +120,7 @@ Hay tres maneras de generar una superficie moviendo una recta o una curva, y tre
 
 **Proposición 7.10** (ecuación de un cilindro). Una ecuación en que falta una de las variables, por ejemplo $F(x,y)=0$, es un cilindro de generatrices paralelas al eje de la variable que falta, el eje $z$, con directriz la curva $F(x,y)=0$ del plano $xy$.
 
-**Demostración · [Proposición 7.10](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-cil-ec).** Un punto $(x,y,z)$ cumple $F(x,y)=0$ si y solo si $(x,y)$ está en la curva, sea cual sea $z$. Por eso cada punto $(x_0,y_0,z_0)$ de la superficie arrastra consigo toda la recta vertical $(x_0,y_0,z)$. $\blacksquare$
+**Demostración · [Proposición 7.10](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-cil-ec).** Un punto $(x,y,z)$ cumple $F(x,y)=0$ si y solo si $(x,y)$ está en la curva, sea cual sea $z$. Por eso cada punto $(x_0,y_0,z_0)$ de la superficie arrastra consigo toda la recta vertical $(x_0,y_0,z)$.
 
 ∎
 
@@ -132,7 +132,7 @@ Los conos de este capítulo son los de vértice en el origen. Hay una prueba rá
 
 **Proposición 7.12** (las ecuaciones homogéneas son conos). Si todos los términos de $F(x,y,z)=0$ tienen el mismo grado $m$ (se dice que $F$ es **homogénea**, *homogeneous*), la superficie es una superficie cónica de vértice el origen.
 
-**Demostración · [Proposición 7.12](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-homogenea).** Si $P=(x,y,z)$ cumple $F(P)=0$, entonces para cualquier número $t$ se tiene $F(tx,ty,tz)=t^mF(x,y,z)=0$. Así, toda la recta $\{tP\}$ por el origen y por $P$ está en la superficie. $\blacksquare$
+**Demostración · [Proposición 7.12](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-homogenea).** Si $P=(x,y,z)$ cumple $F(P)=0$, entonces para cualquier número $t$ se tiene $F(tx,ty,tz)=t^mF(x,y,z)=0$. Así, toda la recta $\{tP\}$ por el origen y por $P$ está en la superficie.
 
 ∎
 
@@ -142,7 +142,7 @@ Por eso $\frac{x^2}{a^2}+\frac{y^2}{b^2}-\frac{z^2}{c^2}=0$ es un cono (todos su
 
 **Proposición 7.14** (ecuación de una superficie de revolución). Si el perfil es la curva $x=g(z)\ge0$ del plano $xz$ y gira alrededor del eje $z$, la superficie tiene la ecuación $x^2+y^2=g(z)^2$. En general, basta cambiar $x$ por $\sqrt{x^2+y^2}$ en la ecuación del perfil.
 
-**Demostración · [Proposición 7.14](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-rev).** Un punto $(x,y,z)$ está a la altura $z$ y a distancia $\rho=\sqrt{x^2+y^2}$ del eje. Al girarlo alrededor del eje hasta el plano $xz$ llega a $(\rho,0,z)$, y ese punto debe estar en el perfil: $\rho=g(z)$. Elevar al cuadrado da la ecuación. $\blacksquare$
+**Demostración · [Proposición 7.14](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-rev).** Un punto $(x,y,z)$ está a la altura $z$ y a distancia $\rho=\sqrt{x^2+y^2}$ del eje. Al girarlo alrededor del eje hasta el plano $xz$ llega a $(\rho,0,z)$, y ese punto debe estar en el perfil: $\rho=g(z)$. Elevar al cuadrado da la ecuación.
 
 ∎
 
@@ -192,7 +192,7 @@ $$
 \frac xa-\frac zc=\lambda\Bigl(1-\frac yb\Bigr),\qquad \lambda\Bigl(\frac xa+\frac zc\Bigr)=1+\frac yb.
 $$
 
-(Sus normales no son proporcionales, así que los planos se cortan en una recta.) Si un punto cumple las dos igualdades, al multiplicarlas se obtiene $\lambda\bigl(\frac xa-\frac zc\bigr)\bigl(\frac xa+\frac zc\bigr)=\lambda\bigl(1-\frac yb\bigr)\bigl(1+\frac yb\bigr)$, y al dividir entre $\lambda$ sale [(7.3)](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#eq:c07-factor): toda la recta $r_\lambda$ está en la superficie. Recíprocamente, un punto de la superficie con $y\neq b$ está en $r_\lambda$ para $\lambda=\bigl(\frac xa-\frac zc\bigr)\big/\bigl(1-\frac yb\bigr)$, porque entonces la segunda igualdad es [(7.3)](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#eq:c07-factor) dividida entre ese factor; la recta $\lambda=0$ ($y=-b$, $\frac xa=\frac zc$) cubre los de $y=-b$, y los de $y=b$ cumplen $\bigl(\frac xa-\frac zc\bigr)\bigl(\frac xa+\frac zc\bigr)=0$: si $\frac xa=-\frac zc$ están en la recta límite $r_\infty$ ($y=b$, $\frac xa+\frac zc=0$), y si $\frac xa=\frac zc=s\neq0$ están en $r_{1/s}$. La otra familia $s_\mu$ sale cambiando el signo de $\frac zc$: $\frac xa+\frac zc=\mu\bigl(1-\frac yb\bigr)$ y $\mu\bigl(\frac xa-\frac zc\bigr)=1+\frac yb$. $\blacksquare$
+(Sus normales no son proporcionales, así que los planos se cortan en una recta.) Si un punto cumple las dos igualdades, al multiplicarlas se obtiene $\lambda\bigl(\frac xa-\frac zc\bigr)\bigl(\frac xa+\frac zc\bigr)=\lambda\bigl(1-\frac yb\bigr)\bigl(1+\frac yb\bigr)$, y al dividir entre $\lambda$ sale [(7.3)](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#eq:c07-factor): toda la recta $r_\lambda$ está en la superficie. Recíprocamente, un punto de la superficie con $y\neq b$ está en $r_\lambda$ para $\lambda=\bigl(\frac xa-\frac zc\bigr)\big/\bigl(1-\frac yb\bigr)$, porque entonces la segunda igualdad es [(7.3)](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#eq:c07-factor) dividida entre ese factor; la recta $\lambda=0$ ($y=-b$, $\frac xa=\frac zc$) cubre los de $y=-b$, y los de $y=b$ cumplen $\bigl(\frac xa-\frac zc\bigr)\bigl(\frac xa+\frac zc\bigr)=0$: si $\frac xa=-\frac zc$ están en la recta límite $r_\infty$ ($y=b$, $\frac xa+\frac zc=0$), y si $\frac xa=\frac zc=s\neq0$ están en $r_{1/s}$. La otra familia $s_\mu$ sale cambiando el signo de $\frac zc$: $\frac xa+\frac zc=\mu\bigl(1-\frac yb\bigr)$ y $\mu\bigl(\frac xa-\frac zc\bigr)=1+\frac yb$.
 
 ∎
 
@@ -218,7 +218,7 @@ $$
 tc=2t(x_0a-y_0b)+t^2(a^2-b^2)\quad\text{para todo }t.\tag{7.4}
 $$
 
-Los coeficientes de $t^2$ y de $t$ deben coincidir: $a^2=b^2$ y $c=2(x_0a-y_0b)$. Con $a=0$ saldría $b=0$ y $c=0$, que no es una dirección; así que $a\ne0$ y se puede tomar $a=1$, con $b=1$ (y $c=2\lambda$) o $b=-1$ (y $c=2\mu$). Solo hay esas dos. $\blacksquare$
+Los coeficientes de $t^2$ y de $t$ deben coincidir: $a^2=b^2$ y $c=2(x_0a-y_0b)$. Con $a=0$ saldría $b=0$ y $c=0$, que no es una dirección; así que $a\ne0$ y se puede tomar $a=1$, con $b=1$ (y $c=2\lambda$) o $b=-1$ (y $c=2\mu$). Solo hay esas dos.
 
 ∎
 
@@ -365,7 +365,7 @@ La ventaja se ve en las superficies que pasan por un punto cuando se fijan las c
 
 **Proposición 7.22** (las superficies coordenadas esféricas). En esféricas, $r=r_0$ es una esfera con centro en el origen; $\theta=\theta_0$ es un semiplano que parte del eje $z$; y $\varphi=\varphi_0$ es una superficie cónica de eje $z$ (el plano $z=0$ si $\varphi_0=\pi/2$).
 
-**Demostración · [Proposición 7.22](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-coord-sup).** La primera es $x^2+y^2+z^2=r_0^2$ por [(7.6)](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#eq:c07-esfericas). La segunda: $\theta=\theta_0$ deja a $(x,y)$ en la semirrecta de ángulo $\theta_0$, con $z$ libre. La tercera: de $z=r\cos\varphi_0$ y $\sqrt{x^2+y^2}=r\operatorname{sen}\varphi_0$ sale $z\operatorname{sen}\varphi_0=\sqrt{x^2+y^2}\cos\varphi_0$, o $z^2=\cot^2\!\varphi_0\,(x^2+y^2)$ con el signo de $\cos\varphi_0$ en $z$: es homogénea de grado 2, un cono ([Proposición 7.12](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-homogenea)). $\blacksquare$
+**Demostración · [Proposición 7.22](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-coord-sup).** La primera es $x^2+y^2+z^2=r_0^2$ por [(7.6)](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#eq:c07-esfericas). La segunda: $\theta=\theta_0$ deja a $(x,y)$ en la semirrecta de ángulo $\theta_0$, con $z$ libre. La tercera: de $z=r\cos\varphi_0$ y $\sqrt{x^2+y^2}=r\operatorname{sen}\varphi_0$ sale $z\operatorname{sen}\varphi_0=\sqrt{x^2+y^2}\cos\varphi_0$, o $z^2=\cot^2\!\varphi_0\,(x^2+y^2)$ con el signo de $\cos\varphi_0$ en $z$: es homogénea de grado 2, un cono ([Proposición 7.12](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-homogenea)).
 
 ∎
 

@@ -336,7 +336,7 @@ Dos rectas que se cortan forman cuatro ángulos; los que se miran frente a frent
 
 La idea es que cada uno completa, con el mismo vecino, una media vuelta.
 
-**Demostración · [Proposición 1.3](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-opuestos).** Sean $\alpha$ y $\beta$ opuestos, y $\gamma$ un ángulo que tienen al lado. $\alpha$ y $\gamma$ forman un ángulo llano: $\alpha+\gamma=180^\circ$. Igual $\beta+\gamma=180^\circ$. Restando, $\alpha=\beta$. $\blacksquare$
+**Demostración · [Proposición 1.3](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-opuestos).** Sean $\alpha$ y $\beta$ opuestos, y $\gamma$ un ángulo que tienen al lado. $\alpha$ y $\gamma$ forman un ángulo llano: $\alpha+\gamma=180^\circ$. Igual $\beta+\gamma=180^\circ$. Restando, $\alpha=\beta$.
 
 ∎
 
@@ -372,7 +372,7 @@ Un **triángulo** (*triangle*) $\triangle ABC$ son tres puntos no alineados con 
 
 La idea es duplicar una mediana para construir un triángulo igual que lleve uno de esos ángulos junto al exterior (aquí se usa LAL).
 
-**Demostración · [Lema 1.6](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-exterior).** Sea $\triangle ABC$, con $D$ en la prolongación de $BC$ más allá de $C$. Sea $M$ el punto medio de $AC$ y $E$ el punto de la semirrecta $\overrightarrow{BM}$ con $ME=BM$. Los triángulos $AMB$ y $CME$ tienen $AM=CM$, $BM=EM$ y los ángulos en $M$ iguales por opuestos por el vértice; por LAL, $\angle BAM=\angle ECM$. Pero $E$ queda dentro de $\angle ACD$: del mismo lado de $AC$ que $D$ (ambos opuestos a $B$) y del mismo lado de $BC$ que $A$ (la semirrecta $BM$ solo toca $BC$ en $B$). Así $\angle ACD>\angle ECM=\angle BAC$. Para $\angle ABC$ se repite con el punto medio de $BC$: el exterior en $C$ formado con la prolongación de $AC$ resulta mayor que $\angle ABC$, y es igual a $\angle ACD$ por opuesto por el vértice. $\blacksquare$
+**Demostración · [Lema 1.6](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-exterior).** Sea $\triangle ABC$, con $D$ en la prolongación de $BC$ más allá de $C$. Sea $M$ el punto medio de $AC$ y $E$ el punto de la semirrecta $\overrightarrow{BM}$ con $ME=BM$. Los triángulos $AMB$ y $CME$ tienen $AM=CM$, $BM=EM$ y los ángulos en $M$ iguales por opuestos por el vértice; por LAL, $\angle BAM=\angle ECM$. Pero $E$ queda dentro de $\angle ACD$: del mismo lado de $AC$ que $D$ (ambos opuestos a $B$) y del mismo lado de $BC$ que $A$ (la semirrecta $BM$ solo toca $BC$ en $B$). Así $\angle ACD>\angle ECM=\angle BAC$. Para $\angle ABC$ se repite con el punto medio de $BC$: el exterior en $C$ formado con la prolongación de $AC$ resulta mayor que $\angle ABC$, y es igual a $\angle ACD$ por opuesto por el vértice.
 
 ∎
 
@@ -382,7 +382,7 @@ La idea: si los alternos son iguales y las rectas se cortaran, el lema se contra
 
 **Demostración · [Teorema 1.7](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-alternos).** ($\Leftarrow$) Sean iguales los alternos internos que $t$ forma con $r$ y $s$ en $A$ y en $B$, y supongamos que $r$ y $s$ se cortan en $P$. En el triángulo $ABP$, el alterno de uno de los vértices es un ángulo exterior, igual al ángulo interior del otro vértice, que no está a su lado. Eso contradice [Lema 1.6](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-exterior). Luego $r\parallel s$.
 
-($\Rightarrow$) Sea $r\parallel s$. Por el axioma del transportador, se traza por $A$ una recta $r'$ que forma con $t$ el alterno interno igual al que $s$ forma en $B$. Por lo ya demostrado, $r'\parallel s$. Pero por $A$ pasa una sola paralela a $s$ ([Observación 1.5](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-paralelas)): $r'=r$, y los alternos de $r$ y $s$ son iguales. $\blacksquare$
+($\Rightarrow$) Sea $r\parallel s$. Por el axioma del transportador, se traza por $A$ una recta $r'$ que forma con $t$ el alterno interno igual al que $s$ forma en $B$. Por lo ya demostrado, $r'\parallel s$. Pero por $A$ pasa una sola paralela a $s$ ([Observación 1.5](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-paralelas)): $r'=r$, y los alternos de $r$ y $s$ son iguales.
 
 ∎
 
@@ -392,7 +392,7 @@ Por la regla de los opuestos por el vértice salen los demás pares: con paralel
 
 La idea de Euclides es trazar por un vértice la paralela al lado opuesto, y así juntar los tres ángulos del triángulo en un ángulo llano.
 
-**Demostración · [Teorema 1.8](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-suma).** Sea $\triangle ABC$ con ángulos $\alpha$, $\beta$ y $\gamma$. Por $C$ se traza $\ell\parallel AB$, que existe y es única. Los ángulos que $\ell$ forma con $CA$ y con $CB$, a cada lado, son alternos internos de los de $A$ y de $B$, así que valen $\alpha$ y $\beta$. En $C$ quedan juntos $\alpha$, $\gamma$ y $\beta$, y forman un ángulo llano: $\alpha+\gamma+\beta=180^\circ$. El exterior en $C$ es suplementario de $\gamma$, así que vale $180^\circ-\gamma=\alpha+\beta$. $\blacksquare$
+**Demostración · [Teorema 1.8](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-suma).** Sea $\triangle ABC$ con ángulos $\alpha$, $\beta$ y $\gamma$. Por $C$ se traza $\ell\parallel AB$, que existe y es única. Los ángulos que $\ell$ forma con $CA$ y con $CB$, a cada lado, son alternos internos de los de $A$ y de $B$, así que valen $\alpha$ y $\beta$. En $C$ quedan juntos $\alpha$, $\gamma$ y $\beta$, y forman un ángulo llano: $\alpha+\gamma+\beta=180^\circ$. El exterior en $C$ es suplementario de $\gamma$, así que vale $180^\circ-\gamma=\alpha+\beta$.
 
 ∎
 
@@ -426,7 +426,7 @@ Los demás se demuestran. El primer escalón es el triángulo **isósceles** (*i
 
 La idea de Papo (siglo IV) es comparar el triángulo con el mismo triángulo leído al revés.
 
-**Demostración · [Teorema 1.11](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-isosceles).** Los triángulos $\triangle ABC$ y $\triangle ACB$ (el mismo, con $B$ y $C$ intercambiados) tienen $AB=AC$, $AC=AB$ y el mismo ángulo $A$ entre esos lados. Por LAL son congruentes, y $\angle B=\angle C$. El recíproco sale del criterio ALA de abajo con el mismo par: $\angle B=\angle C$, $BC=CB$ y $\angle C=\angle B$ dan $AB=AC$. $\blacksquare$
+**Demostración · [Teorema 1.11](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-isosceles).** Los triángulos $\triangle ABC$ y $\triangle ACB$ (el mismo, con $B$ y $C$ intercambiados) tienen $AB=AC$, $AC=AB$ y el mismo ángulo $A$ entre esos lados. Por LAL son congruentes, y $\angle B=\angle C$. El recíproco sale del criterio ALA de abajo con el mismo par: $\angle B=\angle C$, $BC=CB$ y $\angle C=\angle B$ dan $AB=AC$.
 
 ∎
 
@@ -434,7 +434,7 @@ La idea de Papo (siglo IV) es comparar el triángulo con el mismo triángulo le�
 
 La idea es por reducción al absurdo (*proof by contradiction*, [Lógica y conjuntos](https://aaramirez.github.io/mate-logica-y-conjuntos/03-metodos-de-demostracion.html)).
 
-**Demostración · [Teorema 1.12](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-ala).** Sean $AB=A'B'$, $\angle A=\angle A'$ y $\angle B=\angle B'$. Si fuera $AC\neq A'C'$, digamos $AC>A'C'$, se marca $D$ en $AC$ con $AD=A'C'$. Los triángulos $ABD$ y $A'B'C'$ cumplen LAL, así que $\angle ABD=\angle B'=\angle ABC$. Pero $\angle ABD$ es solo una parte de $\angle ABC$: contradicción. Entonces $AC=A'C'$ y los triángulos son congruentes por LAL. $\blacksquare$
+**Demostración · [Teorema 1.12](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-ala).** Sean $AB=A'B'$, $\angle A=\angle A'$ y $\angle B=\angle B'$. Si fuera $AC\neq A'C'$, digamos $AC>A'C'$, se marca $D$ en $AC$ con $AD=A'C'$. Los triángulos $ABD$ y $A'B'C'$ cumplen LAL, así que $\angle ABD=\angle B'=\angle ABC$. Pero $\angle ABD$ es solo una parte de $\angle ABC$: contradicción. Entonces $AC=A'C'$ y los triángulos son congruentes por LAL.
 
 ∎
 
@@ -442,7 +442,7 @@ La idea es por reducción al absurdo (*proof by contradiction*, [Lógica y conju
 
 La idea es pegar los dos triángulos por un lado común y mirar los dos isósceles que se forman.
 
-**Demostración · [Teorema 1.13](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-lll).** Se lleva $\triangle A'B'C'$ hasta que $A'B'$ coincida con $AB$ y $C'$ quede del otro lado de $AB$ que $C$. Se une $C$ con $C'$. Como $AC=AC'$ y $BC=BC'$, los triángulos $ACC'$ y $BCC'$ son isósceles, y por [Teorema 1.11](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-isosceles) $\angle ACC'=\angle AC'C$ y $\angle BCC'=\angle BC'C$. Sumando (o restando, si $CC'$ no cruza $AB$), $\angle ACB=\angle AC'B$. Con $CA=C'A$ y $CB=C'B$, LAL da $\triangle ABC\cong\triangle ABC'$. $\blacksquare$
+**Demostración · [Teorema 1.13](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-lll).** Se lleva $\triangle A'B'C'$ hasta que $A'B'$ coincida con $AB$ y $C'$ quede del otro lado de $AB$ que $C$. Se une $C$ con $C'$. Como $AC=AC'$ y $BC=BC'$, los triángulos $ACC'$ y $BCC'$ son isósceles, y por [Teorema 1.11](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-isosceles) $\angle ACC'=\angle AC'C$ y $\angle BCC'=\angle BC'C$. Sumando (o restando, si $CC'$ no cruza $AB$), $\angle ACB=\angle AC'B$. Con $CA=C'A$ y $CB=C'B$, LAL da $\triangle ABC\cong\triangle ABC'$.
 
 ∎
 
@@ -464,7 +464,7 @@ Un **paralelogramo** (*parallelogram*) es un cuadrilátero con los lados opuesto
 
 **Lema 1.14** (lados del paralelogramo). En un paralelogramo $ABCD$, los lados opuestos son iguales: $AB=CD$ y $BC=DA$.
 
-**Demostración · [Lema 1.14](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-paralelogramo).** Con la diagonal $AC$ como transversal, $\angle BAC=\angle DCA$ y $\angle BCA=\angle DAC$ (alternos internos), y $AC$ es común. Por ALA, $\triangle ABC\cong\triangle CDA$, y $AB=CD$, $BC=DA$. $\blacksquare$
+**Demostración · [Lema 1.14](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-paralelogramo).** Con la diagonal $AC$ como transversal, $\angle BAC=\angle DCA$ y $\angle BCA=\angle DAC$ (alternos internos), y $AC$ es común. Por ALA, $\triangle ABC\cong\triangle CDA$, y $AB=CD$, $BC=DA$.
 
 ∎
 
@@ -476,13 +476,13 @@ Las dos primeras se describen mejor como **lugares geométricos** (*loci*): conj
 
 **Teorema 1.16** (mediatriz como lugar geométrico). La mediatriz de $\overline{AB}$ es el conjunto de los puntos equidistantes de $A$ y de $B$.
 
-**Demostración · [Teorema 1.16](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-mediatriz).** Sea $M$ el punto medio de $AB$ y $P\neq M$ en la mediatriz. Los triángulos $PMA$ y $PMB$ tienen $MA=MB$, $PM$ común y los ángulos en $M$ rectos: por LAL son congruentes y $PA=PB$. Recíprocamente, si $PA=PB$ y $P$ no está en $AB$, esos triángulos tienen sus tres lados iguales y son congruentes por LLL; los ángulos en $M$ son iguales y suman $180^\circ$, así que son rectos y $P$ está en la mediatriz. $\blacksquare$
+**Demostración · [Teorema 1.16](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-mediatriz).** Sea $M$ el punto medio de $AB$ y $P\neq M$ en la mediatriz. Los triángulos $PMA$ y $PMB$ tienen $MA=MB$, $PM$ común y los ángulos en $M$ rectos: por LAL son congruentes y $PA=PB$. Recíprocamente, si $PA=PB$ y $P$ no está en $AB$, esos triángulos tienen sus tres lados iguales y son congruentes por LLL; los ángulos en $M$ son iguales y suman $180^\circ$, así que son rectos y $P$ está en la mediatriz.
 
 ∎
 
 **Teorema 1.17** (bisectriz como lugar geométrico). Un punto del interior de un ángulo está en su bisectriz si y solo si está a igual distancia de sus dos lados.
 
-**Demostración · [Teorema 1.17](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-bisectriz).** La distancia de un punto a una recta es la del segmento perpendicular. Sea $P$ en la bisectriz del ángulo de vértice $O$, y $X$, $Y$ los pies de las perpendiculares a los lados. Los triángulos rectángulos $OXP$ y $OYP$ tienen la hipotenusa $OP$ común y los ángulos en $O$ iguales, así que son congruentes por LAA y $PX=PY$. Recíprocamente, si $P$ está en el interior y $PX=PY$, tienen la hipotenusa y un cateto iguales, son congruentes y los ángulos en $O$ son iguales: $OP$ es la bisectriz. $\blacksquare$
+**Demostración · [Teorema 1.17](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-bisectriz).** La distancia de un punto a una recta es la del segmento perpendicular. Sea $P$ en la bisectriz del ángulo de vértice $O$, y $X$, $Y$ los pies de las perpendiculares a los lados. Los triángulos rectángulos $OXP$ y $OYP$ tienen la hipotenusa $OP$ común y los ángulos en $O$ iguales, así que son congruentes por LAA y $PX=PY$. Recíprocamente, si $P$ está en el interior y $PX=PY$, tienen la hipotenusa y un cateto iguales, son congruentes y los ángulos en $O$ son iguales: $OP$ es la bisectriz.
 
 ∎
 
@@ -494,13 +494,13 @@ Con esos dos lugares, las concurrencias salen casi solas. Tres rectas son **conc
 
 La idea: dos mediatrices ya se cortan, y ese punto, equidistante de los tres vértices, tiene que estar también en la tercera.
 
-**Demostración · [Teorema 1.18](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-circuncentro).** Las mediatrices de $AB$ y de $BC$ no son paralelas (si lo fueran, $AB$ y $BC$, perpendiculares a ellas, serían paralelas y los tres puntos estarían alineados), así que se cortan en un punto $O$. Por [Teorema 1.16](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-mediatriz), $OA=OB$ y $OB=OC$. Entonces $OA=OC$, y $O$ está en la mediatriz de $AC$. $\blacksquare$
+**Demostración · [Teorema 1.18](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-circuncentro).** Las mediatrices de $AB$ y de $BC$ no son paralelas (si lo fueran, $AB$ y $BC$, perpendiculares a ellas, serían paralelas y los tres puntos estarían alineados), así que se cortan en un punto $O$. Por [Teorema 1.16](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-mediatriz), $OA=OB$ y $OB=OC$. Entonces $OA=OC$, y $O$ está en la mediatriz de $AC$.
 
 ∎
 
 **Teorema 1.19** (incentro). Las tres bisectrices de un triángulo son concurrentes. El punto $I$ donde se cortan, el **incentro** (*incenter*), es el centro de la circunferencia tangente a los tres lados, la **inscrita** (*incircle*), de radio $r$.
 
-**Demostración · [Teorema 1.19](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-incentro).** Las bisectrices de $A$ y de $B$ se cortan en un punto $I$ dentro del triángulo. Por [Teorema 1.17](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-bisectriz), $I$ equidista de $AB$ y $AC$, y de $AB$ y $BC$. Entonces equidista de $AC$ y $BC$, y por el mismo teorema está en la bisectriz de $C$. Las tres distancias valen $r$, y la circunferencia de centro $I$ y radio $r$ toca cada lado en el pie de la perpendicular. $\blacksquare$
+**Demostración · [Teorema 1.19](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-incentro).** Las bisectrices de $A$ y de $B$ se cortan en un punto $I$ dentro del triángulo. Por [Teorema 1.17](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-bisectriz), $I$ equidista de $AB$ y $AC$, y de $AB$ y $BC$. Entonces equidista de $AC$ y $BC$, y por el mismo teorema está en la bisectriz de $C$. Las tres distancias valen $r$, y la circunferencia de centro $I$ y radio $r$ toca cada lado en el pie de la perpendicular.
 
 ∎
 
@@ -508,7 +508,7 @@ La idea: dos mediatrices ya se cortan, y ese punto, equidistante de los tres vé
 
 La idea es un truco: las alturas de un triángulo son las mediatrices de otro más grande.
 
-**Demostración · [Teorema 1.20](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-ortocentro).** Por cada vértice de $\triangle ABC$ se traza la paralela al lado opuesto. Sea $A'$ el corte de las paralelas por $B$ y por $C$, $B'$ el de las paralelas por $A$ y por $C$, y $C'$ el de las paralelas por $A$ y por $B$. Los cuadriláteros $ABCB'$ y $ACBC'$ son paralelogramos, y por [Lema 1.14](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-paralelogramo) $AB'=BC=AC'$. Así, $A$ es el punto medio de $B'C'$, y lo mismo pasa con $B$ y con $C$ en los otros lados del triángulo $A'B'C'$. La altura de $A$ es perpendicular a $BC$, y como $B'C'\parallel BC$, es perpendicular a $B'C'$ por su punto medio: es su mediatriz. Las tres alturas son las mediatrices de $\triangle A'B'C'$, y se cortan en un punto por [Teorema 1.18](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-circuncentro). $\blacksquare$
+**Demostración · [Teorema 1.20](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-ortocentro).** Por cada vértice de $\triangle ABC$ se traza la paralela al lado opuesto. Sea $A'$ el corte de las paralelas por $B$ y por $C$, $B'$ el de las paralelas por $A$ y por $C$, y $C'$ el de las paralelas por $A$ y por $B$. Los cuadriláteros $ABCB'$ y $ACBC'$ son paralelogramos, y por [Lema 1.14](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-paralelogramo) $AB'=BC=AC'$. Así, $A$ es el punto medio de $B'C'$, y lo mismo pasa con $B$ y con $C$ en los otros lados del triángulo $A'B'C'$. La altura de $A$ es perpendicular a $BC$, y como $B'C'\parallel BC$, es perpendicular a $B'C'$ por su punto medio: es su mediatriz. Las tres alturas son las mediatrices de $\triangle A'B'C'$, y se cortan en un punto por [Teorema 1.18](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-circuncentro).
 
 ∎
 
@@ -544,7 +544,7 @@ Un triángulo es **rectángulo** (*right triangle*) si tiene un ángulo recto. L
 
 **Demostración · [Teorema 1.22](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-pitagoras).** **Por áreas.** Se acomodan cuatro copias del triángulo dentro de un cuadrado de lado $a+b$, cada una con su ángulo recto en una esquina, de modo que las hipotenusas forman un cuadrilátero interior. Sus cuatro lados miden $c$, y sus ángulos son rectos: en cada vértice se juntan, sobre una recta, los dos agudos del triángulo, que suman $90^\circ$ por [Teorema 1.8](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-suma), y queda un recto. Es un cuadrado de lado $c$. El área del grande se calcula de dos maneras: $(a+b)^2$, y los cuatro triángulos más el cuadrado, $4\cdot\tfrac12ab+c^2$. Igualando, $a^2+2ab+b^2=2ab+c^2$, y cancelando $2ab$: $a^2+b^2=c^2$. $\blacksquare$
 
-**Por semejanza.** Sea $\triangle ABC$ recto en $C$, con $a=BC$ y $b=CA$, y $H$ el pie de la altura desde $C$, que parte la hipotenusa en $m=AH$ y $n=HB$, con $m+n=c$. Los triángulos $ACH$ y $ABC$ tienen el ángulo $A$ en común y un recto cada uno: son semejantes (criterio AA, sección 7), y comparando lados correspondientes, $\dfrac bc=\dfrac mb$, o sea $b^2=c\,m$. Con $CBH$ y $ABC$, $\dfrac ac=\dfrac na$, o sea $a^2=c\,n$. Sumando, $a^2+b^2=c(m+n)=c^2$. $\blacksquare$
+**Por semejanza.** Sea $\triangle ABC$ recto en $C$, con $a=BC$ y $b=CA$, y $H$ el pie de la altura desde $C$, que parte la hipotenusa en $m=AH$ y $n=HB$, con $m+n=c$. Los triángulos $ACH$ y $ABC$ tienen el ángulo $A$ en común y un recto cada uno: son semejantes (criterio AA, sección 7), y comparando lados correspondientes, $\dfrac bc=\dfrac mb$, o sea $b^2=c\,m$. Con $CBH$ y $ABC$, $\dfrac ac=\dfrac na$, o sea $a^2=c\,n$. Sumando, $a^2+b^2=c(m+n)=c^2$.
 
 ∎
 
@@ -564,7 +564,7 @@ El recíproco también vale, y es como los albañiles comprueban una esquina: un
 
 **Proposición 1.23** (recíproco de Pitágoras). Si en un triángulo de lados $a$, $b$ y $c$ se cumple $a^2+b^2=c^2$, el ángulo opuesto a $c$ es recto.
 
-**Demostración · [Proposición 1.23](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-pitagoras-reciproco).** Se construye un triángulo rectángulo con catetos $a$ y $b$. Por el teorema su hipotenusa mide $\sqrt{a^2+b^2}=c$. Los dos triángulos tienen tres lados iguales: son congruentes por LLL y el ángulo opuesto a $c$ es recto. $\blacksquare$
+**Demostración · [Proposición 1.23](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-pitagoras-reciproco).** Se construye un triángulo rectángulo con catetos $a$ y $b$. Por el teorema su hipotenusa mide $\sqrt{a^2+b^2}=c$. Los dos triángulos tienen tres lados iguales: son congruentes por LLL y el ángulo opuesto a $c$ es recto.
 
 ∎
 
@@ -584,7 +584,7 @@ La idea es comparar áreas de triángulos con la misma altura o con la misma bas
 
 **Demostración · [Teorema 1.25](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-tales).** $ADE$ y $BDE$ tienen la misma base $DE$ y la misma altura (la distancia entre las paralelas): igual área. $ODE$ y $ADE$ comparten la altura desde $E$, así que $\dfrac{OD}{DA}=\dfrac{[ODE]}{[ADE]}$; de forma análoga, $\dfrac{OE}{EB}=\dfrac{[ODE]}{[BDE]}$. Los denominadores son iguales: $\dfrac{OD}{DA}=\dfrac{OE}{EB}$, y sumando $1$ a cada lado, $\dfrac{OD}{OA}=\dfrac{OE}{OB}$.
 
-Para varias paralelas que cortan a dos rectas que se cruzan en $O$, lo anterior da $OA'=k\,OA$, $OB'=k\,OB$ y $OC'=k\,OC$ con el mismo $k$. Restando, $A'B'=k\,AB$ y $B'C'=k\,BC$, y los cocientes coinciden. $\blacksquare$
+Para varias paralelas que cortan a dos rectas que se cruzan en $O$, lo anterior da $OA'=k\,OA$, $OB'=k\,OB$ y $OC'=k\,OC$ con el mismo $k$. Restando, $A'B'=k\,AB$ y $B'C'=k\,BC$, y los cocientes coinciden.
 
 ∎
 
@@ -602,19 +602,19 @@ Quedan dos pendientes: el criterio AA, usado en Pitágoras, y las medianas.
 
 **Teorema 1.26** (criterio AA de semejanza). Si dos triángulos tienen dos ángulos iguales, son semejantes.
 
-**Demostración · [Teorema 1.26](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-aa).** Por [Teorema 1.8](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-suma) el tercer ángulo también es igual. Sean $\angle A=\angle A'$ y $\angle B=\angle B'$ y, intercambiando los triángulos si hace falta, $A'B'\le AB$. Se marca $D$ en $AB$ con $AD=A'B'$, y la paralela a $BC$ por $D$ corta a $AC$ en $E$. Los ángulos $\angle ADE$ y $\angle B$ son correspondientes, iguales, y $\angle B=\angle B'$: por ALA, $\triangle ADE\cong\triangle A'B'C'$. Tales da $\dfrac{AD}{AB}=\dfrac{AE}{AC}$. La paralela a $AB$ por $E$ corta a $BC$ en $F$, y Tales en $\triangle CAB$ da $\dfrac{CE}{CA}=\dfrac{CF}{CB}$, o sea $\dfrac{AE}{AC}=\dfrac{BF}{BC}$, con $BF=DE$ por [Lema 1.14](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-paralelogramo) ($DEFB$ es un paralelogramo). Los tres cocientes son iguales: $\dfrac{A'B'}{AB}=\dfrac{A'C'}{AC}=\dfrac{B'C'}{BC}$. $\blacksquare$
+**Demostración · [Teorema 1.26](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-aa).** Por [Teorema 1.8](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-suma) el tercer ángulo también es igual. Sean $\angle A=\angle A'$ y $\angle B=\angle B'$ y, intercambiando los triángulos si hace falta, $A'B'\le AB$. Se marca $D$ en $AB$ con $AD=A'B'$, y la paralela a $BC$ por $D$ corta a $AC$ en $E$. Los ángulos $\angle ADE$ y $\angle B$ son correspondientes, iguales, y $\angle B=\angle B'$: por ALA, $\triangle ADE\cong\triangle A'B'C'$. Tales da $\dfrac{AD}{AB}=\dfrac{AE}{AC}$. La paralela a $AB$ por $E$ corta a $BC$ en $F$, y Tales en $\triangle CAB$ da $\dfrac{CE}{CA}=\dfrac{CF}{CB}$, o sea $\dfrac{AE}{AC}=\dfrac{BF}{BC}$, con $BF=DE$ por [Lema 1.14](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-paralelogramo) ($DEFB$ es un paralelogramo). Los tres cocientes son iguales: $\dfrac{A'B'}{AB}=\dfrac{A'C'}{AC}=\dfrac{B'C'}{BC}$.
 
 ∎
 
 **Corolario 1.27** (base media). El segmento que une los puntos medios de dos lados de un triángulo (la **base media**, *midsegment*) es paralelo al tercero y mide la mitad.
 
-**Demostración · [Corolario 1.27](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-base-media).** Sean $D$ y $E$ los puntos medios de $OA$ y $OB$. La paralela a $AB$ por $D$ corta a $OB$ en $E'$ con $\dfrac{OE'}{OB}=\dfrac{OD}{OA}=\dfrac12$ por Tales: $E'=E$ y $DE\parallel AB$. Los triángulos $ODE$ y $OAB$ tienen el ángulo $O$ común y los de $D$ y $A$ iguales: son semejantes por [Teorema 1.26](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-aa), con razón $\tfrac12$, y $DE=\tfrac12AB$. $\blacksquare$
+**Demostración · [Corolario 1.27](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-base-media).** Sean $D$ y $E$ los puntos medios de $OA$ y $OB$. La paralela a $AB$ por $D$ corta a $OB$ en $E'$ con $\dfrac{OE'}{OB}=\dfrac{OD}{OA}=\dfrac12$ por Tales: $E'=E$ y $DE\parallel AB$. Los triángulos $ODE$ y $OAB$ tienen el ángulo $O$ común y los de $D$ y $A$ iguales: son semejantes por [Teorema 1.26](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-aa), con razón $\tfrac12$, y $DE=\tfrac12AB$.
 
 ∎
 
 **Teorema 1.28** (baricentro). Las tres medianas de un triángulo son concurrentes. El punto $G$ donde se cortan, el **baricentro**, divide a cada mediana en la proporción $2:1$, contando desde el vértice.
 
-**Demostración · [Teorema 1.28](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-baricentro).** Sean $M$ y $N$ los puntos medios de $BC$ y $CA$, y $G$ el corte de las medianas $AM$ y $BN$. Sean $P$ y $Q$ los puntos medios de $AG$ y $BG$. En $\triangle ABG$, $PQ\parallel AB$ y $PQ=\tfrac12AB$; en $\triangle ABC$, $MN\parallel AB$ y $MN=\tfrac12AB$. Como $PQ\parallel MN$, los triángulos $GPQ$ y $GMN$ tienen $PQ=MN$ y los ángulos alternos iguales en $P$ y $M$ y en $Q$ y $N$: son congruentes por ALA, y $PG=GM$. Así $AP=PG=GM$, y $AG=2\,GM$. Repitiendo el argumento con $AM$ y la mediana de $C$, esta corta a $AM$ en un punto que también está a dos tercios de $A$, que es $G$: las tres pasan por él. $\blacksquare$
+**Demostración · [Teorema 1.28](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-baricentro).** Sean $M$ y $N$ los puntos medios de $BC$ y $CA$, y $G$ el corte de las medianas $AM$ y $BN$. Sean $P$ y $Q$ los puntos medios de $AG$ y $BG$. En $\triangle ABG$, $PQ\parallel AB$ y $PQ=\tfrac12AB$; en $\triangle ABC$, $MN\parallel AB$ y $MN=\tfrac12AB$. Como $PQ\parallel MN$, los triángulos $GPQ$ y $GMN$ tienen $PQ=MN$ y los ángulos alternos iguales en $P$ y $M$ y en $Q$ y $N$: son congruentes por ALA, y $PG=GM$. Así $AP=PG=GM$, y $AG=2\,GM$. Repitiendo el argumento con $AM$ y la mediana de $C$, esta corta a $AM$ en un punto que también está a dos tercios de $A$, que es $G$: las tres pasan por él.
 
 ∎
 
@@ -754,7 +754,7 @@ Con la circunferencia ya hay un vocabulario. Un **radio** (*radius*) une el cent
 
 **Teorema 2.4** (el radio perpendicular a una cuerda). La mediatriz de una cuerda pasa por el centro. En consecuencia, el radio perpendicular a una cuerda la parte por la mitad, y el diámetro es la cuerda más larga: $AB\le 2r$.
 
-**Demostración · [Teorema 2.4](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-cuerda).** Si $A$ y $B$ están en la circunferencia, $OA=OB=r$, así que $O$ equidista de $A$ y de $B$ y por [Teorema 1.16](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-mediatriz) está en la mediatriz de $\overline{AB}$. Esa recta es perpendicular a la cuerda por su punto medio, que es lo que dice el resto. Por la desigualdad triangular, $AB\le AO+OB=2r$, con igualdad cuando $O$ está en $\overline{AB}$. $\blacksquare$
+**Demostración · [Teorema 2.4](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-cuerda).** Si $A$ y $B$ están en la circunferencia, $OA=OB=r$, así que $O$ equidista de $A$ y de $B$ y por [Teorema 1.16](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-mediatriz) está en la mediatriz de $\overline{AB}$. Esa recta es perpendicular a la cuerda por su punto medio, que es lo que dice el resto. Por la desigualdad triangular, $AB\le AO+OB=2r$, con igualdad cuando $O$ está en $\overline{AB}$.
 
 ∎
 
@@ -764,7 +764,7 @@ Este teorema es el que dice dónde buscar el centro: en las mediatrices de las c
 
 La idea: el centro tiene que estar en dos mediatrices a la vez, y dos rectas no paralelas se cortan en un único punto.
 
-**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tres-puntos).** Si una circunferencia pasa por $A$, $B$ y $C$, su centro $O$ está en la mediatriz de $\overline{AB}$ y en la de $\overline{BC}$ (teorema anterior). Si $A$, $B$ y $C$ no están alineados, esas mediatrices no son paralelas y se cortan en un solo punto, el circuncentro de [Teorema 1.18](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-circuncentro): el centro está determinado, y el radio es $OA$. Existe, porque ese punto equidista de los tres. Si están alineados, las mediatrices de $\overline{AB}$ y $\overline{BC}$ son perpendiculares a la misma recta, luego paralelas, y no hay centro. $\blacksquare$
+**Demostración · [Proposición 2.5](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tres-puntos).** Si una circunferencia pasa por $A$, $B$ y $C$, su centro $O$ está en la mediatriz de $\overline{AB}$ y en la de $\overline{BC}$ (teorema anterior). Si $A$, $B$ y $C$ no están alineados, esas mediatrices no son paralelas y se cortan en un solo punto, el circuncentro de [Teorema 1.18](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-circuncentro): el centro está determinado, y el radio es $OA$. Existe, porque ese punto equidista de los tres. Si están alineados, las mediatrices de $\overline{AB}$ y $\overline{BC}$ son perpendiculares a la misma recta, luego paralelas, y no hay centro.
 
 ∎
 
@@ -794,7 +794,7 @@ La idea: se resuelve primero cuando un lado pasa por el centro, con un triángul
 
 **Caso 1, $O$ dentro del ángulo.** Se traza el diámetro $PD$. Queda $\angle APB=\angle APD+\angle DPB$, y cada sumando cae en el caso 2: $\angle APD=\tfrac12\angle AOD$ y $\angle DPB=\tfrac12\angle DOB$. Al sumar, $\angle APB=\tfrac12\angle AOB$.
 
-**Caso 3, $O$ fuera del ángulo.** Con el mismo diámetro $PD$ el ángulo $\angle APB$ es ahora la diferencia $\angle APD-\angle BPD$, y las dos medidas están en el caso 2. Se resta en lugar de sumar y sale igual. $\blacksquare$
+**Caso 3, $O$ fuera del ángulo.** Con el mismo diámetro $PD$ el ángulo $\angle APB$ es ahora la diferencia $\angle APD-\angle BPD$, y las dos medidas están en el caso 2. Se resta en lugar de sumar y sale igual.
 
 ∎
 
@@ -804,13 +804,13 @@ Dos consecuencias se usan a cada paso.
 
 **Corolario 2.8** (mismo arco, mismo ángulo). Todos los ángulos inscritos que abarcan el mismo arco son iguales. Si el vértice cruza al otro arco, el ángulo pasa a valer $180^\circ$ menos el anterior.
 
-**Demostración · [Corolario 2.8](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-mismo-arco).** Cada uno mide la mitad del mismo arco. Si $P$ pasa al arco opuesto, el nuevo ángulo abarca el arco complementario, de $360^\circ-m$, y mide $180^\circ-\tfrac m2$. $\blacksquare$
+**Demostración · [Corolario 2.8](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-mismo-arco).** Cada uno mide la mitad del mismo arco. Si $P$ pasa al arco opuesto, el nuevo ángulo abarca el arco complementario, de $360^\circ-m$, y mide $180^\circ-\tfrac m2$.
 
 ∎
 
 **Corolario 2.9** (Tales: el ángulo en una semicircunferencia). Un ángulo inscrito que abarca una semicircunferencia es recto. Recíprocamente, si $\angle APB=90^\circ$, entonces $AB$ es un diámetro.
 
-**Demostración · [Corolario 2.9](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-semicirculo).** Si $AB$ es un diámetro, abarca un arco de $180^\circ$ y el inscrito mide $90^\circ$. Recíprocamente, un inscrito de $90^\circ$ abarca un arco de $180^\circ$, y una cuerda que subtiende media vuelta pasa por el centro. $\blacksquare$
+**Demostración · [Corolario 2.9](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-semicirculo).** Si $AB$ es un diámetro, abarca un arco de $180^\circ$ y el inscrito mide $90^\circ$. Recíprocamente, un inscrito de $90^\circ$ abarca un arco de $180^\circ$, y una cuerda que subtiende media vuelta pasa por el centro.
 
 ∎
 
@@ -842,7 +842,7 @@ $$
 x_0x+y_0y=r^2.\tag{2.2}
 $$
 
-Los puntos de esa recta son $Q=(x_0-s\,y_0,\ y_0+s\,x_0)$ con $s$ real (se suma a $T$ un múltiplo del vector $(-y_0,x_0)$, perpendicular a $(x_0,y_0)$). Sustituir en la circunferencia da $\lvert Q\rvert^2=r^2+s^2r^2$, que vale $r^2$ solo si $s=0$: la única solución es $Q=T$. $\blacksquare$
+Los puntos de esa recta son $Q=(x_0-s\,y_0,\ y_0+s\,x_0)$ con $s$ real (se suma a $T$ un múltiplo del vector $(-y_0,x_0)$, perpendicular a $(x_0,y_0)$). Sustituir en la circunferencia da $\lvert Q\rvert^2=r^2+s^2r^2$, que vale $r^2$ solo si $s=0$: la única solución es $Q=T$.
 
 ∎
 
@@ -852,7 +852,7 @@ De la perpendicularidad salen las dos tangentes desde un punto exterior.
 
 **Proposición 2.14** (las dos tangentes desde un punto). Desde un punto $P$ exterior salen exactamente dos tangentes, con puntos de tangencia $T_1$ y $T_2$. Cumplen $PT_1=PT_2=\sqrt{OP^2-r^2}$ y la recta $OP$ biseca el ángulo $\angle T_1PT_2$.
 
-**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tangentes-iguales).** Un punto $T$ de la circunferencia da una tangente por $P$ si y solo si $\angle OTP=90^\circ$ ([Teorema 2.12](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tg-perp)), es decir, si $T$ está en la circunferencia de diámetro $OP$ ([Corolario 2.9](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-semicirculo)). Esa circunferencia corta a la dada en dos puntos, $T_1$ y $T_2$ (porque $OP>r$). Los triángulos rectángulos $OT_1P$ y $OT_2P$ tienen $OT_1=OT_2=r$ y la hipotenusa $OP$ común. Por Pitágoras $PT_1^2=PT_2^2=OP^2-r^2$, y por LLL son congruentes, de donde $\angle T_1PO=\angle T_2PO$. $\blacksquare$
+**Demostración · [Proposición 2.14](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tangentes-iguales).** Un punto $T$ de la circunferencia da una tangente por $P$ si y solo si $\angle OTP=90^\circ$ ([Teorema 2.12](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tg-perp)), es decir, si $T$ está en la circunferencia de diámetro $OP$ ([Corolario 2.9](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-semicirculo)). Esa circunferencia corta a la dada en dos puntos, $T_1$ y $T_2$ (porque $OP>r$). Los triángulos rectángulos $OT_1P$ y $OT_2P$ tienen $OT_1=OT_2=r$ y la hipotenusa $OP$ común. Por Pitágoras $PT_1^2=PT_2^2=OP^2-r^2$, y por LLL son congruentes, de donde $\angle T_1PO=\angle T_2PO$.
 
 ∎
 
@@ -860,7 +860,7 @@ De la perpendicularidad salen las dos tangentes desde un punto exterior.
 
 **Proposición 2.15** (ángulo entre tangente y cuerda). El ángulo entre una tangente en $A$ y una cuerda $AB$ es igual al ángulo inscrito que abarca el arco $AB$ de ese lado.
 
-**Demostración · [Proposición 2.15](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tangente-cuerda).** Sea $AD$ el diámetro por $A$. La tangente en $A$ es perpendicular a $AD$ ([Teorema 2.12](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tg-perp)), así que el ángulo entre tangente y cuerda es $90^\circ-\angle BAD$. En el triángulo $ABD$, $\angle ABD=90^\circ$ ([Corolario 2.9](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-semicirculo)), por lo que $\angle ADB=90^\circ-\angle BAD$. Y $\angle ADB$ es un inscrito que abarca el arco $AB$. $\blacksquare$
+**Demostración · [Proposición 2.15](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tangente-cuerda).** Sea $AD$ el diámetro por $A$. La tangente en $A$ es perpendicular a $AD$ ([Teorema 2.12](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-tg-perp)), así que el ángulo entre tangente y cuerda es $90^\circ-\angle BAD$. En el triángulo $ABD$, $\angle ABD=90^\circ$ ([Corolario 2.9](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-semicirculo)), por lo que $\angle ADB=90^\circ-\angle BAD$. Y $\angle ADB$ es un inscrito que abarca el arco $AB$.
 
 ∎
 
@@ -892,7 +892,7 @@ $$
 \angle ADC>\angle DFC>\angle AEC,
 $$
 
-cada desigualdad por ser un ángulo exterior de un triángulo ([Lema 1.6](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-exterior)): $\angle ADC$ lo es de $DFC$ y $\angle DFC$ lo es de $AEF$. Entonces $\angle ADC>\angle AEC$, y contradice la igualdad. Si $D$ está afuera, $E$ queda dentro del triángulo $ADC$ y el mismo argumento con los papeles cambiados da $\angle AEC>\angle ADC$, otra contradicción. Por tanto $D$ está en $\omega$. $\blacksquare$
+cada desigualdad por ser un ángulo exterior de un triángulo ([Lema 1.6](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-exterior)): $\angle ADC$ lo es de $DFC$ y $\angle DFC$ lo es de $AEF$. Entonces $\angle ADC>\angle AEC$, y contradice la igualdad. Si $D$ está afuera, $E$ queda dentro del triángulo $ADC$ y el mismo argumento con los papeles cambiados da $\angle AEC>\angle ADC$, otra contradicción. Por tanto $D$ está en $\omega$.
 
 ∎
 
@@ -928,7 +928,7 @@ La idea: dos secantes forman dos triángulos con dos ángulos iguales, y la prop
 
 **$P$ adentro.** Las cuerdas $AB$ y $CD$ se cortan en $P$. Los ángulos $\angle APC=\angle DPB$ son opuestos por el vértice ([Proposición 1.3](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-opuestos)) y $\angle CAB=\angle CDB$ abarcan el mismo arco $CB$ ([Corolario 2.8](https://aaramirez.github.io/mate-geometria/02-circunferencia.html#c02-mismo-arco)). Los triángulos $PAC$ y $PDB$ son semejantes y $PA/PD=PC/PB$, de donde $PA\cdot PB=PC\cdot PD$.
 
-**El valor.** Como el producto no depende de la recta, se calcula con la que pasa por $O$. Con $OP=d$, los cortes están a distancias $d-r$ y $d+r$ de $P$ si $P$ está afuera, y $r-d$ y $r+d$ si está adentro: el producto es $d^2-r^2$ o $r^2-d^2$. $\blacksquare$
+**El valor.** Como el producto no depende de la recta, se calcula con la que pasa por $O$. Con $OP=d$, los cortes están a distancias $d-r$ y $d+r$ de $P$ si $P$ está afuera, y $r-d$ y $r+d$ si está adentro: el producto es $d^2-r^2$ o $r^2-d^2$.
 
 ∎
 
@@ -1128,7 +1128,7 @@ $$
 A+\tfrac23\bigl(M_a-A\bigr)=A+\tfrac23\Bigl(\tfrac{B+C}{2}-A\Bigr)=\tfrac13A+\tfrac13B+\tfrac13C.
 $$
 
-El resultado no cambia al intercambiar los papeles de $A$, $B$ y $C$, así que el mismo punto está a dos tercios de $B$ en su mediana y de $C$ en la suya. $\blacksquare$
+El resultado no cambia al intercambiar los papeles de $A$, $B$ y $C$, así que el mismo punto está a dos tercios de $B$ en su mediana y de $C$ en la suya.
 
 ∎
 
@@ -1174,7 +1174,7 @@ $$
 
 Como $\operatorname{sen}^2C+\cos^2C=1$, queda el enunciado. Si $C$ es agudo y $B$ también, $D$ cae dentro del lado; si $C$ es obtuso, $D$ queda del otro lado de $C$ y $CD$ cambia de signo ($\cos C<0$); si $B$ es obtuso, $D$ cae más allá de $B$. En los tres dibujos el cálculo es el mismo.
 
-**Camino de coordenadas.** Se pone $C$ en el origen y $B$ en el eje $x$, de modo que $B=(a,0)$ y $A=(b\cos C,\ b\operatorname{sen}C)$. Por la fórmula de la distancia, $c^2=(b\cos C-a)^2+(b\operatorname{sen}C)^2$, que es la misma expresión, y ahora sin ver casos. $\blacksquare$
+**Camino de coordenadas.** Se pone $C$ en el origen y $B$ en el eje $x$, de modo que $B=(a,0)$ y $A=(b\cos C,\ b\operatorname{sen}C)$. Por la fórmula de la distancia, $c^2=(b\cos C-a)^2+(b\operatorname{sen}C)^2$, que es la misma expresión, y ahora sin ver casos.
 
 ∎
 
@@ -1206,7 +1206,7 @@ $$
 \lVert\vec u-\vec v\rVert^2=(u_1-v_1)^2+(u_2-v_2)^2=\lVert\vec u\rVert^2+\lVert\vec v\rVert^2-2(u_1v_1+u_2v_2).
 $$
 
-Igualando las dos expresiones y cancelando, $u_1v_1+u_2v_2=\lVert\vec u\rVert\lVert\vec v\rVert\cos\theta$. $\blacksquare$
+Igualando las dos expresiones y cancelando, $u_1v_1+u_2v_2=\lVert\vec u\rVert\lVert\vec v\rVert\cos\theta$.
 
 ∎
 
@@ -1220,7 +1220,7 @@ Con el producto escalar, la concurrencia de las alturas ([Teorema 1.20](https://
 
 **Teorema 3.13** (las alturas concurren). Las tres alturas de un triángulo se cortan en un punto, el **ortocentro** $H$.
 
-**Demostración · [Teorema 3.13](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-alturas).** Idea: dos alturas siempre se cortan; hay que ver que la tercera pasa por ese punto. Sea $H$ el corte de las alturas desde $A$ y desde $B$, y escribamos $\vec a=A-H$, $\vec b=B-H$, $\vec c=C-H$. Que $H$ esté en la altura desde $A$ significa $\vec a\cdot(\vec c-\vec b)=0$, es decir, $\vec a\cdot\vec c=\vec a\cdot\vec b$. Que esté en la altura desde $B$ significa $\vec b\cdot(\vec c-\vec a)=0$, es decir, $\vec b\cdot\vec c=\vec a\cdot\vec b$. Entonces $\vec c\cdot\vec a=\vec c\cdot\vec b$, o sea $\vec c\cdot(\vec a-\vec b)=0$: $(H-C)\perp(B-A)$, y $H$ está también en la altura desde $C$. $\blacksquare$
+**Demostración · [Teorema 3.13](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-alturas).** Idea: dos alturas siempre se cortan; hay que ver que la tercera pasa por ese punto. Sea $H$ el corte de las alturas desde $A$ y desde $B$, y escribamos $\vec a=A-H$, $\vec b=B-H$, $\vec c=C-H$. Que $H$ esté en la altura desde $A$ significa $\vec a\cdot(\vec c-\vec b)=0$, es decir, $\vec a\cdot\vec c=\vec a\cdot\vec b$. Que esté en la altura desde $B$ significa $\vec b\cdot(\vec c-\vec a)=0$, es decir, $\vec b\cdot\vec c=\vec a\cdot\vec b$. Entonces $\vec c\cdot\vec a=\vec c\cdot\vec b$, o sea $\vec c\cdot(\vec a-\vec b)=0$: $(H-C)\perp(B-A)$, y $H$ está también en la altura desde $C$.
 
 ∎
 
@@ -1242,7 +1242,7 @@ El número $\dfrac{\vec u\cdot\vec v}{\lVert\vec v\rVert}$ es la **componente es
 
 **Proposición 3.15** (descomposición en la dirección de otro vector). Todo vector $\vec u$ se escribe, de una sola manera, como $\vec u=\vec p+\vec o$ con $\vec p$ paralelo a $\vec v$ y $\vec o$ perpendicular a $\vec v$; además, $\vec p=\operatorname{proy}_{\vec v}\vec u$ y $\lVert\vec u\rVert^2=\lVert\vec p\rVert^2+\lVert\vec o\rVert^2$.
 
-**Demostración · [Proposición 3.15](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-descomposicion).** Idea: pedir que $\vec u-\lambda\vec v$ sea perpendicular a $\vec v$ y despejar $\lambda$. Imponer $(\vec u-\lambda\vec v)\cdot\vec v=0$ da $\vec u\cdot\vec v=\lambda\,\vec v\cdot\vec v$, y hay un solo $\lambda=\tfrac{\vec u\cdot\vec v}{\vec v\cdot\vec v}$. Con $\vec p=\lambda\vec v$ y $\vec o=\vec u-\vec p$ se tiene la descomposición. Como $\vec p\cdot\vec o=0$, al desarrollar $\lVert\vec p+\vec o\rVert^2$ el término cruzado desaparece y queda Pitágoras. $\blacksquare$
+**Demostración · [Proposición 3.15](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-descomposicion).** Idea: pedir que $\vec u-\lambda\vec v$ sea perpendicular a $\vec v$ y despejar $\lambda$. Imponer $(\vec u-\lambda\vec v)\cdot\vec v=0$ da $\vec u\cdot\vec v=\lambda\,\vec v\cdot\vec v$, y hay un solo $\lambda=\tfrac{\vec u\cdot\vec v}{\vec v\cdot\vec v}$. Con $\vec p=\lambda\vec v$ y $\vec o=\vec u-\vec p$ se tiene la descomposición. Como $\vec p\cdot\vec o=0$, al desarrollar $\lVert\vec p+\vec o\rVert^2$ el término cruzado desaparece y queda Pitágoras.
 
 ∎
 
@@ -1273,7 +1273,7 @@ $$
 **Demostración · [Teorema 3.17](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-dist-recta).** Idea: la distancia es la longitud de la proyección de un segmento $QP$, con $Q$ en la recta, sobre la normal. Sea $Q=(q_1,q_2)$ un punto de $r$, de modo que $aq_1+bq_2=-c$. El vector $\vec n=(a,b)$ es perpendicular a $r$, y la distancia es la longitud de la proyección de $\overrightarrow{QP}$ sobre $\vec n$:
 
 $$
-d=\frac{\lvert\overrightarrow{QP}\cdot\vec n\rvert}{\lVert\vec n\rVert}=\frac{\lvert a(x_0-q_1)+b(y_0-q_2)\rvert}{\sqrt{a^2+b^2}}=\frac{\lvert ax_0+by_0+c\rvert}{\sqrt{a^2+b^2}}.\ \blacksquare
+d=\frac{\lvert\overrightarrow{QP}\cdot\vec n\rvert}{\lVert\vec n\rVert}=\frac{\lvert a(x_0-q_1)+b(y_0-q_2)\rvert}{\sqrt{a^2+b^2}}=\frac{\lvert ax_0+by_0+c\rvert}{\sqrt{a^2+b^2}}.
 $$
 
 ∎
@@ -1406,7 +1406,7 @@ Una recta parte el plano en dos mitades. La ecuación $ax+by+c=0$ dice dónde es
 
 **Proposición 3.20** (el signo dice el lado). El valor $f(P)=ax_0+by_0+c$ tiene el signo de la distancia con signo de $P$ a la recta: $f>0$ en el lado hacia el que apunta $\vec n=(a,b)$, $f<0$ en el contrario y $f=0$ sobre la recta.
 
-**Demostración · [Proposición 3.20](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-signo).** Sea $Q=(q_1,q_2)$ un punto de la recta, con $aq_1+bq_2=-c$. Entonces $f(P)=a(x_0-q_1)+b(y_0-q_2)=\vec n\cdot\overrightarrow{QP}$. Ese producto escalar es $\lVert\vec n\rVert$ por la componente escalar de $\overrightarrow{QP}$ sobre $\vec n$, que es positiva si $P$ está del lado hacia el que apunta $\vec n$, negativa del lado contrario y cero si $\overrightarrow{QP}$ es perpendicular a $\vec n$, es decir, si $P$ está en la recta. En valor absoluto, esa componente es la distancia de $P$ a la recta (el teorema anterior), así que $f(P)/\lVert\vec n\rVert$ es la distancia con signo. $\blacksquare$
+**Demostración · [Proposición 3.20](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-signo).** Sea $Q=(q_1,q_2)$ un punto de la recta, con $aq_1+bq_2=-c$. Entonces $f(P)=a(x_0-q_1)+b(y_0-q_2)=\vec n\cdot\overrightarrow{QP}$. Ese producto escalar es $\lVert\vec n\rVert$ por la componente escalar de $\overrightarrow{QP}$ sobre $\vec n$, que es positiva si $P$ está del lado hacia el que apunta $\vec n$, negativa del lado contrario y cero si $\overrightarrow{QP}$ es perpendicular a $\vec n$, es decir, si $P$ está en la recta. En valor absoluto, esa componente es la distancia de $P$ a la recta (el teorema anterior), así que $f(P)/\lVert\vec n\rVert$ es la distancia con signo.
 
 ∎
 
@@ -1592,7 +1592,7 @@ $$
 PF_1+PF_2=PQ_1+PQ_2=Q_1Q_2.
 $$
 
-La longitud $Q_1Q_2$ es la distancia entre dos circunferencias paralelas medida sobre una generatriz: la misma para todas, por la simetría del cono. $\blacksquare$
+La longitud $Q_1Q_2$ es la distancia entre dos circunferencias paralelas medida sobre una generatriz: la misma para todas, por la simetría del cono.
 
 ∎
 
@@ -1614,7 +1614,7 @@ $$
 \frac{PF}{\operatorname{dist}(P,d)}=\frac{\cos\beta}{\cos\alpha}.
 $$
 
-**Demostración · [Proposición 4.3](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-dandelin-directriz).** Sea $Q$ el punto de $C$ en la generatriz por $P$. Por tangentes, $PF=PQ$. La generatriz forma el ángulo $\alpha$ con el eje, que es perpendicular al plano de $C$, así que $P$ dista de ese plano $PQ\cos\alpha$. Por otra parte, el plano $\Pi$ y el de $C$ forman un ángulo de $90^\circ-\beta$, y $P$ está en $\Pi$ a distancia $\operatorname{dist}(P,d)$ de la recta de corte: su distancia al plano de $C$ es $\operatorname{dist}(P,d)\cos\beta$. Igualando, $PF\cos\alpha=\operatorname{dist}(P,d)\cos\beta$. $\blacksquare$
+**Demostración · [Proposición 4.3](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-dandelin-directriz).** Sea $Q$ el punto de $C$ en la generatriz por $P$. Por tangentes, $PF=PQ$. La generatriz forma el ángulo $\alpha$ con el eje, que es perpendicular al plano de $C$, así que $P$ dista de ese plano $PQ\cos\alpha$. Por otra parte, el plano $\Pi$ y el de $C$ forman un ángulo de $90^\circ-\beta$, y $P$ está en $\Pi$ a distancia $\operatorname{dist}(P,d)$ de la recta de corte: su distancia al plano de $C$ es $\operatorname{dist}(P,d)\cos\beta$. Igualando, $PF\cos\alpha=\operatorname{dist}(P,d)\cos\beta$.
 
 ∎
 
@@ -1650,7 +1650,7 @@ La idea: pasar una raíz al otro lado y elevar al cuadrado dos veces.
 
 (2) Es el mismo cálculo con el signo de $2a$ cambiado: queda $(c^2-a^2)x^2-a^2y^2=a^2(c^2-a^2)$, y ahora $c>a$.
 
-(3) $PF=\operatorname{dist}(P,d)$ da $(x-p)^2+y^2=(x+p)^2$, y de ahí $y^2=4px$. $\blacksquare$
+(3) $PF=\operatorname{dist}(P,d)$ da $(x-p)^2+y^2=(x+p)^2$, y de ahí $y^2=4px$.
 
 ∎
 
@@ -1707,7 +1707,7 @@ Dos caminos. El de coordenadas: una recta por $P_0$ corta a la curva en $P_0$ y 
 
 **Demostración · [Proposición 4.10](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-tangente-parabola).** *Con coordenadas*, para $y_0\neq0$ (en el vértice la tangente es $x=0$, y la fórmula también lo da). La recta $y-y_0=m(x-x_0)$ corta la curva donde, con $x=y^2/4p$, $y-y_0=\tfrac m{4p}(y-y_0)(y+y_0)$. O bien $y=y_0$, o bien $y=\tfrac{4p}m-y_0$. Los dos puntos coinciden si $\tfrac{4p}m=2y_0$, o sea $m=\tfrac{2p}{y_0}$. Entonces $y_0y-y_0^2=2px-2px_0$ y, como $y_0^2=4px_0$, queda $y_0y=2p(x+x_0)$. Esta recta es la mediatriz de $F$ y $D$: pasa por el punto medio $(0,y_0/2)$ (se cumple $y_0^2/2=2px_0$) y su normal $(-2p,y_0)$ tiene la dirección de $FD$.
 
-*Con Euclides.* Como $P_0F=P_0D$, el triángulo $FP_0D$ es isósceles y la bisectriz de $P_0$ es la mediatriz $m$ de $FD$. Si $Q\neq P_0$ está en $m$, entonces $QF=QD>\operatorname{dist}(Q,d)$, pues $QD$ es una oblicua a la directriz; luego $Q$ no es de la parábola. La recta $m$ toca la curva solo en $P_0$. $\blacksquare$
+*Con Euclides.* Como $P_0F=P_0D$, el triángulo $FP_0D$ es isósceles y la bisectriz de $P_0$ es la mediatriz $m$ de $FD$. Si $Q\neq P_0$ está en $m$, entonces $QF=QD>\operatorname{dist}(Q,d)$, pues $QD$ es una oblicua a la directriz; luego $Q$ no es de la parábola. La recta $m$ toca la curva solo en $P_0$.
 
 ∎
 
@@ -1721,7 +1721,7 @@ Dos caminos. El de coordenadas: una recta por $P_0$ corta a la curva en $P_0$ y 
 
 **Proposición 4.11** (asíntotas de la hipérbola). La distancia vertical entre la rama $y=\tfrac ba\sqrt{x^2-a^2}$ y la recta $y=\tfrac ba x$ tiende a $0$ cuando $x$ crece. Las rectas $y=\pm\tfrac bax$ son las **asíntotas** (*asymptotes*).
 
-**Demostración · [Proposición 4.11](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-asintotas).** $\tfrac bax-\tfrac ba\sqrt{x^2-a^2}=\tfrac ba\cdot\dfrac{a^2}{x+\sqrt{x^2-a^2}}$, multiplicando y dividiendo por el conjugado. El denominador crece sin límite, así que la diferencia tiende a $0$. $\blacksquare$
+**Demostración · [Proposición 4.11](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-asintotas).** $\tfrac bax-\tfrac ba\sqrt{x^2-a^2}=\tfrac ba\cdot\dfrac{a^2}{x+\sqrt{x^2-a^2}}$, multiplicando y dividiendo por el conjugado. El denominador crece sin límite, así que la diferencia tiende a $0$.
 
 ∎
 
@@ -1747,7 +1747,7 @@ La parábola ya está probada: la tangente biseca $\angle FPD$ y $PD$ es paralel
 
 **Demostración · [Teorema 4.12](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-reflexion).** *Elipse.* La recta $t:\ \tfrac{x_0x}{a^2}+\tfrac{y_0y}{b^2}=1$ pasa por $P_0=(x_0,y_0)$ y toca a la elipse solo allí: con los vectores $\vec u=(x/a,\,y/b)$ y $\vec u_0=(x_0/a,\,y_0/b)$, un punto $(x,y)$ de $t$ cumple $\vec u\cdot\vec u_0=1$, y si además está en la elipse, $\lVert\vec u\rVert=1$, lo que obliga $\vec u=\vec u_0$. Cualquier otro punto $Q$ de $t$ tiene $\lVert\vec u\rVert>1$ y queda fuera de la elipse: $QF_1+QF_2>2a$ (la suma es convexa y vale $2c<2a$ en el centro, así que sobre cada semirrecta desde el centro pasa por $2a$ en la elipse y sigue creciendo). Sea $F_1'$ el reflejo de $F_1$ en $t$. Para $Q\in t$, $QF_1=QF_1'$, y como $F_1'$ y $F_2$ quedan a lados opuestos de $t$, la suma $QF_1'+QF_2$ es mínima cuando $Q$ está en el segmento $F_1'F_2$. El mínimo de $QF_1+QF_2$ sobre $t$ se alcanza en $P_0$ (allí vale $2a$ y en los demás puntos, más). Luego $F_1'$, $P_0$ y $F_2$ están alineados: el ángulo de $P_0F_2$ con $t$ es opuesto por el vértice al de $P_0F_1'$, que por el reflejo es el de $P_0F_1$.
 
-*Hipérbola.* La tangente $\tfrac{x_0x}{a^2}-\tfrac{y_0y}{b^2}=1$ deja a $F_1$ y $F_2$ a lados opuestos; ahora $F_1'$ queda del mismo lado que $F_2$, y $|QF_1'-QF_2|\le F_1'F_2$, con igualdad cuando $Q$ está en la recta $F_1'F_2$, fuera del segmento. Como $P_0$ está en $t$ y en la recta $F_1'F_2$, fuera del segmento, $F_1'F_2=|P_0F_1-P_0F_2|=2a$; y $t$ corta esa recta solo en $P_0$, así que en los demás puntos de $t$ la desigualdad es estricta y la diferencia es menor que $2a$. Luego $P_0$ es el máximo y se concluye igual. $\blacksquare$
+*Hipérbola.* La tangente $\tfrac{x_0x}{a^2}-\tfrac{y_0y}{b^2}=1$ deja a $F_1$ y $F_2$ a lados opuestos; ahora $F_1'$ queda del mismo lado que $F_2$, y $|QF_1'-QF_2|\le F_1'F_2$, con igualdad cuando $Q$ está en la recta $F_1'F_2$, fuera del segmento. Como $P_0$ está en $t$ y en la recta $F_1'F_2$, fuera del segmento, $F_1'F_2=|P_0F_1-P_0F_2|=2a$; y $t$ corta esa recta solo en $P_0$, así que en los demás puntos de $t$ la desigualdad es estricta y la diferencia es menor que $2a$. Luego $P_0$ es el máximo y se concluye igual.
 
 ∎
 
@@ -1775,7 +1775,7 @@ $$
 
 Para la elipse y la hipérbola de ecuaciones canónicas, $\bigl(a\tfrac{1-s^2}{1+s^2},\ b\tfrac{2s}{1+s^2}\bigr)$ y $\bigl(a\tfrac{1+s^2}{1-s^2},\ b\tfrac{2s}{1-s^2}\bigr)$ las recorren.
 
-**Demostración · [Proposición 4.13](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-param-racional).** Con $y=s(x+1)$ en $x^2+y^2=1$: $(x+1)\bigl[(x-1)+s^2(x+1)\bigr]=0$. La raíz $x=-1$ es $A$; la otra, $x=\tfrac{1-s^2}{1+s^2}$, da $y=s(x+1)=\tfrac{2s}{1+s^2}$. Para la hipérbola, $\tfrac{(1+s^2)^2-4s^2}{(1-s^2)^2}=1$. $\blacksquare$
+**Demostración · [Proposición 4.13](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-param-racional).** Con $y=s(x+1)$ en $x^2+y^2=1$: $(x+1)\bigl[(x-1)+s^2(x+1)\bigr]=0$. La raíz $x=-1$ es $A$; la otra, $x=\tfrac{1-s^2}{1+s^2}$, da $y=s(x+1)=\tfrac{2s}{1+s^2}$. Para la hipérbola, $\tfrac{(1+s^2)^2-4s^2}{(1-s^2)^2}=1$.
 
 ∎
 
@@ -1791,7 +1791,7 @@ $$
 r=\frac{e\,d}{1+e\cos\theta}.\tag{4.3}
 $$
 
-**Demostración · [Teorema 4.14](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-polar).** $PF=e\operatorname{dist}(P,d)$ se escribe $r=e\,(d-r\cos\theta)$, de donde $r(1+e\cos\theta)=ed$. $\blacksquare$
+**Demostración · [Teorema 4.14](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-polar).** $PF=e\operatorname{dist}(P,d)$ se escribe $r=e\,(d-r\cos\theta)$, de donde $r(1+e\cos\theta)=ed$.
 
 ∎
 
@@ -1955,7 +1955,7 @@ $$
 
 Si $B^2-4AC\ne0$ hay un único $(h,k)$ con $\bar D=\bar E=0$: el **centro** de la cónica.
 
-**Demostración · [Proposición 5.2](https://aaramirez.github.io/mate-geometria/05-ecuacion-de-segundo-grado.html#c05-efecto-traslacion).** En $A(\bar x+h)^2+B(\bar x+h)(\bar y+k)+C(\bar y+k)^2+D(\bar x+h)+E(\bar y+k)+F$, los términos cuadráticos en $\bar x,\bar y$ son los mismos de antes. El coeficiente de $\bar x$ es $2Ah+Bk+D$, el de $\bar y$ es $Bh+2Ck+E$, y el término sin variables es $f(h,k)$. Pedir que los dos primeros valgan cero es el sistema $2Ah+Bk=-D$, $Bh+2Ck=-E$, cuyo determinante es $4AC-B^2$: tiene solución única exactamente cuando $B^2-4AC\ne0$. $\blacksquare$
+**Demostración · [Proposición 5.2](https://aaramirez.github.io/mate-geometria/05-ecuacion-de-segundo-grado.html#c05-efecto-traslacion).** En $A(\bar x+h)^2+B(\bar x+h)(\bar y+k)+C(\bar y+k)^2+D(\bar x+h)+E(\bar y+k)+F$, los términos cuadráticos en $\bar x,\bar y$ son los mismos de antes. El coeficiente de $\bar x$ es $2Ah+Bk+D$, el de $\bar y$ es $Bh+2Ck+E$, y el término sin variables es $f(h,k)$. Pedir que los dos primeros valgan cero es el sistema $2Ah+Bk=-D$, $Bh+2Ck=-E$, cuyo determinante es $4AC-B^2$: tiene solución única exactamente cuando $B^2-4AC\ne0$.
 
 ∎
 
@@ -2004,7 +2004,7 @@ $$
 
 La idea de la demostración: $B'$ es una sinusoide en $\theta$, y toda sinusoide centrada en cero pasa por cero.
 
-**Demostración · [Teorema 5.4](https://aaramirez.github.io/mate-geometria/05-ecuacion-de-segundo-grado.html#c05-rotacion-teo).** En $x=x'\cos\theta-y'\operatorname{sen}\theta$, $y=x'\operatorname{sen}\theta+y'\cos\theta$, el término en $x'^2$ de $Ax^2+Bxy+Cy^2$ sale de $A\cos^2\theta+B\cos\theta\operatorname{sen}\theta+C\operatorname{sen}^2\theta$, y el término en $y'^2$ de $A\operatorname{sen}^2\theta-B\cos\theta\operatorname{sen}\theta+C\cos^2\theta$. El término en $x'y'$ es $-2A\cos\theta\operatorname{sen}\theta+B(\cos^2\theta-\operatorname{sen}^2\theta)+2C\cos\theta\operatorname{sen}\theta$, que con las fórmulas del ángulo doble ([capítulo 9 de Funciones](https://aaramirez.github.io/mate-funciones/09-trigonometricas.html)) es $B'=B\cos2\theta-(A-C)\operatorname{sen}2\theta$. Si $B\ne0$, la igualdad $B'=0$ equivale a $\cos2\theta/\operatorname{sen}2\theta=(A-C)/B$. La cotangente toma **todos** los valores reales en $(0,\pi)$ (es biyectiva allí), así que hay un $2\theta\in(0,\pi)$ que la cumple, y $\theta\in(0,\pi/2)$. $\blacksquare$
+**Demostración · [Teorema 5.4](https://aaramirez.github.io/mate-geometria/05-ecuacion-de-segundo-grado.html#c05-rotacion-teo).** En $x=x'\cos\theta-y'\operatorname{sen}\theta$, $y=x'\operatorname{sen}\theta+y'\cos\theta$, el término en $x'^2$ de $Ax^2+Bxy+Cy^2$ sale de $A\cos^2\theta+B\cos\theta\operatorname{sen}\theta+C\operatorname{sen}^2\theta$, y el término en $y'^2$ de $A\operatorname{sen}^2\theta-B\cos\theta\operatorname{sen}\theta+C\cos^2\theta$. El término en $x'y'$ es $-2A\cos\theta\operatorname{sen}\theta+B(\cos^2\theta-\operatorname{sen}^2\theta)+2C\cos\theta\operatorname{sen}\theta$, que con las fórmulas del ángulo doble ([capítulo 9 de Funciones](https://aaramirez.github.io/mate-funciones/09-trigonometricas.html)) es $B'=B\cos2\theta-(A-C)\operatorname{sen}2\theta$. Si $B\ne0$, la igualdad $B'=0$ equivale a $\cos2\theta/\operatorname{sen}2\theta=(A-C)/B$. La cotangente toma **todos** los valores reales en $(0,\pi)$ (es biyectiva allí), así que hay un $2\theta\in(0,\pi)$ que la cumple, y $\theta\in(0,\pi/2)$.
 
 ∎
 
@@ -2054,7 +2054,7 @@ $$
 
 Si $\lambda_1\ne\lambda_2$, sus vectores propios son perpendiculares. Si $\vec e_1',\vec e_2'$ son los vectores propios unitarios, en los ejes que forman la forma es $Q=\lambda_1x'^2+\lambda_2y'^2$.
 
-**Demostración · [Proposición 5.8](https://aaramirez.github.io/mate-geometria/05-ecuacion-de-segundo-grado.html#c05-propios-prop).** La fórmula es la de la ecuación de segundo grado aplicada a $\lambda^2-(A+C)\lambda+(AC-B^2/4)$, cuyo discriminante es $(A+C)^2-4AC+B^2=(A-C)^2+B^2\ge0$: las raíces son reales. Si $M\vec v_1=\lambda_1\vec v_1$ y $M\vec v_2=\lambda_2\vec v_2$, como $M$ es simétrica, $\vec v_1\cdot(M\vec v_2)=(M\vec v_1)\cdot\vec v_2$, o sea $\lambda_2\,\vec v_1\cdot\vec v_2=\lambda_1\,\vec v_1\cdot\vec v_2$. Entonces $(\lambda_1-\lambda_2)\,\vec v_1\cdot\vec v_2=0$ y el producto escalar ([Definición 3.10](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-escalar)) es cero. En la base ortonormal de vectores propios, $M'=\operatorname{diag}(\lambda_1,\lambda_2)$. $\blacksquare$
+**Demostración · [Proposición 5.8](https://aaramirez.github.io/mate-geometria/05-ecuacion-de-segundo-grado.html#c05-propios-prop).** La fórmula es la de la ecuación de segundo grado aplicada a $\lambda^2-(A+C)\lambda+(AC-B^2/4)$, cuyo discriminante es $(A+C)^2-4AC+B^2=(A-C)^2+B^2\ge0$: las raíces son reales. Si $M\vec v_1=\lambda_1\vec v_1$ y $M\vec v_2=\lambda_2\vec v_2$, como $M$ es simétrica, $\vec v_1\cdot(M\vec v_2)=(M\vec v_1)\cdot\vec v_2$, o sea $\lambda_2\,\vec v_1\cdot\vec v_2=\lambda_1\,\vec v_1\cdot\vec v_2$. Entonces $(\lambda_1-\lambda_2)\,\vec v_1\cdot\vec v_2=0$ y el producto escalar ([Definición 3.10](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-escalar)) es cero. En la base ortonormal de vectores propios, $M'=\operatorname{diag}(\lambda_1,\lambda_2)$.
 
 ∎
 
@@ -2176,7 +2176,7 @@ $$
 T=\begin{pmatrix}\cos\theta&-\operatorname{sen}\theta&p\\ \operatorname{sen}\theta&\cos\theta&q\\0&0&1\end{pmatrix},\qquad\det T=1,
 $$
 
-así que la ecuación nueva tiene matriz $N'=T^TNT$ y $\Delta'=\det T^T\,\Delta\,\det T=\Delta$. $\blacksquare$
+así que la ecuación nueva tiene matriz $N'=T^TNT$ y $\Delta'=\det T^T\,\Delta\,\det T=\Delta$.
 
 ∎
 
@@ -2220,7 +2220,7 @@ Con una rotación y una traslación llegamos a una de tres formas. Si $B^2-4AC\n
 
 La idea de la demostración: los invariantes se calculan en los ejes donde la ecuación es más sencilla, y ahí cada caso se lee a ojo.
 
-**Demostración · [Teorema 5.12](https://aaramirez.github.io/mate-geometria/05-ecuacion-de-segundo-grado.html#c05-clasificacion).** Reducimos con [Teorema 5.4](https://aaramirez.github.io/mate-geometria/05-ecuacion-de-segundo-grado.html#c05-rotacion-teo) y completando cuadrados. **Caso $\delta\ne0$.** La forma reducida es $\lambda_1X^2+\lambda_2Y^2+F_0=0$ con $\lambda_1\lambda_2=-\delta/4$ y $\Delta=\lambda_1\lambda_2F_0$. Si $\delta<0$, $\lambda_1$ y $\lambda_2$ tienen el mismo signo, el de $A+C=\lambda_1+\lambda_2$. Si $F_0=0$ ($\Delta=0$), solo el origen cumple. Si $F_0\ne0$, hay puntos exactamente cuando $F_0$ tiene el signo contrario al de $\lambda_1$; y como $\Delta=\lambda_1\lambda_2F_0$ tiene el signo de $F_0$, eso es $(A+C)\Delta<0$: es una elipse $\frac{X^2}{a^2}+\frac{Y^2}{b^2}=1$. Si $\delta>0$ los signos son opuestos: con $F_0\ne0$ es $\frac{X^2}{a^2}-\frac{Y^2}{b^2}=\pm1$, una hipérbola; con $F_0=0$ es $Y=\pm\sqrt{-\lambda_1/\lambda_2}\,X$, dos rectas que se cortan. **Caso $\delta=0$.** Un valor propio es cero y el otro es $\lambda=A+C\ne0$: la forma es $\lambda X^2+E'Y+D'X+F=0$. Se calcula $\Delta=-\lambda E'^2/4$: si $\Delta\ne0$, $E'\ne0$ y completando el cuadrado en $X$ sale $X^2=-\frac{E'}{\lambda}(Y-Y_0)$, una parábola. Si $\Delta=0$, $E'=0$ y queda la ecuación $\lambda X^2+D'X+F=0$ de una variable, con discriminante $D'^2-4\lambda F$; como la rotación conserva $D'^2+E'^2=D^2+E^2$ y $F$, ese discriminante es $D^2+E^2-4(A+C)F$: dos raíces (rectas paralelas), una (recta doble) o ninguna (vacío). $\blacksquare$
+**Demostración · [Teorema 5.12](https://aaramirez.github.io/mate-geometria/05-ecuacion-de-segundo-grado.html#c05-clasificacion).** Reducimos con [Teorema 5.4](https://aaramirez.github.io/mate-geometria/05-ecuacion-de-segundo-grado.html#c05-rotacion-teo) y completando cuadrados. **Caso $\delta\ne0$.** La forma reducida es $\lambda_1X^2+\lambda_2Y^2+F_0=0$ con $\lambda_1\lambda_2=-\delta/4$ y $\Delta=\lambda_1\lambda_2F_0$. Si $\delta<0$, $\lambda_1$ y $\lambda_2$ tienen el mismo signo, el de $A+C=\lambda_1+\lambda_2$. Si $F_0=0$ ($\Delta=0$), solo el origen cumple. Si $F_0\ne0$, hay puntos exactamente cuando $F_0$ tiene el signo contrario al de $\lambda_1$; y como $\Delta=\lambda_1\lambda_2F_0$ tiene el signo de $F_0$, eso es $(A+C)\Delta<0$: es una elipse $\frac{X^2}{a^2}+\frac{Y^2}{b^2}=1$. Si $\delta>0$ los signos son opuestos: con $F_0\ne0$ es $\frac{X^2}{a^2}-\frac{Y^2}{b^2}=\pm1$, una hipérbola; con $F_0=0$ es $Y=\pm\sqrt{-\lambda_1/\lambda_2}\,X$, dos rectas que se cortan. **Caso $\delta=0$.** Un valor propio es cero y el otro es $\lambda=A+C\ne0$: la forma es $\lambda X^2+E'Y+D'X+F=0$. Se calcula $\Delta=-\lambda E'^2/4$: si $\Delta\ne0$, $E'\ne0$ y completando el cuadrado en $X$ sale $X^2=-\frac{E'}{\lambda}(Y-Y_0)$, una parábola. Si $\Delta=0$, $E'=0$ y queda la ecuación $\lambda X^2+D'X+F=0$ de una variable, con discriminante $D'^2-4\lambda F$; como la rotación conserva $D'^2+E'^2=D^2+E^2$ y $F$, ese discriminante es $D^2+E^2-4(A+C)F$: dos raíces (rectas paralelas), una (recta doble) o ninguna (vacío).
 
 ∎
 
@@ -2422,7 +2422,7 @@ Ejemplo: $(2,1,0)\times(0,1,3)=(1\cdot3-0\cdot1,\ 0\cdot0-2\cdot3,\ 2\cdot1-1\cd
 
 La idea: la dirección es un cálculo directo, la longitud es la fórmula «base por altura» del área, y el sentido sale de que cierto determinante es positivo. Dos caminos para la longitud, el de Euclides y el de las coordenadas.
 
-**Demostración · [Teorema 6.4](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#c06-vect-geom).** (1) Desarrollando, $\vec u\cdot\vec c=u_1(u_2v_3-u_3v_2)+u_2(u_3v_1-u_1v_3)+u_3(u_1v_2-u_2v_1)=0$, porque los seis términos se cancelan de a pares; igual con $\vec v$. (2) *A la manera de Euclides:* el paralelogramo tiene base $\lVert\vec u\rVert$ y altura $\lVert\vec v\rVert\operatorname{sen}\theta$, y su área es base por altura. *Con coordenadas:* desarrollando los cuadrados se comprueba la identidad de Lagrange $\lVert\vec c\rVert^2=\lVert\vec u\rVert^2\lVert\vec v\rVert^2-(\vec u\cdot\vec v)^2$, y como $\vec u\cdot\vec v=\lVert\vec u\rVert\lVert\vec v\rVert\cos\theta$ queda $\lVert\vec u\rVert^2\lVert\vec v\rVert^2\operatorname{sen}^2\theta$. (3) El determinante cuyas columnas son $\vec u$, $\vec v$ y $\vec c$, desarrollado por la tercera columna, vale $c_1(u_2v_3-u_3v_2)+c_2(u_3v_1-u_1v_3)+c_3(u_1v_2-u_2v_1)=\vec c\cdot\vec c>0$, y un determinante positivo es la marca de una terna con la misma orientación que la base ($\det(\vec e_1,\vec e_2,\vec e_3)=1$). $\blacksquare$
+**Demostración · [Teorema 6.4](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#c06-vect-geom).** (1) Desarrollando, $\vec u\cdot\vec c=u_1(u_2v_3-u_3v_2)+u_2(u_3v_1-u_1v_3)+u_3(u_1v_2-u_2v_1)=0$, porque los seis términos se cancelan de a pares; igual con $\vec v$. (2) *A la manera de Euclides:* el paralelogramo tiene base $\lVert\vec u\rVert$ y altura $\lVert\vec v\rVert\operatorname{sen}\theta$, y su área es base por altura. *Con coordenadas:* desarrollando los cuadrados se comprueba la identidad de Lagrange $\lVert\vec c\rVert^2=\lVert\vec u\rVert^2\lVert\vec v\rVert^2-(\vec u\cdot\vec v)^2$, y como $\vec u\cdot\vec v=\lVert\vec u\rVert\lVert\vec v\rVert\cos\theta$ queda $\lVert\vec u\rVert^2\lVert\vec v\rVert^2\operatorname{sen}^2\theta$. (3) El determinante cuyas columnas son $\vec u$, $\vec v$ y $\vec c$, desarrollado por la tercera columna, vale $c_1(u_2v_3-u_3v_2)+c_2(u_3v_1-u_1v_3)+c_3(u_1v_2-u_2v_1)=\vec c\cdot\vec c>0$, y un determinante positivo es la marca de una terna con la misma orientación que la base ($\det(\vec e_1,\vec e_2,\vec e_3)=1$).
 
 ∎
 
@@ -2440,7 +2440,7 @@ En el ejemplo, $\lVert(3,-6,2)\rVert=\sqrt{9+36+4}=7$, y se comprueba con la lon
 
 **Proposición 6.5** (reglas del producto vectorial). Para todos los vectores y escalares: (a) $\vec v\times\vec u=-\,\vec u\times\vec v$ (anticonmutativo); (b) $\vec u\times(\vec v+\vec w)=\vec u\times\vec v+\vec u\times\vec w$ y $(\lambda\vec u)\times\vec v=\lambda(\vec u\times\vec v)$; (c) $\vec u\times\vec v=\vec0$ si y solo si $\vec u$ y $\vec v$ son paralelos (o uno es nulo).
 
-**Demostración · [Proposición 6.5](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#c06-prop-vectorial).** (a) y (b) se comprueban componente a componente en [(6.1)](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#eq:c06-vectorial): intercambiar $\vec u$ y $\vec v$ cambia el signo de cada diferencia. (c) Por la longitud, $\vec u\times\vec v=\vec0$ equivale a $\lVert\vec u\rVert\lVert\vec v\rVert\operatorname{sen}\theta=0$: un vector nulo o $\theta\in\{0^\circ,180^\circ\}$. $\blacksquare$
+**Demostración · [Proposición 6.5](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#c06-prop-vectorial).** (a) y (b) se comprueban componente a componente en [(6.1)](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#eq:c06-vectorial): intercambiar $\vec u$ y $\vec v$ cambia el signo de cada diferencia. (c) Por la longitud, $\vec u\times\vec v=\vec0$ equivale a $\lVert\vec u\rVert\lVert\vec v\rVert\operatorname{sen}\theta=0$: un vector nulo o $\theta\in\{0^\circ,180^\circ\}$.
 
 ∎
 
@@ -2462,7 +2462,7 @@ La segunda igualdad es el desarrollo del determinante por la primera columna. Ej
 
 La idea: volumen es área de la base por altura, y la altura es lo que mide $\vec u$ en la dirección perpendicular a la base.
 
-**Demostración · [Teorema 6.7](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#c06-volumen).** Tómese como base el paralelogramo de $\vec v$ y $\vec w$, de área $\lVert\vec v\times\vec w\rVert$ por el teorema anterior. El vector $\vec v\times\vec w$ es perpendicular a la base, así que la altura es la longitud de la proyección de $\vec u$ sobre él ([Definición 3.14](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-proyeccion)): $h=\lvert\vec u\cdot(\vec v\times\vec w)\rvert/\lVert\vec v\times\vec w\rVert$. El volumen, base por altura, es $\lvert\vec u\cdot(\vec v\times\vec w)\rvert$. El signo es el del determinante, que es el de la orientación. Si $\vec u$ está en el plano de $\vec v$ y $\vec w$, la altura es $0$; y al revés. $\blacksquare$
+**Demostración · [Teorema 6.7](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#c06-volumen).** Tómese como base el paralelogramo de $\vec v$ y $\vec w$, de área $\lVert\vec v\times\vec w\rVert$ por el teorema anterior. El vector $\vec v\times\vec w$ es perpendicular a la base, así que la altura es la longitud de la proyección de $\vec u$ sobre él ([Definición 3.14](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-proyeccion)): $h=\lvert\vec u\cdot(\vec v\times\vec w)\rvert/\lVert\vec v\times\vec w\rVert$. El volumen, base por altura, es $\lvert\vec u\cdot(\vec v\times\vec w)\rvert$. El signo es el del determinante, que es el de la orientación. Si $\vec u$ está en el plano de $\vec v$ y $\vec w$, la altura es $0$; y al revés.
 
 ∎
 
@@ -2524,7 +2524,7 @@ Un ángulo entre dos planos se mide sobre un corte perpendicular a su recta com�
 
 **Proposición 6.11** (los ángulos con las normales). (a) El ángulo $\theta$ entre dos planos de normales $\vec n_1$ y $\vec n_2$ (el agudo) cumple $\cos\theta=\dfrac{\lvert\vec n_1\cdot\vec n_2\rvert}{\lVert\vec n_1\rVert\lVert\vec n_2\rVert}$. (b) El ángulo $\varphi$ entre una recta de dirección $\vec d$ y un plano de normal $\vec n$ cumple $\operatorname{sen}\varphi=\dfrac{\lvert\vec d\cdot\vec n\rvert}{\lVert\vec d\rVert\lVert\vec n\rVert}$.
 
-**Demostración · [Proposición 6.11](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#c06-angulos).** (a) Vista de canto, desde la dirección de la recta común, cada plano es una recta, y cada normal es perpendicular a la suya. Dos rectas giradas un ángulo $\theta$ tienen normales giradas el mismo ángulo $\theta$ (lados perpendiculares a lados): el ángulo entre las normales es el de los planos, y se toma el agudo con el valor absoluto. (b) El ángulo entre la recta y el plano es el que forma la recta con su sombra sobre el plano, y la normal es perpendicular a esa sombra: la recta forma con la normal $90^\circ-\varphi$, y $\cos(90^\circ-\varphi)=\operatorname{sen}\varphi$. El resto es [Proposición 3.11](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-escalar-coseno). $\blacksquare$
+**Demostración · [Proposición 6.11](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#c06-angulos).** (a) Vista de canto, desde la dirección de la recta común, cada plano es una recta, y cada normal es perpendicular a la suya. Dos rectas giradas un ángulo $\theta$ tienen normales giradas el mismo ángulo $\theta$ (lados perpendiculares a lados): el ángulo entre las normales es el de los planos, y se toma el agudo con el valor absoluto. (b) El ángulo entre la recta y el plano es el que forma la recta con su sombra sobre el plano, y la normal es perpendicular a esa sombra: la recta forma con la normal $90^\circ-\varphi$, y $\cos(90^\circ-\varphi)=\operatorname{sen}\varphi$. El resto es [Proposición 3.11](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-escalar-coseno).
 
 ∎
 
@@ -2542,7 +2542,7 @@ $$
 d(P,\pi)=\frac{\lvert ax_0+by_0+cz_0-D\rvert}{\sqrt{a^2+b^2+c^2}}.
 $$
 
-**Demostración · [Teorema 6.13](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#c06-dist-plano).** *A la manera de Euclides:* de todos los puntos $R$ del plano, el pie $F$ de la perpendicular es el más cercano, porque $PR$ es la hipotenusa del triángulo rectángulo $PFR$, mayor que el cateto $PF$. *Con vectores:* sea $Q$ un punto del plano, de modo que $\vec n\cdot Q=D$. $PF$ es la proyección de $\overrightarrow{QP}$ sobre $\vec n$, de longitud $\lvert\overrightarrow{QP}\cdot\vec n\rvert/\lVert\vec n\rVert=\lvert\vec n\cdot P-D\rvert/\lVert\vec n\rVert$. $\blacksquare$
+**Demostración · [Teorema 6.13](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#c06-dist-plano).** *A la manera de Euclides:* de todos los puntos $R$ del plano, el pie $F$ de la perpendicular es el más cercano, porque $PR$ es la hipotenusa del triángulo rectángulo $PFR$, mayor que el cateto $PF$. *Con vectores:* sea $Q$ un punto del plano, de modo que $\vec n\cdot Q=D$. $PF$ es la proyección de $\overrightarrow{QP}$ sobre $\vec n$, de longitud $\lvert\overrightarrow{QP}\cdot\vec n\rvert/\lVert\vec n\rVert=\lvert\vec n\cdot P-D\rvert/\lVert\vec n\rVert$.
 
 ∎
 
@@ -2558,7 +2558,7 @@ $$
 
 La idea: por $s$ pasa un plano paralelo a $r$, y la distancia entre las rectas es la de cualquier punto de $r$ a ese plano.
 
-**Demostración · [Teorema 6.14](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#c06-dist-alabeadas).** El plano $\sigma$ que contiene a $s$ y es paralelo a $r$ tiene normal $\vec n=\vec d_1\times\vec d_2$ y pasa por $P_2$. Todos los puntos de $r$ están a la misma distancia de $\sigma$, porque $r\parallel\sigma$; esa es la del teorema anterior con $P=P_1$: $\lvert\vec n\cdot(P_1-P_2)\rvert/\lVert\vec n\rVert$, que es [(6.5)](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#eq:c06-alabeadas). Los pies de la perpendicular común son $F_1=P_1+t\vec d_1$ y $F_2=P_2+u\vec d_2$ con $\overrightarrow{F_1F_2}\cdot\vec d_1=0$ y $\overrightarrow{F_1F_2}\cdot\vec d_2=0$: un sistema de dos ecuaciones lineales para $t$ y $u$, de determinante $\pm\big(\lVert\vec d_1\rVert^2\lVert\vec d_2\rVert^2-(\vec d_1\cdot\vec d_2)^2\big)=\pm\lVert\vec n\rVert^2\neq0$, y tiene una sola solución. Como $\overrightarrow{F_1F_2}$ es perpendicular a $\vec d_1$ y a $\vec d_2$, es paralelo a $\vec n$, y al estar $F_2$ en $\sigma$ su longitud es la distancia de $F_1$ a $\sigma$: la de arriba. $\blacksquare$
+**Demostración · [Teorema 6.14](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#c06-dist-alabeadas).** El plano $\sigma$ que contiene a $s$ y es paralelo a $r$ tiene normal $\vec n=\vec d_1\times\vec d_2$ y pasa por $P_2$. Todos los puntos de $r$ están a la misma distancia de $\sigma$, porque $r\parallel\sigma$; esa es la del teorema anterior con $P=P_1$: $\lvert\vec n\cdot(P_1-P_2)\rvert/\lVert\vec n\rVert$, que es [(6.5)](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#eq:c06-alabeadas). Los pies de la perpendicular común son $F_1=P_1+t\vec d_1$ y $F_2=P_2+u\vec d_2$ con $\overrightarrow{F_1F_2}\cdot\vec d_1=0$ y $\overrightarrow{F_1F_2}\cdot\vec d_2=0$: un sistema de dos ecuaciones lineales para $t$ y $u$, de determinante $\pm\big(\lVert\vec d_1\rVert^2\lVert\vec d_2\rVert^2-(\vec d_1\cdot\vec d_2)^2\big)=\pm\lVert\vec n\rVert^2\neq0$, y tiene una sola solución. Como $\overrightarrow{F_1F_2}$ es perpendicular a $\vec d_1$ y a $\vec d_2$, es paralelo a $\vec n$, y al estar $F_2$ en $\sigma$ su longitud es la distancia de $F_1$ a $\sigma$: la de arriba.
 
 ∎
 
@@ -2586,7 +2586,7 @@ Sea $\pi$ el subespacio por el origen generado por $k$ vectores independientes $
 
 La idea: el punto más cercano es el pie de la perpendicular, igual que con una recta; pedir $\vec r\perp\vec a_1,\dots,\vec a_k$ es pedir $A^{\mathsf T}\vec r=\vec0$.
 
-**Demostración · [Teorema 6.16](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#c06-proyeccion-plano).** (i) Un punto de $\pi$ es $A\vec x$ (el argumento no depende de $k$). Que $\vec b-A\vec x$ sea perpendicular a cada columna es $A^{\mathsf T}(\vec b-A\vec x)=\vec0$, es decir, las ecuaciones normales. La matriz $A^{\mathsf T}A$ es invertible porque las columnas son independientes (si $A^{\mathsf T}A\vec x=\vec0$, entonces $\lVert A\vec x\rVert^2=\vec x\cdot A^{\mathsf T}A\vec x=0$, así que $A\vec x=\vec0$ y $\vec x=\vec0$), de modo que hay una única solución. (ii) Para $\vec q$ en $\pi$, $\vec p-\vec q$ está en $\pi$ y es perpendicular a $\vec r$; por Pitágoras, $\lVert\vec b-\vec q\rVert^2=\lVert\vec r\rVert^2+\lVert\vec p-\vec q\rVert^2\ge\lVert\vec r\rVert^2$. $\blacksquare$
+**Demostración · [Teorema 6.16](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#c06-proyeccion-plano).** (i) Un punto de $\pi$ es $A\vec x$ (el argumento no depende de $k$). Que $\vec b-A\vec x$ sea perpendicular a cada columna es $A^{\mathsf T}(\vec b-A\vec x)=\vec0$, es decir, las ecuaciones normales. La matriz $A^{\mathsf T}A$ es invertible porque las columnas son independientes (si $A^{\mathsf T}A\vec x=\vec0$, entonces $\lVert A\vec x\rVert^2=\vec x\cdot A^{\mathsf T}A\vec x=0$, así que $A\vec x=\vec0$ y $\vec x=\vec0$), de modo que hay una única solución. (ii) Para $\vec q$ en $\pi$, $\vec p-\vec q$ está en $\pi$ y es perpendicular a $\vec r$; por Pitágoras, $\lVert\vec b-\vec q\rVert^2=\lVert\vec r\rVert^2+\lVert\vec p-\vec q\rVert^2\ge\lVert\vec r\rVert^2$.
 
 ∎
 
@@ -2853,7 +2853,7 @@ La idea: cualquier otro punto del plano forma con el centro un triángulo rectá
 
 **Demostración · [Proposición 7.3](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-tangente).** *Con la geometría de Euclides.* Sea $X\neq P_0$ un punto del plano. El triángulo $\triangle CP_0X$ tiene ángulo recto en $P_0$, así que por Pitágoras $CX^2=CP_0^2+P_0X^2=r^2+P_0X^2>r^2$. Entonces $X$ queda fuera de la esfera y el único punto en común es $P_0$.
 
-*Con vectores.* El plano que pasa por $P_0$ con vector normal $\vec n=P_0-C$ tiene la ecuación $\vec n\cdot(X-P_0)=0$. Como $X-C=(X-P_0)+(P_0-C)$, para $X$ en el plano se tiene $(P_0-C)\cdot(X-C)=\vec n\cdot(X-P_0)+\lVert\vec n\rVert^2=r^2$. Con $C=(x_0,y_0,z_0)$ y $P_0=(p,q,s)$ es $(p-x_0)(x-x_0)+(q-y_0)(y-y_0)+(s-z_0)(z-z_0)=r^2$: la ecuación de la esfera con un factor de cada cuadrado sustituido por las coordenadas de $P_0$. $\blacksquare$
+*Con vectores.* El plano que pasa por $P_0$ con vector normal $\vec n=P_0-C$ tiene la ecuación $\vec n\cdot(X-P_0)=0$. Como $X-C=(X-P_0)+(P_0-C)$, para $X$ en el plano se tiene $(P_0-C)\cdot(X-C)=\vec n\cdot(X-P_0)+\lVert\vec n\rVert^2=r^2$. Con $C=(x_0,y_0,z_0)$ y $P_0=(p,q,s)$ es $(p-x_0)(x-x_0)+(q-y_0)(y-y_0)+(s-z_0)(z-z_0)=r^2$: la ecuación de la esfera con un factor de cada cuadrado sustituido por las coordenadas de $P_0$.
 
 ∎
 
@@ -2863,7 +2863,7 @@ Si el plano no es tangente, o corta o no toca. Todo depende de la distancia $d$ 
 
 **Proposición 7.4** (planos secantes). Un plano a distancia $d$ del centro de una esfera de radio $r$ la corta en una circunferencia de radio $\rho=\sqrt{r^2-d^2}$ y de centro el pie de la perpendicular desde $C$, si $d<r$; la toca en un punto si $d=r$; y no la toca si $d>r$.
 
-**Demostración · [Proposición 7.4](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-secante).** Sea $F$ el pie de la perpendicular desde $C$ al plano, de modo que $CF=d$. Para $X$ en el plano, el triángulo $\triangle CFX$ es rectángulo en $F$ y $CX^2=d^2+FX^2$. El punto $X$ está en la esfera si y solo si $CX^2=r^2$, o sea si $FX^2=r^2-d^2$. Eso es una circunferencia de centro $F$ y radio $\sqrt{r^2-d^2}$ en el plano si $r^2>d^2$, el punto $F$ si $r^2=d^2$, y nada si $r^2<d^2$. $\blacksquare$
+**Demostración · [Proposición 7.4](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-secante).** Sea $F$ el pie de la perpendicular desde $C$ al plano, de modo que $CF=d$. Para $X$ en el plano, el triángulo $\triangle CFX$ es rectángulo en $F$ y $CX^2=d^2+FX^2$. El punto $X$ está en la esfera si y solo si $CX^2=r^2$, o sea si $FX^2=r^2-d^2$. Eso es una circunferencia de centro $F$ y radio $\sqrt{r^2-d^2}$ en el plano si $r^2>d^2$, el punto $F$ si $r^2=d^2$, y nada si $r^2<d^2$.
 
 ∎
 
@@ -2896,7 +2896,7 @@ Cuando la superficie es la gráfica de $z=f(x,y)$, la traza con $z=k$, vista des
 
 **Proposición 7.8** (las trazas son cónicas). Al cortar una cuádrica canónica con un plano paralelo a un plano coordenado sale una cónica, posiblemente degenerada (un punto, dos rectas o el conjunto vacío).
 
-**Demostración · [Proposición 7.8](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-trazas).** Se sustituye $z=k$ (o $x=k$, o $y=k$) en la ecuación canónica. Queda una ecuación de segundo grado en las otras dos variables, sin término cruzado, que es una cónica en su forma reducida ([Teorema 4.6](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-canonicas)): una elipse, una hipérbola o una parábola, o un caso degenerado cuando el lado derecho se anula o tiene el signo contrario. Por ejemplo, en el hiperboloide de una hoja, $z=k$ da $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1+\frac{k^2}{c^2}$, una elipse de semiejes $a\sqrt{1+k^2/c^2}$ y $b\sqrt{1+k^2/c^2}$; y $y=0$ da $\frac{x^2}{a^2}-\frac{z^2}{c^2}=1$, una hipérbola. $\blacksquare$
+**Demostración · [Proposición 7.8](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-trazas).** Se sustituye $z=k$ (o $x=k$, o $y=k$) en la ecuación canónica. Queda una ecuación de segundo grado en las otras dos variables, sin término cruzado, que es una cónica en su forma reducida ([Teorema 4.6](https://aaramirez.github.io/mate-geometria/04-conicas.html#c04-canonicas)): una elipse, una hipérbola o una parábola, o un caso degenerado cuando el lado derecho se anula o tiene el signo contrario. Por ejemplo, en el hiperboloide de una hoja, $z=k$ da $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1+\frac{k^2}{c^2}$, una elipse de semiejes $a\sqrt{1+k^2/c^2}$ y $b\sqrt{1+k^2/c^2}$; y $y=0$ da $\frac{x^2}{a^2}-\frac{z^2}{c^2}=1$, una hipérbola.
 
 ∎
 
@@ -2932,7 +2932,7 @@ Hay tres maneras de generar una superficie moviendo una recta o una curva, y tre
 
 **Proposición 7.10** (ecuación de un cilindro). Una ecuación en que falta una de las variables, por ejemplo $F(x,y)=0$, es un cilindro de generatrices paralelas al eje de la variable que falta, el eje $z$, con directriz la curva $F(x,y)=0$ del plano $xy$.
 
-**Demostración · [Proposición 7.10](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-cil-ec).** Un punto $(x,y,z)$ cumple $F(x,y)=0$ si y solo si $(x,y)$ está en la curva, sea cual sea $z$. Por eso cada punto $(x_0,y_0,z_0)$ de la superficie arrastra consigo toda la recta vertical $(x_0,y_0,z)$. $\blacksquare$
+**Demostración · [Proposición 7.10](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-cil-ec).** Un punto $(x,y,z)$ cumple $F(x,y)=0$ si y solo si $(x,y)$ está en la curva, sea cual sea $z$. Por eso cada punto $(x_0,y_0,z_0)$ de la superficie arrastra consigo toda la recta vertical $(x_0,y_0,z)$.
 
 ∎
 
@@ -2944,7 +2944,7 @@ Los conos de este capítulo son los de vértice en el origen. Hay una prueba rá
 
 **Proposición 7.12** (las ecuaciones homogéneas son conos). Si todos los términos de $F(x,y,z)=0$ tienen el mismo grado $m$ (se dice que $F$ es **homogénea**, *homogeneous*), la superficie es una superficie cónica de vértice el origen.
 
-**Demostración · [Proposición 7.12](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-homogenea).** Si $P=(x,y,z)$ cumple $F(P)=0$, entonces para cualquier número $t$ se tiene $F(tx,ty,tz)=t^mF(x,y,z)=0$. Así, toda la recta $\{tP\}$ por el origen y por $P$ está en la superficie. $\blacksquare$
+**Demostración · [Proposición 7.12](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-homogenea).** Si $P=(x,y,z)$ cumple $F(P)=0$, entonces para cualquier número $t$ se tiene $F(tx,ty,tz)=t^mF(x,y,z)=0$. Así, toda la recta $\{tP\}$ por el origen y por $P$ está en la superficie.
 
 ∎
 
@@ -2954,7 +2954,7 @@ Por eso $\frac{x^2}{a^2}+\frac{y^2}{b^2}-\frac{z^2}{c^2}=0$ es un cono (todos su
 
 **Proposición 7.14** (ecuación de una superficie de revolución). Si el perfil es la curva $x=g(z)\ge0$ del plano $xz$ y gira alrededor del eje $z$, la superficie tiene la ecuación $x^2+y^2=g(z)^2$. En general, basta cambiar $x$ por $\sqrt{x^2+y^2}$ en la ecuación del perfil.
 
-**Demostración · [Proposición 7.14](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-rev).** Un punto $(x,y,z)$ está a la altura $z$ y a distancia $\rho=\sqrt{x^2+y^2}$ del eje. Al girarlo alrededor del eje hasta el plano $xz$ llega a $(\rho,0,z)$, y ese punto debe estar en el perfil: $\rho=g(z)$. Elevar al cuadrado da la ecuación. $\blacksquare$
+**Demostración · [Proposición 7.14](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-rev).** Un punto $(x,y,z)$ está a la altura $z$ y a distancia $\rho=\sqrt{x^2+y^2}$ del eje. Al girarlo alrededor del eje hasta el plano $xz$ llega a $(\rho,0,z)$, y ese punto debe estar en el perfil: $\rho=g(z)$. Elevar al cuadrado da la ecuación.
 
 ∎
 
@@ -3004,7 +3004,7 @@ $$
 \frac xa-\frac zc=\lambda\Bigl(1-\frac yb\Bigr),\qquad \lambda\Bigl(\frac xa+\frac zc\Bigr)=1+\frac yb.
 $$
 
-(Sus normales no son proporcionales, así que los planos se cortan en una recta.) Si un punto cumple las dos igualdades, al multiplicarlas se obtiene $\lambda\bigl(\frac xa-\frac zc\bigr)\bigl(\frac xa+\frac zc\bigr)=\lambda\bigl(1-\frac yb\bigr)\bigl(1+\frac yb\bigr)$, y al dividir entre $\lambda$ sale [(7.3)](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#eq:c07-factor): toda la recta $r_\lambda$ está en la superficie. Recíprocamente, un punto de la superficie con $y\neq b$ está en $r_\lambda$ para $\lambda=\bigl(\frac xa-\frac zc\bigr)\big/\bigl(1-\frac yb\bigr)$, porque entonces la segunda igualdad es [(7.3)](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#eq:c07-factor) dividida entre ese factor; la recta $\lambda=0$ ($y=-b$, $\frac xa=\frac zc$) cubre los de $y=-b$, y los de $y=b$ cumplen $\bigl(\frac xa-\frac zc\bigr)\bigl(\frac xa+\frac zc\bigr)=0$: si $\frac xa=-\frac zc$ están en la recta límite $r_\infty$ ($y=b$, $\frac xa+\frac zc=0$), y si $\frac xa=\frac zc=s\neq0$ están en $r_{1/s}$. La otra familia $s_\mu$ sale cambiando el signo de $\frac zc$: $\frac xa+\frac zc=\mu\bigl(1-\frac yb\bigr)$ y $\mu\bigl(\frac xa-\frac zc\bigr)=1+\frac yb$. $\blacksquare$
+(Sus normales no son proporcionales, así que los planos se cortan en una recta.) Si un punto cumple las dos igualdades, al multiplicarlas se obtiene $\lambda\bigl(\frac xa-\frac zc\bigr)\bigl(\frac xa+\frac zc\bigr)=\lambda\bigl(1-\frac yb\bigr)\bigl(1+\frac yb\bigr)$, y al dividir entre $\lambda$ sale [(7.3)](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#eq:c07-factor): toda la recta $r_\lambda$ está en la superficie. Recíprocamente, un punto de la superficie con $y\neq b$ está en $r_\lambda$ para $\lambda=\bigl(\frac xa-\frac zc\bigr)\big/\bigl(1-\frac yb\bigr)$, porque entonces la segunda igualdad es [(7.3)](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#eq:c07-factor) dividida entre ese factor; la recta $\lambda=0$ ($y=-b$, $\frac xa=\frac zc$) cubre los de $y=-b$, y los de $y=b$ cumplen $\bigl(\frac xa-\frac zc\bigr)\bigl(\frac xa+\frac zc\bigr)=0$: si $\frac xa=-\frac zc$ están en la recta límite $r_\infty$ ($y=b$, $\frac xa+\frac zc=0$), y si $\frac xa=\frac zc=s\neq0$ están en $r_{1/s}$. La otra familia $s_\mu$ sale cambiando el signo de $\frac zc$: $\frac xa+\frac zc=\mu\bigl(1-\frac yb\bigr)$ y $\mu\bigl(\frac xa-\frac zc\bigr)=1+\frac yb$.
 
 ∎
 
@@ -3030,7 +3030,7 @@ $$
 tc=2t(x_0a-y_0b)+t^2(a^2-b^2)\quad\text{para todo }t.\tag{7.4}
 $$
 
-Los coeficientes de $t^2$ y de $t$ deben coincidir: $a^2=b^2$ y $c=2(x_0a-y_0b)$. Con $a=0$ saldría $b=0$ y $c=0$, que no es una dirección; así que $a\ne0$ y se puede tomar $a=1$, con $b=1$ (y $c=2\lambda$) o $b=-1$ (y $c=2\mu$). Solo hay esas dos. $\blacksquare$
+Los coeficientes de $t^2$ y de $t$ deben coincidir: $a^2=b^2$ y $c=2(x_0a-y_0b)$. Con $a=0$ saldría $b=0$ y $c=0$, que no es una dirección; así que $a\ne0$ y se puede tomar $a=1$, con $b=1$ (y $c=2\lambda$) o $b=-1$ (y $c=2\mu$). Solo hay esas dos.
 
 ∎
 
@@ -3177,7 +3177,7 @@ La ventaja se ve en las superficies que pasan por un punto cuando se fijan las c
 
 **Proposición 7.22** (las superficies coordenadas esféricas). En esféricas, $r=r_0$ es una esfera con centro en el origen; $\theta=\theta_0$ es un semiplano que parte del eje $z$; y $\varphi=\varphi_0$ es una superficie cónica de eje $z$ (el plano $z=0$ si $\varphi_0=\pi/2$).
 
-**Demostración · [Proposición 7.22](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-coord-sup).** La primera es $x^2+y^2+z^2=r_0^2$ por [(7.6)](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#eq:c07-esfericas). La segunda: $\theta=\theta_0$ deja a $(x,y)$ en la semirrecta de ángulo $\theta_0$, con $z$ libre. La tercera: de $z=r\cos\varphi_0$ y $\sqrt{x^2+y^2}=r\operatorname{sen}\varphi_0$ sale $z\operatorname{sen}\varphi_0=\sqrt{x^2+y^2}\cos\varphi_0$, o $z^2=\cot^2\!\varphi_0\,(x^2+y^2)$ con el signo de $\cos\varphi_0$ en $z$: es homogénea de grado 2, un cono ([Proposición 7.12](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-homogenea)). $\blacksquare$
+**Demostración · [Proposición 7.22](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-coord-sup).** La primera es $x^2+y^2+z^2=r_0^2$ por [(7.6)](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#eq:c07-esfericas). La segunda: $\theta=\theta_0$ deja a $(x,y)$ en la semirrecta de ángulo $\theta_0$, con $z$ libre. La tercera: de $z=r\cos\varphi_0$ y $\sqrt{x^2+y^2}=r\operatorname{sen}\varphi_0$ sale $z\operatorname{sen}\varphi_0=\sqrt{x^2+y^2}\cos\varphi_0$, o $z^2=\cot^2\!\varphi_0\,(x^2+y^2)$ con el signo de $\cos\varphi_0$ en $z$: es homogénea de grado 2, un cono ([Proposición 7.12](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-homogenea)).
 
 ∎
 
@@ -3407,7 +3407,7 @@ $$
 
 La idea: todo vector es una combinación de $\vec e_1$ y $\vec e_2$, y la linealidad reparte $T$ sobre esa combinación.
 
-**Demostración · [Teorema 8.5](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-matriz).** Todo $\vec x=(x,y)$ se escribe $\vec x=x\,\vec e_1+y\,\vec e_2$. Por linealidad, $T(\vec x)=x\,T(\vec e_1)+y\,T(\vec e_2)$, que es el producto por columnas de $A=\bigl(T(\vec e_1)\ \ T(\vec e_2)\bigr)$ y $\vec x$. La unicidad es inmediata: $A\vec e_1$ y $A\vec e_2$ son la primera y la segunda columna de $A$, así que $A$ queda determinada por $T(\vec e_1)$ y $T(\vec e_2)$. $\blacksquare$
+**Demostración · [Teorema 8.5](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-matriz).** Todo $\vec x=(x,y)$ se escribe $\vec x=x\,\vec e_1+y\,\vec e_2$. Por linealidad, $T(\vec x)=x\,T(\vec e_1)+y\,T(\vec e_2)$, que es el producto por columnas de $A=\bigl(T(\vec e_1)\ \ T(\vec e_2)\bigr)$ y $\vec x$. La unicidad es inmediata: $A\vec e_1$ y $A\vec e_2$ son la primera y la segunda columna de $A$, así que $A$ queda determinada por $T(\vec e_1)$ y $T(\vec e_2)$.
 
 ∎
 
@@ -3454,7 +3454,7 @@ $$
 
 **Teorema 8.7** (componer es multiplicar). Si $T_A(\vec x)=A\vec x$ y $T_B(\vec x)=B\vec x$, la transformación «primero $T_A$, luego $T_B$» es $T_B\circ T_A$ y tiene matriz $BA$.
 
-**Demostración · [Teorema 8.7](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-composicion).** Es lineal, y por el [Teorema 8.5](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-matriz) su matriz tiene por columnas las imágenes de $\vec e_1$ y $\vec e_2$. La imagen de $\vec e_j$ es $B(A\vec e_j)=B\vec a_j$, que es la columna $j$ de $BA$. $\blacksquare$
+**Demostración · [Teorema 8.7](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-composicion).** Es lineal, y por el [Teorema 8.5](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-matriz) su matriz tiene por columnas las imágenes de $\vec e_1$ y $\vec e_2$. La imagen de $\vec e_j$ es $B(A\vec e_j)=B\vec a_j$, que es la columna $j$ de $BA$.
 
 ∎
 
@@ -3491,7 +3491,7 @@ S_\beta S_\alpha=\begin{pmatrix}\cos2\beta&\operatorname{sen}2\beta\\ \operatorn
 =\begin{pmatrix}\cos(2\beta-2\alpha)&-\operatorname{sen}(2\beta-2\alpha)\\ \operatorname{sen}(2\beta-2\alpha)&\cos(2\beta-2\alpha)\end{pmatrix},
 $$
 
-por las fórmulas del coseno y del seno de una diferencia (por ejemplo, el primer elemento es $\cos2\beta\cos2\alpha+\operatorname{sen}2\beta\operatorname{sen}2\alpha=\cos(2\beta-2\alpha)$). Es $R_{2(\beta-\alpha)}$. $\blacksquare$
+por las fórmulas del coseno y del seno de una diferencia (por ejemplo, el primer elemento es $\cos2\beta\cos2\alpha+\operatorname{sen}2\beta\operatorname{sen}2\alpha=\cos(2\beta-2\alpha)$). Es $R_{2(\beta-\alpha)}$.
 
 ∎
 
@@ -3669,7 +3669,7 @@ La idea es tomar la base del paralelogramo y su altura con el producto escalar.
 
 Una figura que se pueda cubrir con cuadraditos de lado $\varepsilon$ (cualquiera con un área bien definida) se aproxima con ellos. Cada uno se transforma, por linealidad, en un paralelogramo semejante al del cuadrado unitario, de área $\lvert\det A\rvert\varepsilon^2$; sumando, el área total queda multiplicada por $\lvert\det A\rvert$ (el paso al límite, cuando $\varepsilon\to0$, es de Cálculo).
 
-Para el signo: $\vec v\cdot\vec n=\det A/\lVert\vec u\rVert$, así que $\det A>0$ exactamente cuando $\vec v$ queda a la izquierda de $\vec u$, es decir, cuando de $\vec u$ a $\vec v$ se gira en sentido antihorario. Para la identidad ($\vec u=\vec e_1$, $\vec v=\vec e_2$) es así y $\det I=1$. $\blacksquare$
+Para el signo: $\vec v\cdot\vec n=\det A/\lVert\vec u\rVert$, así que $\det A>0$ exactamente cuando $\vec v$ queda a la izquierda de $\vec u$, es decir, cuando de $\vec u$ a $\vec v$ se gira en sentido antihorario. Para la identidad ($\vec u=\vec e_1$, $\vec v=\vec e_2$) es así y $\det I=1$.
 
 ∎
 
@@ -3697,7 +3697,7 @@ $$
 \det(AB)=(ae+bg)(cf+dh)-(af+bh)(ce+dg).
 $$
 
-Al desarrollar, los términos $acef$ y $bdgh$ se cancelan, y quedan $aedh+bgcf-afdg-bhce=ad(eh-fg)-bc(eh-fg)=(ad-bc)(eh-fg)$. $\blacksquare$
+Al desarrollar, los términos $acef$ y $bdgh$ se cancelan, y quedan $aedh+bgcf-afdg-bhce=ad(eh-fg)-bc(eh-fg)=(ad-bc)(eh-fg)$.
 
 ∎
 
@@ -3858,7 +3858,7 @@ La idea: restarle a $T$ su efecto en el origen la deja fijando el origen, y ento
 
 **Demostración · [Teorema 9.2](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-forma).** Sea $S(\vec x)=T(\vec x)-T(\vec 0)$: es una isometría con $S(\vec 0)=\vec 0$. Primero, $\lVert S(\vec x)\rVert=\lVert S(\vec x)-S(\vec 0)\rVert=\lVert\vec x\rVert$. Después, el producto escalar ([Definición 3.10](https://aaramirez.github.io/mate-geometria/03-vectores-en-el-plano.html#c03-escalar)) se recupera de las longitudes: $\vec u\cdot\vec v=\tfrac12\bigl(\lVert\vec u\rVert^2+\lVert\vec v\rVert^2-\lVert\vec u-\vec v\rVert^2\bigr)$, así que $S(\vec u)\cdot S(\vec v)=\vec u\cdot\vec v$. En particular $\vec e_1'=S(\vec e_1)$ y $\vec e_2'=S(\vec e_2)$ tienen longitud 1 y son perpendiculares.
 
-Sea $\vec x=x_1\vec e_1+x_2\vec e_2$ y $\vec w=S(\vec x)-x_1\vec e_1'-x_2\vec e_2'$. Al desarrollar $\lVert\vec w\rVert^2$ con el producto escalar conservado, queda $\lVert\vec x\rVert^2-2x_1(\vec x\cdot\vec e_1)-2x_2(\vec x\cdot\vec e_2)+x_1^2+x_2^2=0$. Luego $S(\vec x)=x_1\vec e_1'+x_2\vec e_2'$: $S$ es lineal y su matriz $A$ tiene por columnas $\vec e_1',\vec e_2'$, que son perpendiculares y de longitud 1; el elemento $(i,j)$ de $A^{\mathsf T}A$ es $\vec e_i'\cdot\vec e_j'$, y por eso $A^{\mathsf T}A=I$. El recíproco es el mismo cálculo al revés: $\lVert A\vec u-A\vec v\rVert^2=(\vec u-\vec v)^{\mathsf T}A^{\mathsf T}A(\vec u-\vec v)=\lVert\vec u-\vec v\rVert^2$. $\blacksquare$
+Sea $\vec x=x_1\vec e_1+x_2\vec e_2$ y $\vec w=S(\vec x)-x_1\vec e_1'-x_2\vec e_2'$. Al desarrollar $\lVert\vec w\rVert^2$ con el producto escalar conservado, queda $\lVert\vec x\rVert^2-2x_1(\vec x\cdot\vec e_1)-2x_2(\vec x\cdot\vec e_2)+x_1^2+x_2^2=0$. Luego $S(\vec x)=x_1\vec e_1'+x_2\vec e_2'$: $S$ es lineal y su matriz $A$ tiene por columnas $\vec e_1',\vec e_2'$, que son perpendiculares y de longitud 1; el elemento $(i,j)$ de $A^{\mathsf T}A$ es $\vec e_i'\cdot\vec e_j'$, y por eso $A^{\mathsf T}A=I$. El recíproco es el mismo cálculo al revés: $\lVert A\vec u-A\vec v\rVert^2=(\vec u-\vec v)^{\mathsf T}A^{\mathsf T}A(\vec u-\vec v)=\lVert\vec u-\vec v\rVert^2$.
 
 ∎
 
@@ -3880,7 +3880,7 @@ En dos dimensiones, el grupo ya es conocido.
 
 **Teorema 9.5** (las ortogonales de 2×2). Las matrices de $O(2)$ son exactamente las rotaciones $R_\theta$ (determinante 1) y las reflexiones $S_\alpha$ (determinante $-1$) del [capítulo 8](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html).
 
-**Demostración · [Teorema 9.5](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-O2).** La primera columna de $A$ tiene longitud 1, así que es $(\cos\theta,\operatorname{sen}\theta)$ para algún $\theta$. La segunda es perpendicular a ella y también de longitud 1, de modo que solo puede ser $\pm(-\operatorname{sen}\theta,\cos\theta)$. Con el signo $+$ sale $R_\theta$. Con el signo $-$ sale $\begin{pmatrix}\cos\theta&\operatorname{sen}\theta\\ \operatorname{sen}\theta&-\cos\theta\end{pmatrix}$, que es $S_\alpha$ con $\alpha=\theta/2$. $\blacksquare$
+**Demostración · [Teorema 9.5](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-O2).** La primera columna de $A$ tiene longitud 1, así que es $(\cos\theta,\operatorname{sen}\theta)$ para algún $\theta$. La segunda es perpendicular a ella y también de longitud 1, de modo que solo puede ser $\pm(-\operatorname{sen}\theta,\cos\theta)$. Con el signo $+$ sale $R_\theta$. Con el signo $-$ sale $\begin{pmatrix}\cos\theta&\operatorname{sen}\theta\\ \operatorname{sen}\theta&-\cos\theta\end{pmatrix}$, que es $S_\alpha$ con $\alpha=\theta/2$.
 
 ∎
 
@@ -3898,7 +3898,7 @@ El segundo ingrediente dice que tres puntos no alineados bastan para identificar
 
 **Lema 9.6** (tres distancias fijan un punto). Si $A$, $B$ y $C$ no están alineados y los puntos $X$ y $Y$ cumplen $XA=YA$, $XB=YB$ y $XC=YC$, entonces $X=Y$.
 
-**Demostración · [Lema 9.6](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-tres-puntos).** Si fuera $X\ne Y$, la igualdad $XA=YA$ dice que $A$ está en la mediatriz de $XY$, que es una recta. Lo mismo vale para $B$ y para $C$: los tres estarían en esa recta, contra la hipótesis. $\blacksquare$
+**Demostración · [Lema 9.6](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-tres-puntos).** Si fuera $X\ne Y$, la igualdad $XA=YA$ dice que $A$ está en la mediatriz de $XY$, que es una recta. Lo mismo vale para $B$ y para $C$: los tres estarían en esa recta, contra la hipótesis.
 
 ∎
 
@@ -3908,7 +3908,7 @@ La idea es ir fijando los puntos de uno en uno: primero $A$, luego $B$ sin desha
 
 **Demostración · [Teorema 9.7](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-tres-reflexiones).** *A la manera de Euclides.* **Paso 1.** Si $A\ne A'$, se refleja en la mediatriz $m_1$ de $AA'$: lleva $A$ a $A'$, y el triángulo pasa a $A'B_1C_1$, que sigue siendo congruente con $ABC$. **Paso 2.** Como las reflexiones conservan distancias, $A'B_1=AB=A'B'$. Si $B_1\ne B'$, el punto $A'$ equidista de $B_1$ y de $B'$, es decir, está en la mediatriz $m_2$ de $B_1B'$. Reflejar en $m_2$ deja fijo $A'$ y lleva $B_1$ a $B'$; el triángulo queda $A'B'C_2$. **Paso 3.** Ahora $A'C_2=AC=A'C'$ y $B'C_2=BC=B'C'$: tanto $A'$ como $B'$ equidistan de $C_2$ y de $C'$. Si $C_2\ne C'$, los dos están en la mediatriz de $C_2C'$, y como $A'\ne B'$ esa mediatriz es la recta $A'B'$. Reflejar en ella deja fijos $A'$ y $B'$ y lleva $C_2$ a $C'$. Cada paso se omite si el punto ya estaba en su sitio, así que bastan tres reflexiones como mucho.
 
-*La unicidad.* Sea $S$ la composición obtenida y $T$ cualquier isometría con $T(A)=A'$, $T(B)=B'$, $T(C)=C'$. Para un punto $P$ cualquiera, $T(P)A'=T(P)T(A)=PA=S(P)S(A)=S(P)A'$, y lo mismo con $B'$ y $C'$. Como $A'$, $B'$ y $C'$ no están alineados (los lados de un triángulo congruente con $ABC$ cumplen la desigualdad estricta), el [Lema 9.6](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-tres-puntos) da $T(P)=S(P)$. Si $T$ es una isometría cualquiera, se aplica esto con $A'=T(A)$, $B'=T(B)$ y $C'=T(C)$. $\blacksquare$
+*La unicidad.* Sea $S$ la composición obtenida y $T$ cualquier isometría con $T(A)=A'$, $T(B)=B'$, $T(C)=C'$. Para un punto $P$ cualquiera, $T(P)A'=T(P)T(A)=PA=S(P)S(A)=S(P)A'$, y lo mismo con $B'$ y $C'$. Como $A'$, $B'$ y $C'$ no están alineados (los lados de un triángulo congruente con $ABC$ cumplen la desigualdad estricta), el [Lema 9.6](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-tres-puntos) da $T(P)=S(P)$. Si $T$ es una isometría cualquiera, se aplica esto con $A'=T(A)$, $B'=T(B)$ y $C'=T(C)$.
 
 ∎
 
@@ -3955,7 +3955,7 @@ $$
 S_\alpha(\vec x-\vec c)+\vec c=S_\alpha\vec x+2\vec c=S_\alpha\vec x+\beta_\perp\vec n,
 $$
 
-y entonces $T(\vec x)=\bigl[S_\alpha(\vec x-\vec c)+\vec c\bigr]+\beta_\parallel\vec u$: la reflexión en la recta $\ell$ que pasa por $\vec c$ con dirección $\vec u$, seguida de la traslación de vector $\beta_\parallel\vec u$ a lo largo de $\ell$. Si $\beta_\parallel=0$ es una reflexión, que fija los puntos de $\ell$; si no, es una reflexión con deslizamiento, y no tiene puntos fijos (un punto fijo tendría que estar en $\ell$, y allí se desliza). Los tipos son distintos entre sí porque el determinante y los puntos fijos los separan. $\blacksquare$
+y entonces $T(\vec x)=\bigl[S_\alpha(\vec x-\vec c)+\vec c\bigr]+\beta_\parallel\vec u$: la reflexión en la recta $\ell$ que pasa por $\vec c$ con dirección $\vec u$, seguida de la traslación de vector $\beta_\parallel\vec u$ a lo largo de $\ell$. Si $\beta_\parallel=0$ es una reflexión, que fija los puntos de $\ell$; si no, es una reflexión con deslizamiento, y no tiene puntos fijos (un punto fijo tendría que estar en $\ell$, y allí se desliza). Los tipos son distintos entre sí porque el determinante y los puntos fijos los separan.
 
 ∎
 
@@ -3992,7 +3992,7 @@ La idea: el polinomio característico tiene grado 3, y que $A$ conserve longitud
 - Si hay un par complejo, $\lambda\bar\lambda=\lvert\lambda\rvert^2=1$, y el producto de las tres raíces, $r\cdot1=1$, da $r=1$.
 - Si las tres son reales, cada una vale $\pm1$ y su producto es 1: son $1,1,1$ o $1,-1,-1$.
 
-En todos los casos 1 es valor propio: $\det(A-I)=0$ y existe $\vec u\ne\vec0$ real con $(A-I)\vec u=\vec0$. $\blacksquare$
+En todos los casos 1 es valor propio: $\det(A-I)=0$ y existe $\vec u\ne\vec0$ real con $(A-I)\vec u=\vec0$.
 
 ∎
 
@@ -4006,7 +4006,7 @@ $$
 
 donde la traza $\operatorname{tr}A$ es la suma de los elementos de la diagonal.
 
-**Demostración · [Teorema 9.13](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-eje-angulo).** Si $\vec w\perp\vec u$, entonces $A\vec w\cdot\vec u=A\vec w\cdot A\vec u=\vec w\cdot\vec u=0$: $A$ lleva el plano perpendicular a $\vec u$ en sí mismo. Se toma una base ortonormal $\vec u,\vec v,\vec w$ con la orientación usual. En ella $A$ tiene la forma $\begin{pmatrix}1&0\\0&B\end{pmatrix}$, con $B$ de $2\times2$ ortogonal y $\det B=\det A=1$; por el [Teorema 9.5](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-O2), $B=R_\theta$. La traza no cambia al cambiar de base ortonormal (si $Q$ tiene esas columnas, $\operatorname{tr}(Q^{\mathsf T}AQ)=\operatorname{tr}(AQQ^{\mathsf T})=\operatorname{tr}A$), así que $\operatorname{tr}A=1+\cos\theta+\cos\theta$. $\blacksquare$
+**Demostración · [Teorema 9.13](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-eje-angulo).** Si $\vec w\perp\vec u$, entonces $A\vec w\cdot\vec u=A\vec w\cdot A\vec u=\vec w\cdot\vec u=0$: $A$ lleva el plano perpendicular a $\vec u$ en sí mismo. Se toma una base ortonormal $\vec u,\vec v,\vec w$ con la orientación usual. En ella $A$ tiene la forma $\begin{pmatrix}1&0\\0&B\end{pmatrix}$, con $B$ de $2\times2$ ortogonal y $\det B=\det A=1$; por el [Teorema 9.5](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-O2), $B=R_\theta$. La traza no cambia al cambiar de base ortonormal (si $Q$ tiene esas columnas, $\operatorname{tr}(Q^{\mathsf T}AQ)=\operatorname{tr}(AQQ^{\mathsf T})=\operatorname{tr}A$), así que $\operatorname{tr}A=1+\cos\theta+\cos\theta$.
 
 ∎
 
@@ -4198,7 +4198,7 @@ Cuando la figura se repite en **dos** direcciones independientes, es un **mosaic
 
 **Proposición 9.17** (restricción cristalográfica). En un mosaico, el ángulo de un giro de simetría solo puede ser $60^\circ$, $90^\circ$, $120^\circ$ o $180^\circ$ (más la identidad). No hay mosaicos con giros de $72^\circ$.
 
-**Demostración · [Proposición 9.17](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-restriccion).** Las traslaciones del mosaico forman una red de puntos. La parte lineal de un giro de simetría lleva la red en sí misma (el centro del giro no tiene por qué estar en la red), así que su matriz en la base formada por dos vectores de la red es de **números enteros** y su traza es un entero. Pero la traza no depende de la base y vale $2\cos\theta$, igual que en el teorema de Euler. Entonces $2\cos\theta\in\{-2,-1,0,1,2\}$, y $\theta$ vale $180^\circ$, $120^\circ$, $90^\circ$, $60^\circ$ o $0^\circ$. $\blacksquare$
+**Demostración · [Proposición 9.17](https://aaramirez.github.io/mate-geometria/09-isometrias.html#c09-restriccion).** Las traslaciones del mosaico forman una red de puntos. La parte lineal de un giro de simetría lleva la red en sí misma (el centro del giro no tiene por qué estar en la red), así que su matriz en la base formada por dos vectores de la red es de **números enteros** y su traza es un entero. Pero la traza no depende de la base y vale $2\cos\theta$, igual que en el teorema de Euler. Entonces $2\cos\theta\in\{-2,-1,0,1,2\}$, y $\theta$ vale $180^\circ$, $120^\circ$, $90^\circ$, $60^\circ$ o $0^\circ$.
 
 ∎
 
@@ -4360,7 +4360,7 @@ Las afines se componen y se deshacen sin salir de la familia.
 
 **Proposición 10.3** (Af(2) es un grupo). Si $f(\vec x)=A\vec x+\vec b$ y $g(\vec y)=B\vec y+\vec c$ son afines, entonces $g\circ f(\vec x)=BA\,\vec x+(B\vec b+\vec c)$ es afín, la identidad ($A=I$, $\vec b=\vec0$) es afín, y $f^{-1}(\vec y)=A^{-1}\vec y-A^{-1}\vec b$ es afín.
 
-**Demostración · [Proposición 10.3](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-grupo-afin).** $g(f(\vec x))=B(A\vec x+\vec b)+\vec c=BA\vec x+(B\vec b+\vec c)$, y $\det(BA)=\det B\det A\ne0$ por el [Teorema 8.11](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-det-producto). Para la inversa, $A(A^{-1}\vec y-A^{-1}\vec b)+\vec b=\vec y$, y $\det A^{-1}=1/\det A\ne0$. $\blacksquare$
+**Demostración · [Proposición 10.3](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-grupo-afin).** $g(f(\vec x))=B(A\vec x+\vec b)+\vec c=BA\vec x+(B\vec b+\vec c)$, y $\det(BA)=\det B\det A\ne0$ por el [Teorema 8.11](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-det-producto). Para la inversa, $A(A^{-1}\vec y-A^{-1}\vec b)+\vec b=\vec y$, y $\det A^{-1}=1/\det A\ne0$.
 
 ∎
 
@@ -4372,7 +4372,7 @@ Cuánta libertad hay en una afín tiene respuesta exacta: seis números ($4$ de 
 
 La idea: la parte lineal queda decidida por lo que le pasa a los dos vectores $\overrightarrow{P_0P_1}$ y $\overrightarrow{P_0P_2}$, que forman una base.
 
-**Demostración · [Teorema 10.4](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-tres-puntos).** Sean $U$ la matriz de columnas $P_1-P_0$ y $P_2-P_0$, y $V$ la de columnas $Q_1-Q_0$ y $Q_2-Q_0$. Como los puntos no están alineados, $\det U=\pm2\cdot(\text{área})\neq0$, y lo mismo vale para $V$. Si $f=A\vec x+\vec b$ cumple lo pedido, entonces $f(P_i)-f(P_0)=A(P_i-P_0)$, es decir, $AU=V$, así que $A=VU^{-1}$, y $\vec b=Q_0-AP_0$: no hay otra posibilidad (unicidad). Recíprocamente, con esas $A$ y $\vec b$ se tiene $\det A=\det V/\det U\neq0$, $f(P_0)=Q_0$ y $f(P_i)=A(P_i-P_0)+Q_0=V\vec e_i+Q_0=Q_i$ (existencia). $\blacksquare$
+**Demostración · [Teorema 10.4](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-tres-puntos).** Sean $U$ la matriz de columnas $P_1-P_0$ y $P_2-P_0$, y $V$ la de columnas $Q_1-Q_0$ y $Q_2-Q_0$. Como los puntos no están alineados, $\det U=\pm2\cdot(\text{área})\neq0$, y lo mismo vale para $V$. Si $f=A\vec x+\vec b$ cumple lo pedido, entonces $f(P_i)-f(P_0)=A(P_i-P_0)$, es decir, $AU=V$, así que $A=VU^{-1}$, y $\vec b=Q_0-AP_0$: no hay otra posibilidad (unicidad). Recíprocamente, con esas $A$ y $\vec b$ se tiene $\det A=\det V/\det U\neq0$, $f(P_0)=Q_0$ y $f(P_i)=A(P_i-P_0)+Q_0=V\vec e_i+Q_0=Q_i$ (existencia).
 
 ∎
 
@@ -4427,7 +4427,7 @@ La idea: $f(P+t\vec v)=f(P)+t\,A\vec v$. La afín lleva la recta de punto $P$ y 
 
 *(2)* Dos rectas con direcciones $\vec v$ y $\vec w$ son paralelas cuando $\vec w=\lambda\vec v$. Entonces $A\vec w=\lambda A\vec v$: las imágenes son paralelas. Al revés, si $A\vec w=\mu A\vec v$, entonces $A(\vec w-\mu\vec v)=\vec0$ y, como $A$ es invertible, $\vec w=\mu\vec v$: rectas que no son paralelas no se vuelven paralelas.
 
-*(3)* Tres puntos alineados son $P+t_a\vec v$, $P+t_b\vec v$ y $P+t_c\vec v$, con $(A,B;C)=\frac{t_c-t_a}{t_b-t_c}$. Sus imágenes son $f(P)+t_a\,A\vec v$, etcétera: los mismos parámetros sobre la recta imagen, con la unidad $A\vec v$. Como la razón simple no depende de la unidad, es la misma. $\blacksquare$
+*(3)* Tres puntos alineados son $P+t_a\vec v$, $P+t_b\vec v$ y $P+t_c\vec v$, con $(A,B;C)=\frac{t_c-t_a}{t_b-t_c}$. Sus imágenes son $f(P)+t_a\,A\vec v$, etcétera: los mismos parámetros sobre la recta imagen, con la unidad $A\vec v$. Como la razón simple no depende de la unidad, es la misma.
 
 ∎
 
@@ -4435,7 +4435,7 @@ El caso $(A,B;C)=1$ es el del punto medio, y se puede demostrar sin coordenadas,
 
 **Corolario 10.7** (el punto medio se conserva). Si $M$ es el punto medio de $\overline{PQ}$, entonces $f(M)$ es el punto medio de $\overline{f(P)f(Q)}$.
 
-**Demostración · [Corolario 10.7](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-punto-medio).** Se toma un punto $R$ fuera de la recta $PQ$ y se completa el paralelogramo $PRQS$ (con $S=P+Q-R$). Sus diagonales $PQ$ y $RS$ se cortan en $M$, que es el punto medio de ambas (criterio ALA, ángulo-lado-ángulo; *ASA*, angle-side-angle, del [capítulo 1](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html), aplicado a los triángulos $PMR$ y $QMS$). Por el teorema, $f$ lleva el paralelogramo a un paralelogramo $f(P)f(R)f(Q)f(S)$, y $f(M)$, que está en las dos rectas diagonales de la imagen, es el punto donde se cortan. En un paralelogramo las diagonales se cortan en su punto medio: $f(M)$ es el punto medio de $f(P)f(Q)$. $\blacksquare$
+**Demostración · [Corolario 10.7](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-punto-medio).** Se toma un punto $R$ fuera de la recta $PQ$ y se completa el paralelogramo $PRQS$ (con $S=P+Q-R$). Sus diagonales $PQ$ y $RS$ se cortan en $M$, que es el punto medio de ambas (criterio ALA, ángulo-lado-ángulo; *ASA*, angle-side-angle, del [capítulo 1](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html), aplicado a los triángulos $PMR$ y $QMS$). Por el teorema, $f$ lleva el paralelogramo a un paralelogramo $f(P)f(R)f(Q)f(S)$, y $f(M)$, que está en las dos rectas diagonales de la imagen, es el punto donde se cortan. En un paralelogramo las diagonales se cortan en su punto medio: $f(M)$ es el punto medio de $f(P)f(Q)$.
 
 ∎
 
@@ -4459,7 +4459,7 @@ Una afín no conserva el área, pero la cambia con una regla muy simple.
 
 La idea: el área de un triángulo es medio determinante de dos de sus lados, y la traslación no interviene porque solo cuentan las diferencias.
 
-**Demostración · [Teorema 10.8](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-areas).** Un triángulo $PQR$ con $\vec u=Q-P$ y $\vec v=R-P$ tiene área $\tfrac12\lvert\det(\vec u\ \ \vec v)\rvert$ (la mitad del paralelogramo de lados $\vec u$ y $\vec v$, [Teorema 8.10](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-det-area)). Su imagen tiene lados $f(Q)-f(P)=A\vec u$ y $f(R)-f(P)=A\vec v$, y el determinante de la matriz de columnas $A\vec u$ y $A\vec v$ es, por el [Teorema 8.11](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-det-producto), $\det\bigl(A\,(\vec u\ \ \vec v)\bigr)=\det A\cdot\det(\vec u\ \ \vec v)$. El área del triángulo queda multiplicada por $\lvert\det A\rvert$. Un polígono se parte en triángulos y se suman; una figura cualquiera, como en el [Teorema 8.10](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-det-area), se aproxima con polígonos. Si dos figuras tienen áreas $S_1$ y $S_2$, las imágenes tienen $\lvert\det A\rvert S_1$ y $\lvert\det A\rvert S_2$, y el cociente es el mismo. $\blacksquare$
+**Demostración · [Teorema 10.8](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-areas).** Un triángulo $PQR$ con $\vec u=Q-P$ y $\vec v=R-P$ tiene área $\tfrac12\lvert\det(\vec u\ \ \vec v)\rvert$ (la mitad del paralelogramo de lados $\vec u$ y $\vec v$, [Teorema 8.10](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-det-area)). Su imagen tiene lados $f(Q)-f(P)=A\vec u$ y $f(R)-f(P)=A\vec v$, y el determinante de la matriz de columnas $A\vec u$ y $A\vec v$ es, por el [Teorema 8.11](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-det-producto), $\det\bigl(A\,(\vec u\ \ \vec v)\bigr)=\det A\cdot\det(\vec u\ \ \vec v)$. El área del triángulo queda multiplicada por $\lvert\det A\rvert$. Un polígono se parte en triángulos y se suman; una figura cualquiera, como en el [Teorema 8.10](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-det-area), se aproxima con polígonos. Si dos figuras tienen áreas $S_1$ y $S_2$, las imágenes tienen $\lvert\det A\rvert S_1$ y $\lvert\det A\rvert S_2$, y el cociente es el mismo.
 
 ∎
 
@@ -4467,7 +4467,7 @@ Con la razón de áreas y la razón simple se demuestra un hecho clásico y se v
 
 **Corolario 10.9** (el baricentro se conserva). Una afín lleva el baricentro de un triángulo al baricentro del triángulo imagen, y las tres medianas a las tres medianas.
 
-**Demostración · [Corolario 10.9](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-baricentro-afin).** Una mediana une un vértice con el punto medio del lado opuesto. Por el [Corolario 10.7](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-punto-medio), la imagen de ese punto medio es el punto medio del lado imagen; por la colinealidad, la imagen de la mediana es la recta que une el vértice imagen con ese punto medio, o sea, una mediana del triángulo imagen. El baricentro es el punto común de las tres medianas ([Teorema 1.28](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-baricentro)), y su imagen está en las tres medianas imagen: es el baricentro imagen. $\blacksquare$
+**Demostración · [Corolario 10.9](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-baricentro-afin).** Una mediana une un vértice con el punto medio del lado opuesto. Por el [Corolario 10.7](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-punto-medio), la imagen de ese punto medio es el punto medio del lado imagen; por la colinealidad, la imagen de la mediana es la recta que une el vértice imagen con ese punto medio, o sea, una mediana del triángulo imagen. El baricentro es el punto común de las tres medianas ([Teorema 1.28](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-baricentro)), y su imagen está en las tres medianas imagen: es el baricentro imagen.
 
 ∎
 
@@ -4487,7 +4487,7 @@ Las isometrías del plano son todas afines (el [capítulo 9](https://aaramirez.g
 
 **Proposición 10.11** (la matriz de una semejanza). La transformación afín $f(\vec x)=A\vec x+\vec b$ es una semejanza de razón $k$ si y solo si $A^{\mathsf T}A=k^2I$, es decir, si $A=kQ$ con $Q$ ortogonal ($Q^{\mathsf T}Q=I$, $Q\in O(2)$). Es una isometría cuando $A\in O(2)$.
 
-**Demostración · [Proposición 10.11](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-semejanza-matriz).** Como $f(P)-f(Q)=A(P-Q)$, ser semejanza de razón $k$ equivale a $\lVert A\vec v\rVert=k\lVert\vec v\rVert$ para todo $\vec v$. Si $A^{\mathsf T}A=k^2I$, entonces $\lVert A\vec v\rVert^2=\vec v^{\mathsf T}A^{\mathsf T}A\vec v=k^2\lVert\vec v\rVert^2$. Al revés, desarrollando $\lVert A(\vec u+\vec v)\rVert^2=k^2\lVert\vec u+\vec v\rVert^2$ y restando las igualdades de $\vec u$ y de $\vec v$ se obtiene $A\vec u\cdot A\vec v=k^2\,\vec u\cdot\vec v$. Con $\vec u,\vec v\in\{\vec e_1,\vec e_2\}$, eso dice que las columnas de $A$ son perpendiculares y de longitud $k$: $A^{\mathsf T}A=k^2I$. Entonces $Q=A/k$ tiene columnas ortonormales. $\blacksquare$
+**Demostración · [Proposición 10.11](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-semejanza-matriz).** Como $f(P)-f(Q)=A(P-Q)$, ser semejanza de razón $k$ equivale a $\lVert A\vec v\rVert=k\lVert\vec v\rVert$ para todo $\vec v$. Si $A^{\mathsf T}A=k^2I$, entonces $\lVert A\vec v\rVert^2=\vec v^{\mathsf T}A^{\mathsf T}A\vec v=k^2\lVert\vec v\rVert^2$. Al revés, desarrollando $\lVert A(\vec u+\vec v)\rVert^2=k^2\lVert\vec u+\vec v\rVert^2$ y restando las igualdades de $\vec u$ y de $\vec v$ se obtiene $A\vec u\cdot A\vec v=k^2\,\vec u\cdot\vec v$. Con $\vec u,\vec v\in\{\vec e_1,\vec e_2\}$, eso dice que las columnas de $A$ son perpendiculares y de longitud $k$: $A^{\mathsf T}A=k^2I$. Entonces $Q=A/k$ tiene columnas ortonormales.
 
 ∎
 
@@ -4516,7 +4516,7 @@ La idea de (b): los ejes de la elipse ya se encontraron en el capítulo 5; basta
 
 **Demostración · [Teorema 10.12](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-elipse).** *(b)* Por el [Teorema 5.4](https://aaramirez.github.io/mate-geometria/05-ecuacion-de-segundo-grado.html#c05-rotacion-teo) y la traslación de ejes (una isometría, que es afín), toda elipse queda $\frac{X^2}{a^2}+\frac{Y^2}{b^2}=1$ en ejes adecuados. Es la imagen de la circunferencia unidad por $(u,v)\mapsto(au,bv)$, que es afín con matriz $\operatorname{diag}(a,b)$. Componer las dos transformaciones da una afín.
 
-*(a)* Sea $f(\vec u)=M\vec u+\vec b$. Un punto $\vec x$ está en la imagen exactamente cuando $M^{-1}(\vec x-\vec b)$ está en la circunferencia, es decir, cuando $(\vec x-\vec b)^{\mathsf T}N(\vec x-\vec b)=1$ con $N=(M^{-1})^{\mathsf T}M^{-1}$, simétrica. Es una ecuación de segundo grado con $A=N_{11}$, $B=2N_{12}$, $C=N_{22}$, y $B^2-4AC=-4\det N=-4/(\det M)^2<0$. Por la tabla del [Teorema 5.12](https://aaramirez.github.io/mate-geometria/05-ecuacion-de-segundo-grado.html#c05-clasificacion), un conjunto con $\delta<0$ es una elipse, un punto o el vacío; la imagen tiene infinitos puntos, luego es una elipse. $\blacksquare$
+*(a)* Sea $f(\vec u)=M\vec u+\vec b$. Un punto $\vec x$ está en la imagen exactamente cuando $M^{-1}(\vec x-\vec b)$ está en la circunferencia, es decir, cuando $(\vec x-\vec b)^{\mathsf T}N(\vec x-\vec b)=1$ con $N=(M^{-1})^{\mathsf T}M^{-1}$, simétrica. Es una ecuación de segundo grado con $A=N_{11}$, $B=2N_{12}$, $C=N_{22}$, y $B^2-4AC=-4\det N=-4/(\det M)^2<0$. Por la tabla del [Teorema 5.12](https://aaramirez.github.io/mate-geometria/05-ecuacion-de-segundo-grado.html#c05-clasificacion), un conjunto con $\delta<0$ es una elipse, un punto o el vacío; la imagen tiene infinitos puntos, luego es una elipse.
 
 ∎
 
@@ -4540,7 +4540,7 @@ La idea: el capítulo 5 deja toda cónica en forma reducida con una isometría, 
 
 **Demostración · [Teorema 10.13](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-clasificacion-afin).** *Existencia.* Por el [Teorema 5.12](https://aaramirez.github.io/mate-geometria/05-ecuacion-de-segundo-grado.html#c05-clasificacion) y los cambios de ejes, una cónica no degenerada se reduce, con una isometría, a $\frac{X^2}{a^2}+\frac{Y^2}{b^2}=1$, a $\frac{X^2}{a^2}-\frac{Y^2}{b^2}=\pm1$ o a $Y^2=2pX$. La escala $(x,y)=(X/a,Y/b)$ lleva las dos primeras a $x^2+y^2=1$ y $x^2-y^2=\pm1$ (el signo $-1$ se arregla intercambiando los ejes), y $(x,y)=(Y,\,2pX)$ lleva la tercera a $y=x^2$. Todo eso es afín.
 
-*Unicidad.* Si se cambia de variables con $\vec x=M^{-1}(\vec x'-\vec b)$, la parte cuadrática de la ecuación pasa de la matriz $N$ a $(M^{-1})^{\mathsf T}NM^{-1}$, de determinante $\det N/(\det M)^2$. Como $\delta=-4\det N$, resulta $\delta'=\delta/(\det M)^2$: **el signo de $\delta$ no cambia** (tampoco que sea cero, ni que $\Delta$ sea o no cero). Elipse, parábola e hipérbola tienen $\delta<0$, $\delta=0$ y $\delta>0$, así que ninguna afín convierte una en otra. $\blacksquare$
+*Unicidad.* Si se cambia de variables con $\vec x=M^{-1}(\vec x'-\vec b)$, la parte cuadrática de la ecuación pasa de la matriz $N$ a $(M^{-1})^{\mathsf T}NM^{-1}$, de determinante $\det N/(\det M)^2$. Como $\delta=-4\det N$, resulta $\delta'=\delta/(\det M)^2$: **el signo de $\delta$ no cambia** (tampoco que sea cero, ni que $\Delta$ sea o no cero). Elipse, parábola e hipérbola tienen $\delta<0$, $\delta=0$ y $\delta>0$, así que ninguna afín convierte una en otra.
 
 ∎
 
@@ -4554,7 +4554,7 @@ Todo lo anterior se repite en el espacio, con una dimensión más. Una **transfo
 
 **Teorema 10.14** (el grupo afín del espacio). (a) Dados cuatro puntos no coplanares $P_0,\dots,P_3$ y otros cuatro $Q_0,\dots,Q_3$, hay una única afín con $f(P_i)=Q_i$. (b) Una afín del espacio conserva rectas, planos, el paralelismo (de rectas y de planos) y la razón simple. (c) Multiplica todos los volúmenes por $\lvert\det A\rvert$.
 
-**Demostración · [Teorema 10.14](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-af3).** *(a)* Igual que en el plano: se llevan los vectores $P_i-P_0$ ($i=1,2,3$) a $Q_i-Q_0$, lo que fija $A=VU^{-1}$ con $U,V$ las matrices $3\times3$ de esas columnas (invertibles por no ser coplanares), y $\vec b=Q_0-AP_0$. *(b)* Un plano es $\{P+s\vec u+t\vec v\}$ y $f(P+s\vec u+t\vec v)=f(P)+s\,A\vec u+t\,A\vec v$, otro plano; el resto es como en el [Teorema 10.6](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-invariantes). *(c)* El volumen del paralelepípedo de aristas $\vec u,\vec v,\vec w$ es $\lvert[\vec u,\vec v,\vec w]\rvert=\lvert\det(\vec u\ \ \vec v\ \ \vec w)\rvert$ ([Definición 6.6](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#c06-mixto)), y las aristas imagen $A\vec u,A\vec v,A\vec w$ dan $\det A\cdot\det(\vec u\ \ \vec v\ \ \vec w)$, por la misma propiedad del determinante del producto, ahora de $3\times3$. $\blacksquare$
+**Demostración · [Teorema 10.14](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-af3).** *(a)* Igual que en el plano: se llevan los vectores $P_i-P_0$ ($i=1,2,3$) a $Q_i-Q_0$, lo que fija $A=VU^{-1}$ con $U,V$ las matrices $3\times3$ de esas columnas (invertibles por no ser coplanares), y $\vec b=Q_0-AP_0$. *(b)* Un plano es $\{P+s\vec u+t\vec v\}$ y $f(P+s\vec u+t\vec v)=f(P)+s\,A\vec u+t\,A\vec v$, otro plano; el resto es como en el [Teorema 10.6](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-invariantes). *(c)* El volumen del paralelepípedo de aristas $\vec u,\vec v,\vec w$ es $\lvert[\vec u,\vec v,\vec w]\rvert=\lvert\det(\vec u\ \ \vec v\ \ \vec w)\rvert$ ([Definición 6.6](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#c06-mixto)), y las aristas imagen $A\vec u,A\vec v,A\vec w$ dan $\det A\cdot\det(\vec u\ \ \vec v\ \ \vec w)$, por la misma propiedad del determinante del producto, ahora de $3\times3$.
 
 ∎
 
@@ -4901,7 +4901,7 @@ Con esta definición se pierde la excepción más molesta de Euclides.
 
 **Proposición 11.2** (no hay paralelas). En $\mathbb{RP}^2$, (a) dos puntos distintos están en exactamente una recta, y (b) dos rectas distintas se cortan en exactamente un punto.
 
-**Demostración · [Proposición 11.2](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-incidencia).** (a) Dos puntos del plano: la recta de siempre. Un punto $P$ del plano y uno del infinito (la dirección $\vec d$): la recta por $P$ de dirección $\vec d$. Dos del infinito: la recta del infinito. (b) Dos rectas del plano no paralelas: su punto de siempre. Paralelas: comparten la dirección, y esa es el único punto en común (el del infinito). Una recta del plano y la del infinito: su punto del infinito. $\blacksquare$
+**Demostración · [Proposición 11.2](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-incidencia).** (a) Dos puntos del plano: la recta de siempre. Un punto $P$ del plano y uno del infinito (la dirección $\vec d$): la recta por $P$ de dirección $\vec d$. Dos del infinito: la recta del infinito. (b) Dos rectas del plano no paralelas: su punto de siempre. Paralelas: comparten la dirección, y esa es el único punto en común (el del infinito). Una recta del plano y la del infinito: su punto del infinito.
 
 ∎
 
@@ -4917,7 +4917,7 @@ Es una relación de equivalencia (reflexiva, simétrica y transitiva, como en [L
 
 **Proposición 11.4** (el diccionario con el plano de siempre). Si $z\neq0$, $[x:y:z]=[x/z:y/z:1]$ es el punto $(x/z,\ y/z)$ del plano. Si $z=0$, $[x:y:0]$ es el punto del infinito de la dirección $(x,y)$, y la recta del infinito es $z=0$.
 
-**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-diccionario).** Si $z\ne0$, se multiplica por $\lambda=1/z$. Para $z=0$: los puntos $[kx:ky:0]$ son los mismos para $k\ne0$, y $(x,y)$ y $(kx,ky)$ son vectores de una misma dirección. Recíprocamente, una dirección $(x,y)$ da el punto $[x:y:0]$ y dos direcciones distintas dan puntos distintos. $\blacksquare$
+**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-diccionario).** Si $z\ne0$, se multiplica por $\lambda=1/z$. Para $z=0$: los puntos $[kx:ky:0]$ son los mismos para $k\ne0$, y $(x,y)$ y $(kx,ky)$ son vectores de una misma dirección. Recíprocamente, una dirección $(x,y)$ da el punto $[x:y:0]$ y dos direcciones distintas dan puntos distintos.
 
 ∎
 
@@ -4959,7 +4959,7 @@ Es un grupo ([Definición 8.12](https://aaramirez.github.io/mate-geometria/08-tr
 
 **Proposición 11.7** (las afines son las que respetan el infinito). Una homografía es afín exactamente cuando manda la recta del infinito en sí misma.
 
-**Demostración · [Proposición 11.7](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-afin-infinito).** La imagen de $[x:y:0]$ tiene tercera coordenada $h_{31}x+h_{32}y$. Se queda en $z=0$ para todo $(x,y)$ si y solo si $h_{31}=h_{32}=0$; entonces $h_{33}\ne0$ (si no, $H$ no sería invertible) y se divide la matriz entre $h_{33}$: queda la forma de una afín. $\blacksquare$
+**Demostración · [Proposición 11.7](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-afin-infinito).** La imagen de $[x:y:0]$ tiene tercera coordenada $h_{31}x+h_{32}y$. Se queda en $z=0$ para todo $(x,y)$ si y solo si $h_{31}=h_{32}=0$; entonces $h_{33}\ne0$ (si no, $H$ no sería invertible) y se divide la matriz entre $h_{33}$: queda la forma de una afín.
 
 ∎
 
@@ -4973,7 +4973,7 @@ La idea: se lleva el marco canónico $E_1=[1:0:0]$, $E_2=[0:1:0]$, $E_3=[0:0:1]$
 
 **Demostración · [Teorema 11.9](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-cuatro-puntos).** Sean $\vec p_1,\vec p_2,\vec p_3$ representantes de los tres primeros puntos: como no están alineados, son una base de $\mathbb R^3$. Se escribe $\vec p_4=\lambda_1\vec p_1+\lambda_2\vec p_2+\lambda_3\vec p_3$; ningún $\lambda_i$ es cero, porque si lo fuera $P_4$ estaría alineado con otros dos. La matriz $M_P$ de columnas $\lambda_i\vec p_i$ lleva $E_i$ a $P_i$ y $(1,1,1)$ a $\vec p_4$. Con los $Q_i$ se arma $M_Q$ igual, y $H=M_QM_P^{-1}$ cumple lo pedido.
 
-Unicidad: si $K$ lleva $E_1,E_2,E_3,U$ a ellos mismos, sus columnas son múltiplos de $\vec e_1,\vec e_2,\vec e_3$, así que $K=\operatorname{diag}(k_1,k_2,k_3)$; y como $K(1,1,1)\sim(1,1,1)$, los tres $k_i$ son iguales: $K$ es la identidad. Dos homografías que coinciden en los cuatro puntos difieren en una de este tipo. $\blacksquare$
+Unicidad: si $K$ lleva $E_1,E_2,E_3,U$ a ellos mismos, sus columnas son múltiplos de $\vec e_1,\vec e_2,\vec e_3$, así que $K=\operatorname{diag}(k_1,k_2,k_3)$; y como $K(1,1,1)\sim(1,1,1)$, los tres $k_i$ son iguales: $K$ es la identidad. Dos homografías que coinciden en los cuatro puntos difieren en una de este tipo.
 
 ∎
 
@@ -5005,7 +5005,7 @@ $$
 
 Solo depende de los ángulos entre las rectas por $O$: vale lo mismo para $\ell'$.
 
-*Con coordenadas.* Si una recta se recorre con un parámetro $t$ y su abscisa $x$ afín es $x=\frac{\alpha t+\beta}{\gamma t+\delta}$ con $\alpha\delta-\beta\gamma\ne0$, entonces $x_i-x_j=\frac{(\alpha\delta-\beta\gamma)(t_i-t_j)}{(\gamma t_i+\delta)(\gamma t_j+\delta)}$, y al armar el cociente de la razón doble, los factores $(\gamma t_i+\delta)$ y la constante se cancelan: da lo mismo con $x$ que con $t$. Una homografía $H$ manda el punto $[\vec p+t\vec q]$ de una recta al punto $[H\vec p+tH\vec q]$ de su imagen, con el mismo parámetro $t$, y la abscisa de ambos es una expresión de esa forma en $t$; así que los cuatro puntos y sus imágenes tienen la misma razón doble. Esta segunda prueba muestra que toda homografía (restringida a una recta) conserva la razón doble; para la proyección central basta la primera. $\blacksquare$
+*Con coordenadas.* Si una recta se recorre con un parámetro $t$ y su abscisa $x$ afín es $x=\frac{\alpha t+\beta}{\gamma t+\delta}$ con $\alpha\delta-\beta\gamma\ne0$, entonces $x_i-x_j=\frac{(\alpha\delta-\beta\gamma)(t_i-t_j)}{(\gamma t_i+\delta)(\gamma t_j+\delta)}$, y al armar el cociente de la razón doble, los factores $(\gamma t_i+\delta)$ y la constante se cancelan: da lo mismo con $x$ que con $t$. Una homografía $H$ manda el punto $[\vec p+t\vec q]$ de una recta al punto $[H\vec p+tH\vec q]$ de su imagen, con el mismo parámetro $t$, y la abscisa de ambos es una expresión de esa forma en $t$; así que los cuatro puntos y sus imágenes tienen la misma razón doble. Esta segunda prueba muestra que toda homografía (restringida a una recta) conserva la razón doble; para la proyección central basta la primera.
 
 ∎
 
@@ -5206,7 +5206,7 @@ Una cónica $Ax^2+Bxy+Cy^2+Dx+Ey+F=0$ se homogeniza multiplicando cada término 
 
 La idea: diagonalizar $M$, estirar los ejes hasta que sus entradas sean $\pm1$ y ver cuáles signos son posibles.
 
-**Demostración · [Teorema 11.14](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-una-conica).** $M$ es simétrica, así que (**teorema espectral**, *spectral theorem*) $M=QDQ^{\mathsf T}$ con $Q$ ortogonal y $D=\operatorname{diag}(d_1,d_2,d_3)$, y $d_i\ne0$ porque $\Delta\ne0$. Con $H=Q\operatorname{diag}(1/\sqrt{\lvert d_i\rvert})$, $H^{\mathsf T}MH=\operatorname{diag}(\pm1,\pm1,\pm1)$. Si los tres signos fueran iguales, la ecuación $\pm(x^2+y^2+z^2)=0$ solo la cumple el vector cero, y la cónica no tendría puntos. Así que hay dos signos de uno y uno del otro; multiplicando la ecuación por $-1$ si hace falta, son dos $+$ y un $-$, y una permutación de las coordenadas (que también es una homografía) deja el $-$ en $z$: queda $x^2+y^2-z^2=0$. $\blacksquare$
+**Demostración · [Teorema 11.14](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-una-conica).** $M$ es simétrica, así que (**teorema espectral**, *spectral theorem*) $M=QDQ^{\mathsf T}$ con $Q$ ortogonal y $D=\operatorname{diag}(d_1,d_2,d_3)$, y $d_i\ne0$ porque $\Delta\ne0$. Con $H=Q\operatorname{diag}(1/\sqrt{\lvert d_i\rvert})$, $H^{\mathsf T}MH=\operatorname{diag}(\pm1,\pm1,\pm1)$. Si los tres signos fueran iguales, la ecuación $\pm(x^2+y^2+z^2)=0$ solo la cumple el vector cero, y la cónica no tendría puntos. Así que hay dos signos de uno y uno del otro; multiplicando la ecuación por $-1$ si hace falta, son dos $+$ y un $-$, y una permutación de las coordenadas (que también es una homografía) deja el $-$ en $z$: queda $x^2+y^2-z^2=0$.
 
 ∎
 
@@ -5237,7 +5237,7 @@ Con las cuádricas ocurre lo mismo, con una advertencia. Una cuádrica del **esp
 
 **Demostración · [Teorema 11.17](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-dos-cuadricas).** Sin rectas en $(3,1)$: sea $x^2+y^2+z^2=w^2$ y supongamos que una recta está en ella, con $\vec u=(\vec u',u_4)$ y $\vec v=(\vec v',v_4)$ independientes. Como $\vec u$, $\vec v$ y $\vec u+\vec v$ están en la superficie, $\lvert\vec u'\rvert=\lvert u_4\rvert$, $\lvert\vec v'\rvert=\lvert v_4\rvert$ y, restando, $\vec u'\cdot\vec v'=u_4v_4$. Si $v_4=0$, entonces $\lvert\vec v'\rvert=0$ y $\vec v=\vec0$, que no es independiente de $\vec u$; así que $v_4\ne0$ y $\vec v'\ne\vec0$. Entonces $\lvert\vec u'\cdot\vec v'\rvert=\lvert u_4v_4\rvert=\lvert\vec u'\rvert\lvert\vec v'\rvert$ es una igualdad en Cauchy-Schwarz, así que $\vec u'$ y $\vec v'$ son paralelos, $\vec u'=k\vec v'$, y con $u_4v_4=k\lvert\vec v'\rvert^2=kv_4^2$ sale $u_4=kv_4$: $\vec u=k\vec v$, una contradicción.
 
-Con rectas en $(2,2)$: $x^2-z^2=w^2-y^2$ se factoriza, $(x-z)(x+z)=(w-y)(w+y)$, y para cada $\lambda\ne0$ los planos $x-z=\lambda(w-y)$ y $\lambda(x+z)=w+y$ son distintos y se cortan en una recta, que está en la superficie porque al multiplicar las dos ecuaciones sale la factorización. Esa es una familia de rectas. Cambiando los papeles de $y$ y $w$ (es decir, $x-z=\lambda(w+y)$ y $\lambda(x+z)=w-y$) sale la otra, como en el [Teorema 7.16](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-hiperboloide-reglado). $\blacksquare$
+Con rectas en $(2,2)$: $x^2-z^2=w^2-y^2$ se factoriza, $(x-z)(x+z)=(w-y)(w+y)$, y para cada $\lambda\ne0$ los planos $x-z=\lambda(w-y)$ y $\lambda(x+z)=w+y$ son distintos y se cortan en una recta, que está en la superficie porque al multiplicar las dos ecuaciones sale la factorización. Esa es una familia de rectas. Cambiando los papeles de $y$ y $w$ (es decir, $x-z=\lambda(w+y)$ y $\lambda(x+z)=w-y$) sale la otra, como en el [Teorema 7.16](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-hiperboloide-reglado).
 
 ∎
 

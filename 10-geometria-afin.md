@@ -39,7 +39,7 @@ Las afines se componen y se deshacen sin salir de la familia.
 
 **Proposición 10.3** (Af(2) es un grupo). Si $f(\vec x)=A\vec x+\vec b$ y $g(\vec y)=B\vec y+\vec c$ son afines, entonces $g\circ f(\vec x)=BA\,\vec x+(B\vec b+\vec c)$ es afín, la identidad ($A=I$, $\vec b=\vec0$) es afín, y $f^{-1}(\vec y)=A^{-1}\vec y-A^{-1}\vec b$ es afín.
 
-**Demostración · [Proposición 10.3](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-grupo-afin).** $g(f(\vec x))=B(A\vec x+\vec b)+\vec c=BA\vec x+(B\vec b+\vec c)$, y $\det(BA)=\det B\det A\ne0$ por el [Teorema 8.11](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-det-producto). Para la inversa, $A(A^{-1}\vec y-A^{-1}\vec b)+\vec b=\vec y$, y $\det A^{-1}=1/\det A\ne0$. $\blacksquare$
+**Demostración · [Proposición 10.3](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-grupo-afin).** $g(f(\vec x))=B(A\vec x+\vec b)+\vec c=BA\vec x+(B\vec b+\vec c)$, y $\det(BA)=\det B\det A\ne0$ por el [Teorema 8.11](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-det-producto). Para la inversa, $A(A^{-1}\vec y-A^{-1}\vec b)+\vec b=\vec y$, y $\det A^{-1}=1/\det A\ne0$.
 
 ∎
 
@@ -51,7 +51,7 @@ Cuánta libertad hay en una afín tiene respuesta exacta: seis números ($4$ de 
 
 La idea: la parte lineal queda decidida por lo que le pasa a los dos vectores $\overrightarrow{P_0P_1}$ y $\overrightarrow{P_0P_2}$, que forman una base.
 
-**Demostración · [Teorema 10.4](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-tres-puntos).** Sean $U$ la matriz de columnas $P_1-P_0$ y $P_2-P_0$, y $V$ la de columnas $Q_1-Q_0$ y $Q_2-Q_0$. Como los puntos no están alineados, $\det U=\pm2\cdot(\text{área})\neq0$, y lo mismo vale para $V$. Si $f=A\vec x+\vec b$ cumple lo pedido, entonces $f(P_i)-f(P_0)=A(P_i-P_0)$, es decir, $AU=V$, así que $A=VU^{-1}$, y $\vec b=Q_0-AP_0$: no hay otra posibilidad (unicidad). Recíprocamente, con esas $A$ y $\vec b$ se tiene $\det A=\det V/\det U\neq0$, $f(P_0)=Q_0$ y $f(P_i)=A(P_i-P_0)+Q_0=V\vec e_i+Q_0=Q_i$ (existencia). $\blacksquare$
+**Demostración · [Teorema 10.4](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-tres-puntos).** Sean $U$ la matriz de columnas $P_1-P_0$ y $P_2-P_0$, y $V$ la de columnas $Q_1-Q_0$ y $Q_2-Q_0$. Como los puntos no están alineados, $\det U=\pm2\cdot(\text{área})\neq0$, y lo mismo vale para $V$. Si $f=A\vec x+\vec b$ cumple lo pedido, entonces $f(P_i)-f(P_0)=A(P_i-P_0)$, es decir, $AU=V$, así que $A=VU^{-1}$, y $\vec b=Q_0-AP_0$: no hay otra posibilidad (unicidad). Recíprocamente, con esas $A$ y $\vec b$ se tiene $\det A=\det V/\det U\neq0$, $f(P_0)=Q_0$ y $f(P_i)=A(P_i-P_0)+Q_0=V\vec e_i+Q_0=Q_i$ (existencia).
 
 ∎
 
@@ -106,7 +106,7 @@ La idea: $f(P+t\vec v)=f(P)+t\,A\vec v$. La afín lleva la recta de punto $P$ y 
 
 *(2)* Dos rectas con direcciones $\vec v$ y $\vec w$ son paralelas cuando $\vec w=\lambda\vec v$. Entonces $A\vec w=\lambda A\vec v$: las imágenes son paralelas. Al revés, si $A\vec w=\mu A\vec v$, entonces $A(\vec w-\mu\vec v)=\vec0$ y, como $A$ es invertible, $\vec w=\mu\vec v$: rectas que no son paralelas no se vuelven paralelas.
 
-*(3)* Tres puntos alineados son $P+t_a\vec v$, $P+t_b\vec v$ y $P+t_c\vec v$, con $(A,B;C)=\frac{t_c-t_a}{t_b-t_c}$. Sus imágenes son $f(P)+t_a\,A\vec v$, etcétera: los mismos parámetros sobre la recta imagen, con la unidad $A\vec v$. Como la razón simple no depende de la unidad, es la misma. $\blacksquare$
+*(3)* Tres puntos alineados son $P+t_a\vec v$, $P+t_b\vec v$ y $P+t_c\vec v$, con $(A,B;C)=\frac{t_c-t_a}{t_b-t_c}$. Sus imágenes son $f(P)+t_a\,A\vec v$, etcétera: los mismos parámetros sobre la recta imagen, con la unidad $A\vec v$. Como la razón simple no depende de la unidad, es la misma.
 
 ∎
 
@@ -114,7 +114,7 @@ El caso $(A,B;C)=1$ es el del punto medio, y se puede demostrar sin coordenadas,
 
 **Corolario 10.7** (el punto medio se conserva). Si $M$ es el punto medio de $\overline{PQ}$, entonces $f(M)$ es el punto medio de $\overline{f(P)f(Q)}$.
 
-**Demostración · [Corolario 10.7](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-punto-medio).** Se toma un punto $R$ fuera de la recta $PQ$ y se completa el paralelogramo $PRQS$ (con $S=P+Q-R$). Sus diagonales $PQ$ y $RS$ se cortan en $M$, que es el punto medio de ambas (criterio ALA, ángulo-lado-ángulo; *ASA*, angle-side-angle, del [capítulo 1](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html), aplicado a los triángulos $PMR$ y $QMS$). Por el teorema, $f$ lleva el paralelogramo a un paralelogramo $f(P)f(R)f(Q)f(S)$, y $f(M)$, que está en las dos rectas diagonales de la imagen, es el punto donde se cortan. En un paralelogramo las diagonales se cortan en su punto medio: $f(M)$ es el punto medio de $f(P)f(Q)$. $\blacksquare$
+**Demostración · [Corolario 10.7](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-punto-medio).** Se toma un punto $R$ fuera de la recta $PQ$ y se completa el paralelogramo $PRQS$ (con $S=P+Q-R$). Sus diagonales $PQ$ y $RS$ se cortan en $M$, que es el punto medio de ambas (criterio ALA, ángulo-lado-ángulo; *ASA*, angle-side-angle, del [capítulo 1](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html), aplicado a los triángulos $PMR$ y $QMS$). Por el teorema, $f$ lleva el paralelogramo a un paralelogramo $f(P)f(R)f(Q)f(S)$, y $f(M)$, que está en las dos rectas diagonales de la imagen, es el punto donde se cortan. En un paralelogramo las diagonales se cortan en su punto medio: $f(M)$ es el punto medio de $f(P)f(Q)$.
 
 ∎
 
@@ -138,7 +138,7 @@ Una afín no conserva el área, pero la cambia con una regla muy simple.
 
 La idea: el área de un triángulo es medio determinante de dos de sus lados, y la traslación no interviene porque solo cuentan las diferencias.
 
-**Demostración · [Teorema 10.8](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-areas).** Un triángulo $PQR$ con $\vec u=Q-P$ y $\vec v=R-P$ tiene área $\tfrac12\lvert\det(\vec u\ \ \vec v)\rvert$ (la mitad del paralelogramo de lados $\vec u$ y $\vec v$, [Teorema 8.10](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-det-area)). Su imagen tiene lados $f(Q)-f(P)=A\vec u$ y $f(R)-f(P)=A\vec v$, y el determinante de la matriz de columnas $A\vec u$ y $A\vec v$ es, por el [Teorema 8.11](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-det-producto), $\det\bigl(A\,(\vec u\ \ \vec v)\bigr)=\det A\cdot\det(\vec u\ \ \vec v)$. El área del triángulo queda multiplicada por $\lvert\det A\rvert$. Un polígono se parte en triángulos y se suman; una figura cualquiera, como en el [Teorema 8.10](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-det-area), se aproxima con polígonos. Si dos figuras tienen áreas $S_1$ y $S_2$, las imágenes tienen $\lvert\det A\rvert S_1$ y $\lvert\det A\rvert S_2$, y el cociente es el mismo. $\blacksquare$
+**Demostración · [Teorema 10.8](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-areas).** Un triángulo $PQR$ con $\vec u=Q-P$ y $\vec v=R-P$ tiene área $\tfrac12\lvert\det(\vec u\ \ \vec v)\rvert$ (la mitad del paralelogramo de lados $\vec u$ y $\vec v$, [Teorema 8.10](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-det-area)). Su imagen tiene lados $f(Q)-f(P)=A\vec u$ y $f(R)-f(P)=A\vec v$, y el determinante de la matriz de columnas $A\vec u$ y $A\vec v$ es, por el [Teorema 8.11](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-det-producto), $\det\bigl(A\,(\vec u\ \ \vec v)\bigr)=\det A\cdot\det(\vec u\ \ \vec v)$. El área del triángulo queda multiplicada por $\lvert\det A\rvert$. Un polígono se parte en triángulos y se suman; una figura cualquiera, como en el [Teorema 8.10](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-det-area), se aproxima con polígonos. Si dos figuras tienen áreas $S_1$ y $S_2$, las imágenes tienen $\lvert\det A\rvert S_1$ y $\lvert\det A\rvert S_2$, y el cociente es el mismo.
 
 ∎
 
@@ -146,7 +146,7 @@ Con la razón de áreas y la razón simple se demuestra un hecho clásico y se v
 
 **Corolario 10.9** (el baricentro se conserva). Una afín lleva el baricentro de un triángulo al baricentro del triángulo imagen, y las tres medianas a las tres medianas.
 
-**Demostración · [Corolario 10.9](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-baricentro-afin).** Una mediana une un vértice con el punto medio del lado opuesto. Por el [Corolario 10.7](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-punto-medio), la imagen de ese punto medio es el punto medio del lado imagen; por la colinealidad, la imagen de la mediana es la recta que une el vértice imagen con ese punto medio, o sea, una mediana del triángulo imagen. El baricentro es el punto común de las tres medianas ([Teorema 1.28](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-baricentro)), y su imagen está en las tres medianas imagen: es el baricentro imagen. $\blacksquare$
+**Demostración · [Corolario 10.9](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-baricentro-afin).** Una mediana une un vértice con el punto medio del lado opuesto. Por el [Corolario 10.7](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-punto-medio), la imagen de ese punto medio es el punto medio del lado imagen; por la colinealidad, la imagen de la mediana es la recta que une el vértice imagen con ese punto medio, o sea, una mediana del triángulo imagen. El baricentro es el punto común de las tres medianas ([Teorema 1.28](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-baricentro)), y su imagen está en las tres medianas imagen: es el baricentro imagen.
 
 ∎
 
@@ -166,7 +166,7 @@ Las isometrías del plano son todas afines (el [capítulo 9](https://aaramirez.g
 
 **Proposición 10.11** (la matriz de una semejanza). La transformación afín $f(\vec x)=A\vec x+\vec b$ es una semejanza de razón $k$ si y solo si $A^{\mathsf T}A=k^2I$, es decir, si $A=kQ$ con $Q$ ortogonal ($Q^{\mathsf T}Q=I$, $Q\in O(2)$). Es una isometría cuando $A\in O(2)$.
 
-**Demostración · [Proposición 10.11](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-semejanza-matriz).** Como $f(P)-f(Q)=A(P-Q)$, ser semejanza de razón $k$ equivale a $\lVert A\vec v\rVert=k\lVert\vec v\rVert$ para todo $\vec v$. Si $A^{\mathsf T}A=k^2I$, entonces $\lVert A\vec v\rVert^2=\vec v^{\mathsf T}A^{\mathsf T}A\vec v=k^2\lVert\vec v\rVert^2$. Al revés, desarrollando $\lVert A(\vec u+\vec v)\rVert^2=k^2\lVert\vec u+\vec v\rVert^2$ y restando las igualdades de $\vec u$ y de $\vec v$ se obtiene $A\vec u\cdot A\vec v=k^2\,\vec u\cdot\vec v$. Con $\vec u,\vec v\in\{\vec e_1,\vec e_2\}$, eso dice que las columnas de $A$ son perpendiculares y de longitud $k$: $A^{\mathsf T}A=k^2I$. Entonces $Q=A/k$ tiene columnas ortonormales. $\blacksquare$
+**Demostración · [Proposición 10.11](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-semejanza-matriz).** Como $f(P)-f(Q)=A(P-Q)$, ser semejanza de razón $k$ equivale a $\lVert A\vec v\rVert=k\lVert\vec v\rVert$ para todo $\vec v$. Si $A^{\mathsf T}A=k^2I$, entonces $\lVert A\vec v\rVert^2=\vec v^{\mathsf T}A^{\mathsf T}A\vec v=k^2\lVert\vec v\rVert^2$. Al revés, desarrollando $\lVert A(\vec u+\vec v)\rVert^2=k^2\lVert\vec u+\vec v\rVert^2$ y restando las igualdades de $\vec u$ y de $\vec v$ se obtiene $A\vec u\cdot A\vec v=k^2\,\vec u\cdot\vec v$. Con $\vec u,\vec v\in\{\vec e_1,\vec e_2\}$, eso dice que las columnas de $A$ son perpendiculares y de longitud $k$: $A^{\mathsf T}A=k^2I$. Entonces $Q=A/k$ tiene columnas ortonormales.
 
 ∎
 
@@ -195,7 +195,7 @@ La idea de (b): los ejes de la elipse ya se encontraron en el capítulo 5; basta
 
 **Demostración · [Teorema 10.12](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-elipse).** *(b)* Por el [Teorema 5.4](https://aaramirez.github.io/mate-geometria/05-ecuacion-de-segundo-grado.html#c05-rotacion-teo) y la traslación de ejes (una isometría, que es afín), toda elipse queda $\frac{X^2}{a^2}+\frac{Y^2}{b^2}=1$ en ejes adecuados. Es la imagen de la circunferencia unidad por $(u,v)\mapsto(au,bv)$, que es afín con matriz $\operatorname{diag}(a,b)$. Componer las dos transformaciones da una afín.
 
-*(a)* Sea $f(\vec u)=M\vec u+\vec b$. Un punto $\vec x$ está en la imagen exactamente cuando $M^{-1}(\vec x-\vec b)$ está en la circunferencia, es decir, cuando $(\vec x-\vec b)^{\mathsf T}N(\vec x-\vec b)=1$ con $N=(M^{-1})^{\mathsf T}M^{-1}$, simétrica. Es una ecuación de segundo grado con $A=N_{11}$, $B=2N_{12}$, $C=N_{22}$, y $B^2-4AC=-4\det N=-4/(\det M)^2<0$. Por la tabla del [Teorema 5.12](https://aaramirez.github.io/mate-geometria/05-ecuacion-de-segundo-grado.html#c05-clasificacion), un conjunto con $\delta<0$ es una elipse, un punto o el vacío; la imagen tiene infinitos puntos, luego es una elipse. $\blacksquare$
+*(a)* Sea $f(\vec u)=M\vec u+\vec b$. Un punto $\vec x$ está en la imagen exactamente cuando $M^{-1}(\vec x-\vec b)$ está en la circunferencia, es decir, cuando $(\vec x-\vec b)^{\mathsf T}N(\vec x-\vec b)=1$ con $N=(M^{-1})^{\mathsf T}M^{-1}$, simétrica. Es una ecuación de segundo grado con $A=N_{11}$, $B=2N_{12}$, $C=N_{22}$, y $B^2-4AC=-4\det N=-4/(\det M)^2<0$. Por la tabla del [Teorema 5.12](https://aaramirez.github.io/mate-geometria/05-ecuacion-de-segundo-grado.html#c05-clasificacion), un conjunto con $\delta<0$ es una elipse, un punto o el vacío; la imagen tiene infinitos puntos, luego es una elipse.
 
 ∎
 
@@ -219,7 +219,7 @@ La idea: el capítulo 5 deja toda cónica en forma reducida con una isometría, 
 
 **Demostración · [Teorema 10.13](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-clasificacion-afin).** *Existencia.* Por el [Teorema 5.12](https://aaramirez.github.io/mate-geometria/05-ecuacion-de-segundo-grado.html#c05-clasificacion) y los cambios de ejes, una cónica no degenerada se reduce, con una isometría, a $\frac{X^2}{a^2}+\frac{Y^2}{b^2}=1$, a $\frac{X^2}{a^2}-\frac{Y^2}{b^2}=\pm1$ o a $Y^2=2pX$. La escala $(x,y)=(X/a,Y/b)$ lleva las dos primeras a $x^2+y^2=1$ y $x^2-y^2=\pm1$ (el signo $-1$ se arregla intercambiando los ejes), y $(x,y)=(Y,\,2pX)$ lleva la tercera a $y=x^2$. Todo eso es afín.
 
-*Unicidad.* Si se cambia de variables con $\vec x=M^{-1}(\vec x'-\vec b)$, la parte cuadrática de la ecuación pasa de la matriz $N$ a $(M^{-1})^{\mathsf T}NM^{-1}$, de determinante $\det N/(\det M)^2$. Como $\delta=-4\det N$, resulta $\delta'=\delta/(\det M)^2$: **el signo de $\delta$ no cambia** (tampoco que sea cero, ni que $\Delta$ sea o no cero). Elipse, parábola e hipérbola tienen $\delta<0$, $\delta=0$ y $\delta>0$, así que ninguna afín convierte una en otra. $\blacksquare$
+*Unicidad.* Si se cambia de variables con $\vec x=M^{-1}(\vec x'-\vec b)$, la parte cuadrática de la ecuación pasa de la matriz $N$ a $(M^{-1})^{\mathsf T}NM^{-1}$, de determinante $\det N/(\det M)^2$. Como $\delta=-4\det N$, resulta $\delta'=\delta/(\det M)^2$: **el signo de $\delta$ no cambia** (tampoco que sea cero, ni que $\Delta$ sea o no cero). Elipse, parábola e hipérbola tienen $\delta<0$, $\delta=0$ y $\delta>0$, así que ninguna afín convierte una en otra.
 
 ∎
 
@@ -233,7 +233,7 @@ Todo lo anterior se repite en el espacio, con una dimensión más. Una **transfo
 
 **Teorema 10.14** (el grupo afín del espacio). (a) Dados cuatro puntos no coplanares $P_0,\dots,P_3$ y otros cuatro $Q_0,\dots,Q_3$, hay una única afín con $f(P_i)=Q_i$. (b) Una afín del espacio conserva rectas, planos, el paralelismo (de rectas y de planos) y la razón simple. (c) Multiplica todos los volúmenes por $\lvert\det A\rvert$.
 
-**Demostración · [Teorema 10.14](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-af3).** *(a)* Igual que en el plano: se llevan los vectores $P_i-P_0$ ($i=1,2,3$) a $Q_i-Q_0$, lo que fija $A=VU^{-1}$ con $U,V$ las matrices $3\times3$ de esas columnas (invertibles por no ser coplanares), y $\vec b=Q_0-AP_0$. *(b)* Un plano es $\{P+s\vec u+t\vec v\}$ y $f(P+s\vec u+t\vec v)=f(P)+s\,A\vec u+t\,A\vec v$, otro plano; el resto es como en el [Teorema 10.6](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-invariantes). *(c)* El volumen del paralelepípedo de aristas $\vec u,\vec v,\vec w$ es $\lvert[\vec u,\vec v,\vec w]\rvert=\lvert\det(\vec u\ \ \vec v\ \ \vec w)\rvert$ ([Definición 6.6](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#c06-mixto)), y las aristas imagen $A\vec u,A\vec v,A\vec w$ dan $\det A\cdot\det(\vec u\ \ \vec v\ \ \vec w)$, por la misma propiedad del determinante del producto, ahora de $3\times3$. $\blacksquare$
+**Demostración · [Teorema 10.14](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-af3).** *(a)* Igual que en el plano: se llevan los vectores $P_i-P_0$ ($i=1,2,3$) a $Q_i-Q_0$, lo que fija $A=VU^{-1}$ con $U,V$ las matrices $3\times3$ de esas columnas (invertibles por no ser coplanares), y $\vec b=Q_0-AP_0$. *(b)* Un plano es $\{P+s\vec u+t\vec v\}$ y $f(P+s\vec u+t\vec v)=f(P)+s\,A\vec u+t\,A\vec v$, otro plano; el resto es como en el [Teorema 10.6](https://aaramirez.github.io/mate-geometria/10-geometria-afin.html#c10-invariantes). *(c)* El volumen del paralelepípedo de aristas $\vec u,\vec v,\vec w$ es $\lvert[\vec u,\vec v,\vec w]\rvert=\lvert\det(\vec u\ \ \vec v\ \ \vec w)\rvert$ ([Definición 6.6](https://aaramirez.github.io/mate-geometria/06-vectores-en-el-espacio.html#c06-mixto)), y las aristas imagen $A\vec u,A\vec v,A\vec w$ dan $\det A\cdot\det(\vec u\ \ \vec v\ \ \vec w)$, por la misma propiedad del determinante del producto, ahora de $3\times3$.
 
 ∎
 

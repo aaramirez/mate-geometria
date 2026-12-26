@@ -86,7 +86,7 @@ $$
 
 La idea: todo vector es una combinación de $\vec e_1$ y $\vec e_2$, y la linealidad reparte $T$ sobre esa combinación.
 
-**Demostración · [Teorema 8.5](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-matriz).** Todo $\vec x=(x,y)$ se escribe $\vec x=x\,\vec e_1+y\,\vec e_2$. Por linealidad, $T(\vec x)=x\,T(\vec e_1)+y\,T(\vec e_2)$, que es el producto por columnas de $A=\bigl(T(\vec e_1)\ \ T(\vec e_2)\bigr)$ y $\vec x$. La unicidad es inmediata: $A\vec e_1$ y $A\vec e_2$ son la primera y la segunda columna de $A$, así que $A$ queda determinada por $T(\vec e_1)$ y $T(\vec e_2)$. $\blacksquare$
+**Demostración · [Teorema 8.5](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-matriz).** Todo $\vec x=(x,y)$ se escribe $\vec x=x\,\vec e_1+y\,\vec e_2$. Por linealidad, $T(\vec x)=x\,T(\vec e_1)+y\,T(\vec e_2)$, que es el producto por columnas de $A=\bigl(T(\vec e_1)\ \ T(\vec e_2)\bigr)$ y $\vec x$. La unicidad es inmediata: $A\vec e_1$ y $A\vec e_2$ son la primera y la segunda columna de $A$, así que $A$ queda determinada por $T(\vec e_1)$ y $T(\vec e_2)$.
 
 ∎
 
@@ -133,7 +133,7 @@ $$
 
 **Teorema 8.7** (componer es multiplicar). Si $T_A(\vec x)=A\vec x$ y $T_B(\vec x)=B\vec x$, la transformación «primero $T_A$, luego $T_B$» es $T_B\circ T_A$ y tiene matriz $BA$.
 
-**Demostración · [Teorema 8.7](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-composicion).** Es lineal, y por el [Teorema 8.5](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-matriz) su matriz tiene por columnas las imágenes de $\vec e_1$ y $\vec e_2$. La imagen de $\vec e_j$ es $B(A\vec e_j)=B\vec a_j$, que es la columna $j$ de $BA$. $\blacksquare$
+**Demostración · [Teorema 8.7](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-composicion).** Es lineal, y por el [Teorema 8.5](https://aaramirez.github.io/mate-geometria/08-transformaciones-del-plano.html#c08-matriz) su matriz tiene por columnas las imágenes de $\vec e_1$ y $\vec e_2$. La imagen de $\vec e_j$ es $B(A\vec e_j)=B\vec a_j$, que es la columna $j$ de $BA$.
 
 ∎
 
@@ -170,7 +170,7 @@ S_\beta S_\alpha=\begin{pmatrix}\cos2\beta&\operatorname{sen}2\beta\\ \operatorn
 =\begin{pmatrix}\cos(2\beta-2\alpha)&-\operatorname{sen}(2\beta-2\alpha)\\ \operatorname{sen}(2\beta-2\alpha)&\cos(2\beta-2\alpha)\end{pmatrix},
 $$
 
-por las fórmulas del coseno y del seno de una diferencia (por ejemplo, el primer elemento es $\cos2\beta\cos2\alpha+\operatorname{sen}2\beta\operatorname{sen}2\alpha=\cos(2\beta-2\alpha)$). Es $R_{2(\beta-\alpha)}$. $\blacksquare$
+por las fórmulas del coseno y del seno de una diferencia (por ejemplo, el primer elemento es $\cos2\beta\cos2\alpha+\operatorname{sen}2\beta\operatorname{sen}2\alpha=\cos(2\beta-2\alpha)$). Es $R_{2(\beta-\alpha)}$.
 
 ∎
 
@@ -348,7 +348,7 @@ La idea es tomar la base del paralelogramo y su altura con el producto escalar.
 
 Una figura que se pueda cubrir con cuadraditos de lado $\varepsilon$ (cualquiera con un área bien definida) se aproxima con ellos. Cada uno se transforma, por linealidad, en un paralelogramo semejante al del cuadrado unitario, de área $\lvert\det A\rvert\varepsilon^2$; sumando, el área total queda multiplicada por $\lvert\det A\rvert$ (el paso al límite, cuando $\varepsilon\to0$, es de Cálculo).
 
-Para el signo: $\vec v\cdot\vec n=\det A/\lVert\vec u\rVert$, así que $\det A>0$ exactamente cuando $\vec v$ queda a la izquierda de $\vec u$, es decir, cuando de $\vec u$ a $\vec v$ se gira en sentido antihorario. Para la identidad ($\vec u=\vec e_1$, $\vec v=\vec e_2$) es así y $\det I=1$. $\blacksquare$
+Para el signo: $\vec v\cdot\vec n=\det A/\lVert\vec u\rVert$, así que $\det A>0$ exactamente cuando $\vec v$ queda a la izquierda de $\vec u$, es decir, cuando de $\vec u$ a $\vec v$ se gira en sentido antihorario. Para la identidad ($\vec u=\vec e_1$, $\vec v=\vec e_2$) es así y $\det I=1$.
 
 ∎
 
@@ -376,7 +376,7 @@ $$
 \det(AB)=(ae+bg)(cf+dh)-(af+bh)(ce+dg).
 $$
 
-Al desarrollar, los términos $acef$ y $bdgh$ se cancelan, y quedan $aedh+bgcf-afdg-bhce=ad(eh-fg)-bc(eh-fg)=(ad-bc)(eh-fg)$. $\blacksquare$
+Al desarrollar, los términos $acef$ y $bdgh$ se cancelan, y quedan $aedh+bgcf-afdg-bhce=ad(eh-fg)-bc(eh-fg)=(ad-bc)(eh-fg)$.
 
 ∎
 

@@ -38,7 +38,7 @@ Dos rectas que se cortan forman cuatro ángulos; los que se miran frente a frent
 
 La idea es que cada uno completa, con el mismo vecino, una media vuelta.
 
-**Demostración · [Proposición 1.3](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-opuestos).** Sean $\alpha$ y $\beta$ opuestos, y $\gamma$ un ángulo que tienen al lado. $\alpha$ y $\gamma$ forman un ángulo llano: $\alpha+\gamma=180^\circ$. Igual $\beta+\gamma=180^\circ$. Restando, $\alpha=\beta$. $\blacksquare$
+**Demostración · [Proposición 1.3](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-opuestos).** Sean $\alpha$ y $\beta$ opuestos, y $\gamma$ un ángulo que tienen al lado. $\alpha$ y $\gamma$ forman un ángulo llano: $\alpha+\gamma=180^\circ$. Igual $\beta+\gamma=180^\circ$. Restando, $\alpha=\beta$.
 
 ∎
 
@@ -74,7 +74,7 @@ Un **triángulo** (*triangle*) $\triangle ABC$ son tres puntos no alineados con 
 
 La idea es duplicar una mediana para construir un triángulo igual que lleve uno de esos ángulos junto al exterior (aquí se usa LAL).
 
-**Demostración · [Lema 1.6](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-exterior).** Sea $\triangle ABC$, con $D$ en la prolongación de $BC$ más allá de $C$. Sea $M$ el punto medio de $AC$ y $E$ el punto de la semirrecta $\overrightarrow{BM}$ con $ME=BM$. Los triángulos $AMB$ y $CME$ tienen $AM=CM$, $BM=EM$ y los ángulos en $M$ iguales por opuestos por el vértice; por LAL, $\angle BAM=\angle ECM$. Pero $E$ queda dentro de $\angle ACD$: del mismo lado de $AC$ que $D$ (ambos opuestos a $B$) y del mismo lado de $BC$ que $A$ (la semirrecta $BM$ solo toca $BC$ en $B$). Así $\angle ACD>\angle ECM=\angle BAC$. Para $\angle ABC$ se repite con el punto medio de $BC$: el exterior en $C$ formado con la prolongación de $AC$ resulta mayor que $\angle ABC$, y es igual a $\angle ACD$ por opuesto por el vértice. $\blacksquare$
+**Demostración · [Lema 1.6](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-exterior).** Sea $\triangle ABC$, con $D$ en la prolongación de $BC$ más allá de $C$. Sea $M$ el punto medio de $AC$ y $E$ el punto de la semirrecta $\overrightarrow{BM}$ con $ME=BM$. Los triángulos $AMB$ y $CME$ tienen $AM=CM$, $BM=EM$ y los ángulos en $M$ iguales por opuestos por el vértice; por LAL, $\angle BAM=\angle ECM$. Pero $E$ queda dentro de $\angle ACD$: del mismo lado de $AC$ que $D$ (ambos opuestos a $B$) y del mismo lado de $BC$ que $A$ (la semirrecta $BM$ solo toca $BC$ en $B$). Así $\angle ACD>\angle ECM=\angle BAC$. Para $\angle ABC$ se repite con el punto medio de $BC$: el exterior en $C$ formado con la prolongación de $AC$ resulta mayor que $\angle ABC$, y es igual a $\angle ACD$ por opuesto por el vértice.
 
 ∎
 
@@ -84,7 +84,7 @@ La idea: si los alternos son iguales y las rectas se cortaran, el lema se contra
 
 **Demostración · [Teorema 1.7](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-alternos).** ($\Leftarrow$) Sean iguales los alternos internos que $t$ forma con $r$ y $s$ en $A$ y en $B$, y supongamos que $r$ y $s$ se cortan en $P$. En el triángulo $ABP$, el alterno de uno de los vértices es un ángulo exterior, igual al ángulo interior del otro vértice, que no está a su lado. Eso contradice [Lema 1.6](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-exterior). Luego $r\parallel s$.
 
-($\Rightarrow$) Sea $r\parallel s$. Por el axioma del transportador, se traza por $A$ una recta $r'$ que forma con $t$ el alterno interno igual al que $s$ forma en $B$. Por lo ya demostrado, $r'\parallel s$. Pero por $A$ pasa una sola paralela a $s$ ([Observación 1.5](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-paralelas)): $r'=r$, y los alternos de $r$ y $s$ son iguales. $\blacksquare$
+($\Rightarrow$) Sea $r\parallel s$. Por el axioma del transportador, se traza por $A$ una recta $r'$ que forma con $t$ el alterno interno igual al que $s$ forma en $B$. Por lo ya demostrado, $r'\parallel s$. Pero por $A$ pasa una sola paralela a $s$ ([Observación 1.5](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-paralelas)): $r'=r$, y los alternos de $r$ y $s$ son iguales.
 
 ∎
 
@@ -94,7 +94,7 @@ Por la regla de los opuestos por el vértice salen los demás pares: con paralel
 
 La idea de Euclides es trazar por un vértice la paralela al lado opuesto, y así juntar los tres ángulos del triángulo en un ángulo llano.
 
-**Demostración · [Teorema 1.8](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-suma).** Sea $\triangle ABC$ con ángulos $\alpha$, $\beta$ y $\gamma$. Por $C$ se traza $\ell\parallel AB$, que existe y es única. Los ángulos que $\ell$ forma con $CA$ y con $CB$, a cada lado, son alternos internos de los de $A$ y de $B$, así que valen $\alpha$ y $\beta$. En $C$ quedan juntos $\alpha$, $\gamma$ y $\beta$, y forman un ángulo llano: $\alpha+\gamma+\beta=180^\circ$. El exterior en $C$ es suplementario de $\gamma$, así que vale $180^\circ-\gamma=\alpha+\beta$. $\blacksquare$
+**Demostración · [Teorema 1.8](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-suma).** Sea $\triangle ABC$ con ángulos $\alpha$, $\beta$ y $\gamma$. Por $C$ se traza $\ell\parallel AB$, que existe y es única. Los ángulos que $\ell$ forma con $CA$ y con $CB$, a cada lado, son alternos internos de los de $A$ y de $B$, así que valen $\alpha$ y $\beta$. En $C$ quedan juntos $\alpha$, $\gamma$ y $\beta$, y forman un ángulo llano: $\alpha+\gamma+\beta=180^\circ$. El exterior en $C$ es suplementario de $\gamma$, así que vale $180^\circ-\gamma=\alpha+\beta$.
 
 ∎
 
@@ -128,7 +128,7 @@ Los demás se demuestran. El primer escalón es el triángulo **isósceles** (*i
 
 La idea de Papo (siglo IV) es comparar el triángulo con el mismo triángulo leído al revés.
 
-**Demostración · [Teorema 1.11](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-isosceles).** Los triángulos $\triangle ABC$ y $\triangle ACB$ (el mismo, con $B$ y $C$ intercambiados) tienen $AB=AC$, $AC=AB$ y el mismo ángulo $A$ entre esos lados. Por LAL son congruentes, y $\angle B=\angle C$. El recíproco sale del criterio ALA de abajo con el mismo par: $\angle B=\angle C$, $BC=CB$ y $\angle C=\angle B$ dan $AB=AC$. $\blacksquare$
+**Demostración · [Teorema 1.11](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-isosceles).** Los triángulos $\triangle ABC$ y $\triangle ACB$ (el mismo, con $B$ y $C$ intercambiados) tienen $AB=AC$, $AC=AB$ y el mismo ángulo $A$ entre esos lados. Por LAL son congruentes, y $\angle B=\angle C$. El recíproco sale del criterio ALA de abajo con el mismo par: $\angle B=\angle C$, $BC=CB$ y $\angle C=\angle B$ dan $AB=AC$.
 
 ∎
 
@@ -136,7 +136,7 @@ La idea de Papo (siglo IV) es comparar el triángulo con el mismo triángulo le�
 
 La idea es por reducción al absurdo (*proof by contradiction*, [Lógica y conjuntos](https://aaramirez.github.io/mate-logica-y-conjuntos/03-metodos-de-demostracion.html)).
 
-**Demostración · [Teorema 1.12](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-ala).** Sean $AB=A'B'$, $\angle A=\angle A'$ y $\angle B=\angle B'$. Si fuera $AC\neq A'C'$, digamos $AC>A'C'$, se marca $D$ en $AC$ con $AD=A'C'$. Los triángulos $ABD$ y $A'B'C'$ cumplen LAL, así que $\angle ABD=\angle B'=\angle ABC$. Pero $\angle ABD$ es solo una parte de $\angle ABC$: contradicción. Entonces $AC=A'C'$ y los triángulos son congruentes por LAL. $\blacksquare$
+**Demostración · [Teorema 1.12](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-ala).** Sean $AB=A'B'$, $\angle A=\angle A'$ y $\angle B=\angle B'$. Si fuera $AC\neq A'C'$, digamos $AC>A'C'$, se marca $D$ en $AC$ con $AD=A'C'$. Los triángulos $ABD$ y $A'B'C'$ cumplen LAL, así que $\angle ABD=\angle B'=\angle ABC$. Pero $\angle ABD$ es solo una parte de $\angle ABC$: contradicción. Entonces $AC=A'C'$ y los triángulos son congruentes por LAL.
 
 ∎
 
@@ -144,7 +144,7 @@ La idea es por reducción al absurdo (*proof by contradiction*, [Lógica y conju
 
 La idea es pegar los dos triángulos por un lado común y mirar los dos isósceles que se forman.
 
-**Demostración · [Teorema 1.13](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-lll).** Se lleva $\triangle A'B'C'$ hasta que $A'B'$ coincida con $AB$ y $C'$ quede del otro lado de $AB$ que $C$. Se une $C$ con $C'$. Como $AC=AC'$ y $BC=BC'$, los triángulos $ACC'$ y $BCC'$ son isósceles, y por [Teorema 1.11](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-isosceles) $\angle ACC'=\angle AC'C$ y $\angle BCC'=\angle BC'C$. Sumando (o restando, si $CC'$ no cruza $AB$), $\angle ACB=\angle AC'B$. Con $CA=C'A$ y $CB=C'B$, LAL da $\triangle ABC\cong\triangle ABC'$. $\blacksquare$
+**Demostración · [Teorema 1.13](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-lll).** Se lleva $\triangle A'B'C'$ hasta que $A'B'$ coincida con $AB$ y $C'$ quede del otro lado de $AB$ que $C$. Se une $C$ con $C'$. Como $AC=AC'$ y $BC=BC'$, los triángulos $ACC'$ y $BCC'$ son isósceles, y por [Teorema 1.11](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-isosceles) $\angle ACC'=\angle AC'C$ y $\angle BCC'=\angle BC'C$. Sumando (o restando, si $CC'$ no cruza $AB$), $\angle ACB=\angle AC'B$. Con $CA=C'A$ y $CB=C'B$, LAL da $\triangle ABC\cong\triangle ABC'$.
 
 ∎
 
@@ -166,7 +166,7 @@ Un **paralelogramo** (*parallelogram*) es un cuadrilátero con los lados opuesto
 
 **Lema 1.14** (lados del paralelogramo). En un paralelogramo $ABCD$, los lados opuestos son iguales: $AB=CD$ y $BC=DA$.
 
-**Demostración · [Lema 1.14](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-paralelogramo).** Con la diagonal $AC$ como transversal, $\angle BAC=\angle DCA$ y $\angle BCA=\angle DAC$ (alternos internos), y $AC$ es común. Por ALA, $\triangle ABC\cong\triangle CDA$, y $AB=CD$, $BC=DA$. $\blacksquare$
+**Demostración · [Lema 1.14](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-paralelogramo).** Con la diagonal $AC$ como transversal, $\angle BAC=\angle DCA$ y $\angle BCA=\angle DAC$ (alternos internos), y $AC$ es común. Por ALA, $\triangle ABC\cong\triangle CDA$, y $AB=CD$, $BC=DA$.
 
 ∎
 
@@ -178,13 +178,13 @@ Las dos primeras se describen mejor como **lugares geométricos** (*loci*): conj
 
 **Teorema 1.16** (mediatriz como lugar geométrico). La mediatriz de $\overline{AB}$ es el conjunto de los puntos equidistantes de $A$ y de $B$.
 
-**Demostración · [Teorema 1.16](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-mediatriz).** Sea $M$ el punto medio de $AB$ y $P\neq M$ en la mediatriz. Los triángulos $PMA$ y $PMB$ tienen $MA=MB$, $PM$ común y los ángulos en $M$ rectos: por LAL son congruentes y $PA=PB$. Recíprocamente, si $PA=PB$ y $P$ no está en $AB$, esos triángulos tienen sus tres lados iguales y son congruentes por LLL; los ángulos en $M$ son iguales y suman $180^\circ$, así que son rectos y $P$ está en la mediatriz. $\blacksquare$
+**Demostración · [Teorema 1.16](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-mediatriz).** Sea $M$ el punto medio de $AB$ y $P\neq M$ en la mediatriz. Los triángulos $PMA$ y $PMB$ tienen $MA=MB$, $PM$ común y los ángulos en $M$ rectos: por LAL son congruentes y $PA=PB$. Recíprocamente, si $PA=PB$ y $P$ no está en $AB$, esos triángulos tienen sus tres lados iguales y son congruentes por LLL; los ángulos en $M$ son iguales y suman $180^\circ$, así que son rectos y $P$ está en la mediatriz.
 
 ∎
 
 **Teorema 1.17** (bisectriz como lugar geométrico). Un punto del interior de un ángulo está en su bisectriz si y solo si está a igual distancia de sus dos lados.
 
-**Demostración · [Teorema 1.17](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-bisectriz).** La distancia de un punto a una recta es la del segmento perpendicular. Sea $P$ en la bisectriz del ángulo de vértice $O$, y $X$, $Y$ los pies de las perpendiculares a los lados. Los triángulos rectángulos $OXP$ y $OYP$ tienen la hipotenusa $OP$ común y los ángulos en $O$ iguales, así que son congruentes por LAA y $PX=PY$. Recíprocamente, si $P$ está en el interior y $PX=PY$, tienen la hipotenusa y un cateto iguales, son congruentes y los ángulos en $O$ son iguales: $OP$ es la bisectriz. $\blacksquare$
+**Demostración · [Teorema 1.17](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-bisectriz).** La distancia de un punto a una recta es la del segmento perpendicular. Sea $P$ en la bisectriz del ángulo de vértice $O$, y $X$, $Y$ los pies de las perpendiculares a los lados. Los triángulos rectángulos $OXP$ y $OYP$ tienen la hipotenusa $OP$ común y los ángulos en $O$ iguales, así que son congruentes por LAA y $PX=PY$. Recíprocamente, si $P$ está en el interior y $PX=PY$, tienen la hipotenusa y un cateto iguales, son congruentes y los ángulos en $O$ son iguales: $OP$ es la bisectriz.
 
 ∎
 
@@ -196,13 +196,13 @@ Con esos dos lugares, las concurrencias salen casi solas. Tres rectas son **conc
 
 La idea: dos mediatrices ya se cortan, y ese punto, equidistante de los tres vértices, tiene que estar también en la tercera.
 
-**Demostración · [Teorema 1.18](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-circuncentro).** Las mediatrices de $AB$ y de $BC$ no son paralelas (si lo fueran, $AB$ y $BC$, perpendiculares a ellas, serían paralelas y los tres puntos estarían alineados), así que se cortan en un punto $O$. Por [Teorema 1.16](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-mediatriz), $OA=OB$ y $OB=OC$. Entonces $OA=OC$, y $O$ está en la mediatriz de $AC$. $\blacksquare$
+**Demostración · [Teorema 1.18](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-circuncentro).** Las mediatrices de $AB$ y de $BC$ no son paralelas (si lo fueran, $AB$ y $BC$, perpendiculares a ellas, serían paralelas y los tres puntos estarían alineados), así que se cortan en un punto $O$. Por [Teorema 1.16](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-mediatriz), $OA=OB$ y $OB=OC$. Entonces $OA=OC$, y $O$ está en la mediatriz de $AC$.
 
 ∎
 
 **Teorema 1.19** (incentro). Las tres bisectrices de un triángulo son concurrentes. El punto $I$ donde se cortan, el **incentro** (*incenter*), es el centro de la circunferencia tangente a los tres lados, la **inscrita** (*incircle*), de radio $r$.
 
-**Demostración · [Teorema 1.19](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-incentro).** Las bisectrices de $A$ y de $B$ se cortan en un punto $I$ dentro del triángulo. Por [Teorema 1.17](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-bisectriz), $I$ equidista de $AB$ y $AC$, y de $AB$ y $BC$. Entonces equidista de $AC$ y $BC$, y por el mismo teorema está en la bisectriz de $C$. Las tres distancias valen $r$, y la circunferencia de centro $I$ y radio $r$ toca cada lado en el pie de la perpendicular. $\blacksquare$
+**Demostración · [Teorema 1.19](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-incentro).** Las bisectrices de $A$ y de $B$ se cortan en un punto $I$ dentro del triángulo. Por [Teorema 1.17](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-bisectriz), $I$ equidista de $AB$ y $AC$, y de $AB$ y $BC$. Entonces equidista de $AC$ y $BC$, y por el mismo teorema está en la bisectriz de $C$. Las tres distancias valen $r$, y la circunferencia de centro $I$ y radio $r$ toca cada lado en el pie de la perpendicular.
 
 ∎
 
@@ -210,7 +210,7 @@ La idea: dos mediatrices ya se cortan, y ese punto, equidistante de los tres vé
 
 La idea es un truco: las alturas de un triángulo son las mediatrices de otro más grande.
 
-**Demostración · [Teorema 1.20](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-ortocentro).** Por cada vértice de $\triangle ABC$ se traza la paralela al lado opuesto. Sea $A'$ el corte de las paralelas por $B$ y por $C$, $B'$ el de las paralelas por $A$ y por $C$, y $C'$ el de las paralelas por $A$ y por $B$. Los cuadriláteros $ABCB'$ y $ACBC'$ son paralelogramos, y por [Lema 1.14](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-paralelogramo) $AB'=BC=AC'$. Así, $A$ es el punto medio de $B'C'$, y lo mismo pasa con $B$ y con $C$ en los otros lados del triángulo $A'B'C'$. La altura de $A$ es perpendicular a $BC$, y como $B'C'\parallel BC$, es perpendicular a $B'C'$ por su punto medio: es su mediatriz. Las tres alturas son las mediatrices de $\triangle A'B'C'$, y se cortan en un punto por [Teorema 1.18](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-circuncentro). $\blacksquare$
+**Demostración · [Teorema 1.20](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-ortocentro).** Por cada vértice de $\triangle ABC$ se traza la paralela al lado opuesto. Sea $A'$ el corte de las paralelas por $B$ y por $C$, $B'$ el de las paralelas por $A$ y por $C$, y $C'$ el de las paralelas por $A$ y por $B$. Los cuadriláteros $ABCB'$ y $ACBC'$ son paralelogramos, y por [Lema 1.14](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-paralelogramo) $AB'=BC=AC'$. Así, $A$ es el punto medio de $B'C'$, y lo mismo pasa con $B$ y con $C$ en los otros lados del triángulo $A'B'C'$. La altura de $A$ es perpendicular a $BC$, y como $B'C'\parallel BC$, es perpendicular a $B'C'$ por su punto medio: es su mediatriz. Las tres alturas son las mediatrices de $\triangle A'B'C'$, y se cortan en un punto por [Teorema 1.18](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-circuncentro).
 
 ∎
 
@@ -246,7 +246,7 @@ Un triángulo es **rectángulo** (*right triangle*) si tiene un ángulo recto. L
 
 **Demostración · [Teorema 1.22](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-pitagoras).** **Por áreas.** Se acomodan cuatro copias del triángulo dentro de un cuadrado de lado $a+b$, cada una con su ángulo recto en una esquina, de modo que las hipotenusas forman un cuadrilátero interior. Sus cuatro lados miden $c$, y sus ángulos son rectos: en cada vértice se juntan, sobre una recta, los dos agudos del triángulo, que suman $90^\circ$ por [Teorema 1.8](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-suma), y queda un recto. Es un cuadrado de lado $c$. El área del grande se calcula de dos maneras: $(a+b)^2$, y los cuatro triángulos más el cuadrado, $4\cdot\tfrac12ab+c^2$. Igualando, $a^2+2ab+b^2=2ab+c^2$, y cancelando $2ab$: $a^2+b^2=c^2$. $\blacksquare$
 
-**Por semejanza.** Sea $\triangle ABC$ recto en $C$, con $a=BC$ y $b=CA$, y $H$ el pie de la altura desde $C$, que parte la hipotenusa en $m=AH$ y $n=HB$, con $m+n=c$. Los triángulos $ACH$ y $ABC$ tienen el ángulo $A$ en común y un recto cada uno: son semejantes (criterio AA, sección 7), y comparando lados correspondientes, $\dfrac bc=\dfrac mb$, o sea $b^2=c\,m$. Con $CBH$ y $ABC$, $\dfrac ac=\dfrac na$, o sea $a^2=c\,n$. Sumando, $a^2+b^2=c(m+n)=c^2$. $\blacksquare$
+**Por semejanza.** Sea $\triangle ABC$ recto en $C$, con $a=BC$ y $b=CA$, y $H$ el pie de la altura desde $C$, que parte la hipotenusa en $m=AH$ y $n=HB$, con $m+n=c$. Los triángulos $ACH$ y $ABC$ tienen el ángulo $A$ en común y un recto cada uno: son semejantes (criterio AA, sección 7), y comparando lados correspondientes, $\dfrac bc=\dfrac mb$, o sea $b^2=c\,m$. Con $CBH$ y $ABC$, $\dfrac ac=\dfrac na$, o sea $a^2=c\,n$. Sumando, $a^2+b^2=c(m+n)=c^2$.
 
 ∎
 
@@ -266,7 +266,7 @@ El recíproco también vale, y es como los albañiles comprueban una esquina: un
 
 **Proposición 1.23** (recíproco de Pitágoras). Si en un triángulo de lados $a$, $b$ y $c$ se cumple $a^2+b^2=c^2$, el ángulo opuesto a $c$ es recto.
 
-**Demostración · [Proposición 1.23](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-pitagoras-reciproco).** Se construye un triángulo rectángulo con catetos $a$ y $b$. Por el teorema su hipotenusa mide $\sqrt{a^2+b^2}=c$. Los dos triángulos tienen tres lados iguales: son congruentes por LLL y el ángulo opuesto a $c$ es recto. $\blacksquare$
+**Demostración · [Proposición 1.23](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-pitagoras-reciproco).** Se construye un triángulo rectángulo con catetos $a$ y $b$. Por el teorema su hipotenusa mide $\sqrt{a^2+b^2}=c$. Los dos triángulos tienen tres lados iguales: son congruentes por LLL y el ángulo opuesto a $c$ es recto.
 
 ∎
 
@@ -286,7 +286,7 @@ La idea es comparar áreas de triángulos con la misma altura o con la misma bas
 
 **Demostración · [Teorema 1.25](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-tales).** $ADE$ y $BDE$ tienen la misma base $DE$ y la misma altura (la distancia entre las paralelas): igual área. $ODE$ y $ADE$ comparten la altura desde $E$, así que $\dfrac{OD}{DA}=\dfrac{[ODE]}{[ADE]}$; de forma análoga, $\dfrac{OE}{EB}=\dfrac{[ODE]}{[BDE]}$. Los denominadores son iguales: $\dfrac{OD}{DA}=\dfrac{OE}{EB}$, y sumando $1$ a cada lado, $\dfrac{OD}{OA}=\dfrac{OE}{OB}$.
 
-Para varias paralelas que cortan a dos rectas que se cruzan en $O$, lo anterior da $OA'=k\,OA$, $OB'=k\,OB$ y $OC'=k\,OC$ con el mismo $k$. Restando, $A'B'=k\,AB$ y $B'C'=k\,BC$, y los cocientes coinciden. $\blacksquare$
+Para varias paralelas que cortan a dos rectas que se cruzan en $O$, lo anterior da $OA'=k\,OA$, $OB'=k\,OB$ y $OC'=k\,OC$ con el mismo $k$. Restando, $A'B'=k\,AB$ y $B'C'=k\,BC$, y los cocientes coinciden.
 
 ∎
 
@@ -304,19 +304,19 @@ Quedan dos pendientes: el criterio AA, usado en Pitágoras, y las medianas.
 
 **Teorema 1.26** (criterio AA de semejanza). Si dos triángulos tienen dos ángulos iguales, son semejantes.
 
-**Demostración · [Teorema 1.26](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-aa).** Por [Teorema 1.8](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-suma) el tercer ángulo también es igual. Sean $\angle A=\angle A'$ y $\angle B=\angle B'$ y, intercambiando los triángulos si hace falta, $A'B'\le AB$. Se marca $D$ en $AB$ con $AD=A'B'$, y la paralela a $BC$ por $D$ corta a $AC$ en $E$. Los ángulos $\angle ADE$ y $\angle B$ son correspondientes, iguales, y $\angle B=\angle B'$: por ALA, $\triangle ADE\cong\triangle A'B'C'$. Tales da $\dfrac{AD}{AB}=\dfrac{AE}{AC}$. La paralela a $AB$ por $E$ corta a $BC$ en $F$, y Tales en $\triangle CAB$ da $\dfrac{CE}{CA}=\dfrac{CF}{CB}$, o sea $\dfrac{AE}{AC}=\dfrac{BF}{BC}$, con $BF=DE$ por [Lema 1.14](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-paralelogramo) ($DEFB$ es un paralelogramo). Los tres cocientes son iguales: $\dfrac{A'B'}{AB}=\dfrac{A'C'}{AC}=\dfrac{B'C'}{BC}$. $\blacksquare$
+**Demostración · [Teorema 1.26](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-aa).** Por [Teorema 1.8](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-suma) el tercer ángulo también es igual. Sean $\angle A=\angle A'$ y $\angle B=\angle B'$ y, intercambiando los triángulos si hace falta, $A'B'\le AB$. Se marca $D$ en $AB$ con $AD=A'B'$, y la paralela a $BC$ por $D$ corta a $AC$ en $E$. Los ángulos $\angle ADE$ y $\angle B$ son correspondientes, iguales, y $\angle B=\angle B'$: por ALA, $\triangle ADE\cong\triangle A'B'C'$. Tales da $\dfrac{AD}{AB}=\dfrac{AE}{AC}$. La paralela a $AB$ por $E$ corta a $BC$ en $F$, y Tales en $\triangle CAB$ da $\dfrac{CE}{CA}=\dfrac{CF}{CB}$, o sea $\dfrac{AE}{AC}=\dfrac{BF}{BC}$, con $BF=DE$ por [Lema 1.14](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-paralelogramo) ($DEFB$ es un paralelogramo). Los tres cocientes son iguales: $\dfrac{A'B'}{AB}=\dfrac{A'C'}{AC}=\dfrac{B'C'}{BC}$.
 
 ∎
 
 **Corolario 1.27** (base media). El segmento que une los puntos medios de dos lados de un triángulo (la **base media**, *midsegment*) es paralelo al tercero y mide la mitad.
 
-**Demostración · [Corolario 1.27](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-base-media).** Sean $D$ y $E$ los puntos medios de $OA$ y $OB$. La paralela a $AB$ por $D$ corta a $OB$ en $E'$ con $\dfrac{OE'}{OB}=\dfrac{OD}{OA}=\dfrac12$ por Tales: $E'=E$ y $DE\parallel AB$. Los triángulos $ODE$ y $OAB$ tienen el ángulo $O$ común y los de $D$ y $A$ iguales: son semejantes por [Teorema 1.26](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-aa), con razón $\tfrac12$, y $DE=\tfrac12AB$. $\blacksquare$
+**Demostración · [Corolario 1.27](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-base-media).** Sean $D$ y $E$ los puntos medios de $OA$ y $OB$. La paralela a $AB$ por $D$ corta a $OB$ en $E'$ con $\dfrac{OE'}{OB}=\dfrac{OD}{OA}=\dfrac12$ por Tales: $E'=E$ y $DE\parallel AB$. Los triángulos $ODE$ y $OAB$ tienen el ángulo $O$ común y los de $D$ y $A$ iguales: son semejantes por [Teorema 1.26](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-aa), con razón $\tfrac12$, y $DE=\tfrac12AB$.
 
 ∎
 
 **Teorema 1.28** (baricentro). Las tres medianas de un triángulo son concurrentes. El punto $G$ donde se cortan, el **baricentro**, divide a cada mediana en la proporción $2:1$, contando desde el vértice.
 
-**Demostración · [Teorema 1.28](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-baricentro).** Sean $M$ y $N$ los puntos medios de $BC$ y $CA$, y $G$ el corte de las medianas $AM$ y $BN$. Sean $P$ y $Q$ los puntos medios de $AG$ y $BG$. En $\triangle ABG$, $PQ\parallel AB$ y $PQ=\tfrac12AB$; en $\triangle ABC$, $MN\parallel AB$ y $MN=\tfrac12AB$. Como $PQ\parallel MN$, los triángulos $GPQ$ y $GMN$ tienen $PQ=MN$ y los ángulos alternos iguales en $P$ y $M$ y en $Q$ y $N$: son congruentes por ALA, y $PG=GM$. Así $AP=PG=GM$, y $AG=2\,GM$. Repitiendo el argumento con $AM$ y la mediana de $C$, esta corta a $AM$ en un punto que también está a dos tercios de $A$, que es $G$: las tres pasan por él. $\blacksquare$
+**Demostración · [Teorema 1.28](https://aaramirez.github.io/mate-geometria/01-punto-recta-plano.html#c01-baricentro).** Sean $M$ y $N$ los puntos medios de $BC$ y $CA$, y $G$ el corte de las medianas $AM$ y $BN$. Sean $P$ y $Q$ los puntos medios de $AG$ y $BG$. En $\triangle ABG$, $PQ\parallel AB$ y $PQ=\tfrac12AB$; en $\triangle ABC$, $MN\parallel AB$ y $MN=\tfrac12AB$. Como $PQ\parallel MN$, los triángulos $GPQ$ y $GMN$ tienen $PQ=MN$ y los ángulos alternos iguales en $P$ y $M$ y en $Q$ y $N$: son congruentes por ALA, y $PG=GM$. Así $AP=PG=GM$, y $AG=2\,GM$. Repitiendo el argumento con $AM$ y la mediana de $C$, esta corta a $AM$ en un punto que también está a dos tercios de $A$, que es $G$: las tres pasan por él.
 
 ∎
 

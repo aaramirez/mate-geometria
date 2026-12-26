@@ -41,7 +41,7 @@ Con esta definición se pierde la excepción más molesta de Euclides.
 
 **Proposición 11.2** (no hay paralelas). En $\mathbb{RP}^2$, (a) dos puntos distintos están en exactamente una recta, y (b) dos rectas distintas se cortan en exactamente un punto.
 
-**Demostración · [Proposición 11.2](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-incidencia).** (a) Dos puntos del plano: la recta de siempre. Un punto $P$ del plano y uno del infinito (la dirección $\vec d$): la recta por $P$ de dirección $\vec d$. Dos del infinito: la recta del infinito. (b) Dos rectas del plano no paralelas: su punto de siempre. Paralelas: comparten la dirección, y esa es el único punto en común (el del infinito). Una recta del plano y la del infinito: su punto del infinito. $\blacksquare$
+**Demostración · [Proposición 11.2](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-incidencia).** (a) Dos puntos del plano: la recta de siempre. Un punto $P$ del plano y uno del infinito (la dirección $\vec d$): la recta por $P$ de dirección $\vec d$. Dos del infinito: la recta del infinito. (b) Dos rectas del plano no paralelas: su punto de siempre. Paralelas: comparten la dirección, y esa es el único punto en común (el del infinito). Una recta del plano y la del infinito: su punto del infinito.
 
 ∎
 
@@ -57,7 +57,7 @@ Es una relación de equivalencia (reflexiva, simétrica y transitiva, como en [L
 
 **Proposición 11.4** (el diccionario con el plano de siempre). Si $z\neq0$, $[x:y:z]=[x/z:y/z:1]$ es el punto $(x/z,\ y/z)$ del plano. Si $z=0$, $[x:y:0]$ es el punto del infinito de la dirección $(x,y)$, y la recta del infinito es $z=0$.
 
-**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-diccionario).** Si $z\ne0$, se multiplica por $\lambda=1/z$. Para $z=0$: los puntos $[kx:ky:0]$ son los mismos para $k\ne0$, y $(x,y)$ y $(kx,ky)$ son vectores de una misma dirección. Recíprocamente, una dirección $(x,y)$ da el punto $[x:y:0]$ y dos direcciones distintas dan puntos distintos. $\blacksquare$
+**Demostración · [Proposición 11.4](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-diccionario).** Si $z\ne0$, se multiplica por $\lambda=1/z$. Para $z=0$: los puntos $[kx:ky:0]$ son los mismos para $k\ne0$, y $(x,y)$ y $(kx,ky)$ son vectores de una misma dirección. Recíprocamente, una dirección $(x,y)$ da el punto $[x:y:0]$ y dos direcciones distintas dan puntos distintos.
 
 ∎
 
@@ -99,7 +99,7 @@ Es un grupo ([Definición 8.12](https://aaramirez.github.io/mate-geometria/08-tr
 
 **Proposición 11.7** (las afines son las que respetan el infinito). Una homografía es afín exactamente cuando manda la recta del infinito en sí misma.
 
-**Demostración · [Proposición 11.7](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-afin-infinito).** La imagen de $[x:y:0]$ tiene tercera coordenada $h_{31}x+h_{32}y$. Se queda en $z=0$ para todo $(x,y)$ si y solo si $h_{31}=h_{32}=0$; entonces $h_{33}\ne0$ (si no, $H$ no sería invertible) y se divide la matriz entre $h_{33}$: queda la forma de una afín. $\blacksquare$
+**Demostración · [Proposición 11.7](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-afin-infinito).** La imagen de $[x:y:0]$ tiene tercera coordenada $h_{31}x+h_{32}y$. Se queda en $z=0$ para todo $(x,y)$ si y solo si $h_{31}=h_{32}=0$; entonces $h_{33}\ne0$ (si no, $H$ no sería invertible) y se divide la matriz entre $h_{33}$: queda la forma de una afín.
 
 ∎
 
@@ -113,7 +113,7 @@ La idea: se lleva el marco canónico $E_1=[1:0:0]$, $E_2=[0:1:0]$, $E_3=[0:0:1]$
 
 **Demostración · [Teorema 11.9](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-cuatro-puntos).** Sean $\vec p_1,\vec p_2,\vec p_3$ representantes de los tres primeros puntos: como no están alineados, son una base de $\mathbb R^3$. Se escribe $\vec p_4=\lambda_1\vec p_1+\lambda_2\vec p_2+\lambda_3\vec p_3$; ningún $\lambda_i$ es cero, porque si lo fuera $P_4$ estaría alineado con otros dos. La matriz $M_P$ de columnas $\lambda_i\vec p_i$ lleva $E_i$ a $P_i$ y $(1,1,1)$ a $\vec p_4$. Con los $Q_i$ se arma $M_Q$ igual, y $H=M_QM_P^{-1}$ cumple lo pedido.
 
-Unicidad: si $K$ lleva $E_1,E_2,E_3,U$ a ellos mismos, sus columnas son múltiplos de $\vec e_1,\vec e_2,\vec e_3$, así que $K=\operatorname{diag}(k_1,k_2,k_3)$; y como $K(1,1,1)\sim(1,1,1)$, los tres $k_i$ son iguales: $K$ es la identidad. Dos homografías que coinciden en los cuatro puntos difieren en una de este tipo. $\blacksquare$
+Unicidad: si $K$ lleva $E_1,E_2,E_3,U$ a ellos mismos, sus columnas son múltiplos de $\vec e_1,\vec e_2,\vec e_3$, así que $K=\operatorname{diag}(k_1,k_2,k_3)$; y como $K(1,1,1)\sim(1,1,1)$, los tres $k_i$ son iguales: $K$ es la identidad. Dos homografías que coinciden en los cuatro puntos difieren en una de este tipo.
 
 ∎
 
@@ -145,7 +145,7 @@ $$
 
 Solo depende de los ángulos entre las rectas por $O$: vale lo mismo para $\ell'$.
 
-*Con coordenadas.* Si una recta se recorre con un parámetro $t$ y su abscisa $x$ afín es $x=\frac{\alpha t+\beta}{\gamma t+\delta}$ con $\alpha\delta-\beta\gamma\ne0$, entonces $x_i-x_j=\frac{(\alpha\delta-\beta\gamma)(t_i-t_j)}{(\gamma t_i+\delta)(\gamma t_j+\delta)}$, y al armar el cociente de la razón doble, los factores $(\gamma t_i+\delta)$ y la constante se cancelan: da lo mismo con $x$ que con $t$. Una homografía $H$ manda el punto $[\vec p+t\vec q]$ de una recta al punto $[H\vec p+tH\vec q]$ de su imagen, con el mismo parámetro $t$, y la abscisa de ambos es una expresión de esa forma en $t$; así que los cuatro puntos y sus imágenes tienen la misma razón doble. Esta segunda prueba muestra que toda homografía (restringida a una recta) conserva la razón doble; para la proyección central basta la primera. $\blacksquare$
+*Con coordenadas.* Si una recta se recorre con un parámetro $t$ y su abscisa $x$ afín es $x=\frac{\alpha t+\beta}{\gamma t+\delta}$ con $\alpha\delta-\beta\gamma\ne0$, entonces $x_i-x_j=\frac{(\alpha\delta-\beta\gamma)(t_i-t_j)}{(\gamma t_i+\delta)(\gamma t_j+\delta)}$, y al armar el cociente de la razón doble, los factores $(\gamma t_i+\delta)$ y la constante se cancelan: da lo mismo con $x$ que con $t$. Una homografía $H$ manda el punto $[\vec p+t\vec q]$ de una recta al punto $[H\vec p+tH\vec q]$ de su imagen, con el mismo parámetro $t$, y la abscisa de ambos es una expresión de esa forma en $t$; así que los cuatro puntos y sus imágenes tienen la misma razón doble. Esta segunda prueba muestra que toda homografía (restringida a una recta) conserva la razón doble; para la proyección central basta la primera.
 
 ∎
 
@@ -346,7 +346,7 @@ Una cónica $Ax^2+Bxy+Cy^2+Dx+Ey+F=0$ se homogeniza multiplicando cada término 
 
 La idea: diagonalizar $M$, estirar los ejes hasta que sus entradas sean $\pm1$ y ver cuáles signos son posibles.
 
-**Demostración · [Teorema 11.14](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-una-conica).** $M$ es simétrica, así que (**teorema espectral**, *spectral theorem*) $M=QDQ^{\mathsf T}$ con $Q$ ortogonal y $D=\operatorname{diag}(d_1,d_2,d_3)$, y $d_i\ne0$ porque $\Delta\ne0$. Con $H=Q\operatorname{diag}(1/\sqrt{\lvert d_i\rvert})$, $H^{\mathsf T}MH=\operatorname{diag}(\pm1,\pm1,\pm1)$. Si los tres signos fueran iguales, la ecuación $\pm(x^2+y^2+z^2)=0$ solo la cumple el vector cero, y la cónica no tendría puntos. Así que hay dos signos de uno y uno del otro; multiplicando la ecuación por $-1$ si hace falta, son dos $+$ y un $-$, y una permutación de las coordenadas (que también es una homografía) deja el $-$ en $z$: queda $x^2+y^2-z^2=0$. $\blacksquare$
+**Demostración · [Teorema 11.14](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-una-conica).** $M$ es simétrica, así que (**teorema espectral**, *spectral theorem*) $M=QDQ^{\mathsf T}$ con $Q$ ortogonal y $D=\operatorname{diag}(d_1,d_2,d_3)$, y $d_i\ne0$ porque $\Delta\ne0$. Con $H=Q\operatorname{diag}(1/\sqrt{\lvert d_i\rvert})$, $H^{\mathsf T}MH=\operatorname{diag}(\pm1,\pm1,\pm1)$. Si los tres signos fueran iguales, la ecuación $\pm(x^2+y^2+z^2)=0$ solo la cumple el vector cero, y la cónica no tendría puntos. Así que hay dos signos de uno y uno del otro; multiplicando la ecuación por $-1$ si hace falta, son dos $+$ y un $-$, y una permutación de las coordenadas (que también es una homografía) deja el $-$ en $z$: queda $x^2+y^2-z^2=0$.
 
 ∎
 
@@ -377,7 +377,7 @@ Con las cuádricas ocurre lo mismo, con una advertencia. Una cuádrica del **esp
 
 **Demostración · [Teorema 11.17](https://aaramirez.github.io/mate-geometria/11-geometria-proyectiva.html#c11-dos-cuadricas).** Sin rectas en $(3,1)$: sea $x^2+y^2+z^2=w^2$ y supongamos que una recta está en ella, con $\vec u=(\vec u',u_4)$ y $\vec v=(\vec v',v_4)$ independientes. Como $\vec u$, $\vec v$ y $\vec u+\vec v$ están en la superficie, $\lvert\vec u'\rvert=\lvert u_4\rvert$, $\lvert\vec v'\rvert=\lvert v_4\rvert$ y, restando, $\vec u'\cdot\vec v'=u_4v_4$. Si $v_4=0$, entonces $\lvert\vec v'\rvert=0$ y $\vec v=\vec0$, que no es independiente de $\vec u$; así que $v_4\ne0$ y $\vec v'\ne\vec0$. Entonces $\lvert\vec u'\cdot\vec v'\rvert=\lvert u_4v_4\rvert=\lvert\vec u'\rvert\lvert\vec v'\rvert$ es una igualdad en Cauchy-Schwarz, así que $\vec u'$ y $\vec v'$ son paralelos, $\vec u'=k\vec v'$, y con $u_4v_4=k\lvert\vec v'\rvert^2=kv_4^2$ sale $u_4=kv_4$: $\vec u=k\vec v$, una contradicción.
 
-Con rectas en $(2,2)$: $x^2-z^2=w^2-y^2$ se factoriza, $(x-z)(x+z)=(w-y)(w+y)$, y para cada $\lambda\ne0$ los planos $x-z=\lambda(w-y)$ y $\lambda(x+z)=w+y$ son distintos y se cortan en una recta, que está en la superficie porque al multiplicar las dos ecuaciones sale la factorización. Esa es una familia de rectas. Cambiando los papeles de $y$ y $w$ (es decir, $x-z=\lambda(w+y)$ y $\lambda(x+z)=w-y$) sale la otra, como en el [Teorema 7.16](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-hiperboloide-reglado). $\blacksquare$
+Con rectas en $(2,2)$: $x^2-z^2=w^2-y^2$ se factoriza, $(x-z)(x+z)=(w-y)(w+y)$, y para cada $\lambda\ne0$ los planos $x-z=\lambda(w-y)$ y $\lambda(x+z)=w+y$ son distintos y se cortan en una recta, que está en la superficie porque al multiplicar las dos ecuaciones sale la factorización. Esa es una familia de rectas. Cambiando los papeles de $y$ y $w$ (es decir, $x-z=\lambda(w+y)$ y $\lambda(x+z)=w-y$) sale la otra, como en el [Teorema 7.16](https://aaramirez.github.io/mate-geometria/07-cuadricas.html#c07-hiperboloide-reglado).
 
 ∎
 
